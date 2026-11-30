@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-11-30-initial-large-media",
+  "status": "restored_and_verified",
+  "files": [
+    {
+      "path": "episodes/ep01/bibles/ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx",
+      "size_bytes": 15645151,
+      "sha256": "d9f289510e71fb31885a876d53235f26b9f30b6694973f03372d2704190eefe1",
+      "git_blob_sha": "216c654a5d7f45e25b863a2b47607839aac0796d",
+      "status": "restored_and_verified"
+    },
+    {
+      "path": "episodes/ep01/bibles/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+      "size_bytes": 15648515,
+      "sha256": "aa821ccb150212090796840a67e730feb6e22de01b62e8854c9f0dafb5dffa20",
+      "git_blob_sha": "241613711cb63df1fe868dd70d230788cde6bc20",
+      "status": "restored_and_verified"
+    },
+    {
+      "path": "episodes/ep01/versions/v49/ANGLE_MORT_EP01_YOUTUBE_16x9_V49.mp4",
+      "size_bytes": 29400967,
+      "sha256": "558169c346047a6cead6f547b1326255dd966db4b01a054ceb8f239001d22dfd",
+      "git_blob_sha": "cd07b022d164d979f6a3b7dd9e22cbba26b4271e",
+      "status": "restored_and_verified"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip",
+      "size_bytes": 15334870,
+      "sha256": "8390c1b522e327cff2d53b13b864d612c77cd7e30c8cfc973b4046a2a0e6e257",
+      "git_blob_sha": "0f9de1de199db37a7d8d3a86ca163a5f375f8505",
+      "status": "restored_and_verified"
+    }
+  ]
+}
