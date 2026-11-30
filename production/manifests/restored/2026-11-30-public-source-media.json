@@ -1,206 +1,182 @@
 {
-  "schema_version": 2,
+  "schema_version": 1,
   "batch_id": "2026-11-30-public-source-media",
+  "status": "restored_and_verified",
   "files": [
     {
       "path": "assets/references/cdn/2eb26f4e-7c0b-457e-a5b1-5647eabf7b28.mp3",
-      "aliases": [],
       "size_bytes": 519981,
       "sha256": "07864f0e46254cf669736e82d326f35355d424341d80548ed7c8f51857ccbdea",
       "git_blob_sha": "47512105c0c3952626596e2f9d197256cb49baad",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2eb26f4e-7c0b-457e-a5b1-5647eabf7b28.mp3"
+      "status": "restored_and_verified"
     },
     {
       "path": "assets/references/cdn/8192c7aa-520b-44ab-92ca-09a54f660fdc.mp4",
-      "aliases": [],
       "size_bytes": 507035,
       "sha256": "107742fe27aa7605aba38830183521af7f6e163e8274d66fb66486b69a76df04",
       "git_blob_sha": "5a592a501fdc7038ae0798a7ca1a48eacd35ad86",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/8192c7aa-520b-44ab-92ca-09a54f660fdc.mp4"
+      "status": "restored_and_verified"
     },
     {
       "path": "assets/references/cdn/2f087672-ce28-4e72-9654-d6b3dea16cc6.glb",
-      "aliases": [],
       "size_bytes": 9451260,
       "sha256": "1ceaad5e4e031344ded442f527359e9968fb861ae8d9434b2916b073c7972702",
       "git_blob_sha": "3ca00971acdd2149de71ccc16b65bf69a2ed4de7",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2f087672-ce28-4e72-9654-d6b3dea16cc6.glb"
+      "status": "restored_and_verified"
     },
     {
       "path": "assets/references/cdn/d23a8249-33ca-4d1c-8a09-b9939ae280cb.png",
-      "aliases": [],
       "size_bytes": 182890,
       "sha256": "1ff03c13e7058a5d7b7aa9175f8b94cbf57f6e1b5658640ac514ce482136dfac",
       "git_blob_sha": "04cc333d1b66fbe25eb3267358ef7eb1eb9d4d5d",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/d23a8249-33ca-4d1c-8a09-b9939ae280cb.png"
+      "status": "restored_and_verified"
     },
     {
       "path": "episodes/ep01/history/ANGLE_MORT_EP01_V41.mp4",
-      "aliases": [],
       "size_bytes": 27709672,
       "sha256": "27131fff0fc7bb693c433265ab4e0cfa2fc01181c2c9be835ea3c387eaa688de",
       "git_blob_sha": "28dcce90637ed17f8e14bb00b47b7f02bf386ad0",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/6503ea57-9a66-4b4b-8c65-019e3177b66e.mp4"
+      "status": "restored_and_verified"
     },
     {
       "path": "episodes/ep01/history/ANGLE_MORT_EP01_V42B.mp4",
-      "aliases": [],
       "size_bytes": 28879441,
       "sha256": "2ec0e3a4174a3b59b835d61e8ef7ff641dc43ae7c9c577e93a0e9186f97d81ee",
       "git_blob_sha": "2fbbdaf21d2bdc3acc86090c414de97ec6e0840c",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/e9d11427-9613-41f3-9cad-0cbc1dfd771b.mp4"
+      "status": "restored_and_verified"
     },
     {
       "path": "episodes/ep01/history/ANGLE_MORT_WEBGL_DIRECTION_V46.zip",
-      "aliases": [],
       "size_bytes": 10239015,
       "sha256": "32ec7161c108f765862e782f11262430cf3f9998e85e617dafb3d4aa900b95f5",
       "git_blob_sha": "77e0b4c87048ec158fd33acc2069ec367cfd56fe",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/98785673-a9b4-4447-b45f-36d43444fa2b.zip"
+      "status": "restored_and_verified"
     },
     {
       "path": "assets/references/cdn/0c8462fa-27a3-4120-9641-6c5860c09556.glb",
-      "aliases": [],
       "size_bytes": 8640800,
       "sha256": "47db31c9c4b80b646f1b652243809fbc910a2d87b6117e61284d16113e5635dd",
       "git_blob_sha": "024f04f1fa35dd820a3e2c5a4767f0338a591ddf",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/0c8462fa-27a3-4120-9641-6c5860c09556.glb"
+      "status": "restored_and_verified"
     },
     {
       "path": "assets/references/cdn/5d0c9696-eadb-48e7-9996-fc2fcd146e01.mp3",
-      "aliases": [],
       "size_bytes": 546093,
       "sha256": "50226327747369ffe48cdb96b6bb450ef55e0cfe8fa444219775c8d15252cf21",
       "git_blob_sha": "3d9336bad4cf6f10435b827ed10fe268e2664fed",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/5d0c9696-eadb-48e7-9996-fc2fcd146e01.mp3"
+      "status": "restored_and_verified"
     },
     {
       "path": "episodes/ep01/history/ANGLE_MORT_EP01_V39.mp4",
-      "aliases": [],
       "size_bytes": 25446657,
       "sha256": "5483281d29bc0423a9d62af8ea6d59e58ee7f80a679c40d51e3f47d97b7297d4",
       "git_blob_sha": "96d823ae9e9c1f224bf956bf69158d63f5321963",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/cf204bf3-600c-4de2-bbe7-77a828a03e1a.mp4"
+      "status": "restored_and_verified"
     },
     {
       "path": "assets/references/cdn/2fbd86e9-b1e3-44d9-8268-1b386ecb8227.mp3",
-      "aliases": [],
       "size_bytes": 609837,
       "sha256": "5d75582793f94f6d03e39395b75c15a701aa8ebc70eca553b287ffb0bfa3c7fd",
       "git_blob_sha": "e8da40372e796a29c1baa8232cc65d86ef051ed0",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2fbd86e9-b1e3-44d9-8268-1b386ecb8227.mp3"
+      "status": "restored_and_verified"
     },
     {
       "path": "episodes/ep01/history/ANGLE_MORT_EP01_V44.mp4",
-      "aliases": [],
       "size_bytes": 9766037,
       "sha256": "65e94ae1598125490a0739a94bdb6e5d20d565c0057766bf79bb0493f825a9d6",
       "git_blob_sha": "962c5e9dbcd25383e4d329ee6868a45ad273eead",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2c248ca5-22a8-4a6f-baf8-982c57597c8b.mp4"
+      "status": "restored_and_verified"
     },
     {
       "path": "episodes/ep01/history/ANGLE_MORT_EP01_V46.mp4",
-      "aliases": [],
       "size_bytes": 3782055,
       "sha256": "867c664b31b8cef1e560699a133688b73b250132dda5fa79d2587a74461c6c7d",
       "git_blob_sha": "768475d5cbdc0663a9bdf3e697285aa561cddb60",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2ee09e30-7743-4965-8ae6-3b9716b68f49.mp4"
+      "status": "restored_and_verified"
     },
     {
       "path": "episodes/ep01/history/ANGLE_MORT_EP01_V48.mp4",
-      "aliases": [],
       "size_bytes": 29359171,
       "sha256": "9909e309c43485be445c22d305742f61bc5bcadbfbce47aa0eeadf24048974c4",
       "git_blob_sha": "bc3e1a721ac918a3f95ecd79a6ec5f1cc3adea22",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/fae40574-6bda-4fa7-9a1c-647d6d3e16b0.mp4"
+      "status": "restored_and_verified"
     },
     {
       "path": "episodes/ep01/history/ANGLE_MORT_EP01_V44A.mp4",
-      "aliases": [],
       "size_bytes": 30181963,
       "sha256": "a39483ab0273eac12d0224d0be43a0904c1bb0345c6445efb42e4c6e2ca6f3de",
       "git_blob_sha": "6a79c9977319436b829aab964729b570e4cf0f40",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/37f3084d-d47b-4e19-80ca-d612cc15d7eb.mp4"
+      "status": "restored_and_verified"
     },
     {
       "path": "episodes/ep01/history/ANGLE_MORT_EP01_V43.mp4",
-      "aliases": [],
       "size_bytes": 30388950,
       "sha256": "ba0c28f4ca923ecf5bd0ee683e56e7871e96e7c4ba8ac511ba0c3d6f2fa63705",
       "git_blob_sha": "85bbe85e2bf6dbe5c652b61d827f80f5c7b174a5",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/c1dd2e11-2188-45da-a5d9-10df60b27c8f.mp4"
+      "status": "restored_and_verified"
     },
     {
       "path": "episodes/ep01/history/ANGLE_MORT_EP01_V40.mp4",
-      "aliases": [],
       "size_bytes": 27712275,
       "sha256": "bf6d25237f67e72c30f8fc54709b840a3d40ca8d8050ffdb068caf7dedad0c81",
       "git_blob_sha": "3cf80890ef386e63d01cdcf33ed135836532b8c7",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/a992c567-a750-4d75-b74f-f02665a49ae9.mp4"
+      "status": "restored_and_verified"
     },
     {
       "path": "assets/references/cdn/5e6cc561-e393-4786-b06e-f6e669a7b452.png",
-      "aliases": [],
       "size_bytes": 163931,
       "sha256": "bfecef3e07d10fb24ebeba30954102c1f77accd4ca27e25fe9c731fe21e6b59c",
       "git_blob_sha": "f1dd49c2036db134356d74ec9672d4d68b1090c1",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/5e6cc561-e393-4786-b06e-f6e669a7b452.png"
+      "status": "restored_and_verified"
     },
     {
       "path": "assets/references/cdn/74b205b1-9c48-4bbc-8faf-89c819175b6b.mp3",
-      "aliases": [],
       "size_bytes": 109869,
       "sha256": "cb33f9c9923d04b0736dd0cfcd0a7cd9e9ee635c47208b91e3f286ea7fa5bd83",
       "git_blob_sha": "daf9c99ba79b3fb16308f1cf6c0918b2f8fe6beb",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/74b205b1-9c48-4bbc-8faf-89c819175b6b.mp3"
+      "status": "restored_and_verified"
     },
     {
       "path": "episodes/ep01/history/ANGLE_MORT_EP01_V42A.mp4",
-      "aliases": [],
       "size_bytes": 28107017,
       "sha256": "cfd1c224cab145c16c72f308540ae15ec7879962654626ebe78fbb037b543a3c",
       "git_blob_sha": "58e51a9770e4bfc7873746117a9704504d35bceb",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/b53a9588-9c28-43dc-9e19-30f3c5437cae.mp4"
+      "status": "restored_and_verified"
     },
     {
       "path": "assets/references/cdn/e7c1eef3-ec7a-46ed-a306-5739fda3aad9.glb",
-      "aliases": [],
       "size_bytes": 8027004,
       "sha256": "d36092bd77016e11008b372459051269ff387556da96acb5f802cbf2efe1eaa6",
       "git_blob_sha": "e60cc7d0f48905d0899b2b641551c9c913265012",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/e7c1eef3-ec7a-46ed-a306-5739fda3aad9.glb"
+      "status": "restored_and_verified"
     },
     {
       "path": "assets/references/cdn/bb387779-1517-4469-a63a-0c29961b1fcc.png",
-      "aliases": [],
       "size_bytes": 168649,
       "sha256": "d3f0a987aff5adbe0ab0890aa648176038a5035fe65010cb32b61dadb599e9fa",
       "git_blob_sha": "131ec08dea950dc113a2aaefff9aa199df4c464e",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/bb387779-1517-4469-a63a-0c29961b1fcc.png"
+      "status": "restored_and_verified"
     },
     {
       "path": "assets/references/cdn/368a4cb6-7892-40be-ac30-522c0a7ae9a5.png",
-      "aliases": [],
       "size_bytes": 250129,
       "sha256": "d6143ac6c30bb7524fbffb6655cca8fd681757de4297f14c9db0e6a1f4b09e8d",
       "git_blob_sha": "ebdff6844073531eafc854c47d63577b168a3247",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/368a4cb6-7892-40be-ac30-522c0a7ae9a5.png"
+      "status": "restored_and_verified"
     },
     {
       "path": "episodes/ep01/history/ANGLE_MORT_DYLAN_REACTION_SOURCE.mp4",
-      "aliases": [],
       "size_bytes": 1581277,
       "sha256": "e93021e6c68c2cad3c5bb8e09e1c9f6ef4b0ee9d0ac7d827d8322bbbe028f04b",
       "git_blob_sha": "b89613ce083983c2801c09ab1920620aa649ea7e",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/caaac7fc-8b73-4680-91eb-d2d9ed0d8f5c.mp4"
+      "status": "restored_and_verified"
     },
     {
       "path": "assets/references/cdn/e44cac54-760d-4d03-921f-90651ffae028.glb",
-      "aliases": [],
       "size_bytes": 9928584,
       "sha256": "f2678a06804c048dd7fed36c8547b621f30eaf872dd6180848a654dd1cbd9f22",
       "git_blob_sha": "7e852f7da28745dd35f73db6c15b5c42c0d70a10",
-      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/e44cac54-760d-4d03-921f-90651ffae028.glb"
+      "status": "restored_and_verified"
     }
   ]
 }
