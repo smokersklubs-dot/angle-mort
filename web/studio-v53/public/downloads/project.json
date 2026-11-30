@@ -1,0 +1,6860 @@
+{
+  "schemaVersion": "1.0",
+  "id": "angle-mort-studio-s1-v1",
+  "title": "ANGLE MORT · Studio « À sec »",
+  "language": "fr",
+  "version": "1.0-draft",
+  "fps": 24,
+  "totalFrames": 14400,
+  "durationSeconds": 600,
+  "coordinateSystem": {
+    "up": "Y",
+    "units": "meters",
+    "actorForward": "+Z",
+    "blenderTransform": "(x, -z, y)"
+  },
+  "status": "preproduction",
+  "scope": "150 secondes de montage existant + 450 secondes de suite proposée. Prévisualisation 3D, pas rendu cinéma validé.",
+  "formatDecision": {
+    "totalSeconds": 600,
+    "existingSeconds": 150,
+    "newSeconds": 450,
+    "parts": 4,
+    "partSeconds": 150,
+    "rationale": "Demande actuelle de suite jusqu’à dix minutes. Réemploi du découpage V22 conservé dans V48. Le format historique 8 × 45–50 minutes est explicitement remplacé en V22.",
+    "sourceRefs": [
+      "bible_v48:AM_V22_GUIDELINES!C7:D7",
+      "bible_v48:AM_V22_GUIDELINES!C23:D23",
+      "bible_v48:V47_01_TIMELINE!A2"
+    ]
+  },
+  "geometryStatus": "proposed_metric_whitebox_not_measured_real_set",
+  "characters": [
+    {
+      "id": "marvin",
+      "canonicalId": "PERS-001",
+      "name": "Marvin « Le M »",
+      "previousNames": [
+        "Jonathan « Jo »",
+        "Dorian"
+      ],
+      "role": "Faux protagoniste apparent, homme de terrain",
+      "visualRules": [
+        "Visage MASTER existant",
+        "Longues locks, musculature et tatouages existants",
+        "Grillz or haut et bas, exposition naturelle pendant la parole",
+        "Chaîne or, aucun accessoire emprunté à Ji"
+      ],
+      "referenceStatus": "existing_2d_master",
+      "proxyStatus": "whitebox_not_master"
+    },
+    {
+      "id": "ji",
+      "canonicalId": "PERS-002",
+      "name": "Jimy « Ji »",
+      "previousNames": [
+        "Kael"
+      ],
+      "role": "Conducteur, stratège dont le rôle central reste discret",
+      "visualRules": [
+        "Visage MASTER existant",
+        "Cheveux courts, barbe courte, silhouette plus mince que Marvin",
+        "Cartier Giverny dorées, Rolex Datejust bicolore champagne",
+        "Aucun autre bijou, aucun grillz"
+      ],
+      "referenceStatus": "existing_2d_master",
+      "proxyStatus": "whitebox_not_master"
+    },
+    {
+      "id": "dylan",
+      "canonicalId": "PERS-003",
+      "name": "Dylan",
+      "previousNames": [
+        "Léo"
+      ],
+      "role": "Jeune impatient, recherche de reconnaissance",
+      "visualRules": [
+        "Visage MASTER existant",
+        "Cornrows à motifs, silhouette mince",
+        "Jogging, sandales et bijoux propres à Dylan",
+        "Aucun grillz, ni Cartier ou Rolex de Ji"
+      ],
+      "referenceStatus": "existing_2d_master",
+      "proxyStatus": "whitebox_not_master"
+    },
+    {
+      "id": "carla",
+      "canonicalId": "PERS-004",
+      "name": "Carla",
+      "previousNames": [
+        "Karla",
+        "Naïa"
+      ],
+      "role": "Interface et connaissance du terrain",
+      "visualRules": [
+        "Visage MASTER existant",
+        "1,78 m ; longues locks coiffées selon référence",
+        "Manucure et bijoux discrets existants",
+        "Tenue raccord à la fin de V52 ; pas de changement de coiffure"
+      ],
+      "referenceStatus": "existing_2d_master",
+      "proxyStatus": "whitebox_not_master"
+    }
+  ],
+  "sets": [
+    {
+      "id": "station_service",
+      "name": "Station-service",
+      "sourceSetId": "SET-EP01-01",
+      "description": "Pompes hors service, file, pénurie ; lumière d’aube.",
+      "status": "draft_whitebox",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_ASSETS!A5:G5"
+      ]
+    },
+    {
+      "id": "ti_marche",
+      "name": "Le Ti Marché et sa rue",
+      "sourceSetId": "SET-EP01-02",
+      "description": "Devanture, trottoir, rue latérale ; raccord à la fin V52.",
+      "status": "draft_whitebox",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_ASSETS!A6:G6"
+      ]
+    },
+    {
+      "id": "utilitaire",
+      "name": "Habitacle de l’utilitaire noir",
+      "sourceSetId": "SET-EP01-03",
+      "description": "Quatre places ; conduite à gauche ; Ji devant à gauche, Carla devant à droite, Marvin et Dylan derrière.",
+      "status": "draft_whitebox",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_ASSETS!A7:G7"
+      ]
+    },
+    {
+      "id": "carrefour_bloque",
+      "name": "Carrefour bloqué",
+      "sourceSetId": "SET-EP01-04",
+      "description": "Barrages, véhicules et deux fourgons ; même utilitaire arrêté en retrait.",
+      "status": "draft_whitebox",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_ASSETS!A8:G8"
+      ]
+    },
+    {
+      "id": "petites_rues",
+      "name": "Ruelle et ateliers",
+      "sourceSetId": "SET-EP01-05",
+      "description": "Murs et accès secondaire ; continuité de la marche Ji–Carla.",
+      "status": "draft_whitebox",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_ASSETS!A9:G9"
+      ]
+    },
+    {
+      "id": "route_port",
+      "name": "Route du port",
+      "sourceSetId": "SET-EP01-06-APPROCHE",
+      "description": "Approche du même accès portuaire ; prolongement proposé, pas une carte géographique réelle.",
+      "status": "draft_whitebox",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A35:M35"
+      ]
+    },
+    {
+      "id": "port_controle",
+      "name": "Accès portuaire",
+      "sourceSetId": "SET-EP01-06",
+      "description": "Grilles, file, contrôles, grues et entrepôts ; contenu de caisse et identité du contact restent hors champ.",
+      "status": "draft_whitebox",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_ASSETS!A10:G10"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "P01",
+      "title": "Plus une goutte",
+      "startFrame": 0,
+      "endFrame": 3600,
+      "status": "existing_edit"
+    },
+    {
+      "id": "P02",
+      "title": "La route se ferme",
+      "startFrame": 3600,
+      "endFrame": 7200,
+      "status": "draft_preproduction"
+    },
+    {
+      "id": "P03",
+      "title": "Le mauvais choix",
+      "startFrame": 7200,
+      "endFrame": 10800,
+      "status": "draft_preproduction"
+    },
+    {
+      "id": "P04",
+      "title": "Le port",
+      "startFrame": 10800,
+      "endFrame": 14400,
+      "status": "draft_preproduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "bible_v48",
+      "title": "Bible complète V48",
+      "repoPath": "episodes/ep01/bibles/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+      "url": "https://github.com/smokersklubs-dot/angle-mort/blob/66199c9a5066c21c521cfe571ed6f41809fa4cd9/episodes/ep01/bibles/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+      "sha256": "aa821ccb150212090796840a67e730feb6e22de01b62e8854c9f0dafb5dffa20"
+    },
+    {
+      "id": "bible_v20",
+      "title": "Bible historique de saison V20",
+      "repoPath": "archives/sources/ANGLE_MORT_Bible_V20_Saison1_Synopsis_Sequencier.xlsx",
+      "url": "https://github.com/smokersklubs-dot/angle-mort/blob/66199c9a5066c21c521cfe571ed6f41809fa4cd9/archives/sources/ANGLE_MORT_Bible_V20_Saison1_Synopsis_Sequencier.xlsx",
+      "sha256": "ca8327a37e618bb6e7bf8b9cf3f3e18932e1ee630bb647b3d8aa285df96ac6e4",
+      "status": "historical_format_superseded_by_v22"
+    },
+    {
+      "id": "scenario_v1",
+      "title": "Scénario de travail V1",
+      "repoPath": "archives/sources/SCENARIO_EP01_V1.md",
+      "url": "https://github.com/smokersklubs-dot/angle-mort/blob/66199c9a5066c21c521cfe571ed6f41809fa4cd9/archives/sources/SCENARIO_EP01_V1.md",
+      "status": "historical_alternative_not_reused"
+    },
+    {
+      "id": "v52_edit",
+      "title": "Montage existant EP01 V52",
+      "repoPath": "episodes/ep01/versions/v52/episode_v52_github_edl.json",
+      "url": "https://github.com/smokersklubs-dot/angle-mort/blob/66199c9a5066c21c521cfe571ed6f41809fa4cd9/episodes/ep01/versions/v52/episode_v52_github_edl.json",
+      "sha256": "701e48c33008dd822a67b1eb28bdd7317e6d1bde354ac2a615d2ffb63a2a5f70"
+    },
+    {
+      "id": "constraints_v50",
+      "title": "Contraintes et hiérarchie des sources",
+      "repoPath": "web/controle-v50/dist/assets/bible_constraints.json",
+      "url": "https://github.com/smokersklubs-dot/angle-mort/blob/66199c9a5066c21c521cfe571ed6f41809fa4cd9/web/controle-v50/dist/assets/bible_constraints.json"
+    }
+  ],
+  "shots": [
+    {
+      "id": "E01_S01",
+      "chapterId": "P01",
+      "sceneId": "E01_S01",
+      "setId": "station_service",
+      "startFrame": 0,
+      "endFrame": 288,
+      "durationFrames": 288,
+      "camera": {
+        "id": "station_service_A",
+        "position": [
+          7,
+          5,
+          10
+        ],
+        "target": [
+          0,
+          1,
+          0
+        ],
+        "focalMm": 35,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [],
+      "action": "Station-service à l’aube et pénurie.",
+      "dialogue": [],
+      "status": "existing_edit",
+      "renderStatus": "reference_only",
+      "inventoryPrecision": "reference_subdivision_within_original_0000_1029",
+      "sourceRefs": [
+        "bible_v48:V47_01_TIMELINE!A5:M5",
+        "v52_edit:segments.ORIGINAL_0000_1029"
+      ],
+      "mediaRef": "EP01_V52",
+      "mediaInFrame": 0,
+      "mediaOutFrame": 288,
+      "continuityNotes": [
+        "Le montage cinéma V52 prime sur les proxies et les coordonnées 3D."
+      ]
+    },
+    {
+      "id": "E01_S02",
+      "chapterId": "P01",
+      "sceneId": "E01_S02",
+      "setId": "station_service",
+      "startFrame": 288,
+      "endFrame": 624,
+      "durationFrames": 336,
+      "camera": {
+        "id": "station_service_M",
+        "position": [
+          3,
+          1.7,
+          5
+        ],
+        "target": [
+          0,
+          1.2,
+          0
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [],
+      "action": "Automobilistes et attente.",
+      "dialogue": [],
+      "status": "existing_edit",
+      "renderStatus": "reference_only",
+      "inventoryPrecision": "reference_subdivision_within_original_0000_1029",
+      "sourceRefs": [
+        "bible_v48:V47_01_TIMELINE!A6:M6",
+        "v52_edit:segments.ORIGINAL_0000_1029"
+      ],
+      "mediaRef": "EP01_V52",
+      "mediaInFrame": 288,
+      "mediaOutFrame": 624,
+      "continuityNotes": [
+        "Le montage cinéma V52 prime sur les proxies et les coordonnées 3D."
+      ]
+    },
+    {
+      "id": "E01_S03",
+      "chapterId": "P01",
+      "sceneId": "E01_S03",
+      "setId": "utilitaire",
+      "startFrame": 624,
+      "endFrame": 936,
+      "durationFrames": 312,
+      "camera": {
+        "id": "utilitaire_I",
+        "position": [
+          0.2,
+          1.75,
+          1.1
+        ],
+        "target": [
+          -0.4,
+          0.95,
+          1.2
+        ],
+        "focalMm": 65,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Jauge, Ji au volant et Dylan passager avant.",
+      "dialogue": [],
+      "status": "existing_edit",
+      "renderStatus": "reference_only",
+      "inventoryPrecision": "reference_subdivision_within_original_0000_1029",
+      "sourceRefs": [
+        "bible_v48:V47_01_TIMELINE!A7:M7",
+        "v52_edit:segments.ORIGINAL_0000_1029"
+      ],
+      "mediaRef": "EP01_V52",
+      "mediaInFrame": 624,
+      "mediaOutFrame": 936,
+      "continuityNotes": [
+        "Le montage cinéma V52 prime sur les proxies et les coordonnées 3D."
+      ]
+    },
+    {
+      "id": "E01_S04_PRE",
+      "chapterId": "P01",
+      "sceneId": "E01_S04_PRE",
+      "setId": "utilitaire",
+      "startFrame": 936,
+      "endFrame": 1029,
+      "durationFrames": 93,
+      "camera": {
+        "id": "utilitaire_C",
+        "position": [
+          -0.65,
+          1.6,
+          1.55
+        ],
+        "target": [
+          0.48,
+          1.38,
+          0.65
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Début de scène Dylan conservé du montage source.",
+      "dialogue": [],
+      "status": "existing_edit",
+      "renderStatus": "reference_only",
+      "inventoryPrecision": "reference_subdivision_within_original_0000_1029",
+      "sourceRefs": [
+        "bible_v48:V47_01_TIMELINE!A8:M8",
+        "v52_edit:segments.ORIGINAL_0000_1029"
+      ],
+      "mediaRef": "EP01_V52",
+      "mediaInFrame": 936,
+      "mediaOutFrame": 1029,
+      "continuityNotes": [
+        "Le montage cinéma V52 prime sur les proxies et les coordonnées 3D."
+      ]
+    },
+    {
+      "id": "E01_DYLAN_DIALOGUE",
+      "chapterId": "P01",
+      "sceneId": "E01_DYLAN_DIALOGUE",
+      "setId": "utilitaire",
+      "startFrame": 1029,
+      "endFrame": 1188,
+      "durationFrames": 159,
+      "camera": {
+        "id": "utilitaire_C",
+        "position": [
+          -0.65,
+          1.6,
+          1.55
+        ],
+        "target": [
+          0.48,
+          1.38,
+          0.65
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Dylan dans l’utilitaire ; prise et voix existantes.",
+      "dialogue": [
+        {
+          "speaker": "dylan",
+          "text": "On va pas faire le port avec ça.",
+          "startFrame": 22,
+          "endFrame": 64,
+          "status": "existing_approved_text",
+          "audioUrl": null,
+          "audioSource": "EP01_V52",
+          "timingStatus": "reference_audio_window_not_phoneme_alignment"
+        }
+      ],
+      "status": "existing_edit",
+      "renderStatus": "reference_only",
+      "inventoryPrecision": "v52_exact_edit_cut",
+      "sourceRefs": [
+        "bible_v48:V47_01_TIMELINE!A8:M8",
+        "v52_edit:segments.DYLAN_DIALOGUE"
+      ],
+      "mediaRef": "EP01_V52",
+      "mediaInFrame": 1029,
+      "mediaOutFrame": 1188,
+      "continuityNotes": [
+        "Le montage cinéma V52 prime sur les proxies et les coordonnées 3D."
+      ]
+    },
+    {
+      "id": "E01_WATCH_INSERT",
+      "chapterId": "P01",
+      "sceneId": "E01_WATCH_INSERT",
+      "setId": "utilitaire",
+      "startFrame": 1188,
+      "endFrame": 1245,
+      "durationFrames": 57,
+      "camera": {
+        "id": "utilitaire_I",
+        "position": [
+          0.2,
+          1.75,
+          1.1
+        ],
+        "target": [
+          -0.4,
+          0.95,
+          1.2
+        ],
+        "focalMm": 65,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Insert de la montre retenu dans V52.",
+      "dialogue": [],
+      "status": "existing_edit",
+      "renderStatus": "reference_only",
+      "inventoryPrecision": "v52_exact_edit_cut",
+      "sourceRefs": [
+        "bible_v48:V47_01_TIMELINE!A8:M8",
+        "v52_edit:segments.WATCH_INSERT"
+      ],
+      "mediaRef": "EP01_V52",
+      "mediaInFrame": 1188,
+      "mediaOutFrame": 1245,
+      "continuityNotes": [
+        "Le montage cinéma V52 prime sur les proxies et les coordonnées 3D."
+      ]
+    },
+    {
+      "id": "E01_DYLAN_REACTION",
+      "chapterId": "P01",
+      "sceneId": "E01_DYLAN_REACTION",
+      "setId": "utilitaire",
+      "startFrame": 1245,
+      "endFrame": 1345,
+      "durationFrames": 100,
+      "camera": {
+        "id": "utilitaire_C",
+        "position": [
+          -0.65,
+          1.6,
+          1.55
+        ],
+        "target": [
+          0.48,
+          1.38,
+          0.65
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Réaction muette de Dylan ; pas de répétition de sa phrase.",
+      "dialogue": [],
+      "status": "existing_edit",
+      "renderStatus": "reference_only",
+      "inventoryPrecision": "v52_exact_edit_cut",
+      "sourceRefs": [
+        "bible_v48:V47_01_TIMELINE!A8:M8",
+        "v52_edit:segments.DYLAN_REACTION"
+      ],
+      "mediaRef": "EP01_V52",
+      "mediaInFrame": 1245,
+      "mediaOutFrame": 1345,
+      "continuityNotes": [
+        "Le montage cinéma V52 prime sur les proxies et les coordonnées 3D."
+      ]
+    },
+    {
+      "id": "E01_JI_DIALOGUE",
+      "chapterId": "P01",
+      "sceneId": "E01_JI_DIALOGUE",
+      "setId": "utilitaire",
+      "startFrame": 1345,
+      "endFrame": 1753,
+      "durationFrames": 408,
+      "camera": {
+        "id": "utilitaire_J",
+        "position": [
+          0.65,
+          1.6,
+          1.55
+        ],
+        "target": [
+          -0.48,
+          1.38,
+          0.65
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Ji conducteur ; prise et voix existantes.",
+      "dialogue": [
+        {
+          "speaker": "ji",
+          "text": "Si on tourne pour rien, on finit à pied.",
+          "startFrame": 126,
+          "endFrame": 196,
+          "status": "existing_approved_text",
+          "audioUrl": null,
+          "audioSource": "EP01_V52",
+          "timingStatus": "reference_audio_window_not_phoneme_alignment"
+        }
+      ],
+      "status": "existing_edit",
+      "renderStatus": "reference_only",
+      "inventoryPrecision": "v52_exact_edit_cut",
+      "sourceRefs": [
+        "bible_v48:V47_01_TIMELINE!A9:M9",
+        "v52_edit:segments.JI_DIALOGUE"
+      ],
+      "mediaRef": "EP01_V52",
+      "mediaInFrame": 1345,
+      "mediaOutFrame": 1753,
+      "continuityNotes": [
+        "Le montage cinéma V52 prime sur les proxies et les coordonnées 3D."
+      ]
+    },
+    {
+      "id": "E01_S06_CONSOLE",
+      "chapterId": "P01",
+      "sceneId": "E01_S06_CONSOLE",
+      "setId": "utilitaire",
+      "startFrame": 1753,
+      "endFrame": 1993,
+      "durationFrames": 240,
+      "camera": {
+        "id": "utilitaire_I",
+        "position": [
+          0.2,
+          1.75,
+          1.1
+        ],
+        "target": [
+          -0.4,
+          0.95,
+          1.2
+        ],
+        "focalMm": 65,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Téléphone de Ji, notification et console V52.",
+      "dialogue": [],
+      "status": "existing_edit",
+      "renderStatus": "reference_only",
+      "inventoryPrecision": "v52_exact_edit_cut",
+      "sourceRefs": [
+        "bible_v48:V47_01_TIMELINE!A10:M10",
+        "v52_edit:segments.S06_CONSOLE"
+      ],
+      "mediaRef": "EP01_V52",
+      "mediaInFrame": 1753,
+      "mediaOutFrame": 1993,
+      "continuityNotes": [
+        "Le montage cinéma V52 prime sur les proxies et les coordonnées 3D."
+      ]
+    },
+    {
+      "id": "E01_S07",
+      "chapterId": "P01",
+      "sceneId": "E01_S07",
+      "setId": "ti_marche",
+      "startFrame": 1993,
+      "endFrame": 2352,
+      "durationFrames": 359,
+      "camera": {
+        "id": "ti_marche_C",
+        "position": [
+          0.1,
+          1.67,
+          2.9
+        ],
+        "target": [
+          1.1,
+          1.62,
+          0
+        ],
+        "focalMm": 65,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "carla",
+          "position": [
+            1.1,
+            0,
+            0
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              1.1,
+              1.55,
+              5
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Carla devant l’épicerie.",
+      "dialogue": [],
+      "status": "existing_edit",
+      "renderStatus": "reference_only",
+      "inventoryPrecision": "v52_exact_edit_cut",
+      "sourceRefs": [
+        "bible_v48:V47_01_TIMELINE!A11:M11",
+        "v52_edit:segments.ORIGINAL_1993_2352"
+      ],
+      "mediaRef": "EP01_V52",
+      "mediaInFrame": 1993,
+      "mediaOutFrame": 2352,
+      "continuityNotes": [
+        "Le montage cinéma V52 prime sur les proxies et les coordonnées 3D."
+      ]
+    },
+    {
+      "id": "E01_FINAL_P01",
+      "chapterId": "P01",
+      "sceneId": "E01_FINAL_P01",
+      "setId": "ti_marche",
+      "startFrame": 2352,
+      "endFrame": 2643,
+      "durationFrames": 291,
+      "camera": {
+        "id": "ti_marche_A",
+        "position": [
+          0,
+          1.8,
+          6.4
+        ],
+        "target": [
+          0,
+          1.45,
+          0
+        ],
+        "focalMm": 35,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "marvin",
+          "position": [
+            -1.1,
+            0,
+            0
+          ],
+          "yaw": 1.5707963267948966,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            1.1,
+            0,
+            0
+          ],
+          "yaw": -1.5707963267948966,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Plan à deux, premières répliques.",
+      "dialogue": [
+        {
+          "speaker": "marvin",
+          "text": "Carla, dis-moi que t’as du nouveau. Ça passe ou pas ?",
+          "startFrame": 80,
+          "endFrame": 164,
+          "status": "existing_approved_text",
+          "audioUrl": null,
+          "audioSource": "EP01_V52",
+          "timingStatus": "reference_audio_window_not_phoneme_alignment"
+        },
+        {
+          "speaker": "carla",
+          "text": "Non. Derrière l’épicerie, c’est bloqué.",
+          "startFrame": 190,
+          "endFrame": 277,
+          "status": "existing_approved_text",
+          "audioUrl": null,
+          "audioSource": "EP01_V52",
+          "timingStatus": "reference_audio_window_not_phoneme_alignment"
+        }
+      ],
+      "status": "existing_edit",
+      "renderStatus": "reference_only",
+      "inventoryPrecision": "v52_exact_edit_cut",
+      "sourceRefs": [
+        "v52_edit:final_block_98_150"
+      ],
+      "mediaRef": "EP01_V52",
+      "mediaInFrame": 2352,
+      "mediaOutFrame": 2643,
+      "continuityNotes": [
+        "Le montage cinéma V52 prime sur les proxies et les coordonnées 3D."
+      ]
+    },
+    {
+      "id": "E01_FINAL_P02",
+      "chapterId": "P01",
+      "sceneId": "E01_FINAL_P02",
+      "setId": "ti_marche",
+      "startFrame": 2643,
+      "endFrame": 2703,
+      "durationFrames": 60,
+      "camera": {
+        "id": "ti_marche_M",
+        "position": [
+          -0.1,
+          1.67,
+          2.9
+        ],
+        "target": [
+          -1.1,
+          1.62,
+          0
+        ],
+        "focalMm": 65,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "marvin",
+          "position": [
+            -1.1,
+            0,
+            0
+          ],
+          "yaw": 1.5707963267948966,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            1.1,
+            0,
+            0
+          ],
+          "yaw": -1.5707963267948966,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Marvin : « Même par les petites rues ? »",
+      "dialogue": [
+        {
+          "speaker": "marvin",
+          "text": "Même par les petites rues ?",
+          "startFrame": 10,
+          "endFrame": 52,
+          "status": "existing_approved_text",
+          "audioUrl": null,
+          "audioSource": "EP01_V52",
+          "timingStatus": "reference_audio_window_not_phoneme_alignment"
+        }
+      ],
+      "status": "existing_edit",
+      "renderStatus": "reference_only",
+      "inventoryPrecision": "v52_exact_edit_cut",
+      "sourceRefs": [
+        "v52_edit:final_block_98_150"
+      ],
+      "mediaRef": "EP01_V52",
+      "mediaInFrame": 2643,
+      "mediaOutFrame": 2703,
+      "continuityNotes": [
+        "Le montage cinéma V52 prime sur les proxies et les coordonnées 3D."
+      ]
+    },
+    {
+      "id": "E01_FINAL_P03",
+      "chapterId": "P01",
+      "sceneId": "E01_FINAL_P03",
+      "setId": "ti_marche",
+      "startFrame": 2703,
+      "endFrame": 2814,
+      "durationFrames": 111,
+      "camera": {
+        "id": "ti_marche_C",
+        "position": [
+          0.1,
+          1.67,
+          2.9
+        ],
+        "target": [
+          1.1,
+          1.62,
+          0
+        ],
+        "focalMm": 65,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "marvin",
+          "position": [
+            -1.1,
+            0,
+            0
+          ],
+          "yaw": 1.5707963267948966,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            1.1,
+            0,
+            0
+          ],
+          "yaw": -1.5707963267948966,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Carla : « Faut voir. »",
+      "dialogue": [
+        {
+          "speaker": "carla",
+          "text": "Faut voir.",
+          "startFrame": 11,
+          "endFrame": 41,
+          "status": "existing_approved_text",
+          "audioUrl": null,
+          "audioSource": "EP01_V52",
+          "timingStatus": "reference_audio_window_not_phoneme_alignment"
+        }
+      ],
+      "status": "existing_edit",
+      "renderStatus": "reference_only",
+      "inventoryPrecision": "v52_exact_edit_cut",
+      "sourceRefs": [
+        "v52_edit:final_block_98_150"
+      ],
+      "mediaRef": "EP01_V52",
+      "mediaInFrame": 2703,
+      "mediaOutFrame": 2814,
+      "continuityNotes": [
+        "Le montage cinéma V52 prime sur les proxies et les coordonnées 3D."
+      ]
+    },
+    {
+      "id": "E01_FINAL_P04",
+      "chapterId": "P01",
+      "sceneId": "E01_FINAL_P04",
+      "setId": "ti_marche",
+      "startFrame": 2814,
+      "endFrame": 2913,
+      "durationFrames": 99,
+      "camera": {
+        "id": "ti_marche_M",
+        "position": [
+          -0.1,
+          1.67,
+          2.9
+        ],
+        "target": [
+          -1.1,
+          1.62,
+          0
+        ],
+        "focalMm": 65,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "marvin",
+          "position": [
+            -1.1,
+            0,
+            0
+          ],
+          "yaw": 1.5707963267948966,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            1.1,
+            0,
+            0
+          ],
+          "yaw": -1.5707963267948966,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Marvin : « On coupe par les petites rues. »",
+      "dialogue": [
+        {
+          "speaker": "marvin",
+          "text": "On coupe par les petites rues. On peut pas rester là.",
+          "startFrame": 13,
+          "endFrame": 86,
+          "status": "existing_approved_text",
+          "audioUrl": null,
+          "audioSource": "EP01_V52",
+          "timingStatus": "reference_audio_window_not_phoneme_alignment"
+        }
+      ],
+      "status": "existing_edit",
+      "renderStatus": "reference_only",
+      "inventoryPrecision": "v52_exact_edit_cut",
+      "sourceRefs": [
+        "v52_edit:final_block_98_150"
+      ],
+      "mediaRef": "EP01_V52",
+      "mediaInFrame": 2814,
+      "mediaOutFrame": 2913,
+      "continuityNotes": [
+        "Le montage cinéma V52 prime sur les proxies et les coordonnées 3D."
+      ]
+    },
+    {
+      "id": "E01_FINAL_P05",
+      "chapterId": "P01",
+      "sceneId": "E01_FINAL_P05",
+      "setId": "ti_marche",
+      "startFrame": 2913,
+      "endFrame": 3034,
+      "durationFrames": 121,
+      "camera": {
+        "id": "ti_marche_C",
+        "position": [
+          0.1,
+          1.67,
+          2.9
+        ],
+        "target": [
+          1.1,
+          1.62,
+          0
+        ],
+        "focalMm": 65,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "marvin",
+          "position": [
+            -1.1,
+            0,
+            0
+          ],
+          "yaw": 1.5707963267948966,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            1.1,
+            0,
+            0
+          ],
+          "yaw": -1.5707963267948966,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Carla montre le risque au barrage.",
+      "dialogue": [
+        {
+          "speaker": "carla",
+          "text": "Tu vois le barrage ? Ils nous attendent au tournant.",
+          "startFrame": 21,
+          "endFrame": 95,
+          "status": "existing_approved_text",
+          "audioUrl": null,
+          "audioSource": "EP01_V52",
+          "timingStatus": "reference_audio_window_not_phoneme_alignment"
+        }
+      ],
+      "status": "existing_edit",
+      "renderStatus": "reference_only",
+      "inventoryPrecision": "v52_exact_edit_cut",
+      "sourceRefs": [
+        "v52_edit:final_block_98_150"
+      ],
+      "mediaRef": "EP01_V52",
+      "mediaInFrame": 2913,
+      "mediaOutFrame": 3034,
+      "continuityNotes": [
+        "Le montage cinéma V52 prime sur les proxies et les coordonnées 3D."
+      ]
+    },
+    {
+      "id": "E01_FINAL_P06",
+      "chapterId": "P01",
+      "sceneId": "E01_FINAL_P06",
+      "setId": "ti_marche",
+      "startFrame": 3034,
+      "endFrame": 3101,
+      "durationFrames": 67,
+      "camera": {
+        "id": "ti_marche_M",
+        "position": [
+          -0.1,
+          1.67,
+          2.9
+        ],
+        "target": [
+          -1.1,
+          1.62,
+          0
+        ],
+        "focalMm": 65,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "marvin",
+          "position": [
+            -1.1,
+            0,
+            0
+          ],
+          "yaw": 1.5707963267948966,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            1.1,
+            0,
+            0
+          ],
+          "yaw": -1.5707963267948966,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Marvin demande une solution.",
+      "dialogue": [
+        {
+          "speaker": "marvin",
+          "text": "Alors tu proposes quoi ?",
+          "startFrame": 12,
+          "endFrame": 58,
+          "status": "existing_approved_text",
+          "audioUrl": null,
+          "audioSource": "EP01_V52",
+          "timingStatus": "reference_audio_window_not_phoneme_alignment"
+        }
+      ],
+      "status": "existing_edit",
+      "renderStatus": "reference_only",
+      "inventoryPrecision": "v52_exact_edit_cut",
+      "sourceRefs": [
+        "v52_edit:final_block_98_150"
+      ],
+      "mediaRef": "EP01_V52",
+      "mediaInFrame": 3034,
+      "mediaOutFrame": 3101,
+      "continuityNotes": [
+        "Le montage cinéma V52 prime sur les proxies et les coordonnées 3D."
+      ]
+    },
+    {
+      "id": "E01_FINAL_P07",
+      "chapterId": "P01",
+      "sceneId": "E01_FINAL_P07",
+      "setId": "ti_marche",
+      "startFrame": 3101,
+      "endFrame": 3282,
+      "durationFrames": 181,
+      "camera": {
+        "id": "ti_marche_C",
+        "position": [
+          0.1,
+          1.67,
+          2.9
+        ],
+        "target": [
+          1.1,
+          1.62,
+          0
+        ],
+        "focalMm": 65,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "marvin",
+          "position": [
+            -1.1,
+            0,
+            0
+          ],
+          "yaw": 1.5707963267948966,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            1.1,
+            0,
+            0
+          ],
+          "yaw": -1.5707963267948966,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Carla demande de réfléchir.",
+      "dialogue": [
+        {
+          "speaker": "carla",
+          "text": "De réfléchir avant de foncer.",
+          "startFrame": 12,
+          "endFrame": 75,
+          "status": "existing_approved_text",
+          "audioUrl": null,
+          "audioSource": "EP01_V52",
+          "timingStatus": "reference_audio_window_not_phoneme_alignment"
+        }
+      ],
+      "status": "existing_edit",
+      "renderStatus": "reference_only",
+      "inventoryPrecision": "v52_exact_edit_cut",
+      "sourceRefs": [
+        "v52_edit:final_block_98_150"
+      ],
+      "mediaRef": "EP01_V52",
+      "mediaInFrame": 3101,
+      "mediaOutFrame": 3282,
+      "continuityNotes": [
+        "Le montage cinéma V52 prime sur les proxies et les coordonnées 3D."
+      ]
+    },
+    {
+      "id": "E01_FINAL_P08",
+      "chapterId": "P01",
+      "sceneId": "E01_FINAL_P08",
+      "setId": "ti_marche",
+      "startFrame": 3282,
+      "endFrame": 3600,
+      "durationFrames": 318,
+      "camera": {
+        "id": "ti_marche_A",
+        "position": [
+          0,
+          1.8,
+          6.4
+        ],
+        "target": [
+          0,
+          1.45,
+          0
+        ],
+        "focalMm": 35,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "marvin",
+          "position": [
+            -1.1,
+            0,
+            0
+          ],
+          "yaw": 1.5707963267948966,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            1.1,
+            0,
+            0
+          ],
+          "yaw": -1.5707963267948966,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Plan à deux et « Il sait déjà. »",
+      "dialogue": [
+        {
+          "speaker": "carla",
+          "text": "Il sait déjà.",
+          "startFrame": 62,
+          "endFrame": 96,
+          "status": "existing_approved_text",
+          "audioUrl": null,
+          "audioSource": "EP01_V52",
+          "timingStatus": "reference_audio_window_not_phoneme_alignment"
+        }
+      ],
+      "status": "existing_edit",
+      "renderStatus": "reference_only",
+      "inventoryPrecision": "v52_exact_edit_cut",
+      "sourceRefs": [
+        "v52_edit:final_block_98_150"
+      ],
+      "mediaRef": "EP01_V52",
+      "mediaInFrame": 3282,
+      "mediaOutFrame": 3600,
+      "continuityNotes": [
+        "Le montage cinéma V52 prime sur les proxies et les coordonnées 3D."
+      ]
+    },
+    {
+      "id": "P02_S01",
+      "chapterId": "P02",
+      "sceneId": "P02_ti_marche",
+      "setId": "ti_marche",
+      "startFrame": 3600,
+      "endFrame": 3792,
+      "durationFrames": 192,
+      "camera": {
+        "id": "ti_marche_A",
+        "position": [
+          0,
+          1.8,
+          6.4
+        ],
+        "target": [
+          0,
+          1.45,
+          0
+        ],
+        "focalMm": 35,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "marvin",
+          "position": [
+            -1.1,
+            0,
+            0
+          ],
+          "yaw": 1.5707963267948966,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            1.1,
+            0,
+            0
+          ],
+          "yaw": -1.5707963267948966,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Raccord après « Il sait déjà. » : même devanture, Marvin à gauche et Carla à droite. L’utilitaire attend au bord de la rue ; bref regard vers Ji.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A15:M15"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P02_S02",
+      "chapterId": "P02",
+      "sceneId": "P02_ti_marche",
+      "setId": "ti_marche",
+      "startFrame": 3792,
+      "endFrame": 3984,
+      "durationFrames": 192,
+      "camera": {
+        "id": "ti_marche_B",
+        "position": [
+          5.5,
+          2,
+          4.5
+        ],
+        "target": [
+          0,
+          1.2,
+          0
+        ],
+        "focalMm": 35,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "dylan",
+          "position": [
+            1.4,
+            0,
+            0.8
+          ],
+          "yaw": 3.141592653589793,
+          "motion": "walk",
+          "gaze": {
+            "targetPoint": [
+              1.4,
+              1.55,
+              -5
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": [
+                1.4,
+                0,
+                0.8
+              ],
+              "yaw": 3.141592653589793,
+              "motion": "walk"
+            },
+            {
+              "frame": 180,
+              "position": [
+                1.4,
+                0,
+                -1
+              ],
+              "yaw": 3.141592653589793,
+              "motion": "walk"
+            },
+            {
+              "frame": 192,
+              "position": [
+                1.4,
+                0,
+                -1
+              ],
+              "yaw": 3.141592653589793,
+              "motion": "idle"
+            }
+          ]
+        },
+        {
+          "id": "carla",
+          "position": [
+            1.1,
+            0,
+            2
+          ],
+          "yaw": 3.141592653589793,
+          "motion": "walk",
+          "gaze": {
+            "targetPoint": [
+              1.4,
+              1.55,
+              -3.2
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": [
+                1.1,
+                0,
+                2
+              ],
+              "yaw": 3.141592653589793,
+              "motion": "walk"
+            },
+            {
+              "frame": 180,
+              "position": [
+                1.4,
+                0,
+                0.8
+              ],
+              "yaw": 3.141592653589793,
+              "motion": "walk"
+            },
+            {
+              "frame": 192,
+              "position": [
+                1.4,
+                0,
+                0.8
+              ],
+              "yaw": 3.141592653589793,
+              "motion": "idle"
+            }
+          ]
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -1.1,
+            0,
+            2
+          ],
+          "yaw": 3.141592653589793,
+          "motion": "walk",
+          "gaze": {
+            "targetPoint": [
+              -1.4,
+              1.55,
+              -5
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": [
+                -1.1,
+                0,
+                2
+              ],
+              "yaw": 3.141592653589793,
+              "motion": "walk"
+            },
+            {
+              "frame": 180,
+              "position": [
+                -1.4,
+                0,
+                -1
+              ],
+              "yaw": 3.141592653589793,
+              "motion": "walk"
+            },
+            {
+              "frame": 192,
+              "position": [
+                -1.4,
+                0,
+                -1
+              ],
+              "yaw": 3.141592653589793,
+              "motion": "idle"
+            }
+          ]
+        }
+      ],
+      "action": "Dylan libère la place avant droite pour Carla et rejoint l’arrière droit. Marvin rejoint l’arrière gauche. Montrer l’échange de sièges avant l’ellipse.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A15:M15"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène.",
+        "Ce raccord d’embarquement est un ajout proposé pour expliquer Dylan avant dans P01 puis derrière dans P02."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P02_S03",
+      "chapterId": "P02",
+      "sceneId": "P02_utilitaire",
+      "setId": "utilitaire",
+      "startFrame": 3984,
+      "endFrame": 4272,
+      "durationFrames": 288,
+      "camera": {
+        "id": "utilitaire_A",
+        "position": [
+          0,
+          1.6,
+          2.8
+        ],
+        "target": [
+          0,
+          1.35,
+          0
+        ],
+        "focalMm": 28,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Quatre personnages à bord. Ji conduit lentement, Carla regarde les fumées devant eux ; Marvin et Dylan restent à l’arrière.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A15:M15"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      }
+    },
+    {
+      "id": "P02_S04",
+      "chapterId": "P02",
+      "sceneId": "P02_utilitaire",
+      "setId": "utilitaire",
+      "startFrame": 4272,
+      "endFrame": 4536,
+      "durationFrames": 264,
+      "camera": {
+        "id": "utilitaire_M",
+        "position": [
+          0.5,
+          1.6,
+          0.35
+        ],
+        "target": [
+          -0.48,
+          1.38,
+          -0.68
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "talk",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master",
+          "speechWindows": [
+            {
+              "startFrame": 36,
+              "endFrame": 96
+            }
+          ],
+          "mouthRestOutsideSpeech": true
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Marvin demande le temps restant ; il s’adresse à Ji par le centre de l’habitacle. Bouche fermée avant puis retour au repos.",
+      "dialogue": [
+        {
+          "speaker": "marvin",
+          "text": "Il nous reste combien de temps ?",
+          "startFrame": 36,
+          "endFrame": 96,
+          "status": "proposed",
+          "audioUrl": null,
+          "timingStatus": "editorial_placeholder_not_recorded"
+        }
+      ],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A16:M16"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène.",
+        "Mâchoire basse et grillz inférieurs solidaires ; repos avant/après, lèvres mobiles, regard vers interlocuteur. Le proxy ne valide pas le lipsync cinéma."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      }
+    },
+    {
+      "id": "P02_S05",
+      "chapterId": "P02",
+      "sceneId": "P02_utilitaire",
+      "setId": "utilitaire",
+      "startFrame": 4536,
+      "endFrame": 4752,
+      "durationFrames": 216,
+      "camera": {
+        "id": "utilitaire_J",
+        "position": [
+          0.65,
+          1.6,
+          1.55
+        ],
+        "target": [
+          -0.48,
+          1.38,
+          0.65
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "talk",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master",
+          "speechWindows": [
+            {
+              "startFrame": 36,
+              "endFrame": 70
+            }
+          ],
+          "mouthRestOutsideSpeech": true
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Ji répond sans quitter la circulation des yeux. Interprétation proposée pour ce découpage : le délai concerne le rendez-vous au port.",
+      "dialogue": [
+        {
+          "speaker": "ji",
+          "text": "Moins d’une heure.",
+          "startFrame": 36,
+          "endFrame": 70,
+          "status": "proposed",
+          "audioUrl": null,
+          "timingStatus": "editorial_placeholder_not_recorded"
+        }
+      ],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A17:M17"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      }
+    },
+    {
+      "id": "P02_S06",
+      "chapterId": "P02",
+      "sceneId": "P02_utilitaire",
+      "setId": "utilitaire",
+      "startFrame": 4752,
+      "endFrame": 5016,
+      "durationFrames": 264,
+      "camera": {
+        "id": "utilitaire_D",
+        "position": [
+          -0.5,
+          1.6,
+          0.35
+        ],
+        "target": [
+          0.48,
+          1.38,
+          -0.68
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "dylan"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "dylan"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "dylan"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "talk",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master",
+          "speechWindows": [
+            {
+              "startFrame": 36,
+              "endFrame": 113
+            }
+          ],
+          "mouthRestOutsideSpeech": true
+        }
+      ],
+      "action": "Dylan propose un contact carburant. Son empressement doit rester plus visible que la fiabilité de son idée.",
+      "dialogue": [
+        {
+          "speaker": "dylan",
+          "text": "J’ai un contact. Il peut nous trouver du carburant.",
+          "startFrame": 36,
+          "endFrame": 113,
+          "status": "proposed",
+          "audioUrl": null,
+          "timingStatus": "editorial_placeholder_not_recorded"
+        }
+      ],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A18:M18"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      }
+    },
+    {
+      "id": "P02_S07",
+      "chapterId": "P02",
+      "sceneId": "P02_utilitaire",
+      "setId": "utilitaire",
+      "startFrame": 5016,
+      "endFrame": 5280,
+      "durationFrames": 264,
+      "camera": {
+        "id": "utilitaire_C",
+        "position": [
+          -0.65,
+          1.6,
+          1.55
+        ],
+        "target": [
+          0.48,
+          1.38,
+          0.65
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "talk",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master",
+          "speechWindows": [
+            {
+              "startFrame": 36,
+              "endFrame": 139
+            }
+          ],
+          "mouthRestOutsideSpeech": true
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Carla rejette la zone industrielle et garde l’attention sur la route.",
+      "dialogue": [
+        {
+          "speaker": "carla",
+          "text": "Pas dans la zone industrielle. Avec les barrages, on n’en ressortira pas.",
+          "startFrame": 36,
+          "endFrame": 139,
+          "status": "proposed",
+          "audioUrl": null,
+          "timingStatus": "editorial_placeholder_not_recorded"
+        }
+      ],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A19:M19"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      }
+    },
+    {
+      "id": "P02_S08",
+      "chapterId": "P02",
+      "sceneId": "P02_utilitaire",
+      "setId": "utilitaire",
+      "startFrame": 5280,
+      "endFrame": 5544,
+      "durationFrames": 264,
+      "camera": {
+        "id": "utilitaire_M",
+        "position": [
+          0.5,
+          1.6,
+          0.35
+        ],
+        "target": [
+          -0.48,
+          1.38,
+          -0.68
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "talk",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master",
+          "speechWindows": [
+            {
+              "startFrame": 36,
+              "endFrame": 130
+            }
+          ],
+          "mouthRestOutsideSpeech": true
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Marvin recadre Dylan. Ji reste conducteur, la confrontation appartient à Marvin.",
+      "dialogue": [
+        {
+          "speaker": "marvin",
+          "text": "Tu veux nous envoyer où, sans savoir qui nous attend ?",
+          "startFrame": 36,
+          "endFrame": 130,
+          "status": "proposed",
+          "audioUrl": null,
+          "timingStatus": "editorial_placeholder_not_recorded"
+        }
+      ],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A20:M20"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène.",
+        "Mâchoire basse et grillz inférieurs solidaires ; repos avant/après, lèvres mobiles, regard vers interlocuteur. Le proxy ne valide pas le lipsync cinéma."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      }
+    },
+    {
+      "id": "P02_S09",
+      "chapterId": "P02",
+      "sceneId": "P02_carrefour_bloque",
+      "setId": "carrefour_bloque",
+      "startFrame": 5544,
+      "endFrame": 5808,
+      "durationFrames": 264,
+      "camera": {
+        "id": "carrefour_bloque_A",
+        "position": [
+          8,
+          4.6,
+          10
+        ],
+        "target": [
+          0,
+          1,
+          1.5
+        ],
+        "focalMm": 35,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -1.5,
+            0,
+            1
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -1.5,
+              1.55,
+              6
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            1.5,
+            0,
+            1
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              1.5,
+              1.55,
+              6
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -1.5,
+              1.55,
+              4.3
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              1.5,
+              1.55,
+              4.3
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Le carrefour est bloqué : barrages, voitures et deux fourgons. L’utilitaire s’arrête en retrait, avant le carrefour.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A21:M21"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P02_S10",
+      "chapterId": "P02",
+      "sceneId": "P02_utilitaire",
+      "setId": "utilitaire",
+      "startFrame": 5808,
+      "endFrame": 6072,
+      "durationFrames": 264,
+      "camera": {
+        "id": "utilitaire_C",
+        "position": [
+          -0.65,
+          1.6,
+          1.55
+        ],
+        "target": [
+          0.48,
+          1.38,
+          0.65
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "talk",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master",
+          "speechWindows": [
+            {
+              "startFrame": 36,
+              "endFrame": 147
+            }
+          ],
+          "mouthRestOutsideSpeech": true
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Carla propose une reconnaissance à pied ; elle indique une rue praticable sans promettre un passage certain.",
+      "dialogue": [
+        {
+          "speaker": "carla",
+          "text": "Je passe à pied. On peut encore rejoindre les ateliers par la ruelle.",
+          "startFrame": 36,
+          "endFrame": 147,
+          "status": "proposed",
+          "audioUrl": null,
+          "timingStatus": "editorial_placeholder_not_recorded"
+        }
+      ],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A22:M22"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      }
+    },
+    {
+      "id": "P02_S11",
+      "chapterId": "P02",
+      "sceneId": "P02_utilitaire",
+      "setId": "utilitaire",
+      "startFrame": 6072,
+      "endFrame": 6360,
+      "durationFrames": 288,
+      "camera": {
+        "id": "utilitaire_J",
+        "position": [
+          0.65,
+          1.6,
+          1.55
+        ],
+        "target": [
+          -0.48,
+          1.38,
+          0.65
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "talk",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master",
+          "speechWindows": [
+            {
+              "startFrame": 36,
+              "endFrame": 139
+            }
+          ],
+          "mouthRestOutsideSpeech": true
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Ji répartit les rôles en voix basse, sans démonstration de pouvoir.",
+      "dialogue": [
+        {
+          "speaker": "ji",
+          "text": "Carla, je viens. Marvin, tu restes avec Dylan. Personne ne bouge l’utilitaire.",
+          "startFrame": 36,
+          "endFrame": 139,
+          "status": "proposed",
+          "audioUrl": null,
+          "timingStatus": "editorial_placeholder_not_recorded"
+        }
+      ],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A23:M23"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      }
+    },
+    {
+      "id": "P02_S12",
+      "chapterId": "P02",
+      "sceneId": "P02_carrefour_bloque",
+      "setId": "carrefour_bloque",
+      "startFrame": 6360,
+      "endFrame": 6648,
+      "durationFrames": 288,
+      "camera": {
+        "id": "carrefour_bloque_B",
+        "position": [
+          5,
+          1.8,
+          5
+        ],
+        "target": [
+          0,
+          1.3,
+          0
+        ],
+        "focalMm": 35,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -1.5,
+            0,
+            1
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -1.5,
+              1.55,
+              6
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": [
+                -0.48,
+                0,
+                0.65
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            },
+            {
+              "frame": 264,
+              "position": [
+                -1.5,
+                0,
+                1
+              ],
+              "yaw": 0,
+              "motion": "walk"
+            },
+            {
+              "frame": 288,
+              "position": [
+                -1.5,
+                0,
+                1
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            }
+          ]
+        },
+        {
+          "id": "carla",
+          "position": [
+            1.5,
+            0,
+            1
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              1.5,
+              1.55,
+              6
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": [
+                0.48,
+                0,
+                0.65
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            },
+            {
+              "frame": 264,
+              "position": [
+                1.5,
+                0,
+                1
+              ],
+              "yaw": 0,
+              "motion": "walk"
+            },
+            {
+              "frame": 288,
+              "position": [
+                1.5,
+                0,
+                1
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            }
+          ]
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -1.5,
+              1.55,
+              4.3
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": [
+                -0.48,
+                0,
+                -0.68
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            },
+            {
+              "frame": 264,
+              "position": [
+                -1.5,
+                0,
+                -0.7
+              ],
+              "yaw": 0,
+              "motion": "walk"
+            },
+            {
+              "frame": 288,
+              "position": [
+                -1.5,
+                0,
+                -0.7
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            }
+          ]
+        },
+        {
+          "id": "dylan",
+          "position": [
+            1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              1.5,
+              1.55,
+              4.3
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": [
+                0.48,
+                0,
+                -0.68
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            },
+            {
+              "frame": 264,
+              "position": [
+                1.5,
+                0,
+                -0.7
+              ],
+              "yaw": 0,
+              "motion": "walk"
+            },
+            {
+              "frame": 288,
+              "position": [
+                1.5,
+                0,
+                -0.7
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            }
+          ]
+        }
+      ],
+      "action": "Moteur coupé. Ji sort côté conducteur ; Carla côté passager. Marvin et Dylan descendent à l’arrière. Raccorder chaque porte à son siège.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A24:M24"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P02_S13",
+      "chapterId": "P02",
+      "sceneId": "P02_carrefour_bloque",
+      "setId": "carrefour_bloque",
+      "startFrame": 6648,
+      "endFrame": 6912,
+      "durationFrames": 264,
+      "camera": {
+        "id": "carrefour_bloque_A",
+        "position": [
+          8,
+          4.6,
+          10
+        ],
+        "target": [
+          0,
+          1,
+          1.5
+        ],
+        "focalMm": 35,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -1.5,
+            0,
+            1
+          ],
+          "yaw": 0,
+          "motion": "walk",
+          "gaze": {
+            "targetPoint": [
+              -1.5,
+              1.55,
+              10
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": [
+                -1.5,
+                0,
+                1
+              ],
+              "yaw": 0,
+              "motion": "walk"
+            },
+            {
+              "frame": 252,
+              "position": [
+                -1.5,
+                0,
+                6
+              ],
+              "yaw": 0,
+              "motion": "walk"
+            },
+            {
+              "frame": 264,
+              "position": [
+                -1.5,
+                0,
+                6
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            }
+          ]
+        },
+        {
+          "id": "carla",
+          "position": [
+            1.5,
+            0,
+            1
+          ],
+          "yaw": 0,
+          "motion": "walk",
+          "gaze": {
+            "targetPoint": [
+              1.5,
+              1.55,
+              10
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": [
+                1.5,
+                0,
+                1
+              ],
+              "yaw": 0,
+              "motion": "walk"
+            },
+            {
+              "frame": 252,
+              "position": [
+                1.5,
+                0,
+                6
+              ],
+              "yaw": 0,
+              "motion": "walk"
+            },
+            {
+              "frame": 264,
+              "position": [
+                1.5,
+                0,
+                6
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            }
+          ]
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "talk",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "speechWindows": [
+            {
+              "startFrame": 36,
+              "endFrame": 70
+            }
+          ],
+          "mouthRestOutsideSpeech": true
+        },
+        {
+          "id": "dylan",
+          "position": [
+            1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Deux groupes se forment. Marvin se place près de l’utilitaire avec Dylan ; Ji et Carla prennent la ruelle.",
+      "dialogue": [
+        {
+          "speaker": "marvin",
+          "text": "Vous revenez ici.",
+          "startFrame": 36,
+          "endFrame": 70,
+          "status": "proposed",
+          "audioUrl": null,
+          "timingStatus": "editorial_placeholder_not_recorded"
+        }
+      ],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A24:M24"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène.",
+        "Mâchoire basse et grillz inférieurs solidaires ; repos avant/après, lèvres mobiles, regard vers interlocuteur. Le proxy ne valide pas le lipsync cinéma."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P02_S14",
+      "chapterId": "P02",
+      "sceneId": "P02_petites_rues",
+      "setId": "petites_rues",
+      "startFrame": 6912,
+      "endFrame": 7200,
+      "durationFrames": 288,
+      "camera": {
+        "id": "petites_rues_A",
+        "position": [
+          0,
+          2,
+          10
+        ],
+        "target": [
+          0,
+          1.5,
+          0
+        ],
+        "focalMm": 35,
+        "sensorHeightMm": 20.25,
+        "movement": "proposed_dolly_back",
+        "geometryStatus": "proposed_previsualization",
+        "keyframes": [
+          {
+            "frame": 0,
+            "position": [
+              0,
+              2,
+              0
+            ],
+            "target": [
+              0,
+              1.5,
+              -5.5
+            ]
+          },
+          {
+            "frame": 288,
+            "position": [
+              0,
+              2,
+              11
+            ],
+            "target": [
+              0,
+              1.5,
+              5.5
+            ]
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.65,
+            0,
+            -5.5
+          ],
+          "yaw": 0,
+          "motion": "walk",
+          "gaze": {
+            "targetPoint": [
+              -0.65,
+              1.55,
+              9.5
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": [
+                -0.65,
+                0,
+                -5.5
+              ],
+              "yaw": 0,
+              "motion": "walk"
+            },
+            {
+              "frame": 276,
+              "position": [
+                -0.65,
+                0,
+                5.5
+              ],
+              "yaw": 0,
+              "motion": "walk"
+            },
+            {
+              "frame": 288,
+              "position": [
+                -0.65,
+                0,
+                5.5
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            }
+          ]
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.65,
+            0,
+            -5.5
+          ],
+          "yaw": 0,
+          "motion": "walk",
+          "gaze": {
+            "targetPoint": [
+              0.65,
+              1.55,
+              9.5
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": [
+                0.65,
+                0,
+                -5.5
+              ],
+              "yaw": 0,
+              "motion": "walk"
+            },
+            {
+              "frame": 276,
+              "position": [
+                0.65,
+                0,
+                5.5
+              ],
+              "yaw": 0,
+              "motion": "walk"
+            },
+            {
+              "frame": 288,
+              "position": [
+                0.65,
+                0,
+                5.5
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            }
+          ]
+        }
+      ],
+      "action": "Ji et Carla quittent le carrefour à pied. Le cadre garde leur trajectoire lisible ; la séparation clôt la partie.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A24:M24",
+        "bible_v48:AM_V22_EP01_SHOTLIST!A25:M25"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P03_S01",
+      "chapterId": "P03",
+      "sceneId": "P03_petites_rues",
+      "setId": "petites_rues",
+      "startFrame": 7200,
+      "endFrame": 7464,
+      "durationFrames": 264,
+      "camera": {
+        "id": "petites_rues_A",
+        "position": [
+          0,
+          2,
+          10
+        ],
+        "target": [
+          0,
+          1.5,
+          0
+        ],
+        "focalMm": 35,
+        "sensorHeightMm": 20.25,
+        "movement": "proposed_dolly_back",
+        "geometryStatus": "proposed_previsualization",
+        "keyframes": [
+          {
+            "frame": 0,
+            "position": [
+              0,
+              2,
+              0
+            ],
+            "target": [
+              0,
+              1.5,
+              -5.5
+            ]
+          },
+          {
+            "frame": 264,
+            "position": [
+              0,
+              2,
+              11
+            ],
+            "target": [
+              0,
+              1.5,
+              5.5
+            ]
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.65,
+            0,
+            -5.5
+          ],
+          "yaw": 0,
+          "motion": "walk",
+          "gaze": {
+            "targetPoint": [
+              -0.65,
+              1.55,
+              9.5
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": [
+                -0.65,
+                0,
+                -5.5
+              ],
+              "yaw": 0,
+              "motion": "walk"
+            },
+            {
+              "frame": 252,
+              "position": [
+                -0.65,
+                0,
+                5.5
+              ],
+              "yaw": 0,
+              "motion": "walk"
+            },
+            {
+              "frame": 264,
+              "position": [
+                -0.65,
+                0,
+                5.5
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            }
+          ]
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.65,
+            0,
+            -5.5
+          ],
+          "yaw": 0,
+          "motion": "walk",
+          "gaze": {
+            "targetPoint": [
+              0.65,
+              1.55,
+              9.5
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": [
+                0.65,
+                0,
+                -5.5
+              ],
+              "yaw": 0,
+              "motion": "walk"
+            },
+            {
+              "frame": 252,
+              "position": [
+                0.65,
+                0,
+                5.5
+              ],
+              "yaw": 0,
+              "motion": "walk"
+            },
+            {
+              "frame": 264,
+              "position": [
+                0.65,
+                0,
+                5.5
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            }
+          ]
+        }
+      ],
+      "action": "Ji et Carla avancent d’un pas rapide, sans course. La ruelle continue le trajet établi à la fin de P02.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A25:M25"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P03_S02",
+      "chapterId": "P03",
+      "sceneId": "P03_petites_rues",
+      "setId": "petites_rues",
+      "startFrame": 7464,
+      "endFrame": 7752,
+      "durationFrames": 288,
+      "camera": {
+        "id": "petites_rues_C",
+        "position": [
+          -1.3,
+          1.72,
+          9
+        ],
+        "target": [
+          0.65,
+          1.58,
+          5.5
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.65,
+            0,
+            5.5
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.65,
+            0,
+            5.5
+          ],
+          "yaw": 0,
+          "motion": "talk",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "speechWindows": [
+            {
+              "startFrame": 36,
+              "endFrame": 139
+            }
+          ],
+          "mouthRestOutsideSpeech": true
+        }
+      ],
+      "action": "Au coin de l’atelier, Carla décrit l’accès secondaire. Elle s’arrête pour parler, puis regarde l’issue.",
+      "dialogue": [
+        {
+          "speaker": "carla",
+          "text": "La ruelle ressort derrière les hangars. Le contrôle est sur l’axe principal.",
+          "startFrame": 36,
+          "endFrame": 139,
+          "status": "proposed",
+          "audioUrl": null,
+          "timingStatus": "editorial_placeholder_not_recorded"
+        }
+      ],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A26:M26"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P03_S03",
+      "chapterId": "P03",
+      "sceneId": "P03_petites_rues",
+      "setId": "petites_rues",
+      "startFrame": 7752,
+      "endFrame": 7992,
+      "durationFrames": 240,
+      "camera": {
+        "id": "petites_rues_J",
+        "position": [
+          1.3,
+          1.72,
+          9
+        ],
+        "target": [
+          -0.65,
+          1.58,
+          5.5
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.65,
+            0,
+            5.5
+          ],
+          "yaw": 0,
+          "motion": "talk",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "speechWindows": [
+            {
+              "startFrame": 36,
+              "endFrame": 79
+            }
+          ],
+          "mouthRestOutsideSpeech": true
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.65,
+            0,
+            5.5
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Ji revient à la pénurie. Bref poignet visible, sans insert qui transforme la Rolex en indice artificiel.",
+      "dialogue": [
+        {
+          "speaker": "ji",
+          "text": "Et pour le carburant ?",
+          "startFrame": 36,
+          "endFrame": 79,
+          "status": "proposed",
+          "audioUrl": null,
+          "timingStatus": "editorial_placeholder_not_recorded"
+        }
+      ],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A27:M27"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P03_S04",
+      "chapterId": "P03",
+      "sceneId": "P03_petites_rues",
+      "setId": "petites_rues",
+      "startFrame": 7992,
+      "endFrame": 8280,
+      "durationFrames": 288,
+      "camera": {
+        "id": "petites_rues_C",
+        "position": [
+          -1.3,
+          1.72,
+          9
+        ],
+        "target": [
+          0.65,
+          1.58,
+          5.5
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.65,
+            0,
+            5.5
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.65,
+            0,
+            5.5
+          ],
+          "yaw": 0,
+          "motion": "talk",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "speechWindows": [
+            {
+              "startFrame": 36,
+              "endFrame": 122
+            }
+          ],
+          "mouthRestOutsideSpeech": true
+        }
+      ],
+      "action": "Carla confirme une disponibilité à un prix élevé. Le contact garde son anonymat.",
+      "dialogue": [
+        {
+          "speaker": "carla",
+          "text": "Un contact peut nous dépanner. Mais il double le prix.",
+          "startFrame": 36,
+          "endFrame": 122,
+          "status": "proposed",
+          "audioUrl": null,
+          "timingStatus": "editorial_placeholder_not_recorded"
+        }
+      ],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A28:M28"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P03_S05",
+      "chapterId": "P03",
+      "sceneId": "P03_petites_rues",
+      "setId": "petites_rues",
+      "startFrame": 8280,
+      "endFrame": 8520,
+      "durationFrames": 240,
+      "camera": {
+        "id": "petites_rues_I",
+        "position": [
+          -0.5,
+          1.8,
+          6.6
+        ],
+        "target": [
+          0.65,
+          1.1,
+          5.5
+        ],
+        "focalMm": 70,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.65,
+            0,
+            5.5
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.65,
+              1.55,
+              10.5
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.65,
+            0,
+            5.5
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.65,
+              1.55,
+              10.5
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Carla consulte son téléphone hors axe de lecture. Aucun nom, message nouveau ou voix de contact n’est montré. Ji surveille la sortie.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A28:M28"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P03_S06",
+      "chapterId": "P03",
+      "sceneId": "P03_carrefour_bloque",
+      "setId": "carrefour_bloque",
+      "startFrame": 8520,
+      "endFrame": 8760,
+      "durationFrames": 240,
+      "camera": {
+        "id": "carrefour_bloque_M",
+        "position": [
+          0.4,
+          1.7,
+          4.3
+        ],
+        "target": [
+          -1.5,
+          1.55,
+          -0.7
+        ],
+        "focalMm": 60,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "marvin",
+          "position": [
+            -1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "dylan"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Marvin surveille la rue à côté de l’utilitaire arrêté. Il reste en position de protection, sans nouvelle action violente.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A29:M29"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P03_S07",
+      "chapterId": "P03",
+      "sceneId": "P03_carrefour_bloque",
+      "setId": "carrefour_bloque",
+      "startFrame": 8760,
+      "endFrame": 9000,
+      "durationFrames": 240,
+      "camera": {
+        "id": "carrefour_bloque_I",
+        "position": [
+          1.1,
+          1.6,
+          0.5
+        ],
+        "target": [
+          1.5,
+          1.1,
+          -0.7
+        ],
+        "focalMm": 70,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "marvin",
+          "position": [
+            -1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "dylan"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Dylan consulte son téléphone avec impatience. Insert mains et écran non lisible ; ses propres bijoux seulement.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A30:M30"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P03_S08",
+      "chapterId": "P03",
+      "sceneId": "P03_carrefour_bloque",
+      "setId": "carrefour_bloque",
+      "startFrame": 9000,
+      "endFrame": 9312,
+      "durationFrames": 312,
+      "camera": {
+        "id": "carrefour_bloque_D",
+        "position": [
+          -0.3,
+          1.7,
+          4.3
+        ],
+        "target": [
+          1.5,
+          1.55,
+          -0.7
+        ],
+        "focalMm": 60,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "marvin",
+          "position": [
+            -1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "dylan"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "talk",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "speechWindows": [
+            {
+              "startFrame": 36,
+              "endFrame": 113
+            }
+          ],
+          "mouthRestOutsideSpeech": true
+        }
+      ],
+      "action": "Dylan propose de payer tout de suite pour reprendre l’initiative.",
+      "dialogue": [
+        {
+          "speaker": "dylan",
+          "text": "Je lui envoie l’argent maintenant. On gagne du temps.",
+          "startFrame": 36,
+          "endFrame": 113,
+          "status": "proposed",
+          "audioUrl": null,
+          "timingStatus": "editorial_placeholder_not_recorded"
+        }
+      ],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A31:M31"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P03_S09",
+      "chapterId": "P03",
+      "sceneId": "P03_carrefour_bloque",
+      "setId": "carrefour_bloque",
+      "startFrame": 9312,
+      "endFrame": 9624,
+      "durationFrames": 312,
+      "camera": {
+        "id": "carrefour_bloque_M",
+        "position": [
+          0.4,
+          1.7,
+          4.3
+        ],
+        "target": [
+          -1.5,
+          1.55,
+          -0.7
+        ],
+        "focalMm": 60,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "marvin",
+          "position": [
+            -1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "talk",
+          "gaze": {
+            "targetActorId": "dylan"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "speechWindows": [
+            {
+              "startFrame": 36,
+              "endFrame": 96
+            }
+          ],
+          "mouthRestOutsideSpeech": true
+        },
+        {
+          "id": "dylan",
+          "position": [
+            1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Marvin refuse et reprend la maîtrise de l’échange. Grillz haut et bas présents, naturellement masqués au repos.",
+      "dialogue": [
+        {
+          "speaker": "marvin",
+          "text": "Tu n’envoies rien. On attend leur retour.",
+          "startFrame": 36,
+          "endFrame": 96,
+          "status": "proposed",
+          "audioUrl": null,
+          "timingStatus": "editorial_placeholder_not_recorded"
+        }
+      ],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A32:M32"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène.",
+        "Mâchoire basse et grillz inférieurs solidaires ; repos avant/après, lèvres mobiles, regard vers interlocuteur. Le proxy ne valide pas le lipsync cinéma."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P03_S10",
+      "chapterId": "P03",
+      "sceneId": "P03_carrefour_bloque",
+      "setId": "carrefour_bloque",
+      "startFrame": 9624,
+      "endFrame": 9816,
+      "durationFrames": 192,
+      "camera": {
+        "id": "carrefour_bloque_D",
+        "position": [
+          -0.3,
+          1.7,
+          4.3
+        ],
+        "target": [
+          1.5,
+          1.55,
+          -0.7
+        ],
+        "focalMm": 60,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "marvin",
+          "position": [
+            -1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "dylan"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Dylan encaisse le refus sans répondre. Sa réaction ne constitue ni aveu ni trahison.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A33:M33"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P03_S11",
+      "chapterId": "P03",
+      "sceneId": "P03_carrefour_bloque",
+      "setId": "carrefour_bloque",
+      "startFrame": 9816,
+      "endFrame": 10104,
+      "durationFrames": 288,
+      "camera": {
+        "id": "carrefour_bloque_P",
+        "position": [
+          7,
+          1.8,
+          7
+        ],
+        "target": [
+          0,
+          1.2,
+          6
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "marvin",
+          "position": [
+            -1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "dylan"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Une patrouille approche et traverse le champ au loin. Les deux personnages restent au même bord de rue.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A34:M34"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P03_S12",
+      "chapterId": "P03",
+      "sceneId": "P03_carrefour_bloque",
+      "setId": "carrefour_bloque",
+      "startFrame": 10104,
+      "endFrame": 10344,
+      "durationFrames": 240,
+      "camera": {
+        "id": "carrefour_bloque_I",
+        "position": [
+          1.1,
+          1.6,
+          0.5
+        ],
+        "target": [
+          1.5,
+          1.1,
+          -0.7
+        ],
+        "focalMm": 70,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "marvin",
+          "position": [
+            -1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "dylan"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Dylan baisse son téléphone lorsque la patrouille passe. Marvin ne surjoue pas la menace.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A34:M34"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P03_S13",
+      "chapterId": "P03",
+      "sceneId": "P03_petites_rues",
+      "setId": "petites_rues",
+      "startFrame": 10344,
+      "endFrame": 10560,
+      "durationFrames": 216,
+      "camera": {
+        "id": "petites_rues_R",
+        "position": [
+          0,
+          2,
+          -9
+        ],
+        "target": [
+          0,
+          1.5,
+          0
+        ],
+        "focalMm": 35,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.65,
+            0,
+            5.5
+          ],
+          "yaw": 3.141592653589793,
+          "motion": "walk",
+          "gaze": {
+            "targetPoint": [
+              -0.65,
+              1.55,
+              -8.5
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": [
+                -0.65,
+                0,
+                5.5
+              ],
+              "yaw": 3.141592653589793,
+              "motion": "walk"
+            },
+            {
+              "frame": 204,
+              "position": [
+                -0.65,
+                0,
+                -4.5
+              ],
+              "yaw": 3.141592653589793,
+              "motion": "walk"
+            },
+            {
+              "frame": 216,
+              "position": [
+                -0.65,
+                0,
+                -4.5
+              ],
+              "yaw": 3.141592653589793,
+              "motion": "idle"
+            }
+          ]
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.65,
+            0,
+            5.5
+          ],
+          "yaw": 3.141592653589793,
+          "motion": "walk",
+          "gaze": {
+            "targetPoint": [
+              0.65,
+              1.55,
+              -8.5
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": [
+                0.65,
+                0,
+                5.5
+              ],
+              "yaw": 3.141592653589793,
+              "motion": "walk"
+            },
+            {
+              "frame": 204,
+              "position": [
+                0.65,
+                0,
+                -4.5
+              ],
+              "yaw": 3.141592653589793,
+              "motion": "walk"
+            },
+            {
+              "frame": 216,
+              "position": [
+                0.65,
+                0,
+                -4.5
+              ],
+              "yaw": 3.141592653589793,
+              "motion": "idle"
+            }
+          ]
+        }
+      ],
+      "action": "Ji et Carla reviennent par le trajet reconnu. Le retour est montré en plan à deux avant de retrouver le véhicule.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A28:M28",
+        "bible_v48:AM_V22_EP01_SHOTLIST!A34:M34"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P03_S14",
+      "chapterId": "P03",
+      "sceneId": "P03_carrefour_bloque",
+      "setId": "carrefour_bloque",
+      "startFrame": 10560,
+      "endFrame": 10800,
+      "durationFrames": 240,
+      "camera": {
+        "id": "carrefour_bloque_A",
+        "position": [
+          8,
+          4.6,
+          10
+        ],
+        "target": [
+          0,
+          1,
+          1.5
+        ],
+        "focalMm": 35,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -1.5,
+            0,
+            6
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0,
+              1.5,
+              6
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            1.5,
+            0,
+            6
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0,
+              1.5,
+              6
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -1.5,
+              1.55,
+              4.3
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              1.5,
+              1.55,
+              4.3
+            ]
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Ji et Carla s’arrêtent à l’angle pendant que la patrouille finit de passer. Marvin les voit ; les quatre restent séparés par quelques mètres.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A34:M34",
+        "bible_v48:AM_V22_EP01_SHOTLIST!A35:M35"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P04_S01",
+      "chapterId": "P04",
+      "sceneId": "P04_carrefour_bloque",
+      "setId": "carrefour_bloque",
+      "startFrame": 10800,
+      "endFrame": 11040,
+      "durationFrames": 240,
+      "camera": {
+        "id": "carrefour_bloque_B",
+        "position": [
+          5,
+          1.8,
+          5
+        ],
+        "target": [
+          0,
+          1.3,
+          0
+        ],
+        "focalMm": 35,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -1.5,
+            0,
+            1
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": [
+                -1.5,
+                0,
+                1
+              ],
+              "yaw": 3.141592653589793,
+              "motion": "walk"
+            },
+            {
+              "frame": 216,
+              "position": [
+                -0.48,
+                0,
+                0.65
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            },
+            {
+              "frame": 240,
+              "position": [
+                -0.48,
+                0,
+                0.65
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            }
+          ]
+        },
+        {
+          "id": "carla",
+          "position": [
+            1.5,
+            0,
+            1
+          ],
+          "yaw": 0,
+          "motion": "talk",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "speechWindows": [
+            {
+              "startFrame": 36,
+              "endFrame": 96
+            }
+          ],
+          "mouthRestOutsideSpeech": true,
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": [
+                1.5,
+                0,
+                1
+              ],
+              "yaw": 3.141592653589793,
+              "motion": "walk"
+            },
+            {
+              "frame": 216,
+              "position": [
+                0.48,
+                0,
+                0.65
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            },
+            {
+              "frame": 240,
+              "position": [
+                0.48,
+                0,
+                0.65
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            }
+          ]
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": [
+                -1.5,
+                0,
+                -0.7
+              ],
+              "yaw": 3.141592653589793,
+              "motion": "walk"
+            },
+            {
+              "frame": 216,
+              "position": [
+                -0.48,
+                0,
+                -0.68
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            },
+            {
+              "frame": 240,
+              "position": [
+                -0.48,
+                0,
+                -0.68
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            }
+          ]
+        },
+        {
+          "id": "dylan",
+          "position": [
+            1.5,
+            0,
+            -0.7
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "standing",
+          "geometryStatus": "whitebox_not_master",
+          "keyframes": [
+            {
+              "frame": 0,
+              "position": [
+                1.5,
+                0,
+                -0.7
+              ],
+              "yaw": 3.141592653589793,
+              "motion": "walk"
+            },
+            {
+              "frame": 216,
+              "position": [
+                0.48,
+                0,
+                -0.68
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            },
+            {
+              "frame": 240,
+              "position": [
+                0.48,
+                0,
+                -0.68
+              ],
+              "yaw": 0,
+              "motion": "idle"
+            }
+          ]
+        }
+      ],
+      "action": "La patrouille passée, le groupe rejoint les mêmes places dans l’utilitaire. Carla confirme que le carburant est réservé ; aucun achat ni remplissage n’est inventé à l’image.",
+      "dialogue": [
+        {
+          "speaker": "carla",
+          "text": "Il peut garder le carburant. Pas longtemps.",
+          "startFrame": 36,
+          "endFrame": 96,
+          "status": "proposed",
+          "audioUrl": null,
+          "timingStatus": "editorial_placeholder_not_recorded"
+        }
+      ],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A35:M35",
+        "bible_v48:AM_V22_EP01_SHOTLIST!A36:M36"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ]
+    },
+    {
+      "id": "P04_S02",
+      "chapterId": "P04",
+      "sceneId": "P04_route_port",
+      "setId": "route_port",
+      "startFrame": 11040,
+      "endFrame": 11328,
+      "durationFrames": 288,
+      "camera": {
+        "id": "route_port_A",
+        "position": [
+          7,
+          4,
+          -9
+        ],
+        "target": [
+          0,
+          1,
+          1
+        ],
+        "focalMm": 35,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Le même utilitaire noir reprend la route au ralenti. Transition géographique vers l’accès portuaire.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A35:M35"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      },
+      "vehicles": [
+        {
+          "id": "utilitaire_noir",
+          "startPosition": [
+            0,
+            0,
+            -4
+          ],
+          "endPosition": [
+            0,
+            0,
+            5
+          ],
+          "yaw": 0,
+          "motion": "drive_slow"
+        }
+      ]
+    },
+    {
+      "id": "P04_S03",
+      "chapterId": "P04",
+      "sceneId": "P04_utilitaire",
+      "setId": "utilitaire",
+      "startFrame": 11328,
+      "endFrame": 11592,
+      "durationFrames": 264,
+      "camera": {
+        "id": "utilitaire_A",
+        "position": [
+          0,
+          1.6,
+          2.8
+        ],
+        "target": [
+          0,
+          1.35,
+          0
+        ],
+        "focalMm": 28,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "talk",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master",
+          "speechWindows": [
+            {
+              "startFrame": 36,
+              "endFrame": 105
+            }
+          ],
+          "mouthRestOutsideSpeech": true
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Ji conduit, Carla observe. La décision relie la disponibilité du carburant au détour par le port.",
+      "dialogue": [
+        {
+          "speaker": "ji",
+          "text": "On va au port. Après, on récupère l’essence.",
+          "startFrame": 36,
+          "endFrame": 105,
+          "status": "proposed",
+          "audioUrl": null,
+          "timingStatus": "editorial_placeholder_not_recorded"
+        }
+      ],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A36:M36"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      }
+    },
+    {
+      "id": "P04_S04",
+      "chapterId": "P04",
+      "sceneId": "P04_utilitaire",
+      "setId": "utilitaire",
+      "startFrame": 11592,
+      "endFrame": 11832,
+      "durationFrames": 240,
+      "camera": {
+        "id": "utilitaire_R",
+        "position": [
+          0,
+          1.62,
+          0.4
+        ],
+        "target": [
+          0,
+          1.35,
+          -0.68
+        ],
+        "focalMm": 28,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Marvin fait signe à Dylan de ranger son téléphone. Raccord de sièges et regards ; aucun nouveau message.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A37:M37"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      }
+    },
+    {
+      "id": "P04_S05",
+      "chapterId": "P04",
+      "sceneId": "P04_port_controle",
+      "setId": "port_controle",
+      "startFrame": 11832,
+      "endFrame": 12120,
+      "durationFrames": 288,
+      "camera": {
+        "id": "port_controle_A",
+        "position": [
+          8,
+          5,
+          11
+        ],
+        "target": [
+          0,
+          1.5,
+          1
+        ],
+        "focalMm": 35,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "L’utilitaire arrive dans la file. Grilles, grues et véhicules donnent une géographie claire du contrôle.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A38:M38"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      }
+    },
+    {
+      "id": "P04_S06",
+      "chapterId": "P04",
+      "sceneId": "P04_port_controle",
+      "setId": "port_controle",
+      "startFrame": 12120,
+      "endFrame": 12408,
+      "durationFrames": 288,
+      "camera": {
+        "id": "port_controle_B",
+        "position": [
+          5,
+          1.8,
+          8
+        ],
+        "target": [
+          0,
+          1.3,
+          4
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Des policiers figurants vérifient papiers et coffres des véhicules devant eux. Pas de visage secondaire défini ni de dialogue attribué.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A39:M39"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      }
+    },
+    {
+      "id": "P04_S07",
+      "chapterId": "P04",
+      "sceneId": "P04_utilitaire",
+      "setId": "utilitaire",
+      "startFrame": 12408,
+      "endFrame": 12672,
+      "durationFrames": 264,
+      "camera": {
+        "id": "utilitaire_C",
+        "position": [
+          -0.65,
+          1.6,
+          1.55
+        ],
+        "target": [
+          0.48,
+          1.38,
+          0.65
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "talk",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master",
+          "speechWindows": [
+            {
+              "startFrame": 36,
+              "endFrame": 87
+            }
+          ],
+          "mouthRestOutsideSpeech": true
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Carla reconnaît que le dispositif a changé ; son regard va du contrôle à Ji.",
+      "dialogue": [
+        {
+          "speaker": "carla",
+          "text": "Ça a changé depuis ce matin.",
+          "startFrame": 36,
+          "endFrame": 87,
+          "status": "proposed",
+          "audioUrl": null,
+          "timingStatus": "editorial_placeholder_not_recorded"
+        }
+      ],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A40:M40"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      }
+    },
+    {
+      "id": "P04_S08",
+      "chapterId": "P04",
+      "sceneId": "P04_utilitaire",
+      "setId": "utilitaire",
+      "startFrame": 12672,
+      "endFrame": 12960,
+      "durationFrames": 288,
+      "camera": {
+        "id": "utilitaire_M",
+        "position": [
+          0.5,
+          1.6,
+          0.35
+        ],
+        "target": [
+          -0.48,
+          1.38,
+          -0.68
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "talk",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master",
+          "speechWindows": [
+            {
+              "startFrame": 36,
+              "endFrame": 70
+            }
+          ],
+          "mouthRestOutsideSpeech": true
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "marvin"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Marvin exprime son inquiétude, puis observe le contrôle. Garder son statut de centre apparent de la scène.",
+      "dialogue": [
+        {
+          "speaker": "marvin",
+          "text": "Ça sent mauvais.",
+          "startFrame": 36,
+          "endFrame": 70,
+          "status": "proposed",
+          "audioUrl": null,
+          "timingStatus": "editorial_placeholder_not_recorded"
+        }
+      ],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A41:M41"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène.",
+        "Mâchoire basse et grillz inférieurs solidaires ; repos avant/après, lèvres mobiles, regard vers interlocuteur. Le proxy ne valide pas le lipsync cinéma."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      }
+    },
+    {
+      "id": "P04_S09",
+      "chapterId": "P04",
+      "sceneId": "P04_port_controle",
+      "setId": "port_controle",
+      "startFrame": 12960,
+      "endFrame": 13200,
+      "durationFrames": 240,
+      "camera": {
+        "id": "port_controle_I",
+        "position": [
+          3,
+          1.7,
+          7
+        ],
+        "target": [
+          0,
+          1.4,
+          5
+        ],
+        "focalMm": 65,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Détail de la barrière et de la file qui se resserre. L’utilitaire avance d’une seule longueur puis s’immobilise.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A38:M38",
+        "bible_v48:AM_V22_EP01_SHOTLIST!A39:M39"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      }
+    },
+    {
+      "id": "P04_S10",
+      "chapterId": "P04",
+      "sceneId": "P04_utilitaire",
+      "setId": "utilitaire",
+      "startFrame": 13200,
+      "endFrame": 13488,
+      "durationFrames": 288,
+      "camera": {
+        "id": "utilitaire_J",
+        "position": [
+          0.65,
+          1.6,
+          1.55
+        ],
+        "target": [
+          -0.48,
+          1.38,
+          0.65
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Ji vérifie le rétroviseur et la route. Son anticipation reste discrète ; rien n’établit qu’il connaît l’issue.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A42:M42"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      }
+    },
+    {
+      "id": "P04_S11",
+      "chapterId": "P04",
+      "sceneId": "P04_utilitaire",
+      "setId": "utilitaire",
+      "startFrame": 13488,
+      "endFrame": 13800,
+      "durationFrames": 312,
+      "camera": {
+        "id": "utilitaire_J",
+        "position": [
+          0.65,
+          1.6,
+          1.55
+        ],
+        "target": [
+          -0.48,
+          1.38,
+          0.65
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "talk",
+          "gaze": {
+            "targetActorId": "carla"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master",
+          "speechWindows": [
+            {
+              "startFrame": 36,
+              "endFrame": 105
+            }
+          ],
+          "mouthRestOutsideSpeech": true
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "listen",
+          "gaze": {
+            "targetActorId": "ji"
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Ji donne l’ordre final calmement. Pas de zoom héroïque et pas de révélation sur son passé.",
+      "dialogue": [
+        {
+          "speaker": "ji",
+          "text": "Personne ne bouge un muscle sans mon signal.",
+          "startFrame": 36,
+          "endFrame": 105,
+          "status": "proposed",
+          "audioUrl": null,
+          "timingStatus": "editorial_placeholder_not_recorded"
+        }
+      ],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A42:M42"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      }
+    },
+    {
+      "id": "P04_S12",
+      "chapterId": "P04",
+      "sceneId": "P04_utilitaire",
+      "setId": "utilitaire",
+      "startFrame": 13800,
+      "endFrame": 14040,
+      "durationFrames": 240,
+      "camera": {
+        "id": "utilitaire_R",
+        "position": [
+          0,
+          1.62,
+          0.4
+        ],
+        "target": [
+          0,
+          1.35,
+          -0.68
+        ],
+        "focalMm": 28,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Marvin et Dylan attendent. Réactions muettes au signal ; bouches au repos.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A43:M43"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      }
+    },
+    {
+      "id": "P04_S13",
+      "chapterId": "P04",
+      "sceneId": "P04_utilitaire",
+      "setId": "utilitaire",
+      "startFrame": 14040,
+      "endFrame": 14232,
+      "durationFrames": 192,
+      "camera": {
+        "id": "utilitaire_C",
+        "position": [
+          -0.65,
+          1.6,
+          1.55
+        ],
+        "target": [
+          0.48,
+          1.38,
+          0.65
+        ],
+        "focalMm": 50,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "Carla garde les yeux sur le contrôle, puis vers Ji. Dernier regard sans commentaire.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A43:M43"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      }
+    },
+    {
+      "id": "P04_S14",
+      "chapterId": "P04",
+      "sceneId": "P04_port_controle",
+      "setId": "port_controle",
+      "startFrame": 14232,
+      "endFrame": 14400,
+      "durationFrames": 168,
+      "camera": {
+        "id": "port_controle_A",
+        "position": [
+          8,
+          5,
+          11
+        ],
+        "target": [
+          0,
+          1.5,
+          1
+        ],
+        "focalMm": 35,
+        "sensorHeightMm": 20.25,
+        "movement": "locked",
+        "geometryStatus": "proposed_previsualization"
+      },
+      "actors": [
+        {
+          "id": "ji",
+          "position": [
+            -0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "carla",
+          "position": [
+            0.48,
+            0,
+            0.65
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              5.65
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "marvin",
+          "position": [
+            -0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              -0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        },
+        {
+          "id": "dylan",
+          "position": [
+            0.48,
+            0,
+            -0.68
+          ],
+          "yaw": 0,
+          "motion": "idle",
+          "gaze": {
+            "targetPoint": [
+              0.48,
+              1.55,
+              4.32
+            ]
+          },
+          "pose": "seated",
+          "geometryStatus": "whitebox_not_master"
+        }
+      ],
+      "action": "L’utilitaire attend derrière la grille. Plan fixe, puis fondu au noir sur la dernière seconde. Le cycle « À sec » se ferme sur un cliffhanger.",
+      "dialogue": [],
+      "status": "draft_preproduction",
+      "renderStatus": "whitebox_only",
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A44:M44"
+      ],
+      "continuityNotes": [
+        "Même matin, même météo, mêmes vêtements que V52.",
+        "Tout déplacement ou cadrage métrique est une proposition de mise en scène."
+      ],
+      "soundNotes": [
+        "Ambiance du lieu à produire ; voix nouvelles non enregistrées."
+      ],
+      "seatMap": {
+        "driver": "ji",
+        "frontPassenger": "carla",
+        "rearLeft": "marvin",
+        "rearRight": "dylan"
+      },
+      "transition": {
+        "type": "fade_to_black",
+        "startFrame": 144,
+        "endFrame": 168
+      }
+    }
+  ],
+  "productionNotes": [
+    "Les proxies blancs ne sont pas les visages MASTER.",
+    "Les voix et fichiers audio approuvés de V52 sont conservés. Aucune voix nouvelle n’est produite pour la suite.",
+    "Les dialogues proposés sont des textes de travail à enregistrer dans les identités vocales déjà retenues.",
+    "Les mesures 3D et les caméras de prévisualisation ne sont pas une reconstitution métrique des images tournées.",
+    "Les 42 nouveaux plans restent à valider avant génération cinéma.",
+    "Le contenu de la caisse, l’identité du contact et le passé de Ji ne sont pas révélés."
+  ],
+  "media": {
+    "existingEpisode": {
+      "id": "EP01_V52",
+      "durationFrames": 3600,
+      "videoRepoPath": "episodes/ep01/versions/v52/outputs/ANGLE_MORT_EP01_YOUTUBE_16x9_V52.mp4",
+      "videoUrl": "https://raw.githubusercontent.com/smokersklubs-dot/angle-mort/66199c9a5066c21c521cfe571ed6f41809fa4cd9/episodes/ep01/versions/v52/outputs/ANGLE_MORT_EP01_YOUTUBE_16x9_V52.mp4",
+      "audioStatus": "existing_approved_mix_preserve",
+      "visualApprovalStatus": "mouth_correction_requires_review"
+    }
+  },
+  "outputTargets": [
+    {
+      "id": "youtube",
+      "aspect": "16:9",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "status": "planned_final_export"
+    },
+    {
+      "id": "tiktok",
+      "aspect": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "status": "alternate_framing_required"
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "blendVersion": "4.3.2",
+  "productionScene": "ANGLE_MORT_S01_PREVIS",
+  "frameStart": 1,
+  "frameEnd": 14400,
+  "fps": 24,
+  "durationSeconds": 600.0,
+  "cameraMarkers": 60,
+  "setCollections": 7,
+  "checks": [
+    {
+      "name": "600_second_timeline",
+      "pass": true,
+      "evidence": 14400
+    },
+    {
+      "name": "60_camera_segments",
+      "pass": true,
+      "evidence": 60
+    },
+    {
+      "name": "upper_grillz_skull_parent",
+      "pass": true,
+      "evidence": "Marvin_Head"
+    },
+    {
+      "name": "lower_grillz_jaw_parent",
+      "pass": true,
+      "evidence": "Marvin_Jaw"
+    },
+    {
+      "name": "jaw_parent_head",
+      "pass": true,
+      "evidence": "Marvin_Head"
+    },
+    {
+      "name": "Marvin_identity_metadata",
+      "pass": true,
+      "evidence": "PERS-001"
+    },
+    {
+      "name": "Carla_identity_metadata",
+      "pass": true,
+      "evidence": "PERS-004"
+    },
+    {
+      "name": "Dylan_identity_metadata",
+      "pass": true,
+      "evidence": "PERS-003"
+    },
+    {
+      "name": "Ji_identity_metadata",
+      "pass": true,
+      "evidence": "PERS-002"
+    },
+    {
+      "name": "E01_S01_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "E01_S02_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "E01_S03_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "E01_S04_PRE_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "E01_DYLAN_DIALOGUE_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "E01_WATCH_INSERT_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "E01_DYLAN_REACTION_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "E01_JI_DIALOGUE_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "E01_S06_CONSOLE_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "E01_S07_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "E01_FINAL_P01_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "E01_FINAL_P02_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "E01_FINAL_P03_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "E01_FINAL_P04_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "E01_FINAL_P05_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "E01_FINAL_P06_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "E01_FINAL_P07_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "E01_FINAL_P08_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P02_S01_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P02_S02_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P02_S03_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P02_S04_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P02_S05_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P02_S06_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P02_S07_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P02_S08_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P02_S09_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P02_S10_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P02_S11_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P02_S12_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P02_S13_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P02_S14_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P03_S01_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P03_S02_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P03_S03_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P03_S04_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P03_S05_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P03_S06_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P03_S07_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P03_S08_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P03_S09_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P03_S10_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P03_S11_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P03_S12_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P03_S13_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P03_S14_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P04_S01_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P04_S02_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P04_S03_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P04_S04_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P04_S05_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P04_S06_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P04_S07_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P04_S08_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P04_S09_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P04_S10_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P04_S11_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P04_S12_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P04_S13_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "P04_S14_camera_translation",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "qa_lower_cap_moves",
+      "pass": true,
+      "evidence": 0.040821
+    },
+    {
+      "name": "qa_upper_cap_stays_on_skull",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "qa_rest_after_test",
+      "pass": true,
+      "evidence": 0.0
+    },
+    {
+      "name": "qa_rest_before_test",
+      "pass": true,
+      "evidence": 0.0
+    }
+  ],
+  "status": "TECHNICAL_PASS",
+  "limitations": [
+    "Whitebox metric dimensions are proposals, not measured canon.",
+    "No MASTER 3D likeness.",
+    "No approved audio in the jaw-control scene.",
+    "No acoustic phoneme alignment.",
+    "No corrected cinema delivered by this Blender project."
+  ]
+}

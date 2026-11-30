@@ -1,0 +1,256 @@
+{
+  "project": "ANGLE MORT — EP01",
+  "version": "V50",
+  "status": "Instructions de reprise proposées ; plans cinéma non régénérés",
+  "priority": "Bouche de Marvin / visibilité des grillz",
+  "shared_constraints": [
+    "Réutiliser le MASTER de Marvin et les voix approuvées.",
+    "Grillz en or poli, haut et bas, sans pierres. Aucun nombre de dents imposé par la Bible.",
+    "Grillz supérieurs rattachés au crâne, grillz inférieurs rattachés à la mâchoire.",
+    "Mâchoire et lèvres au repos hors de la propre réplique de Marvin ; ne pas animer sa bouche sur la voix de Carla.",
+    "Articulation issue du son approuvé ; vérifier les fermetures M/B/P sur le son. Le RMS du gabarit ne constitue pas cet alignement phonémique.",
+    "Pas de rectangle doré plaqué sur la bouche, pas de sourire figé ni de dentition complète constamment exposée.",
+    "Conserver col, logo, chaîne, locks, pantalon et lunettes selon le MASTER et le raccord choisi."
+  ],
+  "shots": [
+    {
+      "id": "P01",
+      "start": 98.0,
+      "end": 110.125,
+      "acteur": "Marvin et Carla",
+      "plan": "Plan rapproché à deux",
+      "mm_equivalent": 50,
+      "objectif": "Installer les positions et laisser jouer les deux premières répliques dans un cadre commun.",
+      "notes": "Marvin à gauche, Carla à droite. Le changement de locuteur se lit par les regards et les réactions dans le même plan. Caméra stable ; aucun raccord pendant ces deux phrases.",
+      "voices": [
+        {
+          "id": "S08_M1",
+          "acteur": "Marvin",
+          "start": 101.58244,
+          "end": 104.58521,
+          "text": "Carla, dis-moi que t’as du nouveau. Ça passe ou pas ?"
+        },
+        {
+          "id": "S08_C1",
+          "acteur": "Carla",
+          "start": 106.16869,
+          "end": 109.1408,
+          "text": "Non. Derrière l’épicerie, c’est bloqué."
+        }
+      ],
+      "camera_id": "wide",
+      "priority": "Continuité / cadrage",
+      "marvin_closed_intervals": [
+        [
+          98.0,
+          101.58244
+        ],
+        [
+          104.58521,
+          110.125
+        ]
+      ]
+    },
+    {
+      "id": "P02",
+      "start": 110.125,
+      "end": 112.625,
+      "acteur": "Marvin",
+      "plan": "Plan rapproché poitrine",
+      "mm_equivalent": 65,
+      "objectif": "Isoler la question sur les petites rues sans changer sa direction de regard.",
+      "notes": "Marvin dans la moitié gauche, regard vers la droite. Épaule de Carla facultative au bord droit. Repos de bouche avant la question, fermeture après la voix.",
+      "voices": [
+        {
+          "id": "S08_M2",
+          "acteur": "Marvin",
+          "start": 110.8306,
+          "end": 112.022,
+          "text": "Même par les petites rues ?"
+        }
+      ],
+      "camera_id": "marvin",
+      "priority": "Reprise bouche prioritaire",
+      "marvin_closed_intervals": [
+        [
+          110.125,
+          110.8306
+        ],
+        [
+          112.022,
+          112.625
+        ]
+      ]
+    },
+    {
+      "id": "P03",
+      "start": 112.625,
+      "end": 117.25,
+      "acteur": "Carla",
+      "plan": "Plan rapproché poitrine",
+      "mm_equivalent": 65,
+      "objectif": "Laisser « Faut voir » et sa réaction se prolonger avant la proposition de Marvin.",
+      "notes": "Carla dans la moitié droite, regard vers la gauche. Épaule de Marvin facultative au bord gauche. Conserver le regard pendant le silence ; pas de raccord supplémentaire de réaction.",
+      "voices": [
+        {
+          "id": "S08_C2",
+          "acteur": "Carla",
+          "start": 113.3525,
+          "end": 114.0464,
+          "text": "Faut voir."
+        }
+      ],
+      "camera_id": "carla",
+      "priority": "Continuité / cadrage",
+      "marvin_closed_intervals": [
+        [
+          112.625,
+          117.25
+        ]
+      ]
+    },
+    {
+      "id": "P04",
+      "start": 117.25,
+      "end": 121.375,
+      "acteur": "Marvin",
+      "plan": "Plan rapproché poitrine",
+      "mm_equivalent": 65,
+      "objectif": "Porter sa proposition de passage et conserver la fin de sa phrase dans le même cadre.",
+      "notes": "Réutiliser exactement la caméra et le regard du plan 2. Aucun changement de côté, de hauteur ou de taille au raccord.",
+      "voices": [
+        {
+          "id": "S09_M1",
+          "acteur": "Marvin",
+          "start": 118.06742,
+          "end": 120.56487,
+          "text": "On coupe par les petites rues. On peut pas rester là."
+        }
+      ],
+      "camera_id": "marvin",
+      "priority": "Reprise bouche prioritaire",
+      "marvin_closed_intervals": [
+        [
+          117.25,
+          118.06742
+        ],
+        [
+          120.56487,
+          121.375
+        ]
+      ]
+    },
+    {
+      "id": "P05",
+      "start": 121.375,
+      "end": 126.41666666666667,
+      "acteur": "Carla",
+      "plan": "Plan rapproché poitrine",
+      "mm_equivalent": 65,
+      "objectif": "Faire entendre le barrage et l’objection sans créer un nouvel axe vers le décor.",
+      "notes": "Réutiliser exactement la caméra du plan 3. Carla reste tournée vers Marvin ; la mention du barrage ne déclenche ni insert ni nouveau contrechamp.",
+      "voices": [
+        {
+          "id": "S09_C1",
+          "acteur": "Carla",
+          "start": 122.51108,
+          "end": 125.08083,
+          "text": "Tu vois le barrage ? Ils nous attendent au tournant."
+        }
+      ],
+      "camera_id": "carla",
+      "priority": "Continuité / cadrage",
+      "marvin_closed_intervals": [
+        [
+          121.375,
+          126.41666666666667
+        ]
+      ]
+    },
+    {
+      "id": "P06",
+      "start": 126.41666666666667,
+      "end": 129.20833333333334,
+      "acteur": "Marvin",
+      "plan": "Plan rapproché poitrine",
+      "mm_equivalent": 65,
+      "objectif": "Laisser sa question et une courte réaction lisibles.",
+      "notes": "Même caméra que les plans 2 et 4. Regard continu vers Carla à droite. Mâchoire au repos après « quoi » ; les dents ne doivent pas rester affichées par défaut.",
+      "voices": [
+        {
+          "id": "S09_M2",
+          "acteur": "Marvin",
+          "start": 127.1616,
+          "end": 128.5716,
+          "text": "Alors tu proposes quoi ?"
+        }
+      ],
+      "camera_id": "marvin",
+      "priority": "Contrôle bouche ciblé",
+      "marvin_closed_intervals": [
+        [
+          126.41666666666667,
+          127.1616
+        ],
+        [
+          128.5716,
+          129.20833333333334
+        ]
+      ]
+    },
+    {
+      "id": "P07",
+      "start": 129.20833333333334,
+      "end": 136.75,
+      "acteur": "Carla",
+      "plan": "Plan rapproché poitrine",
+      "mm_equivalent": 65,
+      "objectif": "Donner son poids à « réfléchir avant de foncer » puis tenir le silence de tension.",
+      "notes": "Même caméra que les plans 3 et 5. Pas de nouvelle réplique ni de geste inventé. Maintenir le regard vers Marvin pendant la réaction.",
+      "voices": [
+        {
+          "id": "S09_C2",
+          "acteur": "Carla",
+          "start": 129.9796,
+          "end": 132.0816,
+          "text": "De réfléchir avant de foncer."
+        }
+      ],
+      "camera_id": "carla",
+      "priority": "Continuité / cadrage",
+      "marvin_closed_intervals": [
+        [
+          129.20833333333334,
+          136.75
+        ]
+      ]
+    },
+    {
+      "id": "P08",
+      "start": 136.75,
+      "end": 150.0,
+      "acteur": "Carla et Marvin",
+      "plan": "Plan rapproché à deux",
+      "mm_equivalent": 50,
+      "objectif": "Réunir les personnages avant « Il sait déjà » puis conserver leur réaction finale.",
+      "notes": "Reprendre la géographie du plan 1 : Marvin à gauche, Carla à droite, tous deux visibles. Carla porte la dernière réplique ; Marvin réagit bouche fermée. Tenir le cadre jusqu’à150 s ; cette tenue est une proposition d’animatique, pas un constat du montage existant.",
+      "voices": [
+        {
+          "id": "S10_C1",
+          "acteur": "Carla",
+          "start": 139.463,
+          "end": 140.706,
+          "text": "Il sait déjà."
+        }
+      ],
+      "camera_id": "wide",
+      "priority": "Continuité / cadrage",
+      "marvin_closed_intervals": [
+        [
+          136.75,
+          150.0
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "commit": "66199c9a5066c21c521cfe571ed6f41809fa4cd9",
+  "extraction": "Read-only XLSX XML cell extraction; no workbook edits",
+  "sources": [
+    {
+      "id": "bible_v48",
+      "title": "Bible complète V48",
+      "repoPath": "episodes/ep01/bibles/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+      "url": "https://github.com/smokersklubs-dot/angle-mort/blob/66199c9a5066c21c521cfe571ed6f41809fa4cd9/episodes/ep01/bibles/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+      "sha256": "aa821ccb150212090796840a67e730feb6e22de01b62e8854c9f0dafb5dffa20"
+    },
+    {
+      "id": "bible_v20",
+      "title": "Bible historique de saison V20",
+      "repoPath": "archives/sources/ANGLE_MORT_Bible_V20_Saison1_Synopsis_Sequencier.xlsx",
+      "url": "https://github.com/smokersklubs-dot/angle-mort/blob/66199c9a5066c21c521cfe571ed6f41809fa4cd9/archives/sources/ANGLE_MORT_Bible_V20_Saison1_Synopsis_Sequencier.xlsx",
+      "sha256": "ca8327a37e618bb6e7bf8b9cf3f3e18932e1ee630bb647b3d8aa285df96ac6e4",
+      "status": "historical_format_superseded_by_v22"
+    },
+    {
+      "id": "scenario_v1",
+      "title": "Scénario de travail V1",
+      "repoPath": "archives/sources/SCENARIO_EP01_V1.md",
+      "url": "https://github.com/smokersklubs-dot/angle-mort/blob/66199c9a5066c21c521cfe571ed6f41809fa4cd9/archives/sources/SCENARIO_EP01_V1.md",
+      "status": "historical_alternative_not_reused",
+      "sha256": "185c35eb5252b1db495de9ec13aa7716183d598b78f81bfd0cba854457ae97d2"
+    },
+    {
+      "id": "v52_edit",
+      "title": "Montage existant EP01 V52",
+      "repoPath": "episodes/ep01/versions/v52/episode_v52_github_edl.json",
+      "url": "https://github.com/smokersklubs-dot/angle-mort/blob/66199c9a5066c21c521cfe571ed6f41809fa4cd9/episodes/ep01/versions/v52/episode_v52_github_edl.json",
+      "sha256": "701e48c33008dd822a67b1eb28bdd7317e6d1bde354ac2a615d2ffb63a2a5f70"
+    },
+    {
+      "id": "constraints_v50",
+      "title": "Contraintes et hiérarchie des sources",
+      "repoPath": "web/controle-v50/dist/assets/bible_constraints.json",
+      "url": "https://github.com/smokersklubs-dot/angle-mort/blob/66199c9a5066c21c521cfe571ed6f41809fa4cd9/web/controle-v50/dist/assets/bible_constraints.json"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "project.json",
+      "bytes": 171306,
+      "sha256": "2b18b289a8357f2e2ea3dd84bf3929c04f94802ebd00590b1248f7ef703d3b99"
+    },
+    {
+      "name": "CANON_CONTINUITE.md",
+      "bytes": 10546,
+      "sha256": "ed1810502c8b65958ae4c11ff8324d508733f704b9487753f58a2cfeb90c9e15"
+    },
+    {
+      "name": "PROPOSITION_600S.md",
+      "bytes": 22937,
+      "sha256": "34fcea0b6a74652c67ed8d24eb920938b8a1f2c9bb5a28ab52cdd7b45889122a"
+    },
+    {
+      "name": "shotlist_600s.csv",
+      "bytes": 16088,
+      "sha256": "cb2a84649558373f549832255a08d2377d7dd35352b99fdc803e5c749b5d2b44"
+    },
+    {
+      "name": "validation_content.json",
+      "bytes": 637,
+      "sha256": "cc95fd743db4bb2e137711bd8eb2863cf69289653ad98aed31f18084b159717d"
+    },
+    {
+      "name": "GUIDE_STUDIO_V53.md",
+      "bytes": 5143,
+      "sha256": "554f492416b9c6a4b2344c577329b01b6031e0ad7236044f7b281a79cffb4709"
+    },
+    {
+      "name": "PLAN_PRODUCTION_CINEMA.md",
+      "bytes": 4930,
+      "sha256": "ddddb081769b8e7dadf639c69c11bb7394319f4293fa51d54aef4ba4417246c6"
+    }
+  ]
+}

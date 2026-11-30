@@ -1,0 +1,21 @@
+{
+  "scope": "WHITEBOX_TECHNICAL_CUTAWAY",
+  "objects": [
+    "VAN_MAIN_Headrest",
+    "VAN_MAIN_Headrest.002"
+  ],
+  "cameraIds": [
+    "utilitaire_M",
+    "utilitaire_D"
+  ],
+  "shots": [
+    "P02_S04",
+    "P02_S06",
+    "P02_S08",
+    "P04_S08"
+  ],
+  "projectJsonChanged": false,
+  "actorPositionsChanged": false,
+  "cameraPositionsChanged": false,
+  "fourSeatsRetained": true
+}

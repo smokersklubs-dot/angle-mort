@@ -1,0 +1,27 @@
+{
+  "purpose": "ACTUAL_BLENDER_PREVIS_CAMERA_THUMBNAILS_NOT_CINEMA_FRAMES",
+  "resolution": [
+    640,
+    360
+  ],
+  "samples": 8,
+  "renderSeconds": 8.819,
+  "shots": [
+    {
+      "id": "P04_S04",
+      "frame": 11712,
+      "camera": "SHOTCAM_P04_S04",
+      "setId": "utilitaire",
+      "file": "renders/shots/P04_S04.png",
+      "seconds": 6.008
+    },
+    {
+      "id": "P04_S12",
+      "frame": 13920,
+      "camera": "SHOTCAM_P04_S12",
+      "setId": "utilitaire",
+      "file": "renders/shots/P04_S12.png",
+      "seconds": 2.79
+    }
+  ]
+}

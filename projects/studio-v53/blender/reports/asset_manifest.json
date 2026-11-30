@@ -1,0 +1,1418 @@
+{
+  "version": "V53",
+  "purpose": "WHITEBOX_PREVIS_NOT_FINAL_CINEMA",
+  "blenderVersion": "4.3.2",
+  "units": "metres",
+  "fps": 24,
+  "coordinateConvention": {
+    "source": "Three.js Y-up; +Z actor forward",
+    "blender": "Z-up; -Y actor forward",
+    "sourceToBlender": "(x,y,z) -> (x,-z,y)",
+    "yaw": "source rotation Y -> Blender rotation Z",
+    "glbExport": "Y-up, already converted by Blender exporter"
+  },
+  "cameraConvention": {
+    "sensorFit": "VERTICAL",
+    "sensorHeightMm": 20.25,
+    "fovYFormula": "2 * atan(20.25 / (2 * focalMm))",
+    "aspect16_9": [
+      16,
+      9
+    ],
+    "portrait": "Same vertical fov, narrower horizontal field"
+  },
+  "sourceProject": "../content/project.json",
+  "setIds": [
+    "station_service",
+    "ti_marche",
+    "petites_rues",
+    "utilitaire",
+    "carrefour_bloque",
+    "route_port",
+    "port_controle"
+  ],
+  "setSpatialOffsetsThree": {
+    "station_service": [
+      0.0,
+      0,
+      0
+    ],
+    "ti_marche": [
+      90.0,
+      0,
+      0
+    ],
+    "petites_rues": [
+      180.0,
+      0,
+      0
+    ],
+    "utilitaire": [
+      270.0,
+      0,
+      0
+    ],
+    "carrefour_bloque": [
+      360.0,
+      0,
+      0
+    ],
+    "route_port": [
+      450.0,
+      0,
+      0
+    ],
+    "port_controle": [
+      540.0,
+      0,
+      0
+    ]
+  },
+  "files": [
+    {
+      "path": "assets/characters/carla_proxy.glb",
+      "bytes": 253024,
+      "sha256": "e4aee054a099c88887caeb4444a7be9849acb0d931bee3065d366c2540aace04",
+      "scenes": 1,
+      "nodes": 46,
+      "meshes": 34,
+      "roots": [
+        "Carla_Root"
+      ],
+      "animations": []
+    },
+    {
+      "path": "assets/characters/dylan_proxy.glb",
+      "bytes": 254912,
+      "sha256": "e44631d46dbbc65b022183ead6f90c7e9b07cbbefac9c95d25c5291abb1a62c1",
+      "scenes": 1,
+      "nodes": 46,
+      "meshes": 34,
+      "roots": [
+        "Dylan_Root"
+      ],
+      "animations": []
+    },
+    {
+      "path": "assets/characters/ji_proxy.glb",
+      "bytes": 252908,
+      "sha256": "24b2744fc9a9bcb19c7d384e2bda5ec128016a448e3ecf3df1fc49ce3357a9a9",
+      "scenes": 1,
+      "nodes": 46,
+      "meshes": 34,
+      "roots": [
+        "Ji_Root"
+      ],
+      "animations": []
+    },
+    {
+      "path": "assets/characters/marvin_jaw_test_animated.glb",
+      "bytes": 350540,
+      "sha256": "70e982bbff89b9f8fc8730622df1f2fb7b8913a2c54d10ad228eb26c1bf6b418",
+      "scenes": 1,
+      "nodes": 64,
+      "meshes": 50,
+      "roots": [
+        "QA_Marvin_Root"
+      ],
+      "animations": [
+        {
+          "name": "MARVIN_JAW_TECHNICAL_60F",
+          "durationLastKeySeconds": 2.5,
+          "channels": 9
+        }
+      ]
+    },
+    {
+      "path": "assets/characters/marvin_proxy.glb",
+      "bytes": 340956,
+      "sha256": "d2f65fbee6322c7d50d3ed44ba8b4a4a6d5608525e84a9a910966a38fe5af169",
+      "scenes": 1,
+      "nodes": 64,
+      "meshes": 50,
+      "roots": [
+        "Marvin_Root"
+      ],
+      "animations": []
+    },
+    {
+      "path": "assets/props/utilitaire_vehicle.glb",
+      "bytes": 205540,
+      "sha256": "7a5c8da320885671807b695585d19aa771c48ae196b1ba07f7c674da9f16b04f",
+      "scenes": 1,
+      "nodes": 36,
+      "meshes": 35,
+      "roots": [
+        "VAN_MAIN"
+      ],
+      "animations": []
+    },
+    {
+      "path": "assets/sets/carrefour_bloque.glb",
+      "bytes": 466144,
+      "sha256": "8961b20552fd4f79d52d840210e96ed6313335c8745d075f7293ba80aa96c287",
+      "scenes": 1,
+      "nodes": 97,
+      "meshes": 87,
+      "roots": [
+        "SET_carrefour_bloque"
+      ],
+      "animations": []
+    },
+    {
+      "path": "assets/sets/petites_rues.glb",
+      "bytes": 429460,
+      "sha256": "f07ca635a61f9a375186b9837ca69043925fb76449eff52d4cd7d67a4f6c7bca",
+      "scenes": 1,
+      "nodes": 94,
+      "meshes": 90,
+      "roots": [
+        "SET_petites_rues"
+      ],
+      "animations": []
+    },
+    {
+      "path": "assets/sets/port_controle.glb",
+      "bytes": 996920,
+      "sha256": "1bbdaec28b4e6e19c3d162a2d745b693ec808c9a86c78b56f4d414ddb84e3290",
+      "scenes": 1,
+      "nodes": 207,
+      "meshes": 199,
+      "roots": [
+        "SET_port_controle"
+      ],
+      "animations": []
+    },
+    {
+      "path": "assets/sets/route_port.glb",
+      "bytes": 635416,
+      "sha256": "bdb0f4a4dc78983f7ec458a3a5100b4e2c45ed1fc32b30b5091c528848ddb726",
+      "scenes": 1,
+      "nodes": 146,
+      "meshes": 141,
+      "roots": [
+        "SET_route_port"
+      ],
+      "animations": []
+    },
+    {
+      "path": "assets/sets/station_service.glb",
+      "bytes": 472248,
+      "sha256": "b5a44909886365e79796b0c8ec61d9fd72209d66e2d5fe4755d8bb057455763c",
+      "scenes": 1,
+      "nodes": 91,
+      "meshes": 84,
+      "roots": [
+        "SET_station_service"
+      ],
+      "animations": []
+    },
+    {
+      "path": "assets/sets/ti_marche.glb",
+      "bytes": 346668,
+      "sha256": "f62ad193082c9a37b3869c9a810942eae3ca5d9d5b240c3bb8dd723aa218a136",
+      "scenes": 1,
+      "nodes": 78,
+      "meshes": 69,
+      "roots": [
+        "SET_ti_marche"
+      ],
+      "animations": []
+    },
+    {
+      "path": "assets/sets/utilitaire.glb",
+      "bytes": 245980,
+      "sha256": "e90c6c919ffb294d912fe09d27918b4f4ec2d6c5ad78316a84dcc3e06961211e",
+      "scenes": 1,
+      "nodes": 42,
+      "meshes": 37,
+      "roots": [
+        "SET_utilitaire"
+      ],
+      "animations": []
+    }
+  ],
+  "timeline": [
+    {
+      "id": "E01_S01",
+      "setId": "station_service",
+      "frameStart": 1,
+      "frameEnd": 288,
+      "camera": "SHOTCAM_E01_S01",
+      "actors": []
+    },
+    {
+      "id": "E01_S02",
+      "setId": "station_service",
+      "frameStart": 289,
+      "frameEnd": 624,
+      "camera": "SHOTCAM_E01_S02",
+      "actors": []
+    },
+    {
+      "id": "E01_S03",
+      "setId": "utilitaire",
+      "frameStart": 625,
+      "frameEnd": 936,
+      "camera": "SHOTCAM_E01_S03",
+      "actors": [
+        "Ji",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "E01_S04_PRE",
+      "setId": "utilitaire",
+      "frameStart": 937,
+      "frameEnd": 1029,
+      "camera": "SHOTCAM_E01_S04_PRE",
+      "actors": [
+        "Ji",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "E01_DYLAN_DIALOGUE",
+      "setId": "utilitaire",
+      "frameStart": 1030,
+      "frameEnd": 1188,
+      "camera": "SHOTCAM_E01_DYLAN_DIALOGUE",
+      "actors": [
+        "Ji",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "E01_WATCH_INSERT",
+      "setId": "utilitaire",
+      "frameStart": 1189,
+      "frameEnd": 1245,
+      "camera": "SHOTCAM_E01_WATCH_INSERT",
+      "actors": [
+        "Ji"
+      ]
+    },
+    {
+      "id": "E01_DYLAN_REACTION",
+      "setId": "utilitaire",
+      "frameStart": 1246,
+      "frameEnd": 1345,
+      "camera": "SHOTCAM_E01_DYLAN_REACTION",
+      "actors": [
+        "Ji",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "E01_JI_DIALOGUE",
+      "setId": "utilitaire",
+      "frameStart": 1346,
+      "frameEnd": 1753,
+      "camera": "SHOTCAM_E01_JI_DIALOGUE",
+      "actors": [
+        "Ji",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "E01_S06_CONSOLE",
+      "setId": "utilitaire",
+      "frameStart": 1754,
+      "frameEnd": 1993,
+      "camera": "SHOTCAM_E01_S06_CONSOLE",
+      "actors": [
+        "Ji"
+      ]
+    },
+    {
+      "id": "E01_S07",
+      "setId": "ti_marche",
+      "frameStart": 1994,
+      "frameEnd": 2352,
+      "camera": "SHOTCAM_E01_S07",
+      "actors": [
+        "Carla"
+      ]
+    },
+    {
+      "id": "E01_FINAL_P01",
+      "setId": "ti_marche",
+      "frameStart": 2353,
+      "frameEnd": 2643,
+      "camera": "SHOTCAM_E01_FINAL_P01",
+      "actors": [
+        "Marvin",
+        "Carla"
+      ]
+    },
+    {
+      "id": "E01_FINAL_P02",
+      "setId": "ti_marche",
+      "frameStart": 2644,
+      "frameEnd": 2703,
+      "camera": "SHOTCAM_E01_FINAL_P02",
+      "actors": [
+        "Marvin",
+        "Carla"
+      ]
+    },
+    {
+      "id": "E01_FINAL_P03",
+      "setId": "ti_marche",
+      "frameStart": 2704,
+      "frameEnd": 2814,
+      "camera": "SHOTCAM_E01_FINAL_P03",
+      "actors": [
+        "Marvin",
+        "Carla"
+      ]
+    },
+    {
+      "id": "E01_FINAL_P04",
+      "setId": "ti_marche",
+      "frameStart": 2815,
+      "frameEnd": 2913,
+      "camera": "SHOTCAM_E01_FINAL_P04",
+      "actors": [
+        "Marvin",
+        "Carla"
+      ]
+    },
+    {
+      "id": "E01_FINAL_P05",
+      "setId": "ti_marche",
+      "frameStart": 2914,
+      "frameEnd": 3034,
+      "camera": "SHOTCAM_E01_FINAL_P05",
+      "actors": [
+        "Marvin",
+        "Carla"
+      ]
+    },
+    {
+      "id": "E01_FINAL_P06",
+      "setId": "ti_marche",
+      "frameStart": 3035,
+      "frameEnd": 3101,
+      "camera": "SHOTCAM_E01_FINAL_P06",
+      "actors": [
+        "Marvin",
+        "Carla"
+      ]
+    },
+    {
+      "id": "E01_FINAL_P07",
+      "setId": "ti_marche",
+      "frameStart": 3102,
+      "frameEnd": 3282,
+      "camera": "SHOTCAM_E01_FINAL_P07",
+      "actors": [
+        "Marvin",
+        "Carla"
+      ]
+    },
+    {
+      "id": "E01_FINAL_P08",
+      "setId": "ti_marche",
+      "frameStart": 3283,
+      "frameEnd": 3600,
+      "camera": "SHOTCAM_E01_FINAL_P08",
+      "actors": [
+        "Marvin",
+        "Carla"
+      ]
+    },
+    {
+      "id": "P02_S01",
+      "setId": "ti_marche",
+      "frameStart": 3601,
+      "frameEnd": 3792,
+      "camera": "SHOTCAM_P02_S01",
+      "actors": [
+        "Marvin",
+        "Carla"
+      ]
+    },
+    {
+      "id": "P02_S02",
+      "setId": "ti_marche",
+      "frameStart": 3793,
+      "frameEnd": 3984,
+      "camera": "SHOTCAM_P02_S02",
+      "actors": [
+        "Dylan",
+        "Carla",
+        "Marvin"
+      ]
+    },
+    {
+      "id": "P02_S03",
+      "setId": "utilitaire",
+      "frameStart": 3985,
+      "frameEnd": 4272,
+      "camera": "SHOTCAM_P02_S03",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P02_S04",
+      "setId": "utilitaire",
+      "frameStart": 4273,
+      "frameEnd": 4536,
+      "camera": "SHOTCAM_P02_S04",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P02_S05",
+      "setId": "utilitaire",
+      "frameStart": 4537,
+      "frameEnd": 4752,
+      "camera": "SHOTCAM_P02_S05",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P02_S06",
+      "setId": "utilitaire",
+      "frameStart": 4753,
+      "frameEnd": 5016,
+      "camera": "SHOTCAM_P02_S06",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P02_S07",
+      "setId": "utilitaire",
+      "frameStart": 5017,
+      "frameEnd": 5280,
+      "camera": "SHOTCAM_P02_S07",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P02_S08",
+      "setId": "utilitaire",
+      "frameStart": 5281,
+      "frameEnd": 5544,
+      "camera": "SHOTCAM_P02_S08",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P02_S09",
+      "setId": "carrefour_bloque",
+      "frameStart": 5545,
+      "frameEnd": 5808,
+      "camera": "SHOTCAM_P02_S09",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P02_S10",
+      "setId": "utilitaire",
+      "frameStart": 5809,
+      "frameEnd": 6072,
+      "camera": "SHOTCAM_P02_S10",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P02_S11",
+      "setId": "utilitaire",
+      "frameStart": 6073,
+      "frameEnd": 6360,
+      "camera": "SHOTCAM_P02_S11",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P02_S12",
+      "setId": "carrefour_bloque",
+      "frameStart": 6361,
+      "frameEnd": 6648,
+      "camera": "SHOTCAM_P02_S12",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P02_S13",
+      "setId": "carrefour_bloque",
+      "frameStart": 6649,
+      "frameEnd": 6912,
+      "camera": "SHOTCAM_P02_S13",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P02_S14",
+      "setId": "petites_rues",
+      "frameStart": 6913,
+      "frameEnd": 7200,
+      "camera": "SHOTCAM_P02_S14",
+      "actors": [
+        "Ji",
+        "Carla"
+      ]
+    },
+    {
+      "id": "P03_S01",
+      "setId": "petites_rues",
+      "frameStart": 7201,
+      "frameEnd": 7464,
+      "camera": "SHOTCAM_P03_S01",
+      "actors": [
+        "Ji",
+        "Carla"
+      ]
+    },
+    {
+      "id": "P03_S02",
+      "setId": "petites_rues",
+      "frameStart": 7465,
+      "frameEnd": 7752,
+      "camera": "SHOTCAM_P03_S02",
+      "actors": [
+        "Ji",
+        "Carla"
+      ]
+    },
+    {
+      "id": "P03_S03",
+      "setId": "petites_rues",
+      "frameStart": 7753,
+      "frameEnd": 7992,
+      "camera": "SHOTCAM_P03_S03",
+      "actors": [
+        "Ji",
+        "Carla"
+      ]
+    },
+    {
+      "id": "P03_S04",
+      "setId": "petites_rues",
+      "frameStart": 7993,
+      "frameEnd": 8280,
+      "camera": "SHOTCAM_P03_S04",
+      "actors": [
+        "Ji",
+        "Carla"
+      ]
+    },
+    {
+      "id": "P03_S05",
+      "setId": "petites_rues",
+      "frameStart": 8281,
+      "frameEnd": 8520,
+      "camera": "SHOTCAM_P03_S05",
+      "actors": [
+        "Ji",
+        "Carla"
+      ]
+    },
+    {
+      "id": "P03_S06",
+      "setId": "carrefour_bloque",
+      "frameStart": 8521,
+      "frameEnd": 8760,
+      "camera": "SHOTCAM_P03_S06",
+      "actors": [
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P03_S07",
+      "setId": "carrefour_bloque",
+      "frameStart": 8761,
+      "frameEnd": 9000,
+      "camera": "SHOTCAM_P03_S07",
+      "actors": [
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P03_S08",
+      "setId": "carrefour_bloque",
+      "frameStart": 9001,
+      "frameEnd": 9312,
+      "camera": "SHOTCAM_P03_S08",
+      "actors": [
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P03_S09",
+      "setId": "carrefour_bloque",
+      "frameStart": 9313,
+      "frameEnd": 9624,
+      "camera": "SHOTCAM_P03_S09",
+      "actors": [
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P03_S10",
+      "setId": "carrefour_bloque",
+      "frameStart": 9625,
+      "frameEnd": 9816,
+      "camera": "SHOTCAM_P03_S10",
+      "actors": [
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P03_S11",
+      "setId": "carrefour_bloque",
+      "frameStart": 9817,
+      "frameEnd": 10104,
+      "camera": "SHOTCAM_P03_S11",
+      "actors": [
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P03_S12",
+      "setId": "carrefour_bloque",
+      "frameStart": 10105,
+      "frameEnd": 10344,
+      "camera": "SHOTCAM_P03_S12",
+      "actors": [
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P03_S13",
+      "setId": "petites_rues",
+      "frameStart": 10345,
+      "frameEnd": 10560,
+      "camera": "SHOTCAM_P03_S13",
+      "actors": [
+        "Ji",
+        "Carla"
+      ]
+    },
+    {
+      "id": "P03_S14",
+      "setId": "carrefour_bloque",
+      "frameStart": 10561,
+      "frameEnd": 10800,
+      "camera": "SHOTCAM_P03_S14",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P04_S01",
+      "setId": "carrefour_bloque",
+      "frameStart": 10801,
+      "frameEnd": 11040,
+      "camera": "SHOTCAM_P04_S01",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P04_S02",
+      "setId": "route_port",
+      "frameStart": 11041,
+      "frameEnd": 11328,
+      "camera": "SHOTCAM_P04_S02",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P04_S03",
+      "setId": "utilitaire",
+      "frameStart": 11329,
+      "frameEnd": 11592,
+      "camera": "SHOTCAM_P04_S03",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P04_S04",
+      "setId": "utilitaire",
+      "frameStart": 11593,
+      "frameEnd": 11832,
+      "camera": "SHOTCAM_P04_S04",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P04_S05",
+      "setId": "port_controle",
+      "frameStart": 11833,
+      "frameEnd": 12120,
+      "camera": "SHOTCAM_P04_S05",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P04_S06",
+      "setId": "port_controle",
+      "frameStart": 12121,
+      "frameEnd": 12408,
+      "camera": "SHOTCAM_P04_S06",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P04_S07",
+      "setId": "utilitaire",
+      "frameStart": 12409,
+      "frameEnd": 12672,
+      "camera": "SHOTCAM_P04_S07",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P04_S08",
+      "setId": "utilitaire",
+      "frameStart": 12673,
+      "frameEnd": 12960,
+      "camera": "SHOTCAM_P04_S08",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P04_S09",
+      "setId": "port_controle",
+      "frameStart": 12961,
+      "frameEnd": 13200,
+      "camera": "SHOTCAM_P04_S09",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P04_S10",
+      "setId": "utilitaire",
+      "frameStart": 13201,
+      "frameEnd": 13488,
+      "camera": "SHOTCAM_P04_S10",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P04_S11",
+      "setId": "utilitaire",
+      "frameStart": 13489,
+      "frameEnd": 13800,
+      "camera": "SHOTCAM_P04_S11",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P04_S12",
+      "setId": "utilitaire",
+      "frameStart": 13801,
+      "frameEnd": 14040,
+      "camera": "SHOTCAM_P04_S12",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P04_S13",
+      "setId": "utilitaire",
+      "frameStart": 14041,
+      "frameEnd": 14232,
+      "camera": "SHOTCAM_P04_S13",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    },
+    {
+      "id": "P04_S14",
+      "setId": "port_controle",
+      "frameStart": 14233,
+      "frameEnd": 14400,
+      "camera": "SHOTCAM_P04_S14",
+      "actors": [
+        "Ji",
+        "Carla",
+        "Marvin",
+        "Dylan"
+      ]
+    }
+  ],
+  "mouthRig": {
+    "identity": "NEUTRAL_PROXY_NOT_MASTER",
+    "upperParent": "Marvin_Head",
+    "lowerParent": "Marvin_Jaw",
+    "jawAngleMaxDeg": 22,
+    "toothCount": "8 technical sample caps per arch; NOT CANON",
+    "audioAlignment": "NOT_APPROVED_PHONEME_ALIGNMENT",
+    "rest": "Opaque lip seal occludes grillz; lower row remains attached to Jaw",
+    "occlusion": "Physical lip seal, including oblique rest angles; cavity follows lower-lip depth behind lower gold caps.",
+    "sharedThreeController": "assets/characters/mouth_controller.js",
+    "sampleAnimation": "assets/characters/marvin_jaw_test_animated.glb"
+  },
+  "characterHierarchy": {
+    "PERS-001": {
+      "name": "Marvin",
+      "root": "Marvin_Root",
+      "head": "Marvin_Head",
+      "jaw": "Marvin_Jaw",
+      "body": "Marvin_Body",
+      "joints": [
+        "Marvin_Shoulder_L",
+        "Marvin_Elbow_L",
+        "Marvin_Shoulder_R",
+        "Marvin_Elbow_R",
+        "Marvin_Hip_L",
+        "Marvin_Knee_L",
+        "Marvin_Hip_R",
+        "Marvin_Knee_R"
+      ]
+    },
+    "PERS-004": {
+      "name": "Carla",
+      "root": "Carla_Root",
+      "head": "Carla_Head",
+      "jaw": "Carla_Jaw",
+      "body": "Carla_Body",
+      "joints": [
+        "Carla_Shoulder_L",
+        "Carla_Elbow_L",
+        "Carla_Shoulder_R",
+        "Carla_Elbow_R",
+        "Carla_Hip_L",
+        "Carla_Knee_L",
+        "Carla_Hip_R",
+        "Carla_Knee_R"
+      ]
+    },
+    "PERS-003": {
+      "name": "Dylan",
+      "root": "Dylan_Root",
+      "head": "Dylan_Head",
+      "jaw": "Dylan_Jaw",
+      "body": "Dylan_Body",
+      "joints": [
+        "Dylan_Shoulder_L",
+        "Dylan_Elbow_L",
+        "Dylan_Shoulder_R",
+        "Dylan_Elbow_R",
+        "Dylan_Hip_L",
+        "Dylan_Knee_L",
+        "Dylan_Hip_R",
+        "Dylan_Knee_R"
+      ]
+    },
+    "PERS-002": {
+      "name": "Ji",
+      "root": "Ji_Root",
+      "head": "Ji_Head",
+      "jaw": "Ji_Jaw",
+      "body": "Ji_Body",
+      "joints": [
+        "Ji_Shoulder_L",
+        "Ji_Elbow_L",
+        "Ji_Shoulder_R",
+        "Ji_Elbow_R",
+        "Ji_Hip_L",
+        "Ji_Knee_L",
+        "Ji_Hip_R",
+        "Ji_Knee_R"
+      ]
+    }
+  },
+  "notValidated": [
+    "MASTER likeness",
+    "final lip synchronization",
+    "final film continuity",
+    "final sound",
+    "YouTube/TikTok final renders"
+  ],
+  "sets": {
+    "station_service": {
+      "root": "SET_station_service",
+      "path": "assets/sets/station_service.glb",
+      "boundingBoxThree": {
+        "min": [
+          -21.0,
+          -0.3799999952316284,
+          -19.0
+        ],
+        "max": [
+          21.0,
+          4.563805103302002,
+          19.899999618530273
+        ]
+      },
+      "overviewCamera": {
+        "position": [
+          23,
+          15,
+          25
+        ],
+        "target": [
+          0,
+          1,
+          -1
+        ],
+        "focalMm": 30.0
+      }
+    },
+    "ti_marche": {
+      "root": "SET_ti_marche",
+      "path": "assets/sets/ti_marche.glb",
+      "boundingBoxThree": {
+        "min": [
+          -16.0,
+          -0.3799999952316284,
+          -17.0
+        ],
+        "max": [
+          16.0,
+          4.699999809265137,
+          17.0
+        ]
+      },
+      "overviewCamera": {
+        "position": [
+          15,
+          12,
+          20
+        ],
+        "target": [
+          0,
+          1,
+          -2
+        ],
+        "focalMm": 30.0
+      }
+    },
+    "petites_rues": {
+      "root": "SET_petites_rues",
+      "path": "assets/sets/petites_rues.glb",
+      "boundingBoxThree": {
+        "min": [
+          -14.0,
+          -0.3799999952316284,
+          -22.0
+        ],
+        "max": [
+          14.0,
+          6.0,
+          22.0
+        ]
+      },
+      "overviewCamera": {
+        "position": [
+          14,
+          17,
+          23
+        ],
+        "target": [
+          0,
+          1,
+          0
+        ],
+        "focalMm": 30.0
+      }
+    },
+    "utilitaire": {
+      "root": "SET_utilitaire",
+      "path": "assets/sets/utilitaire.glb",
+      "boundingBoxThree": {
+        "min": [
+          -6.5,
+          -0.3799999952316284,
+          -8.5
+        ],
+        "max": [
+          6.5,
+          2.1050000190734863,
+          8.5
+        ]
+      },
+      "overviewCamera": {
+        "position": [
+          6.8,
+          4.8,
+          8.0
+        ],
+        "target": [
+          0.0,
+          0.9,
+          0.0
+        ],
+        "focalMm": 40.0
+      }
+    },
+    "carrefour_bloque": {
+      "root": "SET_carrefour_bloque",
+      "path": "assets/sets/carrefour_bloque.glb",
+      "boundingBoxThree": {
+        "min": [
+          -24.0,
+          -0.3799999952316284,
+          -22.0
+        ],
+        "max": [
+          24.0,
+          4.5,
+          22.0
+        ]
+      },
+      "overviewCamera": {
+        "position": [
+          24,
+          20,
+          27
+        ],
+        "target": [
+          0,
+          1,
+          0
+        ],
+        "focalMm": 30.0
+      }
+    },
+    "route_port": {
+      "root": "SET_route_port",
+      "path": "assets/sets/route_port.glb",
+      "boundingBoxThree": {
+        "min": [
+          -19.0,
+          -0.3799999952316284,
+          -28.0
+        ],
+        "max": [
+          19.0,
+          4.563805103302002,
+          28.0
+        ]
+      },
+      "overviewCamera": {
+        "position": [
+          20,
+          18,
+          29
+        ],
+        "target": [
+          0,
+          1,
+          0
+        ],
+        "focalMm": 30.0
+      }
+    },
+    "port_controle": {
+      "root": "SET_port_controle",
+      "path": "assets/sets/port_controle.glb",
+      "boundingBoxThree": {
+        "min": [
+          -26.0,
+          -0.3799999952316284,
+          -24.0
+        ],
+        "max": [
+          26.0,
+          10.280000686645508,
+          24.0
+        ]
+      },
+      "overviewCamera": {
+        "position": [
+          25,
+          20,
+          31
+        ],
+        "target": [
+          0,
+          2,
+          -4
+        ],
+        "focalMm": 30.0
+      }
+    }
+  },
+  "characterFiles": {
+    "marvin": {
+      "id": "PERS-001",
+      "path": "assets/characters/marvin_proxy.glb",
+      "name": "Marvin",
+      "root": "Marvin_Root",
+      "head": "Marvin_Head",
+      "jaw": "Marvin_Jaw",
+      "body": "Marvin_Body",
+      "joints": [
+        "Marvin_Shoulder_L",
+        "Marvin_Elbow_L",
+        "Marvin_Shoulder_R",
+        "Marvin_Elbow_R",
+        "Marvin_Hip_L",
+        "Marvin_Knee_L",
+        "Marvin_Hip_R",
+        "Marvin_Knee_R"
+      ]
+    },
+    "carla": {
+      "id": "PERS-004",
+      "path": "assets/characters/carla_proxy.glb",
+      "name": "Carla",
+      "root": "Carla_Root",
+      "head": "Carla_Head",
+      "jaw": "Carla_Jaw",
+      "body": "Carla_Body",
+      "joints": [
+        "Carla_Shoulder_L",
+        "Carla_Elbow_L",
+        "Carla_Shoulder_R",
+        "Carla_Elbow_R",
+        "Carla_Hip_L",
+        "Carla_Knee_L",
+        "Carla_Hip_R",
+        "Carla_Knee_R"
+      ]
+    },
+    "dylan": {
+      "id": "PERS-003",
+      "path": "assets/characters/dylan_proxy.glb",
+      "name": "Dylan",
+      "root": "Dylan_Root",
+      "head": "Dylan_Head",
+      "jaw": "Dylan_Jaw",
+      "body": "Dylan_Body",
+      "joints": [
+        "Dylan_Shoulder_L",
+        "Dylan_Elbow_L",
+        "Dylan_Shoulder_R",
+        "Dylan_Elbow_R",
+        "Dylan_Hip_L",
+        "Dylan_Knee_L",
+        "Dylan_Hip_R",
+        "Dylan_Knee_R"
+      ]
+    },
+    "ji": {
+      "id": "PERS-002",
+      "path": "assets/characters/ji_proxy.glb",
+      "name": "Ji",
+      "root": "Ji_Root",
+      "head": "Ji_Head",
+      "jaw": "Ji_Jaw",
+      "body": "Ji_Body",
+      "joints": [
+        "Ji_Shoulder_L",
+        "Ji_Elbow_L",
+        "Ji_Shoulder_R",
+        "Ji_Elbow_R",
+        "Ji_Hip_L",
+        "Ji_Knee_L",
+        "Ji_Hip_R",
+        "Ji_Knee_R"
+      ]
+    }
+  },
+  "nativeBlend": {
+    "path": "ANGLE_MORT_STUDIO_V53.blend",
+    "bytes": 1761913,
+    "sha256": "da6a8717163b4f574e3f24879bcc2579a190ec64ebacc00dbd7bbbee418f301e",
+    "scenes": [
+      "ANGLE_MORT_S01_PREVIS",
+      "SETVIEW_station_service",
+      "SETVIEW_ti_marche",
+      "SETVIEW_petites_rues",
+      "SETVIEW_utilitaire",
+      "SETVIEW_carrefour_bloque",
+      "SETVIEW_route_port",
+      "SETVIEW_port_controle",
+      "MARVIN_JAW_TECHNICAL_60F"
+    ],
+    "durationSeconds": 600,
+    "frames": 14400,
+    "markers": 60
+  },
+  "actualRenders": [
+    "renders/carrefour_bloque_overview.png",
+    "renders/marvin_jaw_open.png",
+    "renders/marvin_jaw_rest_after.png",
+    "renders/marvin_jaw_rest_before.png",
+    "renders/petites_rues_overview.png",
+    "renders/port_controle_overview.png",
+    "renders/route_port_overview.png",
+    "renders/shots/E01_DYLAN_DIALOGUE.png",
+    "renders/shots/E01_DYLAN_REACTION.png",
+    "renders/shots/E01_FINAL_P01.png",
+    "renders/shots/E01_FINAL_P02.png",
+    "renders/shots/E01_FINAL_P03.png",
+    "renders/shots/E01_FINAL_P04.png",
+    "renders/shots/E01_FINAL_P05.png",
+    "renders/shots/E01_FINAL_P06.png",
+    "renders/shots/E01_FINAL_P07.png",
+    "renders/shots/E01_FINAL_P08.png",
+    "renders/shots/E01_JI_DIALOGUE.png",
+    "renders/shots/E01_S01.png",
+    "renders/shots/E01_S02.png",
+    "renders/shots/E01_S03.png",
+    "renders/shots/E01_S04_PRE.png",
+    "renders/shots/E01_S06_CONSOLE.png",
+    "renders/shots/E01_S07.png",
+    "renders/shots/E01_WATCH_INSERT.png",
+    "renders/shots/P02_S01.png",
+    "renders/shots/P02_S02.png",
+    "renders/shots/P02_S03.png",
+    "renders/shots/P02_S04.png",
+    "renders/shots/P02_S05.png",
+    "renders/shots/P02_S06.png",
+    "renders/shots/P02_S07.png",
+    "renders/shots/P02_S08.png",
+    "renders/shots/P02_S09.png",
+    "renders/shots/P02_S10.png",
+    "renders/shots/P02_S11.png",
+    "renders/shots/P02_S12.png",
+    "renders/shots/P02_S13.png",
+    "renders/shots/P02_S14.png",
+    "renders/shots/P03_S01.png",
+    "renders/shots/P03_S02.png",
+    "renders/shots/P03_S03.png",
+    "renders/shots/P03_S04.png",
+    "renders/shots/P03_S05.png",
+    "renders/shots/P03_S06.png",
+    "renders/shots/P03_S07.png",
+    "renders/shots/P03_S08.png",
+    "renders/shots/P03_S09.png",
+    "renders/shots/P03_S10.png",
+    "renders/shots/P03_S11.png",
+    "renders/shots/P03_S12.png",
+    "renders/shots/P03_S13.png",
+    "renders/shots/P03_S14.png",
+    "renders/shots/P04_S01.png",
+    "renders/shots/P04_S02.png",
+    "renders/shots/P04_S03.png",
+    "renders/shots/P04_S04.png",
+    "renders/shots/P04_S05.png",
+    "renders/shots/P04_S06.png",
+    "renders/shots/P04_S07.png",
+    "renders/shots/P04_S08.png",
+    "renders/shots/P04_S09.png",
+    "renders/shots/P04_S10.png",
+    "renders/shots/P04_S11.png",
+    "renders/shots/P04_S12.png",
+    "renders/shots/P04_S13.png",
+    "renders/shots/P04_S14.png",
+    "renders/station_service_overview.png",
+    "renders/ti_marche_overview.png",
+    "renders/utilitaire_overview.png"
+  ],
+  "sourceProjectSha256": "2b18b289a8357f2e2ea3dd84bf3929c04f94802ebd00590b1248f7ef703d3b99",
+  "shotThumbnailManifest": "reports/shot_thumbnails_all.json",
+  "reviewContactSheets": [
+    "renders/P01_contact_review.jpg",
+    "renders/P02_contact_review.jpg",
+    "renders/P03_contact_review.jpg",
+    "renders/P04_contact_review.jpg"
+  ],
+  "cameraArtReview": "reports/camera_art_review.json",
+  "cameraLensRevisions": {
+    "P04_S04": 28,
+    "P04_S12": 28
+  },
+  "embeddedProjectText": "ANGLE_MORT_PROJECT_JSON"
+}

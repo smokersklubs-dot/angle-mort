@@ -1,0 +1,23 @@
+{
+  "scope": "AUTHORIZED_PREVIS_CAMERA_ADJUSTMENT_NOT_CANON_CHANGE",
+  "changes": [
+    {
+      "shotId": "P04_S04",
+      "beforeFocalMm": 35,
+      "afterFocalMm": 28,
+      "reason": "Approved adjustment to proposed whitebox framing to show both rear-seat faces."
+    },
+    {
+      "shotId": "P04_S12",
+      "beforeFocalMm": 35,
+      "afterFocalMm": 28,
+      "reason": "Approved adjustment to proposed whitebox framing to show both rear-seat faces."
+    }
+  ],
+  "projectSha256": "2b18b289a8357f2e2ea3dd84bf3929c04f94802ebd00590b1248f7ef703d3b99",
+  "actorPositionsChanged": false,
+  "setGeometryChanged": false,
+  "visualReview": "Both outer facial silhouettes are now inside the frame in the two actual 640x360 renders.",
+  "status": "RESOLVED_PREVIS_CROP",
+  "nativeBlendSha256": "da6a8717163b4f574e3f24879bcc2579a190ec64ebacc00dbd7bbbee418f301e"
+}

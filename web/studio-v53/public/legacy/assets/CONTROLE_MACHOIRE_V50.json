@@ -1,0 +1,186 @@
+{
+  "method": "Actual Three.js geometry transformed in Node; CPU rasterization, no browser.",
+  "correction": "Added connected mouth supports; moved cavity behind hinged lower teeth. API unchanged.",
+  "poses": [
+    {
+      "opening": 0,
+      "inspect": {
+        "jawOpen": 0,
+        "jawAngleDegrees": 0,
+        "pucker": 0,
+        "close": 0,
+        "upperParent": "Head",
+        "lowerParent": "Jaw",
+        "teethVisibleClosed": false,
+        "teethVisible": false,
+        "atRest": true,
+        "issues": [],
+        "note": "Neutral diagnostic geometry; not a MASTER identity or certified lip sync."
+      },
+      "upperCap4World": [
+        -0.00925,
+        -0.113,
+        0.18975698224852072
+      ],
+      "lowerCap4World": [
+        -0.00925,
+        -0.105,
+        0.18975698224852072
+      ],
+      "visibleMeshes": 10
+    },
+    {
+      "opening": 0.3,
+      "inspect": {
+        "jawOpen": 0.3,
+        "jawAngleDegrees": 6.6,
+        "pucker": 0,
+        "close": 0,
+        "upperParent": "Head",
+        "lowerParent": "Jaw",
+        "teethVisibleClosed": false,
+        "teethVisible": true,
+        "atRest": false,
+        "issues": [],
+        "note": "Neutral diagnostic geometry; not a MASTER identity or certified lip sync."
+      },
+      "upperCap4World": [
+        -0.00925,
+        -0.113,
+        0.18975698224852072
+      ],
+      "lowerCap4World": [
+        -0.00925,
+        -0.13140572920518392,
+        0.17820166060733678
+      ],
+      "visibleMeshes": 26
+    },
+    {
+      "opening": 0.55,
+      "inspect": {
+        "jawOpen": 0.55,
+        "jawAngleDegrees": 12.100000000000001,
+        "pucker": 0,
+        "close": 0,
+        "upperParent": "Head",
+        "lowerParent": "Jaw",
+        "teethVisibleClosed": false,
+        "teethVisible": true,
+        "atRest": false,
+        "issues": [],
+        "note": "Neutral diagnostic geometry; not a MASTER identity or certified lip sync."
+      },
+      "upperCap4World": [
+        -0.00925,
+        -0.113,
+        0.18975698224852072
+      ],
+      "lowerCap4World": [
+        -0.00925,
+        -0.15227656284857163,
+        0.1663046269820087
+      ],
+      "visibleMeshes": 26
+    },
+    {
+      "opening": 0.85,
+      "inspect": {
+        "jawOpen": 0.85,
+        "jawAngleDegrees": 18.7,
+        "pucker": 0,
+        "close": 0,
+        "upperParent": "Head",
+        "lowerParent": "Jaw",
+        "teethVisibleClosed": false,
+        "teethVisible": true,
+        "atRest": false,
+        "issues": [],
+        "note": "Neutral diagnostic geometry; not a MASTER identity or certified lip sync."
+      },
+      "upperCap4World": [
+        -0.00925,
+        -0.113,
+        0.18975698224852072
+      ],
+      "lowerCap4World": [
+        -0.00925,
+        -0.17567343230347124,
+        0.14947089617748704
+      ],
+      "visibleMeshes": 26
+    }
+  ],
+  "rasterizer": {
+    "width_per_view": 440,
+    "height_per_view": 440,
+    "method": "Orthographic projection, back-face culling, per-pixel barycentric depth buffer, simple directional shading. Geometry and material base colors taken from actual module."
+  },
+  "render_pixel_counts": [
+    {
+      "opening": 0,
+      "view": "face",
+      "upper_visible_pixels": 0,
+      "lower_visible_pixels": 0
+    },
+    {
+      "opening": 0,
+      "view": "profil",
+      "upper_visible_pixels": 0,
+      "lower_visible_pixels": 0
+    },
+    {
+      "opening": 0.3,
+      "view": "face",
+      "upper_visible_pixels": 872,
+      "lower_visible_pixels": 176
+    },
+    {
+      "opening": 0.3,
+      "view": "profil",
+      "upper_visible_pixels": 170,
+      "lower_visible_pixels": 102
+    },
+    {
+      "opening": 0.55,
+      "view": "face",
+      "upper_visible_pixels": 886,
+      "lower_visible_pixels": 434
+    },
+    {
+      "opening": 0.55,
+      "view": "profil",
+      "upper_visible_pixels": 173,
+      "lower_visible_pixels": 103
+    },
+    {
+      "opening": 0.85,
+      "view": "face",
+      "upper_visible_pixels": 900,
+      "lower_visible_pixels": 580
+    },
+    {
+      "opening": 0.85,
+      "view": "profil",
+      "upper_visible_pixels": 173,
+      "lower_visible_pixels": 119
+    }
+  ],
+  "module": "/workspace/sites/angle-mort-controle-marvin-v50/dist/mouth-rig.js",
+  "module_sha256": "ccb23c7231f79c1a5880b01391e4e315fbcdbf8805921727bcbdcefa5e742402",
+  "visual_inspection": {
+    "completed": true,
+    "image": "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/livraison/CONTROLE_MACHOIRE_V50.png",
+    "findings": [
+      "Closed pose inspected from face and profile: lips closed, no gold visible.",
+      "Both gold rows visible in open frontal poses; lower row moves with the mandibular hinge.",
+      "Profile inspected after correction: supporting facial volumes connect lip geometry to the proxy.",
+      "Initial cavity occlusion of lower teeth corrected by moving cavity behind hinged lower teeth."
+    ],
+    "limits": [
+      "Schematic technical proxy; not a MASTER face or anatomically validated model.",
+      "CPU shading is not a preview of browser WebGL lighting or polished-metal environment reflections.",
+      "Four static poses do not certify phoneme articulation or cinematic lip sync."
+    ]
+  }
+}

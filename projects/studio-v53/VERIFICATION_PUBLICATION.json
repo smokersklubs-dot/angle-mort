@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "1.0",
+  "project": "ANGLE MORT Studio V53",
+  "status": "published_private_preproduction_studio",
+  "site": {
+    "url": "https://angle-mort-controle-marvin-v50.guccimex.chatgpt.site",
+    "audience": "owner-private",
+    "version": 2,
+    "sourceCommit": "2ab4dfc048dc1cff8486e2c323f20b9ce869cff5",
+    "deploymentId": "appgdep_6b0d484bd0a08191af591bd3eb55ddb1",
+    "versionId": "appgprj_6b0ca3153a5c8191a51cf1ce60ade017~appgver_32e4a3c13dcc81919cafa91e94c6ee67"
+  },
+  "verification": {
+    "typescript": "passed",
+    "workerBuild": "passed",
+    "isolatedWorkerD1Integration": {
+      "status": "passed",
+      "checks": 8,
+      "identities": "explicit QA fixtures only",
+      "storage": "temporary local D1"
+    },
+    "previewUI": "tested",
+    "productionBrowser": "ChatGPT sign-in redirect observed; no user session opened in isolated browser",
+    "productionMcp": {
+      "server/discover": {
+        "httpStatus": 200,
+        "identityPresent": true
+      },
+      "tools/list": {
+        "httpStatus": 200,
+        "identityPresent": true
+      }
+    },
+    "productionDatabase": {
+      "binding": "DB",
+      "table": "studio_projects",
+      "migrationApplied": true,
+      "evidence": "Sites read_database_overview confirmed the deployed binding and table"
+    }
+  },
+  "studioMcp": {
+    "status": "auto-provisioned",
+    "pluginId": "plugin_asdk_app_sites_dd96c56c0d9081918226db756fe746f1",
+    "installation": "suggest_plugins reported already installed",
+    "currentSessionToolAvailability": "The five Studio tool names are not exposed in ALL_TOOLS in this session; no production get_project call is certified."
+  },
+  "higgsfield": {
+    "agentConnectorProfile": "authenticated",
+    "directGenerationFromStudio": "not configured",
+    "generationSubmittedByThisStudioRelease": false
+  },
+  "scope": {
+    "timelineFrames": 14400,
+    "fps": 24,
+    "durationSeconds": 600,
+    "existingCinemaSeconds": 150,
+    "proposedContinuationSeconds": 450,
+    "segments": 60,
+    "newCinemaRenders": "not produced",
+    "whiteboxStatus": "preproduction proxies; not final MASTER characters"
+  },
+  "evidenceOrigin": "Observed by the publishing root agent in this session; no credentials, visitor identity or service token included."
+}

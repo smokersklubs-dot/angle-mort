@@ -1,0 +1,107 @@
+{
+  "purpose": "ACTUAL_BLENDER_PREVIS_CAMERA_THUMBNAILS_NOT_CINEMA_FRAMES",
+  "resolution": [
+    640,
+    360
+  ],
+  "samples": 8,
+  "renderSeconds": 41.156,
+  "shots": [
+    {
+      "id": "P02_S09",
+      "frame": 5676,
+      "camera": "SHOTCAM_P02_S09",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P02_S09.png",
+      "seconds": 7.209
+    },
+    {
+      "id": "P02_S12",
+      "frame": 6504,
+      "camera": "SHOTCAM_P02_S12",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P02_S12.png",
+      "seconds": 4.613
+    },
+    {
+      "id": "P02_S13",
+      "frame": 6780,
+      "camera": "SHOTCAM_P02_S13",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P02_S13.png",
+      "seconds": 3.069
+    },
+    {
+      "id": "P03_S06",
+      "frame": 8640,
+      "camera": "SHOTCAM_P03_S06",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P03_S06.png",
+      "seconds": 2.63
+    },
+    {
+      "id": "P03_S07",
+      "frame": 8880,
+      "camera": "SHOTCAM_P03_S07",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P03_S07.png",
+      "seconds": 3.256
+    },
+    {
+      "id": "P03_S08",
+      "frame": 9156,
+      "camera": "SHOTCAM_P03_S08",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P03_S08.png",
+      "seconds": 2.472
+    },
+    {
+      "id": "P03_S09",
+      "frame": 9468,
+      "camera": "SHOTCAM_P03_S09",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P03_S09.png",
+      "seconds": 2.547
+    },
+    {
+      "id": "P03_S10",
+      "frame": 9720,
+      "camera": "SHOTCAM_P03_S10",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P03_S10.png",
+      "seconds": 3.105
+    },
+    {
+      "id": "P03_S11",
+      "frame": 9960,
+      "camera": "SHOTCAM_P03_S11",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P03_S11.png",
+      "seconds": 2.974
+    },
+    {
+      "id": "P03_S12",
+      "frame": 10224,
+      "camera": "SHOTCAM_P03_S12",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P03_S12.png",
+      "seconds": 3.026
+    },
+    {
+      "id": "P03_S14",
+      "frame": 10680,
+      "camera": "SHOTCAM_P03_S14",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P03_S14.png",
+      "seconds": 2.826
+    },
+    {
+      "id": "P04_S01",
+      "frame": 10920,
+      "camera": "SHOTCAM_P04_S01",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P04_S01.png",
+      "seconds": 3.359
+    }
+  ]
+}

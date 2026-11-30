@@ -1,0 +1,60 @@
+{
+  "scope": "ART_DIRECTION_PREVIS_REVIEW_NOT_CINEMA_APPROVAL",
+  "allShotsRendered": 60,
+  "initialBatchSeconds": 165.292,
+  "fixed": [
+    {
+      "issue": "Grocery barricades masked actor legs",
+      "change": "Three barriers and three tires moved +6.2 m along local Z",
+      "report": "grocery_clearance_adjustment.json"
+    },
+    {
+      "issue": "Front headrests enclosed rear-seat cameras",
+      "change": "Only two front headrests hidden for utilitaire_M/utilitaire_D technical cutaways",
+      "report": "vehicle_cutaway.json"
+    },
+    {
+      "issue": "Crossroad van blocked opposite-side close cameras",
+      "change": "Van moved to local [0,0,-3], behind standing actors",
+      "report": "crossroad_clearance_adjustment.json"
+    },
+    {
+      "issue": "Rear two-shot cropped outer facial silhouettes in P04_S04/P04_S12",
+      "change": "Authorized proposed focal length adjustment from 35 to 28 mm in both JSON and native cameras",
+      "report": "focal_adjustment.json"
+    }
+  ],
+  "reviewRequired": [
+    {
+      "shots": [
+        "E01_WATCH_INSERT",
+        "E01_S06_CONSOLE",
+        "P03_S05",
+        "P03_S07",
+        "P03_S12"
+      ],
+      "finding": "Inserts point at generic whitebox volumes; wristwatch, dashboard indicators and phones are not detailed assets."
+    },
+    {
+      "shots": [
+        "P04_S09"
+      ],
+      "finding": "Close view emphasizes the queued car; port-barrier emphasis remains an artistic camera review."
+    }
+  ],
+  "projectJsonChanged": true,
+  "actorPositionsChanged": false,
+  "cameraPositionsChanged": false,
+  "approval": "Geometry/visibility review only. No MASTER identity, cinema lipsync, final sound or final edit approval.",
+  "canonChanged": false,
+  "cameraFocalChanges": {
+    "P04_S04": [
+      35,
+      28
+    ],
+    "P04_S12": [
+      35,
+      28
+    ]
+  }
+}

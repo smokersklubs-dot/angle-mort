@@ -1,0 +1,491 @@
+{
+  "purpose": "ACTUAL_BLENDER_PREVIS_CAMERA_THUMBNAILS_NOT_CINEMA_FRAMES",
+  "resolution": [
+    640,
+    360
+  ],
+  "samples": 8,
+  "renderSeconds": 165.292,
+  "shots": [
+    {
+      "id": "E01_S01",
+      "frame": 144,
+      "camera": "SHOTCAM_E01_S01",
+      "setId": "station_service",
+      "file": "renders/shots/E01_S01.png",
+      "seconds": 5.303
+    },
+    {
+      "id": "E01_S02",
+      "frame": 456,
+      "camera": "SHOTCAM_E01_S02",
+      "setId": "station_service",
+      "file": "renders/shots/E01_S02.png",
+      "seconds": 2.717
+    },
+    {
+      "id": "E01_S03",
+      "frame": 780,
+      "camera": "SHOTCAM_E01_S03",
+      "setId": "utilitaire",
+      "file": "renders/shots/E01_S03.png",
+      "seconds": 2.104
+    },
+    {
+      "id": "E01_S04_PRE",
+      "frame": 982,
+      "camera": "SHOTCAM_E01_S04_PRE",
+      "setId": "utilitaire",
+      "file": "renders/shots/E01_S04_PRE.png",
+      "seconds": 2.214
+    },
+    {
+      "id": "E01_DYLAN_DIALOGUE",
+      "frame": 1108,
+      "camera": "SHOTCAM_E01_DYLAN_DIALOGUE",
+      "setId": "utilitaire",
+      "file": "renders/shots/E01_DYLAN_DIALOGUE.png",
+      "seconds": 2.141
+    },
+    {
+      "id": "E01_WATCH_INSERT",
+      "frame": 1216,
+      "camera": "SHOTCAM_E01_WATCH_INSERT",
+      "setId": "utilitaire",
+      "file": "renders/shots/E01_WATCH_INSERT.png",
+      "seconds": 2.031
+    },
+    {
+      "id": "E01_DYLAN_REACTION",
+      "frame": 1295,
+      "camera": "SHOTCAM_E01_DYLAN_REACTION",
+      "setId": "utilitaire",
+      "file": "renders/shots/E01_DYLAN_REACTION.png",
+      "seconds": 2.277
+    },
+    {
+      "id": "E01_JI_DIALOGUE",
+      "frame": 1549,
+      "camera": "SHOTCAM_E01_JI_DIALOGUE",
+      "setId": "utilitaire",
+      "file": "renders/shots/E01_JI_DIALOGUE.png",
+      "seconds": 2.198
+    },
+    {
+      "id": "E01_S06_CONSOLE",
+      "frame": 1873,
+      "camera": "SHOTCAM_E01_S06_CONSOLE",
+      "setId": "utilitaire",
+      "file": "renders/shots/E01_S06_CONSOLE.png",
+      "seconds": 1.971
+    },
+    {
+      "id": "E01_S07",
+      "frame": 2172,
+      "camera": "SHOTCAM_E01_S07",
+      "setId": "ti_marche",
+      "file": "renders/shots/E01_S07.png",
+      "seconds": 2.117
+    },
+    {
+      "id": "E01_FINAL_P01",
+      "frame": 2497,
+      "camera": "SHOTCAM_E01_FINAL_P01",
+      "setId": "ti_marche",
+      "file": "renders/shots/E01_FINAL_P01.png",
+      "seconds": 2.517
+    },
+    {
+      "id": "E01_FINAL_P02",
+      "frame": 2673,
+      "camera": "SHOTCAM_E01_FINAL_P02",
+      "setId": "ti_marche",
+      "file": "renders/shots/E01_FINAL_P02.png",
+      "seconds": 2.404
+    },
+    {
+      "id": "E01_FINAL_P03",
+      "frame": 2758,
+      "camera": "SHOTCAM_E01_FINAL_P03",
+      "setId": "ti_marche",
+      "file": "renders/shots/E01_FINAL_P03.png",
+      "seconds": 2.663
+    },
+    {
+      "id": "E01_FINAL_P04",
+      "frame": 2863,
+      "camera": "SHOTCAM_E01_FINAL_P04",
+      "setId": "ti_marche",
+      "file": "renders/shots/E01_FINAL_P04.png",
+      "seconds": 2.235
+    },
+    {
+      "id": "E01_FINAL_P05",
+      "frame": 2973,
+      "camera": "SHOTCAM_E01_FINAL_P05",
+      "setId": "ti_marche",
+      "file": "renders/shots/E01_FINAL_P05.png",
+      "seconds": 2.267
+    },
+    {
+      "id": "E01_FINAL_P06",
+      "frame": 3067,
+      "camera": "SHOTCAM_E01_FINAL_P06",
+      "setId": "ti_marche",
+      "file": "renders/shots/E01_FINAL_P06.png",
+      "seconds": 2.311
+    },
+    {
+      "id": "E01_FINAL_P07",
+      "frame": 3191,
+      "camera": "SHOTCAM_E01_FINAL_P07",
+      "setId": "ti_marche",
+      "file": "renders/shots/E01_FINAL_P07.png",
+      "seconds": 2.337
+    },
+    {
+      "id": "E01_FINAL_P08",
+      "frame": 3441,
+      "camera": "SHOTCAM_E01_FINAL_P08",
+      "setId": "ti_marche",
+      "file": "renders/shots/E01_FINAL_P08.png",
+      "seconds": 2.584
+    },
+    {
+      "id": "P02_S01",
+      "frame": 3696,
+      "camera": "SHOTCAM_P02_S01",
+      "setId": "ti_marche",
+      "file": "renders/shots/P02_S01.png",
+      "seconds": 3.024
+    },
+    {
+      "id": "P02_S02",
+      "frame": 3888,
+      "camera": "SHOTCAM_P02_S02",
+      "setId": "ti_marche",
+      "file": "renders/shots/P02_S02.png",
+      "seconds": 3.137
+    },
+    {
+      "id": "P02_S03",
+      "frame": 4128,
+      "camera": "SHOTCAM_P02_S03",
+      "setId": "utilitaire",
+      "file": "renders/shots/P02_S03.png",
+      "seconds": 3.369
+    },
+    {
+      "id": "P02_S04",
+      "frame": 4404,
+      "camera": "SHOTCAM_P02_S04",
+      "setId": "utilitaire",
+      "file": "renders/shots/P02_S04.png",
+      "seconds": 2.652
+    },
+    {
+      "id": "P02_S05",
+      "frame": 4644,
+      "camera": "SHOTCAM_P02_S05",
+      "setId": "utilitaire",
+      "file": "renders/shots/P02_S05.png",
+      "seconds": 2.383
+    },
+    {
+      "id": "P02_S06",
+      "frame": 4884,
+      "camera": "SHOTCAM_P02_S06",
+      "setId": "utilitaire",
+      "file": "renders/shots/P02_S06.png",
+      "seconds": 2.177
+    },
+    {
+      "id": "P02_S07",
+      "frame": 5148,
+      "camera": "SHOTCAM_P02_S07",
+      "setId": "utilitaire",
+      "file": "renders/shots/P02_S07.png",
+      "seconds": 2.375
+    },
+    {
+      "id": "P02_S08",
+      "frame": 5412,
+      "camera": "SHOTCAM_P02_S08",
+      "setId": "utilitaire",
+      "file": "renders/shots/P02_S08.png",
+      "seconds": 2.127
+    },
+    {
+      "id": "P02_S09",
+      "frame": 5676,
+      "camera": "SHOTCAM_P02_S09",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P02_S09.png",
+      "seconds": 2.771
+    },
+    {
+      "id": "P02_S10",
+      "frame": 5940,
+      "camera": "SHOTCAM_P02_S10",
+      "setId": "utilitaire",
+      "file": "renders/shots/P02_S10.png",
+      "seconds": 2.84
+    },
+    {
+      "id": "P02_S11",
+      "frame": 6216,
+      "camera": "SHOTCAM_P02_S11",
+      "setId": "utilitaire",
+      "file": "renders/shots/P02_S11.png",
+      "seconds": 2.297
+    },
+    {
+      "id": "P02_S12",
+      "frame": 6504,
+      "camera": "SHOTCAM_P02_S12",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P02_S12.png",
+      "seconds": 3.03
+    },
+    {
+      "id": "P02_S13",
+      "frame": 6780,
+      "camera": "SHOTCAM_P02_S13",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P02_S13.png",
+      "seconds": 3.694
+    },
+    {
+      "id": "P02_S14",
+      "frame": 7056,
+      "camera": "SHOTCAM_P02_S14",
+      "setId": "petites_rues",
+      "file": "renders/shots/P02_S14.png",
+      "seconds": 2.82
+    },
+    {
+      "id": "P03_S01",
+      "frame": 7332,
+      "camera": "SHOTCAM_P03_S01",
+      "setId": "petites_rues",
+      "file": "renders/shots/P03_S01.png",
+      "seconds": 3.212
+    },
+    {
+      "id": "P03_S02",
+      "frame": 7608,
+      "camera": "SHOTCAM_P03_S02",
+      "setId": "petites_rues",
+      "file": "renders/shots/P03_S02.png",
+      "seconds": 2.904
+    },
+    {
+      "id": "P03_S03",
+      "frame": 7872,
+      "camera": "SHOTCAM_P03_S03",
+      "setId": "petites_rues",
+      "file": "renders/shots/P03_S03.png",
+      "seconds": 3.11
+    },
+    {
+      "id": "P03_S04",
+      "frame": 8136,
+      "camera": "SHOTCAM_P03_S04",
+      "setId": "petites_rues",
+      "file": "renders/shots/P03_S04.png",
+      "seconds": 3.446
+    },
+    {
+      "id": "P03_S05",
+      "frame": 8400,
+      "camera": "SHOTCAM_P03_S05",
+      "setId": "petites_rues",
+      "file": "renders/shots/P03_S05.png",
+      "seconds": 3.459
+    },
+    {
+      "id": "P03_S06",
+      "frame": 8640,
+      "camera": "SHOTCAM_P03_S06",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P03_S06.png",
+      "seconds": 2.622
+    },
+    {
+      "id": "P03_S07",
+      "frame": 8880,
+      "camera": "SHOTCAM_P03_S07",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P03_S07.png",
+      "seconds": 2.653
+    },
+    {
+      "id": "P03_S08",
+      "frame": 9156,
+      "camera": "SHOTCAM_P03_S08",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P03_S08.png",
+      "seconds": 3.285
+    },
+    {
+      "id": "P03_S09",
+      "frame": 9468,
+      "camera": "SHOTCAM_P03_S09",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P03_S09.png",
+      "seconds": 2.722
+    },
+    {
+      "id": "P03_S10",
+      "frame": 9720,
+      "camera": "SHOTCAM_P03_S10",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P03_S10.png",
+      "seconds": 3.319
+    },
+    {
+      "id": "P03_S11",
+      "frame": 9960,
+      "camera": "SHOTCAM_P03_S11",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P03_S11.png",
+      "seconds": 3.095
+    },
+    {
+      "id": "P03_S12",
+      "frame": 10224,
+      "camera": "SHOTCAM_P03_S12",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P03_S12.png",
+      "seconds": 3.026
+    },
+    {
+      "id": "P03_S13",
+      "frame": 10452,
+      "camera": "SHOTCAM_P03_S13",
+      "setId": "petites_rues",
+      "file": "renders/shots/P03_S13.png",
+      "seconds": 3.002
+    },
+    {
+      "id": "P03_S14",
+      "frame": 10680,
+      "camera": "SHOTCAM_P03_S14",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P03_S14.png",
+      "seconds": 3.331
+    },
+    {
+      "id": "P04_S01",
+      "frame": 10920,
+      "camera": "SHOTCAM_P04_S01",
+      "setId": "carrefour_bloque",
+      "file": "renders/shots/P04_S01.png",
+      "seconds": 3.156
+    },
+    {
+      "id": "P04_S02",
+      "frame": 11184,
+      "camera": "SHOTCAM_P04_S02",
+      "setId": "route_port",
+      "file": "renders/shots/P04_S02.png",
+      "seconds": 2.606
+    },
+    {
+      "id": "P04_S03",
+      "frame": 11460,
+      "camera": "SHOTCAM_P04_S03",
+      "setId": "utilitaire",
+      "file": "renders/shots/P04_S03.png",
+      "seconds": 3.699
+    },
+    {
+      "id": "P04_S04",
+      "frame": 11712,
+      "camera": "SHOTCAM_P04_S04",
+      "setId": "utilitaire",
+      "file": "renders/shots/P04_S04.png",
+      "seconds": 2.473
+    },
+    {
+      "id": "P04_S05",
+      "frame": 11976,
+      "camera": "SHOTCAM_P04_S05",
+      "setId": "port_controle",
+      "file": "renders/shots/P04_S05.png",
+      "seconds": 3.03
+    },
+    {
+      "id": "P04_S06",
+      "frame": 12264,
+      "camera": "SHOTCAM_P04_S06",
+      "setId": "port_controle",
+      "file": "renders/shots/P04_S06.png",
+      "seconds": 2.88
+    },
+    {
+      "id": "P04_S07",
+      "frame": 12540,
+      "camera": "SHOTCAM_P04_S07",
+      "setId": "utilitaire",
+      "file": "renders/shots/P04_S07.png",
+      "seconds": 2.378
+    },
+    {
+      "id": "P04_S08",
+      "frame": 12816,
+      "camera": "SHOTCAM_P04_S08",
+      "setId": "utilitaire",
+      "file": "renders/shots/P04_S08.png",
+      "seconds": 2.149
+    },
+    {
+      "id": "P04_S09",
+      "frame": 13080,
+      "camera": "SHOTCAM_P04_S09",
+      "setId": "port_controle",
+      "file": "renders/shots/P04_S09.png",
+      "seconds": 2.435
+    },
+    {
+      "id": "P04_S10",
+      "frame": 13344,
+      "camera": "SHOTCAM_P04_S10",
+      "setId": "utilitaire",
+      "file": "renders/shots/P04_S10.png",
+      "seconds": 3.451
+    },
+    {
+      "id": "P04_S11",
+      "frame": 13644,
+      "camera": "SHOTCAM_P04_S11",
+      "setId": "utilitaire",
+      "file": "renders/shots/P04_S11.png",
+      "seconds": 2.64
+    },
+    {
+      "id": "P04_S12",
+      "frame": 13920,
+      "camera": "SHOTCAM_P04_S12",
+      "setId": "utilitaire",
+      "file": "renders/shots/P04_S12.png",
+      "seconds": 2.591
+    },
+    {
+      "id": "P04_S13",
+      "frame": 14136,
+      "camera": "SHOTCAM_P04_S13",
+      "setId": "utilitaire",
+      "file": "renders/shots/P04_S13.png",
+      "seconds": 2.629
+    },
+    {
+      "id": "P04_S14",
+      "frame": 14316,
+      "camera": "SHOTCAM_P04_S14",
+      "setId": "port_controle",
+      "file": "renders/shots/P04_S14.png",
+      "seconds": 2.646
+    }
+  ]
+}

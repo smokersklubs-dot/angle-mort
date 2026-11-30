@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "files": [
+    {
+      "path": "assets/characters/carla_proxy.glb",
+      "validHeader": true,
+      "oneScene": true,
+      "oneRoot": true
+    },
+    {
+      "path": "assets/characters/dylan_proxy.glb",
+      "validHeader": true,
+      "oneScene": true,
+      "oneRoot": true
+    },
+    {
+      "path": "assets/characters/ji_proxy.glb",
+      "validHeader": true,
+      "oneScene": true,
+      "oneRoot": true
+    },
+    {
+      "path": "assets/characters/marvin_jaw_test_animated.glb",
+      "validHeader": true,
+      "oneScene": true,
+      "oneRoot": true
+    },
+    {
+      "path": "assets/characters/marvin_proxy.glb",
+      "validHeader": true,
+      "oneScene": true,
+      "oneRoot": true
+    },
+    {
+      "path": "assets/props/utilitaire_vehicle.glb",
+      "validHeader": true,
+      "oneScene": true,
+      "oneRoot": true
+    },
+    {
+      "path": "assets/sets/carrefour_bloque.glb",
+      "validHeader": true,
+      "oneScene": true,
+      "oneRoot": true
+    },
+    {
+      "path": "assets/sets/petites_rues.glb",
+      "validHeader": true,
+      "oneScene": true,
+      "oneRoot": true
+    },
+    {
+      "path": "assets/sets/port_controle.glb",
+      "validHeader": true,
+      "oneScene": true,
+      "oneRoot": true
+    },
+    {
+      "path": "assets/sets/route_port.glb",
+      "validHeader": true,
+      "oneScene": true,
+      "oneRoot": true
+    },
+    {
+      "path": "assets/sets/station_service.glb",
+      "validHeader": true,
+      "oneScene": true,
+      "oneRoot": true
+    },
+    {
+      "path": "assets/sets/ti_marche.glb",
+      "validHeader": true,
+      "oneScene": true,
+      "oneRoot": true
+    },
+    {
+      "path": "assets/sets/utilitaire.glb",
+      "validHeader": true,
+      "oneScene": true,
+      "oneRoot": true
+    }
+  ],
+  "glbBytes": 5250716,
+  "nativeBlendBytes": 1761913
+}

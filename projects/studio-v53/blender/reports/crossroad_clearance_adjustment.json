@@ -1,0 +1,18 @@
+{
+  "scope": "WHITEBOX_PROPOSED_GEOMETRY_ONLY",
+  "object": "VAN_carrefour_bloque",
+  "beforeThree": [
+    0,
+    0,
+    0
+  ],
+  "afterThree": [
+    0,
+    0,
+    -3
+  ],
+  "reason": "Van body blocked opposite-side close cameras on standing Marvin/Dylan. Van remains adjacent, behind their conversation line.",
+  "projectJsonChanged": false,
+  "actorPositionsChanged": false,
+  "cameraPositionsChanged": false
+}

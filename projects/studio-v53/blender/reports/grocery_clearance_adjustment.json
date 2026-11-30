@@ -1,0 +1,87 @@
+{
+  "reason": "Technical barrier positions masked the lower actor silhouettes in P02_S01. Road blockage retained beyond the dialogue cameras.",
+  "scope": "WHITEBOX_PROPOSED_GEOMETRY_ONLY",
+  "projectJsonChanged": false,
+  "actorPositionsChanged": false,
+  "cameraPositionsChanged": false,
+  "changes": [
+    {
+      "object": "TiMarche_Barricade",
+      "beforeThree": [
+        -4.199999809265137,
+        0.0,
+        1.600000023841858
+      ],
+      "afterThree": [
+        -4.199999809265137,
+        0.0,
+        7.800000190734863
+      ]
+    },
+    {
+      "object": "TiMarche_Barricade.001",
+      "beforeThree": [
+        -0.949999988079071,
+        0.0,
+        1.600000023841858
+      ],
+      "afterThree": [
+        -0.949999988079071,
+        0.0,
+        7.800000190734863
+      ]
+    },
+    {
+      "object": "TiMarche_Barricade.002",
+      "beforeThree": [
+        2.299999952316284,
+        0.0,
+        1.600000023841858
+      ],
+      "afterThree": [
+        2.299999952316284,
+        0.0,
+        7.800000190734863
+      ]
+    },
+    {
+      "object": "TiMarche_Tire",
+      "beforeThree": [
+        -2.200000047683716,
+        0.23000000417232513,
+        2.799999952316284
+      ],
+      "afterThree": [
+        -2.200000047683716,
+        0.23000000417232513,
+        9.0
+      ]
+    },
+    {
+      "object": "TiMarche_Tire.001",
+      "beforeThree": [
+        -1.2999999523162842,
+        0.23000000417232513,
+        2.0
+      ],
+      "afterThree": [
+        -1.2999999523162842,
+        0.23000000417232513,
+        8.199999809265137
+      ]
+    },
+    {
+      "object": "TiMarche_Tire.002",
+      "beforeThree": [
+        -0.6000000238418579,
+        0.23000000417232513,
+        2.5999999046325684
+      ],
+      "afterThree": [
+        -0.6000000238418579,
+        0.23000000417232513,
+        8.800000190734863
+      ]
+    }
+  ]
+}

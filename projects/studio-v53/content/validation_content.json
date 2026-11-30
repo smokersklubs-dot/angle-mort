@@ -1,0 +1,25 @@
+{
+  "fps": 24,
+  "totalFrames": 14400,
+  "existingFrames": 3600,
+  "newFrames": 10800,
+  "newShotCount": 42,
+  "existingReferenceSegments": 18,
+  "noGapsOrOverlaps": true,
+  "newDialogueAudioPresent": false,
+  "newDialogueStatus": "proposed",
+  "whiteboxIsFinalCinema": false,
+  "projectSha256": "2b18b289a8357f2e2ea3dd84bf3929c04f94802ebd00590b1248f7ef703d3b99",
+  "cameraFramingCorrections": [
+    {
+      "shotId": "P04_S04",
+      "focalMm": 28,
+      "status": "authorized_previsualization_adjustment"
+    },
+    {
+      "shotId": "P04_S12",
+      "focalMm": 28,
+      "status": "authorized_previsualization_adjustment"
+    }
+  ]
+}
