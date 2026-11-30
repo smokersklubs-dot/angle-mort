@@ -1,0 +1,1341 @@
+{
+  "schema_version": 2,
+  "batch_id": "v52-assets-2026-11-30",
+  "files": [],
+  "bundles": [
+    {
+      "size_bytes": 169423996,
+      "sha256": "dc676988a7bebabb13872d949c3e27ba97166c625744b6cc93fcee8516835581",
+      "parts": [
+        {
+          "path": ".archive-parts/v52-assets/part_00000.bin",
+          "size_bytes": 8388608,
+          "sha256": "03f3ea4c8bd7050e234b013d3be36054fe8987841d6431338989d12253a43020"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00001.bin",
+          "size_bytes": 8388608,
+          "sha256": "083762b08df5e66f5671ee751edffbebf7ee8901fbf4ef4f755871f3555b4bc7"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00002.bin",
+          "size_bytes": 8388608,
+          "sha256": "096716d12517c8ad1cdaed4cbca7d9fa8fac1a32e33ab705842ff5e99ba2f431"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00003.bin",
+          "size_bytes": 8388608,
+          "sha256": "8e927b47ade58b1b6838249dd631119df15e9d350f526905d7db19d4d875c062"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00004.bin",
+          "size_bytes": 8388608,
+          "sha256": "d04711d24860f2d5f72bf0a873ee0ead4fba9748f3679c523dad0de254e6b049"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00005.bin",
+          "size_bytes": 8388608,
+          "sha256": "c7ac2b3e4e0d7bdea6c72ae7850dfe5476a0bd45cc6a99cbf051c02fe73ca111"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00006.bin",
+          "size_bytes": 8388608,
+          "sha256": "39c2044129a5db6c38e0e97531329fd24340fabeecf7f60924d991097411f92f"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00007.bin",
+          "size_bytes": 8388608,
+          "sha256": "53066f14d39bf5d81a2681cd8a439244e37e3bcab4ab69bb8fce412b409c7f00"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00008.bin",
+          "size_bytes": 8388608,
+          "sha256": "b0af89e85dfafdc9c086c050c4ffc25948ccfaab53a3fbaf11498f92a6916615"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00009.bin",
+          "size_bytes": 8388608,
+          "sha256": "73165577cd8c0097e74c33d460b184c3743e2b1f1787d9d8fe3ad33d18a61bf3"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00010.bin",
+          "size_bytes": 8388608,
+          "sha256": "5dc6d51286297d24eaa86c0e0c0e16549c405c29d9b22ad7758a1bee527cc473"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00011.bin",
+          "size_bytes": 8388608,
+          "sha256": "d976dcc47c615900801bd7adc05d4e89220ee31b161f7663fda7c1248c0a749e"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00012.bin",
+          "size_bytes": 8388608,
+          "sha256": "8e585633e5ef53e6fceab161ad764979f22b42ce906a6ff374aa0dbf75abe76b"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00013.bin",
+          "size_bytes": 8388608,
+          "sha256": "cb7e268981b8687243f3e70328da857616d19125196437710b329e24f6c26211"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00014.bin",
+          "size_bytes": 8388608,
+          "sha256": "7f0213a09536dbf21b502a6ed12c4648b64d7316b1dcf6189789cab0b25709ab"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00015.bin",
+          "size_bytes": 8388608,
+          "sha256": "413b54f40c27a15a556fdab4e925f051eeaca7775a6c52a58560917e1c0081c9"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00016.bin",
+          "size_bytes": 8388608,
+          "sha256": "3c8dfc182283ddb9232a64c5de077752affe852d25510373749cb049d63a8e6a"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00017.bin",
+          "size_bytes": 8388608,
+          "sha256": "58122497a90fe563c06892d766395025dde01eb8f9322baf4cd800d284ba6a12"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00018.bin",
+          "size_bytes": 8388608,
+          "sha256": "bd3199adb204a771649f36f072991b9209e8674aa974d92950904a1583dfbdc2"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00019.bin",
+          "size_bytes": 8388608,
+          "sha256": "2eb6258900b274cfac969cf3845e538384de0b4485fb13107ca9d689c3c9c2f9"
+        },
+        {
+          "path": ".archive-parts/v52-assets/part_00020.bin",
+          "size_bytes": 1651836,
+          "sha256": "5da735c0a1b0125a858e0e79050fecb4a48492f00a4f33ed98a342a645a456d7"
+        }
+      ],
+      "files": [
+        {
+          "member_name": "0128c43fa57321d986c54f3791c18372256e505aa39612ab7654b0afed27648e",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P06_HD_FULL_CONTACT.jpg",
+          "size_bytes": 263583,
+          "sha256": "0128c43fa57321d986c54f3791c18372256e505aa39612ab7654b0afed27648e",
+          "git_blob_sha": "40fcf0142bc73b96f66478d378132ab0dfbf0d7f"
+        },
+        {
+          "member_name": "0255c21f95aecb38431898a99102039e59f2f0b3ad927d0493575f88f9ac8416",
+          "path": "episodes/ep01/versions/v52/qa_independent/DYLAN_SYNC_mouth_0_4_12fps.jpg",
+          "size_bytes": 372827,
+          "sha256": "0255c21f95aecb38431898a99102039e59f2f0b3ad927d0493575f88f9ac8416",
+          "git_blob_sha": "d98ff2f57b5ca225a24091d5682cac336249b2ed"
+        },
+        {
+          "member_name": "02740ec15f1a6ebdb0d92c98675d52defbf717b0551054e30c7c5961d80f8f5d",
+          "path": "episodes/ep01/versions/v52/qa_sources/ji_mouth_2.jpg",
+          "size_bytes": 283202,
+          "sha256": "02740ec15f1a6ebdb0d92c98675d52defbf717b0551054e30c7c5961d80f8f5d",
+          "git_blob_sha": "c49673b359ee075ccca59a9d8d1ea010bb279d09"
+        },
+        {
+          "member_name": "02e9676f3851a552d0ba63b962bd9307e232203a10ee3965573d3ccb0e452341",
+          "path": "episodes/ep01/versions/v52/qa/P06_color_reference.jpg",
+          "size_bytes": 98282,
+          "sha256": "02e9676f3851a552d0ba63b962bd9307e232203a10ee3965573d3ccb0e452341",
+          "git_blob_sha": "5063ce6f13e6cee0511adafc19af3b3a668fabe5"
+        },
+        {
+          "member_name": "057187dfa4b2cd88e5a017f5986bb117e5aa178eee95039ea9863da929dcb8bd",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_HD_C_4fps.jpg",
+          "size_bytes": 453640,
+          "sha256": "057187dfa4b2cd88e5a017f5986bb117e5aa178eee95039ea9863da929dcb8bd",
+          "git_blob_sha": "302649b1dbcce696d10ab937c30d255c85448ddf"
+        },
+        {
+          "member_name": "0d3f5a0e5e6e676109377fff873c6e9cab1e0722e98ca45fca5852f6ce2e4ca0",
+          "path": "episodes/ep01/versions/v52/qa_independent/P01_Mface.jpg",
+          "size_bytes": 468535,
+          "sha256": "0d3f5a0e5e6e676109377fff873c6e9cab1e0722e98ca45fca5852f6ce2e4ca0",
+          "git_blob_sha": "9c1b10782846c54a43011c3b4b60f940855a343a"
+        },
+        {
+          "member_name": "0ddca853af39f99164eee8554c812fd276e806f9e36846f0c51c38aaa1c54f16",
+          "path": "episodes/ep01/versions/v52/qa_independent/DYLAN_BBOX_FRAME.jpg",
+          "size_bytes": 65688,
+          "sha256": "0ddca853af39f99164eee8554c812fd276e806f9e36846f0c51c38aaa1c54f16",
+          "git_blob_sha": "df151f7b056d52d245f05afd53ead50aec64c99d"
+        },
+        {
+          "member_name": "13df4d8926b263447d72f1adaf2d0fb64ec06366401b3c3cda0a5dd8e1f2b225",
+          "path": "episodes/ep01/versions/v52/references/CAM_A_101p3.png",
+          "size_bytes": 968357,
+          "sha256": "13df4d8926b263447d72f1adaf2d0fb64ec06366401b3c3cda0a5dd8e1f2b225",
+          "git_blob_sha": "54e6042a90ce726d8e0717433ce9419b0e48f7a0"
+        },
+        {
+          "member_name": "1421f4a59243d736b2bb222a522c367b877ce55482035bd93e07dcdccce9e6ce",
+          "path": "episodes/ep01/versions/v52/references/CAM_A_100p8.png",
+          "size_bytes": 911018,
+          "sha256": "1421f4a59243d736b2bb222a522c367b877ce55482035bd93e07dcdccce9e6ce",
+          "git_blob_sha": "d0d3490a70eb8ad4cb2f069bc33bbe2aa6b3e4fb"
+        },
+        {
+          "member_name": "162c35320df22b3cb688b2e2a599282b4831dd6702c28f448176bbccc7762dc6",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P06_HD_MOUTH_BOUNDARIES_24fps.jpg",
+          "size_bytes": 217552,
+          "sha256": "162c35320df22b3cb688b2e2a599282b4831dd6702c28f448176bbccc7762dc6",
+          "git_blob_sha": "306939a0eb3d747156c3bfa5953214e7cf899889"
+        },
+        {
+          "member_name": "182ec87427761971110a5c8b6074ed762c351b5862eaa02238193f3c1614e324",
+          "path": "episodes/ep01/versions/v52/qa_sources/dylan_sheet_4.jpg",
+          "size_bytes": 212844,
+          "sha256": "182ec87427761971110a5c8b6074ed762c351b5862eaa02238193f3c1614e324",
+          "git_blob_sha": "d089d2cc2b1da77fe6e6a31a55c8252b0b72a466"
+        },
+        {
+          "member_name": "1994cdbc91c5026e941b95df1c70f27807782b00a4ff0e2a6d1383a24e978d13",
+          "path": "episodes/ep01/versions/v52/qa_sources/s03_utilitaire_38p5.png",
+          "size_bytes": 622786,
+          "sha256": "1994cdbc91c5026e941b95df1c70f27807782b00a4ff0e2a6d1383a24e978d13",
+          "git_blob_sha": "6556b3f0365b3a8af0165a566bdc6e9a4308778f"
+        },
+        {
+          "member_name": "1c253798844e5c4672b86e18121f6ce31203508e8d1dadd1f00ba4249e033668",
+          "path": "episodes/ep01/versions/v52/qa_independent/P07_full.jpg",
+          "size_bytes": 167532,
+          "sha256": "1c253798844e5c4672b86e18121f6ce31203508e8d1dadd1f00ba4249e033668",
+          "git_blob_sha": "c8f18c199654781ee710624f890a3c984a49a950"
+        },
+        {
+          "member_name": "1c7060f0dcc7ebd9927e8e18be5efc8a39a3aeac31e00fafa08ec4a55874a853",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P08_C_12fps_1.jpg",
+          "size_bytes": 370057,
+          "sha256": "1c7060f0dcc7ebd9927e8e18be5efc8a39a3aeac31e00fafa08ec4a55874a853",
+          "git_blob_sha": "8bb38004907d867d2074a8198e3972cd460e18b0"
+        },
+        {
+          "member_name": "1efecf7df2ae731638f97fd2f4eade62885ff60b3e38dfc4522ab064bacfd107",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P08_M_12fps_3.jpg",
+          "size_bytes": 265880,
+          "sha256": "1efecf7df2ae731638f97fd2f4eade62885ff60b3e38dfc4522ab064bacfd107",
+          "git_blob_sha": "8378adeb3cab43cc17a45789164ab917e2aef501"
+        },
+        {
+          "member_name": "1f50c6e02e13510af3e97cb749ff9bb3a4f4239f95dc358d4943ec753149b07f",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P05_full_1fps.jpg",
+          "size_bytes": 113942,
+          "sha256": "1f50c6e02e13510af3e97cb749ff9bb3a4f4239f95dc358d4943ec753149b07f",
+          "git_blob_sha": "68f447ff747ad5872f90433853a258c55ddb35c5"
+        },
+        {
+          "member_name": "2234a7cf4426ed0d728114ce2880ccf5969cec976aedbaa6fc2fbdfb5c437413",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_C_12fps_3.jpg",
+          "size_bytes": 167991,
+          "sha256": "2234a7cf4426ed0d728114ce2880ccf5969cec976aedbaa6fc2fbdfb5c437413",
+          "git_blob_sha": "d7e3054031441757d32e18d87244d4d879c16779"
+        },
+        {
+          "member_name": "23898ea1d02d0edda72e856a4d98dd704e48fa4203ecba0d5b8c96989171c83a",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P06_HD_MOUTH_ALL_12fps.jpg",
+          "size_bytes": 477744,
+          "sha256": "23898ea1d02d0edda72e856a4d98dd704e48fa4203ecba0d5b8c96989171c83a",
+          "git_blob_sha": "0488e27e25ee409a190cca5cfea06d31569e477b"
+        },
+        {
+          "member_name": "24a0f5af1114af36b426a6d643701bd3b08f97fc30ccb8d359d947c043dd43e7",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P08_M_12fps_2.jpg",
+          "size_bytes": 417507,
+          "sha256": "24a0f5af1114af36b426a6d643701bd3b08f97fc30ccb8d359d947c043dd43e7",
+          "git_blob_sha": "697c6422119101136bd08cb7f1206bb830decbc6"
+        },
+        {
+          "member_name": "2515b1231bef8a7b1b3634bac42d33a428a7a56fe33582993bb8cf69e9ed3a6e",
+          "path": "episodes/ep01/versions/v52/qa_independent/P04_SYNC_mouth_12fps.jpg",
+          "size_bytes": 542523,
+          "sha256": "2515b1231bef8a7b1b3634bac42d33a428a7a56fe33582993bb8cf69e9ed3a6e",
+          "git_blob_sha": "447d82b79fd78bef48671ef21915c3de38aac856"
+        },
+        {
+          "member_name": "25732b5d7ba37f05344ea4bd2506e386fba07b88ea2c2815d14f3ab596be9ca2",
+          "path": "episodes/ep01/versions/v52/qa_independent/CAR_REMAP_FACE_BOXES.jpg",
+          "size_bytes": 247041,
+          "sha256": "25732b5d7ba37f05344ea4bd2506e386fba07b88ea2c2815d14f3ab596be9ca2",
+          "git_blob_sha": "51e678a0ffee8acc2105f191590ff2049cf3036a"
+        },
+        {
+          "member_name": "265d727f771ea7cdf19696b216597ad7130472800c289d860f7ce39f3370ed35",
+          "path": "episodes/ep01/versions/v52/qa_independent/JI_FINAL_mouth_4p5_9_12fps.jpg",
+          "size_bytes": 515918,
+          "sha256": "265d727f771ea7cdf19696b216597ad7130472800c289d860f7ce39f3370ed35",
+          "git_blob_sha": "30ea450b7f9119c1c76b24aeade52db2bbf8e5c1"
+        },
+        {
+          "member_name": "2a8e2e9308a922891be54fd821a532824d1575f4387c50df570ae493d06b6dac",
+          "path": "episodes/ep01/versions/v52/qa_independent/P08_full.jpg",
+          "size_bytes": 310041,
+          "sha256": "2a8e2e9308a922891be54fd821a532824d1575f4387c50df570ae493d06b6dac",
+          "git_blob_sha": "ca33c58a6f38991735f4d652c5b520e99514d986"
+        },
+        {
+          "member_name": "2b21e40a40beea030412de8a8e84303118ebd757c749d1a5833e48754fd89b89",
+          "path": "episodes/ep01/versions/v52/qa_sources/ji_sheet_1.jpg",
+          "size_bytes": 425583,
+          "sha256": "2b21e40a40beea030412de8a8e84303118ebd757c749d1a5833e48754fd89b89",
+          "git_blob_sha": "b780a639a7a831e4b670910d79251b6073a6702f"
+        },
+        {
+          "member_name": "2c74e6849ad4ca2e6d3b660ecd72840de989adca910e67672604eb4ec10433e6",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P08_full_1fps.jpg",
+          "size_bytes": 280209,
+          "sha256": "2c74e6849ad4ca2e6d3b660ecd72840de989adca910e67672604eb4ec10433e6",
+          "git_blob_sha": "6fbcda8a3ef7b473afe6c10a77e50e571ecb111a"
+        },
+        {
+          "member_name": "2d4430fef758cc8c92d42fb80d3ce77b197018e147b759abf699b4b237f72fe6",
+          "path": "episodes/ep01/versions/v52/references/CAM_M_112p1.png",
+          "size_bytes": 823448,
+          "sha256": "2d4430fef758cc8c92d42fb80d3ce77b197018e147b759abf699b4b237f72fe6",
+          "git_blob_sha": "cf11196aa0a83710af2ac3c343624622d84c11d1"
+        },
+        {
+          "member_name": "2d89ff38a5f3a2c39b15e3d3b3ec99d66afedc867192ad1973f5a2b0ab1e8f22",
+          "path": "episodes/ep01/versions/v52/qa/P04_mouth.jpg",
+          "size_bytes": 433929,
+          "sha256": "2d89ff38a5f3a2c39b15e3d3b3ec99d66afedc867192ad1973f5a2b0ab1e8f22",
+          "git_blob_sha": "74101d3e80b49b16f43b3ca8f9c60348ef3ce9a1"
+        },
+        {
+          "member_name": "2f94184e5554d354dd98aa458f4d2eff7c779c0e3e2c98567fb30075afdc29e3",
+          "path": "episodes/ep01/versions/v52/qa_sources/DYLAN_KEYFRAME_IDENTITE_QA.jpg",
+          "size_bytes": 91369,
+          "sha256": "2f94184e5554d354dd98aa458f4d2eff7c779c0e3e2c98567fb30075afdc29e3",
+          "git_blob_sha": "0dd37b8f28979c210fe74663962c5ff7e6270bb2"
+        },
+        {
+          "member_name": "30398108a29ae46bb46935fd1173e24ed568de2deed66b8bb4725ab7310ee331",
+          "path": "episodes/ep01/versions/v52/qa_sources/S06_PHONE_NOTIFICATION_QA.jpg",
+          "size_bytes": 246024,
+          "sha256": "30398108a29ae46bb46935fd1173e24ed568de2deed66b8bb4725ab7310ee331",
+          "git_blob_sha": "f2bd725a35760e6a55788957e27b326e0ddbd9ef"
+        },
+        {
+          "member_name": "3293507eab5a55ca73c444ec3ee6fcd0066a68a387cb0b77eba5d5f8ab075530",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P06_HD_ALIGNED_USEFUL_12fps.jpg",
+          "size_bytes": 289710,
+          "sha256": "3293507eab5a55ca73c444ec3ee6fcd0066a68a387cb0b77eba5d5f8ab075530",
+          "git_blob_sha": "001f0319ab8e255d9974ccc097db00b339e89417"
+        },
+        {
+          "member_name": "32a62e850c6fc8c40c95ec32a7f59725a1e93284385e499353872204db9a04f1",
+          "path": "episodes/ep01/versions/v52/qa_independent/DYLAN_FINAL_rest_4_12_2fps.jpg",
+          "size_bytes": 123139,
+          "sha256": "32a62e850c6fc8c40c95ec32a7f59725a1e93284385e499353872204db9a04f1",
+          "git_blob_sha": "8f8ea5e122149ee7229c4bf97c0b02e0f4eeacda"
+        },
+        {
+          "member_name": "33b228e61dd3a84d2d1f41fcd699cd786c4e27ab58c3348cdf7cd76330b03073",
+          "path": "episodes/ep01/versions/v52/qa_independent/P05_Cface.jpg",
+          "size_bytes": 246269,
+          "sha256": "33b228e61dd3a84d2d1f41fcd699cd786c4e27ab58c3348cdf7cd76330b03073",
+          "git_blob_sha": "527b8a5f913e300070a8c5867b8faed41d620a87"
+        },
+        {
+          "member_name": "35bb78c169b99cde60cac4a6c6bf44f013a4618e6bdb5d8496f9a0260e834606",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_HD_C_CLOSURE_DETAIL_24fps.jpg",
+          "size_bytes": 227507,
+          "sha256": "35bb78c169b99cde60cac4a6c6bf44f013a4618e6bdb5d8496f9a0260e834606",
+          "git_blob_sha": "a52643af6ea021a7557836b48eab2dadebe4adfc"
+        },
+        {
+          "member_name": "37f93225eee7c29bf02caa082054cd295a5731b0f6eee4e642d66a9a5735669c",
+          "path": "episodes/ep01/versions/v52/qa_independent/DYLAN_FINAL_mouth_0_4_12fps.jpg",
+          "size_bytes": 358232,
+          "sha256": "37f93225eee7c29bf02caa082054cd295a5731b0f6eee4e642d66a9a5735669c",
+          "git_blob_sha": "6b7e1b51ec5a6adb2dded349198897730d1e4ed5"
+        },
+        {
+          "member_name": "3891f819df9dbc1abfa5d3d598c553e81f8cbd8ffb99ad5c9dcb9b1219eb422b",
+          "path": "episodes/ep01/versions/v52/qa_sources/dylan_sheet_1.jpg",
+          "size_bytes": 352368,
+          "sha256": "3891f819df9dbc1abfa5d3d598c553e81f8cbd8ffb99ad5c9dcb9b1219eb422b",
+          "git_blob_sha": "deb6373a1ead712a5c16afc154b20d660006bd0e"
+        },
+        {
+          "member_name": "3a1f5b47126a3a8ab67146fb91c738c8dd77184d110eb0d9833c284b4cefb401",
+          "path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/P06_GRILLZ_V52.mp4",
+          "size_bytes": 1252308,
+          "sha256": "3a1f5b47126a3a8ab67146fb91c738c8dd77184d110eb0d9833c284b4cefb401",
+          "git_blob_sha": "9c7f3833a8f5d0ce1045f7469227107aca697d90"
+        },
+        {
+          "member_name": "3d4bc1a0c5f503c1f3a70a64b89ecbee0e795aac9599ecbcb16b7180398dc60f",
+          "path": "episodes/ep01/versions/v52/qa_independent/DYLAN_REMAP_mouth_0_4_12fps.jpg",
+          "size_bytes": 370917,
+          "sha256": "3d4bc1a0c5f503c1f3a70a64b89ecbee0e795aac9599ecbcb16b7180398dc60f",
+          "git_blob_sha": "615a2fffce2ab910cf1d305cab77136f7e758e67"
+        },
+        {
+          "member_name": "3e1569f8cc5249ce3a7fcb84060ad0b14bee37019f2035f529fd9f1c72512422",
+          "path": "episodes/ep01/versions/v52/qa_independent/P06_full.jpg",
+          "size_bytes": 76293,
+          "sha256": "3e1569f8cc5249ce3a7fcb84060ad0b14bee37019f2035f529fd9f1c72512422",
+          "git_blob_sha": "1d95c3e3b80fd650522ba28227e66209fee3683b"
+        },
+        {
+          "member_name": "3f55cf53a238f6cc2c40d6fbe7c2037732066f858c4484b3194c9292190f8651",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_HD_ALIGNED_M_USEFUL_1.jpg",
+          "size_bytes": 423010,
+          "sha256": "3f55cf53a238f6cc2c40d6fbe7c2037732066f858c4484b3194c9292190f8651",
+          "git_blob_sha": "84675b902e490bcb29a75a1d272f1fb60df53316"
+        },
+        {
+          "member_name": "415c3947d80d6439c0506731c0c1e462bddb11ca7e77377c7aa974c4a901c82f",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P07_C_12fps_1.jpg",
+          "size_bytes": 419104,
+          "sha256": "415c3947d80d6439c0506731c0c1e462bddb11ca7e77377c7aa974c4a901c82f",
+          "git_blob_sha": "b4f34db33c019229fa0b57dd98c366a2dd17e9d0"
+        },
+        {
+          "member_name": "4973b822388f9970a6b2abd8e8204e72491bcf85cca4d6516bfa1eb4f26e51e0",
+          "path": "episodes/ep01/versions/v52/selected/P01_HD_MASTER_ALIGNED_V52.mp4",
+          "size_bytes": 2425803,
+          "sha256": "4973b822388f9970a6b2abd8e8204e72491bcf85cca4d6516bfa1eb4f26e51e0",
+          "git_blob_sha": "d99fb94a3a273245ccd8cfa56d3f22d35772cfc7"
+        },
+        {
+          "member_name": "4a2b5ef3f4426c3587670c31c7aad1f0e6b2c1cfa9b9ac098f979a60c86098be",
+          "path": "episodes/ep01/versions/v52/qa_sources/S06_LAST_FRAME_F1992.png",
+          "size_bytes": 442602,
+          "sha256": "4a2b5ef3f4426c3587670c31c7aad1f0e6b2c1cfa9b9ac098f979a60c86098be",
+          "git_blob_sha": "239b15c8238b6dff34a48440d55f315914817182"
+        },
+        {
+          "member_name": "4bf1d4d213877626d388c806ef1e85183cb551eb82b3b8530fe9041070b155a0",
+          "path": "episodes/ep01/versions/v52/qa_sources/candidates_dylan.jpg",
+          "size_bytes": 264827,
+          "sha256": "4bf1d4d213877626d388c806ef1e85183cb551eb82b3b8530fe9041070b155a0",
+          "git_blob_sha": "8bb2ec2916405ee2817f2fc197cf6aa0f2542637"
+        },
+        {
+          "member_name": "4cb23bffa454def21d652b83a5ab9db42d2f145f8f03f378e3def6821926011b",
+          "path": "episodes/ep01/versions/v52/qa_sources/S06_screen_grid_source.jpg",
+          "size_bytes": 150441,
+          "sha256": "4cb23bffa454def21d652b83a5ab9db42d2f145f8f03f378e3def6821926011b",
+          "git_blob_sha": "caf6ec56b059b77ca091f9b4ab5e328bf5ed8805"
+        },
+        {
+          "member_name": "4f8f9634ec97951202065e74052134d1a2914b0cb0d289094603ea087a4bc60e",
+          "path": "episodes/ep01/versions/v52/qa_independent/P01_full.jpg",
+          "size_bytes": 287850,
+          "sha256": "4f8f9634ec97951202065e74052134d1a2914b0cb0d289094603ea087a4bc60e",
+          "git_blob_sha": "7529783776288bbea896246184193106d4f951f2"
+        },
+        {
+          "member_name": "507cffbb4454a110ed2153f3c09caaebc4c32c4ff35f564e1c11688b7eeb038b",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P05_C_12fps_1.jpg",
+          "size_bytes": 417453,
+          "sha256": "507cffbb4454a110ed2153f3c09caaebc4c32c4ff35f564e1c11688b7eeb038b",
+          "git_blob_sha": "6e6b463f374f1733e8f5d81a6cb599ab27f75df4"
+        },
+        {
+          "member_name": "50ddaab91ac2240ad22a3c88ed683ececc09abe50e4ae8e58a44ce73d3cfc51a",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P03_full_1fps.jpg",
+          "size_bytes": 96793,
+          "sha256": "50ddaab91ac2240ad22a3c88ed683ececc09abe50e4ae8e58a44ce73d3cfc51a",
+          "git_blob_sha": "72fdd1418a37c3ca7329c8d68a29f512c4ce5875"
+        },
+        {
+          "member_name": "56fd8cb6a955a30ae7b7a6cdcb5679068b5054d47117f8702cd9adb5127345c5",
+          "path": "episodes/ep01/versions/v52/qa_sources/S06_PLATE_1280_REFERENCE.png",
+          "size_bytes": 917247,
+          "sha256": "56fd8cb6a955a30ae7b7a6cdcb5679068b5054d47117f8702cd9adb5127345c5",
+          "git_blob_sha": "452141bc2a9add041c37acc9485ab6a16dba1a29"
+        },
+        {
+          "member_name": "58dd140b01c24a93d5c8d9e850e0c8bf496eada1cf568b1cccfaa82bc5ea5245",
+          "path": "episodes/ep01/versions/v52/references/camera_candidates.jpg",
+          "size_bytes": 133215,
+          "sha256": "58dd140b01c24a93d5c8d9e850e0c8bf496eada1cf568b1cccfaa82bc5ea5245",
+          "git_blob_sha": "cf911f9f250d7a5b7c8e03a30022970b86bd2b37"
+        },
+        {
+          "member_name": "5a0289b911e154fe3d47d57fa562a3ac98decf72f2fee6d9db9c665c0ba327f1",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P08_C_12fps_3.jpg",
+          "size_bytes": 240327,
+          "sha256": "5a0289b911e154fe3d47d57fa562a3ac98decf72f2fee6d9db9c665c0ba327f1",
+          "git_blob_sha": "56d04e226827cdaf09c35dabcb39796d61dca14d"
+        },
+        {
+          "member_name": "5b64363cdc53d364bc59308c1fc68da7e64454d29e340a2808f97f9382ec2c91",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_M_12fps_2.jpg",
+          "size_bytes": 413714,
+          "sha256": "5b64363cdc53d364bc59308c1fc68da7e64454d29e340a2808f97f9382ec2c91",
+          "git_blob_sha": "971720dcd1cd598451382c5d6092ccc516433b82"
+        },
+        {
+          "member_name": "635329221c6f9c08f0c79c9e4bf9702ea107922195aaccfb8ddac4d7f85b4ded",
+          "path": "episodes/ep01/versions/v52/qa_sources/s04_dylan_close_41p0.png",
+          "size_bytes": 542781,
+          "sha256": "635329221c6f9c08f0c79c9e4bf9702ea107922195aaccfb8ddac4d7f85b4ded",
+          "git_blob_sha": "95410955394a498f28a43bc3f377ae924097b90f"
+        },
+        {
+          "member_name": "6585d1c50ca19ffb413ed7b9fa4331527e5fdc398c9d57f4a24792abc656b4ff",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P07_C_12fps_2.jpg",
+          "size_bytes": 208833,
+          "sha256": "6585d1c50ca19ffb413ed7b9fa4331527e5fdc398c9d57f4a24792abc656b4ff",
+          "git_blob_sha": "e2260222661ed6884b1679488c7ef2c6228937ce"
+        },
+        {
+          "member_name": "65ec8c121176eb95d52b018682a3d678de4eabaae3cd072c494f0e782f926d90",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_HD_C_BOUNDARIES_24fps.jpg",
+          "size_bytes": 570654,
+          "sha256": "65ec8c121176eb95d52b018682a3d678de4eabaae3cd072c494f0e782f926d90",
+          "git_blob_sha": "d5ec75e19449b802526fb92da091888d1384a306"
+        },
+        {
+          "member_name": "6684007d21425d754effc27023f87d8a11f977e1cdf7bde9b05b1370d83d4192",
+          "path": "episodes/ep01/versions/v52/qa_sources/S06_CONSOLE_PLATE_QA.jpg",
+          "size_bytes": 81347,
+          "sha256": "6684007d21425d754effc27023f87d8a11f977e1cdf7bde9b05b1370d83d4192",
+          "git_blob_sha": "71ce3ecfbebf4f440d75652b285c1598ebde783f"
+        },
+        {
+          "member_name": "699cf434253c514dcbdd2589db793a725849bfe76b8f23d1795b1507ddf98b60",
+          "path": "episodes/ep01/versions/v52/qa_sources/WATCH_CROP_BEFORE_AFTER_QA.jpg",
+          "size_bytes": 194762,
+          "sha256": "699cf434253c514dcbdd2589db793a725849bfe76b8f23d1795b1507ddf98b60",
+          "git_blob_sha": "98168798ddcdac31b8e75a6521ba601d3774536b"
+        },
+        {
+          "member_name": "69b771ae1565091a7d72225df650f2931d64c46c2618cd070787689630eebe1b",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_full_1fps.jpg",
+          "size_bytes": 260357,
+          "sha256": "69b771ae1565091a7d72225df650f2931d64c46c2618cd070787689630eebe1b",
+          "git_blob_sha": "64c8f8cedddf59bf9d0ebe1ceb19ecde798e6256"
+        },
+        {
+          "member_name": "6a2ee566acd03a77423cb71e7011c1621a2e91cb9e4efb3f135989bea35e2626",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P05_C_12fps_2.jpg",
+          "size_bytes": 48604,
+          "sha256": "6a2ee566acd03a77423cb71e7011c1621a2e91cb9e4efb3f135989bea35e2626",
+          "git_blob_sha": "2bd8a6c540f691ca1128040cf4fc1b1b8d9b1140"
+        },
+        {
+          "member_name": "6b8eb9fa0345dcce927b1c4ebaf4e56d2ab90b75a7151f0a3c9c9a556deba1f1",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P06_HD_FACE_EYES_6fps.jpg",
+          "size_bytes": 407661,
+          "sha256": "6b8eb9fa0345dcce927b1c4ebaf4e56d2ab90b75a7151f0a3c9c9a556deba1f1",
+          "git_blob_sha": "a03e06989838e0df6d66865f79aedd95ecb9431e"
+        },
+        {
+          "member_name": "6cbcc60bcf5d685a0a4a8d60650440bda927da5f6fe9fd147925ade304a221a9",
+          "path": "episodes/ep01/versions/v52/qa_sources/overview_sheet_1.jpg",
+          "size_bytes": 364077,
+          "sha256": "6cbcc60bcf5d685a0a4a8d60650440bda927da5f6fe9fd147925ade304a221a9",
+          "git_blob_sha": "58dc4358aa04c3e8ddf5acedbfd5a48ff52028c4"
+        },
+        {
+          "member_name": "6d34b2736b4e976fd53983d3e4b830f7f7edf062ecd73319c8a005ce61e35ab2",
+          "path": "episodes/ep01/versions/v52/qa_independent/P03_Cface.jpg",
+          "size_bytes": 418096,
+          "sha256": "6d34b2736b4e976fd53983d3e4b830f7f7edf062ecd73319c8a005ce61e35ab2",
+          "git_blob_sha": "015b2d8a6eb1bb79db3270b9cea5b5bcb165e8b3"
+        },
+        {
+          "member_name": "6d5bcff90b39849947642e45582a219495f1b42d5f7825285ee6b5f874756cf6",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P06_HD_MOUTH_ARTICULATION_24fps.jpg",
+          "size_bytes": 312242,
+          "sha256": "6d5bcff90b39849947642e45582a219495f1b42d5f7825285ee6b5f874756cf6",
+          "git_blob_sha": "86752fc816cf78634299e5997b73aebae61910d2"
+        },
+        {
+          "member_name": "6da5ec9f60eed835a967f2e7029633bf87f3fe38c5cb0ce762a25ca64e5adc61",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_RAW_REMAP_SYNC_DENTAL_COMPARE.jpg",
+          "size_bytes": 222513,
+          "sha256": "6da5ec9f60eed835a967f2e7029633bf87f3fe38c5cb0ce762a25ca64e5adc61",
+          "git_blob_sha": "4e3c654db408499d36e28d59e64afba1df055c5c"
+        },
+        {
+          "member_name": "6e7557b41cf19861a56e423ab6efdf66a9afbf75c1252632d0215aaee7ce1c30",
+          "path": "episodes/ep01/versions/v52/qa_sources/overview_sheet_4.jpg",
+          "size_bytes": 67079,
+          "sha256": "6e7557b41cf19861a56e423ab6efdf66a9afbf75c1252632d0215aaee7ce1c30",
+          "git_blob_sha": "1a56ba788b3216a77de80e277a65e3dfb7a552c7"
+        },
+        {
+          "member_name": "6fef7dfa10fcfd58ddf54063d9ebe83af7d573bd8eacdfc0672c0a2540a6d69e",
+          "path": "episodes/ep01/versions/v52/qa_sources/dylan_original_42_48.wav",
+          "size_bytes": 192194,
+          "sha256": "6fef7dfa10fcfd58ddf54063d9ebe83af7d573bd8eacdfc0672c0a2540a6d69e",
+          "git_blob_sha": "3cdbd3493fcdcfd66fe94e6aef855e8869b96653"
+        },
+        {
+          "member_name": "709b20622374ff50cf24ecf7e54104cf872a16737e8a469236780d07c714139c",
+          "path": "episodes/ep01/versions/v52/qa/ORIGINAL_END_149p5.png",
+          "size_bytes": 782291,
+          "sha256": "709b20622374ff50cf24ecf7e54104cf872a16737e8a469236780d07c714139c",
+          "git_blob_sha": "b1116c9fc9e2fd988c1fd0847e6fe8b85066ec33"
+        },
+        {
+          "member_name": "7115b2f4aac18bd231b76c2f41cf0dc94f177044640bc3765236207d03b377cf",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_HD_M_4fps.jpg",
+          "size_bytes": 500995,
+          "sha256": "7115b2f4aac18bd231b76c2f41cf0dc94f177044640bc3765236207d03b377cf",
+          "git_blob_sha": "385302ddad8dbe2cae11f710b1d04b5119a77bde"
+        },
+        {
+          "member_name": "7670d033ef29c18a1cca1ac790e463ed3d3ebd47a428c145c680197c35edc00b",
+          "path": "episodes/ep01/versions/v52/qa_independent/JI_FINAL_CONTINUITY.jpg",
+          "size_bytes": 198103,
+          "sha256": "7670d033ef29c18a1cca1ac790e463ed3d3ebd47a428c145c680197c35edc00b",
+          "git_blob_sha": "af44d06c1905fca1404e7e30896f3e77d122ad0e"
+        },
+        {
+          "member_name": "768e95dbcd6c465937d78ac05ebd73e56ee17db36da6566a49e039def4167d67",
+          "path": "episodes/ep01/versions/v52/qa_sources/WATCH_SOURCE_CONTACT.jpg",
+          "size_bytes": 197134,
+          "sha256": "768e95dbcd6c465937d78ac05ebd73e56ee17db36da6566a49e039def4167d67",
+          "git_blob_sha": "2b304bc69332d9fd326f5ddd63e7f353f5b423de"
+        },
+        {
+          "member_name": "7815f37486767f8804b36a0af764e43612f6cb8c6005e1961211688e99e3b37b",
+          "path": "episodes/ep01/versions/v52/qa_sources/S06_screen_grid_end.jpg",
+          "size_bytes": 153086,
+          "sha256": "7815f37486767f8804b36a0af764e43612f6cb8c6005e1961211688e99e3b37b",
+          "git_blob_sha": "3a71f61d8fd15dbc6fb332ead19aa745c323e65b"
+        },
+        {
+          "member_name": "7954cec11384ab1b9efbb929f3923771ed7ed1fbdf291071773c62f7c1a76d87",
+          "path": "episodes/ep01/versions/v52/qa_sources/S06_ORIGINAL_FIRST_FRAME.png",
+          "size_bytes": 265072,
+          "sha256": "7954cec11384ab1b9efbb929f3923771ed7ed1fbdf291071773c62f7c1a76d87",
+          "git_blob_sha": "fb531e05e28e95c8a59db967c76a91879b195930"
+        },
+        {
+          "member_name": "7aa583421108bf97e05382f8e5f9beb38e419fec1865b0e575042bf253411906",
+          "path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/P06_mouth_source_all_3.jpg",
+          "size_bytes": 257538,
+          "sha256": "7aa583421108bf97e05382f8e5f9beb38e419fec1865b0e575042bf253411906",
+          "git_blob_sha": "ef292de7183e982616f0a8fa4fb541977b0b43c0"
+        },
+        {
+          "member_name": "7ba4327aa8b6eabdb2e73928681ade5f33f0efc6e1a4554efe2a1792eb401188",
+          "path": "episodes/ep01/versions/v52/qa_sources/S06_BORDER_COMPARE_QA.jpg",
+          "size_bytes": 92778,
+          "sha256": "7ba4327aa8b6eabdb2e73928681ade5f33f0efc6e1a4554efe2a1792eb401188",
+          "git_blob_sha": "2e18ed140f04a8fa9add240a172aad7762f9123b"
+        },
+        {
+          "member_name": "7c454c7d23137360f131243c59e6736b52fa399af16de31ad1c54e0c14fb3ca8",
+          "path": "episodes/ep01/versions/v52/qa_sources/FINAL_S06_TIMING_BORDER_QA.jpg",
+          "size_bytes": 232921,
+          "sha256": "7c454c7d23137360f131243c59e6736b52fa399af16de31ad1c54e0c14fb3ca8",
+          "git_blob_sha": "a1108f5039c486e5a49075a34e029e765b973f59"
+        },
+        {
+          "member_name": "7caaf55561c0b208a3cd130822b6a17fbf7da54ef80310b745dfad7b2d8d96ea",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_HD_FULL_1fps.jpg",
+          "size_bytes": 321538,
+          "sha256": "7caaf55561c0b208a3cd130822b6a17fbf7da54ef80310b745dfad7b2d8d96ea",
+          "git_blob_sha": "2ccbfa7944af0ed795bc04afdab5ae6e225a6a16"
+        },
+        {
+          "member_name": "7d186e5effcdb4cceb5611a2bced9e8c94be5a88ea6924cce51fb46046a8231c",
+          "path": "episodes/ep01/versions/v52/qa_sources/s04_dylan_medium_44p5.png",
+          "size_bytes": 589988,
+          "sha256": "7d186e5effcdb4cceb5611a2bced9e8c94be5a88ea6924cce51fb46046a8231c",
+          "git_blob_sha": "912682825e75809e785dcda46d7544a76edb7a16"
+        },
+        {
+          "member_name": "7d1f3704ca25150e01c02306df0bc4f862f49f37623a13348516d6c0f81c4d42",
+          "path": "episodes/ep01/versions/v52/references/CAM_C_112p7.png",
+          "size_bytes": 1074842,
+          "sha256": "7d1f3704ca25150e01c02306df0bc4f862f49f37623a13348516d6c0f81c4d42",
+          "git_blob_sha": "5709393aaa4ad7d9253925ec9dfe18e29633f3ec"
+        },
+        {
+          "member_name": "803286e689494c0636ec9b8d5333f052f0ff48157d4fd795b596740f2f21a34f",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_C_12fps_1.jpg",
+          "size_bytes": 407641,
+          "sha256": "803286e689494c0636ec9b8d5333f052f0ff48157d4fd795b596740f2f21a34f",
+          "git_blob_sha": "1c1f3d3c87593e701ab704a20455731c09b5e860"
+        },
+        {
+          "member_name": "810e4ee74aed5038be749ba93d36dc3684ceb5590cc9db526d92ac42efef8ca2",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_HD_ALIGNED_C_USEFUL_2.jpg",
+          "size_bytes": 137228,
+          "sha256": "810e4ee74aed5038be749ba93d36dc3684ceb5590cc9db526d92ac42efef8ca2",
+          "git_blob_sha": "d760e613a40b6816e99e45d1f6528ecc7c04eedc"
+        },
+        {
+          "member_name": "8167706ca6250114c7cc1b5112b542ac9880d06d049b2778cc1b2e843731e692",
+          "path": "episodes/ep01/versions/v52/qa_sources/JI_HABITACLE_UTILITAIRE_V52_KEYFRAME.png",
+          "size_bytes": 1787424,
+          "sha256": "8167706ca6250114c7cc1b5112b542ac9880d06d049b2778cc1b2e843731e692",
+          "git_blob_sha": "cfd70d9ad2905284827b8cb0ba9b5f6612d0a183"
+        },
+        {
+          "member_name": "81b3fde159c0d5847e446898f3a921d15ebaa2bf614c3fba5284a5c18b318105",
+          "path": "episodes/ep01/versions/v52/qa_sources/S06_SCREEN_MATTE_ROI.png",
+          "size_bytes": 2282,
+          "sha256": "81b3fde159c0d5847e446898f3a921d15ebaa2bf614c3fba5284a5c18b318105",
+          "git_blob_sha": "d4da96fa15b3f1dbbef8506ae4ae151271495b09"
+        },
+        {
+          "member_name": "824afca1a0658852b374db871a3ac064cb3878725ddee7bed851e3bfd6fc098e",
+          "path": "episodes/ep01/versions/v52/qa_sources/ji_24fps_contact.jpg",
+          "size_bytes": 340137,
+          "sha256": "824afca1a0658852b374db871a3ac064cb3878725ddee7bed851e3bfd6fc098e",
+          "git_blob_sha": "ac3b7aff982ff3d2e03a01f61c9a7770145a4964"
+        },
+        {
+          "member_name": "8330b478fc8db60e0b1882be7bf1fb3ab6eb943295503deb8eb02a053c14cd44",
+          "path": "episodes/ep01/versions/v52/qa_sources/FINAL_S06_CONSOLE_V52.mp4",
+          "size_bytes": 349592,
+          "sha256": "8330b478fc8db60e0b1882be7bf1fb3ab6eb943295503deb8eb02a053c14cd44",
+          "git_blob_sha": "c52d03ba1b7c005a8599d23990b5d642810fefd2"
+        },
+        {
+          "member_name": "840441456b3d973696fb5ce5baffc48db9f75f0dacd5017fc7b2ecf018800452",
+          "path": "episodes/ep01/versions/v52/qa/P06_sync_mouth.jpg",
+          "size_bytes": 332083,
+          "sha256": "840441456b3d973696fb5ce5baffc48db9f75f0dacd5017fc7b2ecf018800452",
+          "git_blob_sha": "988b3ade1fcb1f75baee201ef1586d6cd9d33b4a"
+        },
+        {
+          "member_name": "84e84fd5511fb85ca2da49f6df606f896fedbd58aead107eacba9929563c84b8",
+          "path": "episodes/ep01/versions/v52/qa_sources/dylan_rest_selection.jpg",
+          "size_bytes": 348440,
+          "sha256": "84e84fd5511fb85ca2da49f6df606f896fedbd58aead107eacba9929563c84b8",
+          "git_blob_sha": "b33f54694275aef7f67564ae7bde104f5e191b33"
+        },
+        {
+          "member_name": "8621f39cf52612e23643fdf552c35d756c0880d0c32a30cd58add15570da67fc",
+          "path": "episodes/ep01/versions/v52/qa_sources/ji_sheet_3.jpg",
+          "size_bytes": 414710,
+          "sha256": "8621f39cf52612e23643fdf552c35d756c0880d0c32a30cd58add15570da67fc",
+          "git_blob_sha": "c25d0b714bc52c5282426a8c5879804f32be8c75"
+        },
+        {
+          "member_name": "8917c5e55193b73e05476d05e91fdc2f49bde6c3e14ec8deabb47c59a672db6c",
+          "path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/P06_GRILLZ_ENCODED_FULL_n20.png",
+          "size_bytes": 673130,
+          "sha256": "8917c5e55193b73e05476d05e91fdc2f49bde6c3e14ec8deabb47c59a672db6c",
+          "git_blob_sha": "c54d1089f139f23c9a02799c1b408992e7d02caa"
+        },
+        {
+          "member_name": "8a5698745f388fe64c2cc7288e40bdfe5e0b7843664cc1f2f0ac1f8309978e2a",
+          "path": "episodes/ep01/versions/v52/outputs/ANGLE_MORT_EP01_TIKTOK_9x16_V52.mp4",
+          "size_bytes": 69223079,
+          "sha256": "8a5698745f388fe64c2cc7288e40bdfe5e0b7843664cc1f2f0ac1f8309978e2a",
+          "git_blob_sha": "bb390db4db96ad32f8db597da9553f0848667d8d"
+        },
+        {
+          "member_name": "8e255bb7516d1a243176820f89976b100e716d712511a1df51e5035ceed35f26",
+          "path": "episodes/ep01/versions/v52/qa/P03_remap_spot.jpg",
+          "size_bytes": 181191,
+          "sha256": "8e255bb7516d1a243176820f89976b100e716d712511a1df51e5035ceed35f26",
+          "git_blob_sha": "8ce653ce97aa6ccbe36152cfb762727ab238204d"
+        },
+        {
+          "member_name": "8e641cf1591d61eb56b8b9b1ea3a4f49ed44ec0671c076ed1b009f179e5c274b",
+          "path": "episodes/ep01/versions/v52/qa_independent/JI_SYNC_mouth_4p5_9_12fps.jpg",
+          "size_bytes": 575798,
+          "sha256": "8e641cf1591d61eb56b8b9b1ea3a4f49ed44ec0671c076ed1b009f179e5c274b",
+          "git_blob_sha": "3f28cc9e55f0cebc10bf9742814a10fcf54071c2"
+        },
+        {
+          "member_name": "8f7091fb0c87f66e695a1712496f58cc5110a45ef3d05248bab828b98e86c3ac",
+          "path": "episodes/ep01/versions/v52/qa_sources/WATCH_SOURCE_CROP_UTILITAIRE_V52.mp4",
+          "size_bytes": 763514,
+          "sha256": "8f7091fb0c87f66e695a1712496f58cc5110a45ef3d05248bab828b98e86c3ac",
+          "git_blob_sha": "aa84667cc412105d964d03c9b60f30c04641b2d6"
+        },
+        {
+          "member_name": "90f6921f05d9f893dca74787cc91235050732dcd69b2a750149db8312502afdd",
+          "path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/P06_GRILLZ_COMPARISON_CROPS.jpg",
+          "size_bytes": 106622,
+          "sha256": "90f6921f05d9f893dca74787cc91235050732dcd69b2a750149db8312502afdd",
+          "git_blob_sha": "fd4da2ca135255cac0c881eb6bc6aae8dceefcc1"
+        },
+        {
+          "member_name": "9147b05d7d65d5c30ec44cbfd00f732fd0ad13b8c9c87b6098f69dd46bdd3687",
+          "path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/P06_pixelgrid.jpg",
+          "size_bytes": 84154,
+          "sha256": "9147b05d7d65d5c30ec44cbfd00f732fd0ad13b8c9c87b6098f69dd46bdd3687",
+          "git_blob_sha": "d91fb3e89de2f6e590f273cd732d73a39400615d"
+        },
+        {
+          "member_name": "9170438dd6e6a2731062c817aaf0d4bbf47299fb5fb4a35cb0bd5d6ee47a2f7b",
+          "path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/P06_mouth_source_all_1.jpg",
+          "size_bytes": 258636,
+          "sha256": "9170438dd6e6a2731062c817aaf0d4bbf47299fb5fb4a35cb0bd5d6ee47a2f7b",
+          "git_blob_sha": "5734e139804518c2470e2d225a5df58b6d3f53bd"
+        },
+        {
+          "member_name": "930ee2ec36dbb8c891c4e69f6c0835ecffe50a40d25bd4f575a729d189c594d2",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P08_M_12fps_1.jpg",
+          "size_bytes": 419844,
+          "sha256": "930ee2ec36dbb8c891c4e69f6c0835ecffe50a40d25bd4f575a729d189c594d2",
+          "git_blob_sha": "fc32033f6c2aeb2d64d9948aa2f53c9c43925d9f"
+        },
+        {
+          "member_name": "940e7e44c1129c42aab7fef1a68a6067fd898625d916e9ff6ab8c114a9274cec",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P08_SILENT_TAIL_BOTH_2fps.jpg",
+          "size_bytes": 225083,
+          "sha256": "940e7e44c1129c42aab7fef1a68a6067fd898625d916e9ff6ab8c114a9274cec",
+          "git_blob_sha": "3014a14783f05e9d6ac89da9c17c67c15e812e73"
+        },
+        {
+          "member_name": "94f6d9d725087964b348db726333c77cb5bee20af0ecc268d77242acc6d1c73a",
+          "path": "episodes/ep01/versions/v52/outputs/ANGLE_MORT_EP01_YOUTUBE_16x9_V52.mp4",
+          "size_bytes": 35969165,
+          "sha256": "94f6d9d725087964b348db726333c77cb5bee20af0ecc268d77242acc6d1c73a",
+          "git_blob_sha": "7803db5c4b6f16fa7e057e4f99c8e337251731e9"
+        },
+        {
+          "member_name": "96f40cab7c6d5f9a08360edd6df6090fa0f05714c2e658290145a98653c9ab7e",
+          "path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/P06_mouth_source_all_2.jpg",
+          "size_bytes": 254794,
+          "sha256": "96f40cab7c6d5f9a08360edd6df6090fa0f05714c2e658290145a98653c9ab7e",
+          "git_blob_sha": "7b4502183a0efa35d6589c84dd90ecfc43d22091"
+        },
+        {
+          "member_name": "97fac6717a22a2296dfa0fde9038521aad0203f5ad561aba3a76496977fdb1bd",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P07_BOUNDARY_24fps.jpg",
+          "size_bytes": 112722,
+          "sha256": "97fac6717a22a2296dfa0fde9038521aad0203f5ad561aba3a76496977fdb1bd",
+          "git_blob_sha": "a0e4420d511bfe342ed5909e083cc47f60df7aae"
+        },
+        {
+          "member_name": "9a3876cb13e044a1b947f13ca2966a28d63847219540a1a2bded8987af6548f3",
+          "path": "episodes/ep01/versions/v52/qa_independent/WATCH_TIKTOK_CROP_X100.jpg",
+          "size_bytes": 148656,
+          "sha256": "9a3876cb13e044a1b947f13ca2966a28d63847219540a1a2bded8987af6548f3",
+          "git_blob_sha": "838e7280ed3037d09ec0d0e379bbeea1cb9264ee"
+        },
+        {
+          "member_name": "9c69147ecf64b404709bac538e86e5623b402644ee7d6e82587c34d4d9d6e0eb",
+          "path": "episodes/ep01/versions/v52/qa_independent/V49_KEPT_TIKTOK.jpg",
+          "size_bytes": 297586,
+          "sha256": "9c69147ecf64b404709bac538e86e5623b402644ee7d6e82587c34d4d9d6e0eb",
+          "git_blob_sha": "87e1c8288913109ccc8abd23a8bd23a7ad14df1e"
+        },
+        {
+          "member_name": "9deb6a23dca32cb89e9a1a1e49d620acfa9026b6747c02b05da2a2acdcb45b7d",
+          "path": "episodes/ep01/versions/v52/qa_sources/S06_screen_grid_plate.jpg",
+          "size_bytes": 182953,
+          "sha256": "9deb6a23dca32cb89e9a1a1e49d620acfa9026b6747c02b05da2a2acdcb45b7d",
+          "git_blob_sha": "8b08e1d741291d263ecc8ff580cd1ac6cac315d2"
+        },
+        {
+          "member_name": "9e972064b527ff508e0728d3fd088e2a0d58300ed28ed6adc7d49dbe131b24f5",
+          "path": "episodes/ep01/versions/v52/qa_independent/P07_Cface.jpg",
+          "size_bytes": 337860,
+          "sha256": "9e972064b527ff508e0728d3fd088e2a0d58300ed28ed6adc7d49dbe131b24f5",
+          "git_blob_sha": "1a553264ad4e227e57bc43996c88c8228c64b76e"
+        },
+        {
+          "member_name": "9f56781df7c3b9fcda84f5549dc60c089eb15f008885ce36f04012eec5bfd0d6",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_HD_ALIGNED_C_USEFUL_1.jpg",
+          "size_bytes": 449317,
+          "sha256": "9f56781df7c3b9fcda84f5549dc60c089eb15f008885ce36f04012eec5bfd0d6",
+          "git_blob_sha": "4f5021881b1e58a6a4740dbb3f9cde9585e847a2"
+        },
+        {
+          "member_name": "9f8ffdf06a74f9016ce8e6ac66697058bfcf368652030731d9c60e5e873f7bc4",
+          "path": "episodes/ep01/versions/v52/qa_independent/JI_REMAP_mouth_4p5_9_12fps.jpg",
+          "size_bytes": 551551,
+          "sha256": "9f8ffdf06a74f9016ce8e6ac66697058bfcf368652030731d9c60e5e873f7bc4",
+          "git_blob_sha": "3d099e3af27706b7628e1ecac0aa88386d8501e5"
+        },
+        {
+          "member_name": "a0560cf1be51c9adc59b32b0d87c6c97829e66965cbd5dce7b603c80d4a61bca",
+          "path": "episodes/ep01/versions/v52/qa_sources/overview_sheet_3.jpg",
+          "size_bytes": 352198,
+          "sha256": "a0560cf1be51c9adc59b32b0d87c6c97829e66965cbd5dce7b603c80d4a61bca",
+          "git_blob_sha": "1df62e5bfe3a08a355aacb3602ce5d9f37b4f1d5"
+        },
+        {
+          "member_name": "a448992172a4810fa60b6b1b4f582e0b934f873f2c026371751fe1ebcbc229f8",
+          "path": "episodes/ep01/versions/v52/qa_sources/DYLAN_SOURCE_REPOS_47p125_F1131.png",
+          "size_bytes": 637822,
+          "sha256": "a448992172a4810fa60b6b1b4f582e0b934f873f2c026371751fe1ebcbc229f8",
+          "git_blob_sha": "b859d402d895a9b9c06993b700cae57d5e3faeb1"
+        },
+        {
+          "member_name": "a6160d36c0e58de14725bf69eff02189d0957808e4951e0c73b66cb20d5dc2ca",
+          "path": "episodes/ep01/versions/v52/qa_sources/ji_source_audio.wav",
+          "size_bytes": 1344194,
+          "sha256": "a6160d36c0e58de14725bf69eff02189d0957808e4951e0c73b66cb20d5dc2ca",
+          "git_blob_sha": "3577e79930b9185dff56053d90a452a8039b2ded"
+        },
+        {
+          "member_name": "a6fb878016fff7a9e2b5ae23e8a8289d352361eee583d2f6d6b1e114ea0a6234",
+          "path": "episodes/ep01/versions/v52/qa_sources/dylan_sheet_3.jpg",
+          "size_bytes": 400283,
+          "sha256": "a6fb878016fff7a9e2b5ae23e8a8289d352361eee583d2f6d6b1e114ea0a6234",
+          "git_blob_sha": "db1028c8ba1af4bed9da16157d082058dd15e6be"
+        },
+        {
+          "member_name": "a84ca86c4430e2db7324425ddab538124fccd2081c98de511a8adaaddf0e47d7",
+          "path": "episodes/ep01/versions/v52/qa_independent/P08_Cface.jpg",
+          "size_bytes": 423904,
+          "sha256": "a84ca86c4430e2db7324425ddab538124fccd2081c98de511a8adaaddf0e47d7",
+          "git_blob_sha": "c6b365009c8b1421ad9c9c7eb97504885d15b7a8"
+        },
+        {
+          "member_name": "a8565b96713afc58d0b783fe38ab8043d3d043c4e93c7531388bc1b903a54fe3",
+          "path": "episodes/ep01/versions/v52/qa_independent/JI_REMAP_rest_2fps.jpg",
+          "size_bytes": 280067,
+          "sha256": "a8565b96713afc58d0b783fe38ab8043d3d043c4e93c7531388bc1b903a54fe3",
+          "git_blob_sha": "cd241c4bc24eca8a8352d250cc58f551905a131c"
+        },
+        {
+          "member_name": "a97d53d9e81c345c0f60cb53ad97ba19c30261503379a1df58deb086d22af5ac",
+          "path": "episodes/ep01/versions/v52/qa_sources/dylan_source_audio.wav",
+          "size_bytes": 1152194,
+          "sha256": "a97d53d9e81c345c0f60cb53ad97ba19c30261503379a1df58deb086d22af5ac",
+          "git_blob_sha": "304d55a44016433e68712ef1733f4456051e4412"
+        },
+        {
+          "member_name": "a9b5f6af7c094b7c47207a8984c019bac3c7216c06f5dc6729b08f6739a064f5",
+          "path": "episodes/ep01/versions/v52/qa_sources/overview_sheet_2.jpg",
+          "size_bytes": 331278,
+          "sha256": "a9b5f6af7c094b7c47207a8984c019bac3c7216c06f5dc6729b08f6739a064f5",
+          "git_blob_sha": "d494e28101e766352f8ad35c45e8ad171a87bc2a"
+        },
+        {
+          "member_name": "a9d3b47ab748bdbb15d8d1297c65153b9f51ea75ed2dd0cf3cd958040236fa5f",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P06_HD_ALIGNED_FACE_GAZE.jpg",
+          "size_bytes": 249710,
+          "sha256": "a9d3b47ab748bdbb15d8d1297c65153b9f51ea75ed2dd0cf3cd958040236fa5f",
+          "git_blob_sha": "f0bc2d4c844bcf1d4598b55b99a5857de58cbef7"
+        },
+        {
+          "member_name": "aa9e330f1ee2c4d0ff0a95dbfb3d9de89c97bdb103f6674b1d0cc534cf2941ac",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_HD_M_BOUNDARIES_24fps.jpg",
+          "size_bytes": 386510,
+          "sha256": "aa9e330f1ee2c4d0ff0a95dbfb3d9de89c97bdb103f6674b1d0cc534cf2941ac",
+          "git_blob_sha": "d7363ce755ad26e7a2f9b5c41d17226db5a07a04"
+        },
+        {
+          "member_name": "abb8279f672d66962140c69595b4a82c80cd3b12078b7b91115febfb1429d1c8",
+          "path": "episodes/ep01/versions/v52/qa_sources/candidates_ji.jpg",
+          "size_bytes": 274793,
+          "sha256": "abb8279f672d66962140c69595b4a82c80cd3b12078b7b91115febfb1429d1c8",
+          "git_blob_sha": "0b0353a19f6003b5f80a815cdf5b13386f5a83b3"
+        },
+        {
+          "member_name": "aff30e1d2e929c5fff2689e7561f6eef30650d43683b64d76d6c092ac645e433",
+          "path": "episodes/ep01/versions/v52/qa_sources/ji_mouth_1.jpg",
+          "size_bytes": 277569,
+          "sha256": "aff30e1d2e929c5fff2689e7561f6eef30650d43683b64d76d6c092ac645e433",
+          "git_blob_sha": "95425b55ec7c8c55672c9eefedd8b044f9257825"
+        },
+        {
+          "member_name": "b041bb06a57fee10df8569877de3800f750a40f480f78ec8cb7265e14e551dcd",
+          "path": "episodes/ep01/versions/v52/selected/P06_HD_MASTER_ALIGNED_V52.mp4",
+          "size_bytes": 740205,
+          "sha256": "b041bb06a57fee10df8569877de3800f750a40f480f78ec8cb7265e14e551dcd",
+          "git_blob_sha": "5e5ef7dc9eb075047d8d4dd77dce7ce593b81b3c"
+        },
+        {
+          "member_name": "b07db0e19c60869aa01d73b198f261869dac75a022f8a49df3468d2fac1f568a",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P03_C_12fps_1.jpg",
+          "size_bytes": 394199,
+          "sha256": "b07db0e19c60869aa01d73b198f261869dac75a022f8a49df3468d2fac1f568a",
+          "git_blob_sha": "0655f1da494b2b5f322e530ee11e2c5b49560744"
+        },
+        {
+          "member_name": "b6e1cb1746ef52687f701cba5d47275db366843d397ace1adcd3e576cb321f34",
+          "path": "episodes/ep01/versions/v52/qa_sources/JI_SOURCE_REPOS_65p500_F1572.png",
+          "size_bytes": 788669,
+          "sha256": "b6e1cb1746ef52687f701cba5d47275db366843d397ace1adcd3e576cb321f34",
+          "git_blob_sha": "7f5f173cb246f981beeb7f9093aee9d9daf59c23"
+        },
+        {
+          "member_name": "b85c596c9e84c6a6619d078a064bb03ec2978b25730e2df61081b58c4466f39e",
+          "path": "episodes/ep01/versions/v52/qa_independent/JI_SYNC_silences_4fps.jpg",
+          "size_bytes": 547544,
+          "sha256": "b85c596c9e84c6a6619d078a064bb03ec2978b25730e2df61081b58c4466f39e",
+          "git_blob_sha": "94b0bd9214b7d0b1b53c1d0eab1cce5af03a4d9c"
+        },
+        {
+          "member_name": "bbbe6ec7f979b5d30eebddb0a2bf95f9b497239ea655b94d69886ec0b833924c",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P07_full_1fps.jpg",
+          "size_bytes": 151519,
+          "sha256": "bbbe6ec7f979b5d30eebddb0a2bf95f9b497239ea655b94d69886ec0b833924c",
+          "git_blob_sha": "a8cf043fa9a4980ef1447f45a62053b4977aa202"
+        },
+        {
+          "member_name": "bcd0b1e9b8f169b95813b229c0b449e202c267ffc8957e7fc389c989d74d42a1",
+          "path": "episodes/ep01/versions/v52/qa_independent/DYLAN_REMAP_rest_4_12_2fps.jpg",
+          "size_bytes": 128147,
+          "sha256": "bcd0b1e9b8f169b95813b229c0b449e202c267ffc8957e7fc389c989d74d42a1",
+          "git_blob_sha": "030bf6e7c871fbc58bb37f0e02dacf5ed86796db"
+        },
+        {
+          "member_name": "be58d624b16a80f8ef9ebac6549a5684fbfd6b395dcfa074ebaf40771ecdc7d3",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_HD_ALIGNED_M_USEFUL_2.jpg",
+          "size_bytes": 144666,
+          "sha256": "be58d624b16a80f8ef9ebac6549a5684fbfd6b395dcfa074ebaf40771ecdc7d3",
+          "git_blob_sha": "cf775346caecb11f8c0cd56bb4624a8a2f3404c7"
+        },
+        {
+          "member_name": "be75b385ba9aab60f7781d2e8b5a78fba2afb351e98a3b71c7f7a0069b5cc64d",
+          "path": "episodes/ep01/versions/v52/qa_sources/DYLAN_HABITACLE_UTILITAIRE_V52_KEYFRAME.png",
+          "size_bytes": 1684084,
+          "sha256": "be75b385ba9aab60f7781d2e8b5a78fba2afb351e98a3b71c7f7a0069b5cc64d",
+          "git_blob_sha": "22d430048444ba462ef446ed26d9c595898bec0e"
+        },
+        {
+          "member_name": "bf2f0a8c15887c85b56b8a626f14217b5070d4b789911d05df01617dced269e1",
+          "path": "episodes/ep01/versions/v52/qa_independent/P03_full.jpg",
+          "size_bytes": 102502,
+          "sha256": "bf2f0a8c15887c85b56b8a626f14217b5070d4b789911d05df01617dced269e1",
+          "git_blob_sha": "cecc0e53112b2ac761b299bd84ec2f86b8b1cfa0"
+        },
+        {
+          "member_name": "bfeca0ec3c57080e69e42aae5ea9146a0fdac087e80bf7cfa544ee671c54ea43",
+          "path": "episodes/ep01/versions/v52/references/CAM_C_113p1.png",
+          "size_bytes": 1079712,
+          "sha256": "bfeca0ec3c57080e69e42aae5ea9146a0fdac087e80bf7cfa544ee671c54ea43",
+          "git_blob_sha": "e2f4109e4cc62e7439c9f4be6d5a12ffc648b2d2"
+        },
+        {
+          "member_name": "c05a4625dac45ef149eea620e84efa33332dfab2dff61c41ebf0385ec032bc10",
+          "path": "episodes/ep01/versions/v52/qa_sources/s05_ji_profile_57p0.png",
+          "size_bytes": 840815,
+          "sha256": "c05a4625dac45ef149eea620e84efa33332dfab2dff61c41ebf0385ec032bc10",
+          "git_blob_sha": "f31c7cf469fdbd524900426b860c21d66c744f57"
+        },
+        {
+          "member_name": "c2a9ad4adbf3bcd390103fd33f293080c014b0091e656dc36548147ee9717a33",
+          "path": "episodes/ep01/versions/v52/references/CAM_M_V51_2p25.png",
+          "size_bytes": 948632,
+          "sha256": "c2a9ad4adbf3bcd390103fd33f293080c014b0091e656dc36548147ee9717a33",
+          "git_blob_sha": "1aee0d8405ef49c5befdc072e4284067ead98f85"
+        },
+        {
+          "member_name": "c480f23a06b537c51b60f783cdfb1c0e46d0f87fb35b601dbdadd8909dc50fc5",
+          "path": "episodes/ep01/versions/v52/qa_sources/FINAL_S06_AVANT_APRES_QA.jpg",
+          "size_bytes": 190421,
+          "sha256": "c480f23a06b537c51b60f783cdfb1c0e46d0f87fb35b601dbdadd8909dc50fc5",
+          "git_blob_sha": "16a0dfd155afdfd23f5fd6acf4c523ac97bc0be7"
+        },
+        {
+          "member_name": "c547f95d7513c9c62b2b9d7ac505393b38e3c62560417782b777cc3fb0d3bc89",
+          "path": "episodes/ep01/versions/v52/qa/P01_HD_CONTACT.jpg",
+          "size_bytes": 509118,
+          "sha256": "c547f95d7513c9c62b2b9d7ac505393b38e3c62560417782b777cc3fb0d3bc89",
+          "git_blob_sha": "cdf41c23d8a89c2b3c44ab23aceefb50a0e380c9"
+        },
+        {
+          "member_name": "c6587b5baf66f1b8a7c787411ae2a745c9b5adb36322dcb93048959c2baa3a7d",
+          "path": "episodes/ep01/versions/v52/qa_independent/P03_BBOX_mouth_12fps.jpg",
+          "size_bytes": 700047,
+          "sha256": "c6587b5baf66f1b8a7c787411ae2a745c9b5adb36322dcb93048959c2baa3a7d",
+          "git_blob_sha": "039af32adff7d84172d57829c1e4e79163cb1175"
+        },
+        {
+          "member_name": "c86677f03499b6599fbbd2882004638e3ac37e85e79a8f0e059f9885d54e26b9",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_C_12fps_2.jpg",
+          "size_bytes": 388922,
+          "sha256": "c86677f03499b6599fbbd2882004638e3ac37e85e79a8f0e059f9885d54e26b9",
+          "git_blob_sha": "4e68e919d384722e1f2bdb04ddd27676553d2fe3"
+        },
+        {
+          "member_name": "c8e43c65035a8b17a8b4533a13fb5312b9d6803fe3f6eea24c7d4ed5313ab917",
+          "path": "episodes/ep01/versions/v52/qa_sources/UTILITAIRE_REF_S03_33p500_F0804.png",
+          "size_bytes": 623607,
+          "sha256": "c8e43c65035a8b17a8b4533a13fb5312b9d6803fe3f6eea24c7d4ed5313ab917",
+          "git_blob_sha": "91c28cbaa2d92686a189162c6275d0a01da9d629"
+        },
+        {
+          "member_name": "c9801dce6f3c19aa4e6044d3701f53779beaa12304826d137700405eee8052a6",
+          "path": "episodes/ep01/versions/v52/qa_exports/TIKTOK_V52_TWO_SHOT_CROP_CUTS.jpg",
+          "size_bytes": 99089,
+          "sha256": "c9801dce6f3c19aa4e6044d3701f53779beaa12304826d137700405eee8052a6",
+          "git_blob_sha": "844a4324663ead40e41a57b1fb4f5c5f3bb7172b"
+        },
+        {
+          "member_name": "c9ddfc6105645c8531654bd7a78709db9092a8d828c58c54b412f423642ff5c5",
+          "path": "episodes/ep01/versions/v52/qa_independent/DYLAN_SYNC_full.jpg",
+          "size_bytes": 432021,
+          "sha256": "c9ddfc6105645c8531654bd7a78709db9092a8d828c58c54b412f423642ff5c5",
+          "git_blob_sha": "d99b8a7a57647ec100c48407eae5fb9153480bda"
+        },
+        {
+          "member_name": "caae9dad8e7aba9a6a1a94021a56bfafd2ad05cbd7ea428368a7fa80a3b7fd32",
+          "path": "episodes/ep01/versions/v52/qa_sources/interior_continuity.jpg",
+          "size_bytes": 194980,
+          "sha256": "caae9dad8e7aba9a6a1a94021a56bfafd2ad05cbd7ea428368a7fa80a3b7fd32",
+          "git_blob_sha": "56b7918dd7e42cd6238fb058e976935f2c767c4b"
+        },
+        {
+          "member_name": "cbfcb2e357c357e89c685f76fcc7bede34dc704a39a60b549c95b6eba35db24f",
+          "path": "episodes/ep01/versions/v52/qa_independent/JI_BBOX_FRAME.jpg",
+          "size_bytes": 46189,
+          "sha256": "cbfcb2e357c357e89c685f76fcc7bede34dc704a39a60b549c95b6eba35db24f",
+          "git_blob_sha": "95353d3be16273fe26f4935edd3b82967e5dae67"
+        },
+        {
+          "member_name": "cf8bd9168880a28936feb75e53199b5bd91f14d00d244b3bf3fe9d36e68d6fca",
+          "path": "episodes/ep01/versions/v52/qa_sources/S06_CONSOLE_UTILITAIRE_V52_PLATE.png",
+          "size_bytes": 1645327,
+          "sha256": "cf8bd9168880a28936feb75e53199b5bd91f14d00d244b3bf3fe9d36e68d6fca",
+          "git_blob_sha": "0dc9cc96f51787f5d957aaafbfd3523821fba5dd"
+        },
+        {
+          "member_name": "d092eecd916eca84491a05a1e5fe6d48128c9872aa4397d2366a0db4e9e2f888",
+          "path": "episodes/ep01/versions/v52/qa_independent/P06_Mface.jpg",
+          "size_bytes": 314733,
+          "sha256": "d092eecd916eca84491a05a1e5fe6d48128c9872aa4397d2366a0db4e9e2f888",
+          "git_blob_sha": "0cc55ed04c6f5c2b07f53b0d89428a9a539991c2"
+        },
+        {
+          "member_name": "d200961ffb4a9788649de34455e62938857dc7d36b96f34b1b256a24cf6031c4",
+          "path": "episodes/ep01/versions/v52/qa_sources/dylan_24fps_contact.jpg",
+          "size_bytes": 224283,
+          "sha256": "d200961ffb4a9788649de34455e62938857dc7d36b96f34b1b256a24cf6031c4",
+          "git_blob_sha": "8ea846395088af64b93399845f647a1629bc2f20"
+        },
+        {
+          "member_name": "d208ee656c52d05db9acbf51f4da3d1f8af1622aee99b4af8c55386d92165a88",
+          "path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/P06_GRILLZ_ENCODED_COMPARISON.jpg",
+          "size_bytes": 103587,
+          "sha256": "d208ee656c52d05db9acbf51f4da3d1f8af1622aee99b4af8c55386d92165a88",
+          "git_blob_sha": "002a8f6819141c71c5cf59e4e35f374cf636c9c8"
+        },
+        {
+          "member_name": "d47fba9909d27e43718999835b3b141d7f0e6aba3335048ec24f9ee9919fba30",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_HD_ALIGNED_FULL_USEFUL.jpg",
+          "size_bytes": 403471,
+          "sha256": "d47fba9909d27e43718999835b3b141d7f0e6aba3335048ec24f9ee9919fba30",
+          "git_blob_sha": "b9913804c38104003e6ed4ed6948fe1a32c97e6a"
+        },
+        {
+          "member_name": "d6911f28519cd9730293b528105fa0592397e5834acc85e368a4a24a6f65b05f",
+          "path": "episodes/ep01/versions/v52/qa/P03_input_audio.mp3",
+          "size_bytes": 202605,
+          "sha256": "d6911f28519cd9730293b528105fa0592397e5834acc85e368a4a24a6f65b05f",
+          "git_blob_sha": "2141c05d88e17b44bb2ccafd1d17ebcee38d4a3d"
+        },
+        {
+          "member_name": "da2391e81cfbbc5467ad7912cd5de94615d77a44c1066ac13d6b68aba2dce16c",
+          "path": "episodes/ep01/versions/v52/qa_sources/UTILITAIRE_REF_S06_75p000_F1800.png",
+          "size_bytes": 436946,
+          "sha256": "da2391e81cfbbc5467ad7912cd5de94615d77a44c1066ac13d6b68aba2dce16c",
+          "git_blob_sha": "ae74955beaada6c73f959ae55bff687d57b3f1d5",
+          "aliases": [
+            "episodes/ep01/versions/v52/qa_sources/s06_phone_75p0.png"
+          ]
+        },
+        {
+          "member_name": "dac7c555b52cebd0be4fa2a4362b5f83ec601cb03a76f349b748227d5febab8a",
+          "path": "episodes/ep01/versions/v52/qa_exports/TIKTOK_V52_NEW_SHOTS_CONTACT.jpg",
+          "size_bytes": 275296,
+          "sha256": "dac7c555b52cebd0be4fa2a4362b5f83ec601cb03a76f349b748227d5febab8a",
+          "git_blob_sha": "a474cdc9d3b6165b32de7642c8f6fe27bb8e9d32"
+        },
+        {
+          "member_name": "dd3c48681fe17153dfe4a7e2508966aa14dd6031ad03b6e59f065c32c3a877de",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P06_HD_ALIGNED_CLOSURE_24fps.jpg",
+          "size_bytes": 154509,
+          "sha256": "dd3c48681fe17153dfe4a7e2508966aa14dd6031ad03b6e59f065c32c3a877de",
+          "git_blob_sha": "ea4c929779f9daea1336e1046202cea820f4ff81"
+        },
+        {
+          "member_name": "de684c526a9f10ec9339c906e463dba01fcafa13ac28c2b8613c348fdb21763d",
+          "path": "episodes/ep01/versions/v52/qa_independent/P05_full.jpg",
+          "size_bytes": 120404,
+          "sha256": "de684c526a9f10ec9339c906e463dba01fcafa13ac28c2b8613c348fdb21763d",
+          "git_blob_sha": "faa28db39a45ceab8e1ba0f324c11ae5700258e3"
+        },
+        {
+          "member_name": "e0e4700be01758976428f06e4b91b5977b6f7b2b07d0293e8da8b901cd5750b7",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P08_C_12fps_2.jpg",
+          "size_bytes": 373457,
+          "sha256": "e0e4700be01758976428f06e4b91b5977b6f7b2b07d0293e8da8b901cd5750b7",
+          "git_blob_sha": "0f6e5149f6d3753dcf5786e2077e8af3730779d6"
+        },
+        {
+          "member_name": "e1f47f753db3377b0e8ad8201360851692cc65d4ed95e4edd3d2cd381c788afe",
+          "path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/P06_gold_reference_crop.png",
+          "size_bytes": 73879,
+          "sha256": "e1f47f753db3377b0e8ad8201360851692cc65d4ed95e4edd3d2cd381c788afe",
+          "git_blob_sha": "67c64a426440a19e3a985983fc6f9d66c8076c66"
+        },
+        {
+          "member_name": "e3130b31e0ccdf883315ee9efb7a375edc943f9dff77a898c116e5fbfff59f68",
+          "path": "episodes/ep01/versions/v52/qa_sources/ji_sheet_2.jpg",
+          "size_bytes": 423383,
+          "sha256": "e3130b31e0ccdf883315ee9efb7a375edc943f9dff77a898c116e5fbfff59f68",
+          "git_blob_sha": "d2a97c96a29f7000c07598ca5cec64c763a90936"
+        },
+        {
+          "member_name": "e36b95f838947cb819800bd84a962cc13327c0e5dd9e7f3194e66e0d5e845bca",
+          "path": "episodes/ep01/versions/v52/qa/P06_HD_CONTACT.jpg",
+          "size_bytes": 319958,
+          "sha256": "e36b95f838947cb819800bd84a962cc13327c0e5dd9e7f3194e66e0d5e845bca",
+          "git_blob_sha": "9774f5bbdf7eb41813fbb27972f56dd406911541"
+        },
+        {
+          "member_name": "e4503a4a0a169fd6e17482d816d314073c2ab2c872d121d7a0611f24bd8d4703",
+          "path": "episodes/ep01/versions/v52/qa/P08_full.jpg",
+          "size_bytes": 465967,
+          "sha256": "e4503a4a0a169fd6e17482d816d314073c2ab2c872d121d7a0611f24bd8d4703",
+          "git_blob_sha": "d24ca180167bef625c96405aa289eb4e9a890063"
+        },
+        {
+          "member_name": "e478a13bbd9680e85df471f35b084c06923dff8f1d22fd29104be9ae05cbc8ff",
+          "path": "episodes/ep01/versions/v52/qa_sources/dylan_mouth_1.jpg",
+          "size_bytes": 238868,
+          "sha256": "e478a13bbd9680e85df471f35b084c06923dff8f1d22fd29104be9ae05cbc8ff",
+          "git_blob_sha": "d7e3540ef3a0936a3b6d36a415fbaf4cbe31fd27"
+        },
+        {
+          "member_name": "e4e4c65522eb6300b50ad05592793052a19d15888153aaf8e96542fd82e1bc3f",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_M_12fps_3.jpg",
+          "size_bytes": 190751,
+          "sha256": "e4e4c65522eb6300b50ad05592793052a19d15888153aaf8e96542fd82e1bc3f",
+          "git_blob_sha": "0679b5e91e58d8ab27971d8c0e8a13b93b989b22"
+        },
+        {
+          "member_name": "e503557cb43dc4583b1f010b85a5e717bf068625517ad26d9d44055b810ddaa5",
+          "path": "episodes/ep01/versions/v52/qa_sources/exact_cut_boundaries.jpg",
+          "size_bytes": 239697,
+          "sha256": "e503557cb43dc4583b1f010b85a5e717bf068625517ad26d9d44055b810ddaa5",
+          "git_blob_sha": "dcfdd46b5879ce88260e255ef0ad1e3efa8f139c"
+        },
+        {
+          "member_name": "e6637f16a0fd17eaa95be9ef6242ebcd07806657cb1fd2970e052a4f177f4b85",
+          "path": "episodes/ep01/versions/v52/qa_independent/WATCH_TIKTOK_CROP_0_1_2p333.jpg",
+          "size_bytes": 112796,
+          "sha256": "e6637f16a0fd17eaa95be9ef6242ebcd07806657cb1fd2970e052a4f177f4b85",
+          "git_blob_sha": "455c53e7803014d44fbfdc5dd36db04ce85e00c4"
+        },
+        {
+          "member_name": "e96cd1bfe6521ba53f89163716e358f83952401a6a8fc1473acd4ab59fb1a776",
+          "path": "episodes/ep01/versions/v52/qa_sources/ji_sheet_4.jpg",
+          "size_bytes": 218555,
+          "sha256": "e96cd1bfe6521ba53f89163716e358f83952401a6a8fc1473acd4ab59fb1a776",
+          "git_blob_sha": "b1996946a2855dbfb5adc81faa4400c9e537d49a"
+        },
+        {
+          "member_name": "ea4c74cfa82444b04207ecbf3c03a6caa1025072cef0454ef279c0cba40691a2",
+          "path": "episodes/ep01/versions/v52/qa_exports/YOUTUBE_V52_FULL_FILM_CONTACT.jpg",
+          "size_bytes": 584400,
+          "sha256": "ea4c74cfa82444b04207ecbf3c03a6caa1025072cef0454ef279c0cba40691a2",
+          "git_blob_sha": "f78bad1e5d7fee42e85cc420f160975f2e5d66c9"
+        },
+        {
+          "member_name": "eb1b66f89e2dbaa73844cba2d742d1b684c4ad57f00c43653ad80dba3d906224",
+          "path": "episodes/ep01/versions/v52/qa_independent/DYLAN_FINAL_CONTINUITY.jpg",
+          "size_bytes": 248059,
+          "sha256": "eb1b66f89e2dbaa73844cba2d742d1b684c4ad57f00c43653ad80dba3d906224",
+          "git_blob_sha": "17164f11e67cea80fca5b4fabd80244389384f98"
+        },
+        {
+          "member_name": "ee6f2f7a4cf25be2e5a94de7a08403089cdf5ff8eadf4fe3ac5ad18e411685d1",
+          "path": "episodes/ep01/versions/v52/qa_exports/YOUTUBE_V52_CUT_PAIRS.jpg",
+          "size_bytes": 466366,
+          "sha256": "ee6f2f7a4cf25be2e5a94de7a08403089cdf5ff8eadf4fe3ac5ad18e411685d1",
+          "git_blob_sha": "71204cd14e3117e9a9489350ac04d95b0f50d1c2"
+        },
+        {
+          "member_name": "eeea99cc9c3a981668ce360912d71ab482a8606c72b087c66a9c365e4e77500f",
+          "path": "episodes/ep01/versions/v52/qa_sources/JI_KEYFRAME_IDENTITE_QA.jpg",
+          "size_bytes": 115494,
+          "sha256": "eeea99cc9c3a981668ce360912d71ab482a8606c72b087c66a9c365e4e77500f",
+          "git_blob_sha": "de6c1db5f5c6bdffcaf275b321327b1983e8d062"
+        },
+        {
+          "member_name": "f04223f3a9953fb704045a6828a987fddef0d6bdbbfdf61ec56c37b88a4f598e",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_M_12fps_1.jpg",
+          "size_bytes": 391545,
+          "sha256": "f04223f3a9953fb704045a6828a987fddef0d6bdbbfdf61ec56c37b88a4f598e",
+          "git_blob_sha": "faf64a8672dec0dce1856b487759ab5de8fe43a7"
+        },
+        {
+          "member_name": "f316ad85512c8646a7e260e729a8162964f771f1aea7cf3881302a094e30c271",
+          "path": "episodes/ep01/versions/v52/qa_sources/dylan_mouth_2.jpg",
+          "size_bytes": 223886,
+          "sha256": "f316ad85512c8646a7e260e729a8162964f771f1aea7cf3881302a094e30c271",
+          "git_blob_sha": "1607293255897e03e85030a4401ae48d9e348faf"
+        },
+        {
+          "member_name": "f372e480e7f877f55ea6fba3aa06fe8dc1490caca77c5d6177aef4270b2af83b",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P08_END_MOUTH_DETAIL.jpg",
+          "size_bytes": 132522,
+          "sha256": "f372e480e7f877f55ea6fba3aa06fe8dc1490caca77c5d6177aef4270b2af83b",
+          "git_blob_sha": "46af3bd85097bd9eefa97cf2ac6eda1adf4247fc"
+        },
+        {
+          "member_name": "f3a341d386576a87c2cc8988499fc1d345605fb9564d59de3ff8b968077be50b",
+          "path": "episodes/ep01/versions/v52/qa_independent/JI_SYNC_full.jpg",
+          "size_bytes": 502250,
+          "sha256": "f3a341d386576a87c2cc8988499fc1d345605fb9564d59de3ff8b968077be50b",
+          "git_blob_sha": "c86717b84f95867509020b25a079d462eb8a3bbc"
+        },
+        {
+          "member_name": "f51238ed7a1194dde18469f3cadda05ce86cd86f2d8e092cad32c6e78e9b8546",
+          "path": "episodes/ep01/versions/v52/qa/P03_bbox_spot.jpg",
+          "size_bytes": 102207,
+          "sha256": "f51238ed7a1194dde18469f3cadda05ce86cd86f2d8e092cad32c6e78e9b8546",
+          "git_blob_sha": "eb0ba4884299a7c3ec83b2b2e69de7f555bfde0f"
+        },
+        {
+          "member_name": "f7e587b9f29f89da6365a56c602e5f80f3fa3c129cb29bb43161ac9216705d6c",
+          "path": "episodes/ep01/versions/v52/qa_sources/dylan_sheet_2.jpg",
+          "size_bytes": 392344,
+          "sha256": "f7e587b9f29f89da6365a56c602e5f80f3fa3c129cb29bb43161ac9216705d6c",
+          "git_blob_sha": "d550a608d7dd9059488c462d79a8870ae379c80f"
+        },
+        {
+          "member_name": "f80f59049b21b21f28b5cab30d0da8d3970267687420463e040631ed627bc519",
+          "path": "episodes/ep01/versions/v52/qa_independent/JI_FINAL_rest_2fps.jpg",
+          "size_bytes": 257407,
+          "sha256": "f80f59049b21b21f28b5cab30d0da8d3970267687420463e040631ed627bc519",
+          "git_blob_sha": "6db80c75103bb1cf6891009dbf36314766279581"
+        },
+        {
+          "member_name": "f8425317fe74ba2475128e565a25064598717867bc6adef76de27b562242d184",
+          "path": "episodes/ep01/versions/v52/qa_independent/V49_KEPT_YT.jpg",
+          "size_bytes": 460696,
+          "sha256": "f8425317fe74ba2475128e565a25064598717867bc6adef76de27b562242d184",
+          "git_blob_sha": "48cc357929345a3cae32dbfccef386d6d5a3cc7d"
+        },
+        {
+          "member_name": "f89344d30e0a65e258b177a4f3058b23d6a38de064dc7f23cd0c0e4eceb7f04d",
+          "path": "episodes/ep01/versions/v52/qa_independent/P01_Cface.jpg",
+          "size_bytes": 394187,
+          "sha256": "f89344d30e0a65e258b177a4f3058b23d6a38de064dc7f23cd0c0e4eceb7f04d",
+          "git_blob_sha": "d1f11055a1e9672114c902a724f62530b3f4b32e"
+        },
+        {
+          "member_name": "fb66e194360bfce829311f1d56bdf2e923f1538402968e25dd7616bc55fa19cb",
+          "path": "episodes/ep01/versions/v52/qa/P03_sync_mouth.jpg",
+          "size_bytes": 599432,
+          "sha256": "fb66e194360bfce829311f1d56bdf2e923f1538402968e25dd7616bc55fa19cb",
+          "git_blob_sha": "c0beae6b2617359e1e0672e4f79bbce815fedd53"
+        },
+        {
+          "member_name": "fd664fd1090cb2afe5276d7708eaed6fb9318c46c8685e453dca98bd65a78f0d",
+          "path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/P06_GRILLZ_BEFORE_AFTER_MASK.png",
+          "size_bytes": 89703,
+          "sha256": "fd664fd1090cb2afe5276d7708eaed6fb9318c46c8685e453dca98bd65a78f0d",
+          "git_blob_sha": "9cb19cd7c33027cdc8f2c6312dbcdc67199ec06c"
+        },
+        {
+          "member_name": "fe28a0e548abd50e355d7e653fe2b66b485bfa59721606f564b602b2013c360d",
+          "path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/P06_target_crops.png",
+          "size_bytes": 61141,
+          "sha256": "fe28a0e548abd50e355d7e653fe2b66b485bfa59721606f564b602b2013c360d",
+          "git_blob_sha": "c92c8b482f1ead1b55080d784acf2795bf0de823"
+        }
+      ]
+    }
+  ]
+}
