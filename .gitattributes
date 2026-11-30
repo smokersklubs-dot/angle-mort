@@ -1,4 +1,5 @@
-* text=auto
+# Preserve original source bytes, including historical text line endings.
+* -text
 *.mp4 binary
 *.mov binary
 *.wav binary
