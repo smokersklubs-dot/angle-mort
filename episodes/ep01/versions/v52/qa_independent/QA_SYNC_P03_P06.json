@@ -1,0 +1,51 @@
+{
+  "version": "V52_SYNC_TESTS",
+  "method": "Inspection visuelle des contacts des deux clips Sync à12fps. Pas d'écoute audio effectuée ; synchronisme phonétique non certifié.",
+  "decisions": [
+    {
+      "shot": "P03",
+      "source": "synced/P03_SYNC_V52.mp4",
+      "status": "REJECT_TIMING_UNCHANGED",
+      "approved_voice_window": [
+        0.728,
+        1.422
+      ],
+      "observed_mouth_motion_approx": [
+        2.25,
+        3.917
+      ],
+      "mouth_closed_by_approx": 4,
+      "findings": [
+        "Carla garde la bouche au repos pendant la fenêtre de sa voix approuvée.",
+        "L'articulation reste dans la fenêtre tardive du brut Seedance ; le statut completed ne prouve pas la correction.",
+        "Identité, cadrage et vêtements de Carla préservés."
+      ],
+      "action": "Contrôler l'audio réellement envoyé et la sélection du visage avant d'étendre Sync aux autres plans Carla.",
+      "evidence": "qa/P03_sync_mouth.jpg"
+    },
+    {
+      "shot": "P06",
+      "source": "synced/P06_SYNC_V52.mp4",
+      "status": "TIMING_ENVELOPE_IMPROVED_GRILLZ_UNVERIFIED",
+      "approved_voice_window": [
+        0.745,
+        2.155
+      ],
+      "observed_mouth_motion_approx": [
+        0.667,
+        2.083
+      ],
+      "mouth_closed_by_approx": 2.167,
+      "findings": [
+        "Ouverture anticipée d'environ0,078s puis articulation et fermeture cohérentes avec la fenêtre approuvée.",
+        "Bouche au repos après2,167s jusqu'à la fin.",
+        "Lèvres et mâchoire mobiles, sans bloc doré fixe observé ; identité et tenue conservées.",
+        "Les petites zones dentaires visibles restent pâles et peu définies ; la couleur or et la rangée inférieure ne sont pas validées.",
+        "La liaison des dents inférieures à la mâchoire n'est pas démontrable dans les images disponibles."
+      ],
+      "action": "Écoute image/voix puis contrôle de texture dentaire avant validation cinéma ; ne pas considérer la disparition du bloc fixe comme une preuve de conservation des grillz.",
+      "evidence": "qa/P06_sync_mouth.jpg"
+    }
+  ],
+  "extension_recommendation": "Ne pas généraliser aux plans Carla tant que la sélection/entrée P03 n'est pas corrigée. P06 confirme l'utilité possible du traitement pour le timing, sous réserve de texture et de contrôle audio."
+}

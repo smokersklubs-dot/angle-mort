@@ -1,0 +1,106 @@
+{
+  "output": "/workspace/scratch/4919db443c25/angle_mort/v52/outputs/ANGLE_MORT_MARVIN_AVANT_APRES_V52.mp4",
+  "result": "PASS_TECHNICAL_AND_VISUAL_COMPARISON_LAYOUT",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": "24/1",
+    "frames": 226,
+    "duration": 9.416667,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "color_space": "bt709",
+    "faststart": true
+  },
+  "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "sample_rate": "48000",
+    "duration": 9.416,
+    "stream_count": 1,
+    "decoded_sample_frames_including_codec_padding": 452608,
+    "approved_pcm_sample_frames": 452000,
+    "aac_roundtrip_channel_correlations": [
+      0.9998984923856312,
+      0.99993717107956
+    ],
+    "aac_roundtrip_best_lag_samples_within_200": 0,
+    "peak_decoded_float": 0.8456164002418518,
+    "clipped_samples_abs_gt_1": 0,
+    "perceptual_listen_performed": false
+  },
+  "decode_exit_code": 0,
+  "decoder_stderr": "",
+  "visual_frames_extracted": [
+    0,
+    30,
+    51,
+    52,
+    59,
+    60,
+    66,
+    72,
+    84,
+    109,
+    134,
+    158,
+    159,
+    177,
+    178,
+    192,
+    215,
+    216,
+    225
+  ],
+  "visual_scope": "Actual encoded frames across all three segments, all segment boundaries, original M2 cut to Carla, and both sides of original P06 camera cuts at local frames 19 and 57.",
+  "limitations": [
+    "This is a comparison supplement, not a full-episode export.",
+    "Cropped enlargements only assist inspection; the complete cinema images above retain original framing and camera changes.",
+    "No phoneme-by-phoneme or perceptual audio certification is claimed."
+  ],
+  "source_camera_cut_validation": {
+    "M2": {
+      "expected_local_frames": [
+        52
+      ],
+      "actual_local_frames": [
+        52
+      ],
+      "match": true,
+      "frame_count": 60
+    },
+    "P04": {
+      "expected_local_frames": [],
+      "actual_local_frames": [],
+      "match": true,
+      "frame_count": 99
+    },
+    "P06": {
+      "expected_local_frames": [
+        19,
+        57
+      ],
+      "actual_local_frames": [
+        19,
+        57
+      ],
+      "match": true,
+      "frame_count": 67
+    }
+  },
+  "output_bytes": 3290233,
+  "output_sha256": "74e226ded22c84c1e440e6e5588b9977d3f0e1f6193b2a257b36c71f92b4ca6f",
+  "visual_review_completed": true,
+  "visual_findings": [
+    "Actual encoded full-frame layout and all 19 extracted mouth panels reviewed; labels readable and both full cinema frames retained.",
+    "P04 source mouth stays inside the tracked enlargement through initial movement and the end of the shot; original dark exposure retained without color or contrast correction.",
+    "P06 source mouth centered in each of the three original camera regions; both sides of local cuts 18/19 and 56/57 reviewed.",
+    "At M2 local 52 the original cut to Carla remains visible above and the left detail panel honestly states Marvin is off screen; no frozen substitute.",
+    "After sources remain pilot M2, P04 Sync, and P06 HD aligned; no new generation, mouth paint, sharpening or geometric warp applied by this comparison."
+  ],
+  "qa_contact_sheets": [
+    "/workspace/scratch/4919db443c25/angle_mort/v52/qa_comparison/COMPARAISON_FINAL_CONTACT.jpg",
+    "/workspace/scratch/4919db443c25/angle_mort/v52/qa_comparison/COMPARAISON_MOUTH_QA_PAGE_1.jpg",
+    "/workspace/scratch/4919db443c25/angle_mort/v52/qa_comparison/COMPARAISON_MOUTH_QA_PAGE_2.jpg"
+  ]
+}

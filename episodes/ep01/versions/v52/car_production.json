@@ -1,0 +1,140 @@
+{
+  "requests": [
+    {
+      "index": 8,
+      "shot": "DYLAN_BASE",
+      "source_start": 42.875,
+      "edit_duration": 6.625,
+      "reaction_source_range": [
+        7.833333333333333,
+        12
+      ],
+      "params": {
+        "model": "seedance_2_5",
+        "mode": "omni_reference",
+        "count": 1,
+        "duration": 12,
+        "resolution": "720p",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "9fdf7c93-6633-4065-89a4-2c3a02d92bfd"
+          },
+          {
+            "role": "audio",
+            "value": "6694d307-942f-4f5c-b252-e2b3a9fa80cb"
+          }
+        ],
+        "prompt": "ANGLE MORT Episode 1. One continuous photorealistic cinematic interior shot, exactly the supplied first frame. Preserve this exact Dylan face, braided hairstyle, diamond stud earring, black tracksuit with pale piping, seated pose and body. This is the same work van as the reference: gray fabric passenger bench seat, pale high utilitarian ceiling, tall near-vertical window, simple gray plastic door. Preserve the exact van cabin and pale exterior in the image. No luxury car interior, ambient LED strip, leather sports seat, new objects or wardrobe change. Fixed camera and composition, no cut, pan, orbit, zoom or reframing.\nAnimate Dylan's mouth to the attached APPROVED French voice. Initial silence: his mouth is closed and relaxed. At 0.925 to 2.685 seconds he says exactly once, with the original performance: « On va pas faire le port avec ça. » His lips visibly articulate, including full lip closure for P; natural lower jaw movement, normal individual teeth. He remains looking toward the front/driver on screen left. Return lips gently closed by 3 seconds, then stay silent, mouth relaxed, until 12 seconds. During the long silence keep only subtle natural breathing and occasional brief blinks, a restrained worried expression. No added line, no muttering, no smile, no hand gesture, no looking at camera. Preserve his identity, grain and original photographic proportions. No subtitles, text, music or new sound effects."
+      }
+    },
+    {
+      "index": 9,
+      "shot": "JI_BASE",
+      "source_start": 56.041666666666664,
+      "edit_duration": 17,
+      "params": {
+        "model": "seedance_2_5",
+        "mode": "omni_reference",
+        "count": 1,
+        "duration": 17,
+        "resolution": "720p",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "59ca3ff5-1b15-444d-8bfd-16e5eff29edf"
+          },
+          {
+            "role": "audio",
+            "value": "b4467e37-9283-4480-88da-2e6be9f6e11c"
+          }
+        ],
+        "prompt": "ANGLE MORT Episode 1. One continuous photorealistic cinematic close side-profile shot of the van driver Ji, exactly the supplied first frame. Keep this exact older man's facial identity, short hair, beard and moustache, glasses with gold hinges, black clothing, skin texture and proportions. The camera is locked, viewing him from the passenger side. Keep his face on the left looking forward/right toward the road throughout. Preserve the supplied utilitarian van cabin, plain steering wheel, gray simple dashboard, pale tall windscreen, lighting and exterior. No modern luxury interior, new objects, posture change, camera move, cut, zoom or orbit.\nUse the attached approved French voice and its exact silences and cadence. He is silent from 0.00 until about 5.258 seconds, lips gently closed and still at rest. At about 5.258 to 8.146 seconds Ji alone says exactly once: « Si on tourne pour rien, on finit à pied. » Articulate naturally and visibly in precise synchrony, with complete lip contact on P and natural lower jaw motion. Lips return gently together by about 8.4 seconds and remain closed at rest until 17 seconds. Never flap his mouth before or after the sentence. Only quiet breathing and occasional brief blink, minimal natural driver motion. Keep his attention on the road. No added words, no smile, no new gesture, no subtitle, no music, no new sound effect. Preserve believable photographic identity and the exact shot."
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "shot": "DYLAN_BASE",
+      "index": 8,
+      "result": {
+        "cost": {
+          "credits": 84,
+          "credits_exact": 84
+        },
+        "adjustments": {
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "audio_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          }
+        },
+        "quote_ref": "quote:Cp6SE_GvEYgKC88GpJ7dRw"
+      }
+    },
+    {
+      "shot": "JI_BASE",
+      "index": 9,
+      "result": {
+        "cost": {
+          "credits": 119,
+          "credits_exact": 119
+        },
+        "adjustments": {
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "audio_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          }
+        },
+        "quote_ref": "quote:X861Tq76NLE4ISxXwgjWuA"
+      }
+    }
+  ],
+  "submissions": {
+    "jobs": [
+      {
+        "index": 8,
+        "job_id": "67004fba-8b31-4aff-bd20-e05139a5f0dc",
+        "status": "pending",
+        "adjustments": {
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "audio_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          }
+        }
+      },
+      {
+        "index": 9,
+        "status": "submission_failed",
+        "error": "seedance_2_5 backend request failed (422): Could not determine the duration of a Seedance 2.5 reference audio clip",
+        "adjustments": {
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "audio_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          }
+        }
+      }
+    ],
+    "submitted_count": 1,
+    "failed_count": 1,
+    "references_read": [
+      {
+        "ref": "quote:Cp6SE_GvEYgKC88GpJ7dRw",
+        "chars": 1729,
+        "sha256": "df2b5d7b551ac411d201811bbb0d15196cdb1d4a43af32f2d3994d2f2453c3d1"
+      },
+      {
+        "ref": "quote:X861Tq76NLE4ISxXwgjWuA",
+        "chars": 1732,
+        "sha256": "2dea26a43d1974467da51a1c751da46f0831beb28316a56bf186ca9f873571ab"
+      }
+    ]
+  }
+}

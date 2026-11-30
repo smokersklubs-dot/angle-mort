@@ -1,0 +1,459 @@
+{
+  "schema_version": 1,
+  "episode": "ANGLE MORT E01",
+  "version": "V52",
+  "fps": 24,
+  "total_frames": 3600,
+  "duration_seconds": 150,
+  "frame_ranges": "zero-based, start inclusive, end exclusive; native source fps must be 24",
+  "source_root": "angle_mort",
+  "inputs": {
+    "ORIGINAL_YT": "sources/ANGLE_MORT_EP01_YOUTUBE_16x9_V49.mp4",
+    "ORIGINAL_VERTICAL": "archive_sources/ANGLE_MORT_EP01_TIKTOK_9x16_V49.mp4",
+    "DYLAN": "v52/synced/DYLAN_SYNC_V52.mp4",
+    "JI": "v52/synced/JI_SYNC_V52.mp4",
+    "WATCH": "qa_v52/WATCH_SOURCE_CROP_UTILITAIRE_V52.mp4",
+    "S06": "qa_v52/FINAL_S06_CONSOLE_V52.mp4",
+    "P02": "outputs/ANGLE_MORT_MARVIN_S08_M2_ESSAI_V51.mp4",
+    "P04": "v52/synced/P04_SYNC_V52.mp4",
+    "P06": "v52/synced/P06_SYNC_V52.mp4",
+    "P01": "v52/synced/P01_ALIGNED_SYNC_V52.mp4",
+    "P03": "v52/synced/P03_ALIGNED_SYNC_V52.mp4",
+    "P05": "v52/synced/P05_ALIGNED_SYNC_V52.mp4",
+    "P07": "v52/synced/P07_ALIGNED_SYNC_V52.mp4",
+    "P08": "v52/synced/P08_ALIGNED_SYNC_V52.mp4"
+  },
+  "audio_master": {
+    "path": "sources/ANGLE_MORT_EP01_YOUTUBE_16x9_V49.mp4",
+    "stream": "a:0",
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "copy_packets": true,
+    "copy_packet_timestamps": true,
+    "source_audio_from_retakes_used": false,
+    "expected_source_sha256": "558169c346047a6cead6f547b1326255dd966db4b01a054ceb8f239001d22dfd"
+  },
+  "soft_subtitles": {
+    "default": false,
+    "source": "audio_master",
+    "stream": "s:0",
+    "mode": "copy mov_text when --soft-subs"
+  },
+  "formats": {
+    "youtube": {
+      "width": 1280,
+      "height": 720,
+      "crf": 18,
+      "filename": "ANGLE_MORT_EP01_YOUTUBE_16x9_V52.mp4"
+    },
+    "tiktok": {
+      "width": 1080,
+      "height": 1920,
+      "crf": 19,
+      "filename": "ANGLE_MORT_EP01_TIKTOK_9x16_V52.mp4"
+    }
+  },
+  "encoding": {
+    "codec": "libx264",
+    "preset": "fast",
+    "profile": "high",
+    "level": "4.1",
+    "pixel_format": "yuv420p",
+    "threads": 2,
+    "gop": 48,
+    "bframes": 2,
+    "video_track_timescale": 12288,
+    "range": "tv",
+    "matrix": "bt709",
+    "primaries": "bt709",
+    "transfer": "bt709",
+    "faststart": true
+  },
+  "decisions": [
+    {
+      "id": "watch_vertical_crop",
+      "requested_x": 470,
+      "selected_x": 100,
+      "crop": [
+        100,
+        0,
+        405,
+        720
+      ],
+      "reason": "The specified WATCH source is already enlarged; x470 excludes the watch face. x100 preserves it at start, middle and last frame.",
+      "evidence": "v52/qa_independent/WATCH_TIKTOK_CROP_X100.jpg",
+      "approved_by_parent": true
+    },
+    {
+      "id": "input_selection",
+      "note": "Default input names identify candidates, not artistic approval. Parent chooses final Dylan, Ji, P04/M4 and P06/M6 through overrides before the render go."
+    }
+  ],
+  "segments": [
+    {
+      "id": "ORIGINAL_0000_1029",
+      "input": "ORIGINAL_YT",
+      "camera": "original",
+      "source_start_frame": 0,
+      "source_end_frame": 1029,
+      "frames": 1029,
+      "timeline_start_frame": 0,
+      "timeline_end_frame": 1029,
+      "tiktok": {
+        "mode": "original_vertical",
+        "input": "ORIGINAL_VERTICAL",
+        "source_start_frame": 0
+      }
+    },
+    {
+      "id": "DYLAN_DIALOGUE",
+      "input": "DYLAN",
+      "camera": "Dylan",
+      "source_start_frame": 0,
+      "source_end_frame": 159,
+      "frames": 159,
+      "timeline_start_frame": 1029,
+      "timeline_end_frame": 1188,
+      "tiktok": {
+        "mode": "crop",
+        "width": 405,
+        "height": 720,
+        "y": 0,
+        "exact": 1,
+        "parts": [
+          {
+            "start_frame": 0,
+            "end_frame": 159,
+            "x": 680
+          }
+        ]
+      }
+    },
+    {
+      "id": "WATCH_INSERT",
+      "input": "WATCH",
+      "camera": "insert",
+      "source_start_frame": 0,
+      "source_end_frame": 57,
+      "frames": 57,
+      "timeline_start_frame": 1188,
+      "timeline_end_frame": 1245,
+      "tiktok": {
+        "mode": "crop",
+        "width": 405,
+        "height": 720,
+        "y": 0,
+        "exact": 1,
+        "parts": [
+          {
+            "start_frame": 0,
+            "end_frame": 57,
+            "x": 100
+          }
+        ]
+      }
+    },
+    {
+      "id": "DYLAN_REACTION",
+      "input": "DYLAN",
+      "camera": "Dylan",
+      "source_start_frame": 188,
+      "source_end_frame": 288,
+      "frames": 100,
+      "timeline_start_frame": 1245,
+      "timeline_end_frame": 1345,
+      "tiktok": {
+        "mode": "crop",
+        "width": 405,
+        "height": 720,
+        "y": 0,
+        "exact": 1,
+        "parts": [
+          {
+            "start_frame": 0,
+            "end_frame": 100,
+            "x": 680
+          }
+        ]
+      }
+    },
+    {
+      "id": "JI_DIALOGUE",
+      "input": "JI",
+      "camera": "Ji",
+      "source_start_frame": 0,
+      "source_end_frame": 408,
+      "frames": 408,
+      "timeline_start_frame": 1345,
+      "timeline_end_frame": 1753,
+      "tiktok": {
+        "mode": "crop",
+        "width": 405,
+        "height": 720,
+        "y": 0,
+        "exact": 1,
+        "parts": [
+          {
+            "start_frame": 0,
+            "end_frame": 408,
+            "x": 276
+          }
+        ]
+      }
+    },
+    {
+      "id": "S06_CONSOLE",
+      "input": "S06",
+      "camera": "insert",
+      "source_start_frame": 0,
+      "source_end_frame": 240,
+      "frames": 240,
+      "timeline_start_frame": 1753,
+      "timeline_end_frame": 1993,
+      "tiktok": {
+        "mode": "crop",
+        "width": 405,
+        "height": 720,
+        "y": 0,
+        "exact": 1,
+        "parts": [
+          {
+            "start_frame": 0,
+            "end_frame": 240,
+            "x": 428
+          }
+        ]
+      }
+    },
+    {
+      "id": "ORIGINAL_1993_2352",
+      "input": "ORIGINAL_YT",
+      "camera": "original",
+      "source_start_frame": 1993,
+      "source_end_frame": 2352,
+      "frames": 359,
+      "timeline_start_frame": 1993,
+      "timeline_end_frame": 2352,
+      "tiktok": {
+        "mode": "original_vertical",
+        "input": "ORIGINAL_VERTICAL",
+        "source_start_frame": 1993
+      }
+    },
+    {
+      "id": "P01",
+      "input": "P01",
+      "camera": "A",
+      "source_start_frame": 0,
+      "source_end_frame": 291,
+      "frames": 291,
+      "timeline_start_frame": 2352,
+      "timeline_end_frame": 2643,
+      "tiktok": {
+        "mode": "crop",
+        "width": 405,
+        "height": 720,
+        "y": 0,
+        "exact": 1,
+        "parts": [
+          {
+            "start_frame": 0,
+            "end_frame": 180,
+            "x": 128
+          },
+          {
+            "start_frame": 180,
+            "end_frame": 291,
+            "x": 824
+          }
+        ]
+      }
+    },
+    {
+      "id": "P02",
+      "input": "P02",
+      "camera": "M",
+      "source_start_frame": 0,
+      "source_end_frame": 60,
+      "frames": 60,
+      "timeline_start_frame": 2643,
+      "timeline_end_frame": 2703,
+      "tiktok": {
+        "mode": "crop",
+        "width": 405,
+        "height": 720,
+        "y": 0,
+        "exact": 1,
+        "parts": [
+          {
+            "start_frame": 0,
+            "end_frame": 60,
+            "x": 244
+          }
+        ]
+      }
+    },
+    {
+      "id": "P03",
+      "input": "P03",
+      "camera": "C",
+      "source_start_frame": 0,
+      "source_end_frame": 111,
+      "frames": 111,
+      "timeline_start_frame": 2703,
+      "timeline_end_frame": 2814,
+      "tiktok": {
+        "mode": "crop",
+        "width": 405,
+        "height": 720,
+        "y": 0,
+        "exact": 1,
+        "parts": [
+          {
+            "start_frame": 0,
+            "end_frame": 111,
+            "x": 760
+          }
+        ]
+      }
+    },
+    {
+      "id": "P04",
+      "input": "P04",
+      "camera": "M",
+      "source_start_frame": 0,
+      "source_end_frame": 99,
+      "frames": 99,
+      "timeline_start_frame": 2814,
+      "timeline_end_frame": 2913,
+      "tiktok": {
+        "mode": "crop",
+        "width": 405,
+        "height": 720,
+        "y": 0,
+        "exact": 1,
+        "parts": [
+          {
+            "start_frame": 0,
+            "end_frame": 99,
+            "x": 244
+          }
+        ]
+      }
+    },
+    {
+      "id": "P05",
+      "input": "P05",
+      "camera": "C",
+      "source_start_frame": 0,
+      "source_end_frame": 121,
+      "frames": 121,
+      "timeline_start_frame": 2913,
+      "timeline_end_frame": 3034,
+      "tiktok": {
+        "mode": "crop",
+        "width": 405,
+        "height": 720,
+        "y": 0,
+        "exact": 1,
+        "parts": [
+          {
+            "start_frame": 0,
+            "end_frame": 121,
+            "x": 760
+          }
+        ]
+      }
+    },
+    {
+      "id": "P06",
+      "input": "P06",
+      "camera": "M",
+      "source_start_frame": 0,
+      "source_end_frame": 67,
+      "frames": 67,
+      "timeline_start_frame": 3034,
+      "timeline_end_frame": 3101,
+      "tiktok": {
+        "mode": "crop",
+        "width": 405,
+        "height": 720,
+        "y": 0,
+        "exact": 1,
+        "parts": [
+          {
+            "start_frame": 0,
+            "end_frame": 67,
+            "x": 244
+          }
+        ]
+      }
+    },
+    {
+      "id": "P07",
+      "input": "P07",
+      "camera": "C",
+      "source_start_frame": 0,
+      "source_end_frame": 181,
+      "frames": 181,
+      "timeline_start_frame": 3101,
+      "timeline_end_frame": 3282,
+      "tiktok": {
+        "mode": "crop",
+        "width": 405,
+        "height": 720,
+        "y": 0,
+        "exact": 1,
+        "parts": [
+          {
+            "start_frame": 0,
+            "end_frame": 181,
+            "x": 760
+          }
+        ]
+      }
+    },
+    {
+      "id": "P08",
+      "input": "P08",
+      "camera": "A",
+      "source_start_frame": 0,
+      "source_end_frame": 318,
+      "frames": 318,
+      "timeline_start_frame": 3282,
+      "timeline_end_frame": 3600,
+      "tiktok": {
+        "mode": "crop",
+        "width": 405,
+        "height": 720,
+        "y": 0,
+        "exact": 1,
+        "parts": [
+          {
+            "start_frame": 0,
+            "end_frame": 126,
+            "x": 824
+          },
+          {
+            "start_frame": 126,
+            "end_frame": 318,
+            "x": 128
+          }
+        ]
+      }
+    }
+  ],
+  "archive_policy": {
+    "keep": [
+      "scripts/build_episode_v52.py",
+      "episode_v52_edl.json",
+      "final exports and QA report"
+    ],
+    "exclude": [
+      "render_work/",
+      "proofs/",
+      "individual QA frames"
+    ]
+  }
+}

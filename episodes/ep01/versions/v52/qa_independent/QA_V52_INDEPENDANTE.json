@@ -1,0 +1,319 @@
+{
+  "version": "V52",
+  "reviewer": "inventaire_sources",
+  "scope": "Revue visuelle indépendante des bruts P01/P03/P05/P06/P07/P08 ; P04 contrôlé séparément par root.",
+  "method": {
+    "video": "H264 1280x720 24fps",
+    "inspection": "Contacts du cadre entier à1fps et des visages à4fps, P03/P06 à8fps. Toutes les images listées ont été vues.",
+    "timebase": "Secondes locales du brut ; bornes visuelles approximatives ±0,125 à0,25s. Les fenêtres approuvées viennent de production_plan.json.",
+    "audio_listened": false,
+    "phoneme_sync_certified": false,
+    "limitations": "L'écoute avec l'audio approuvé et la vérification phonétique image/son restent nécessaires. Les détails des dents du bas ne sont pas résolus dans ces plans."
+  },
+  "overall": {
+    "identity": "Visages cohérents avec les premières images cinéma et entre les six nouveaux plans, sans nouvelle validation MASTER.",
+    "wardrobe": "Polo noir, chaînes, locks de Marvin ; blazer/top beiges, grandes boucles et queue de locks de Carla conservés.",
+    "geography": "Marvin gauche, Carla droite ; champ/contrechamp M/C respectant le même axe. Pas de coupe ni déplacement de caméra visible dans les contacts.",
+    "raws_ready_for_final": false,
+    "blocking_reasons": [
+      "Recalage des articulations sur l'audio approuvé à faire ; les silences demandés ne sont pas respectés dans plusieurs bruts.",
+      "Conservation de grillz réellement dorés et des dents du bas non validée sur P01/P06. Les dents visibles sont très pâles et les rangées peu définies."
+    ]
+  },
+  "shots": [
+    {
+      "shot": "P01",
+      "camera": "A",
+      "approved_intervals": [
+        {
+          "speaker": "Marvin",
+          "start": 3.582,
+          "end": 6.585
+        },
+        {
+          "speaker": "Carla",
+          "start": 8.169,
+          "end": 11.141
+        }
+      ],
+      "observed_intervals": [
+        {
+          "speaker": "Marvin",
+          "start_approx": 3.375,
+          "end_approx": 6.125,
+          "closed_by_approx": 6.25
+        },
+        {
+          "speaker": "Carla",
+          "start_approx": 7.25,
+          "end_approx": 11.5,
+          "closed_by_approx": 11.75
+        }
+      ],
+      "checks": {
+        "before_rest": true,
+        "after_rest": true,
+        "speaker_listening_mouth_quiet": "Marvin reste au repos pendant la réponse de Carla.",
+        "lips_mobile": true,
+        "jaw_mobile": true,
+        "fixed_gold_block": "Non observé.",
+        "gold_grillz": "Non validés : dents supérieures très pâles à3,5–4,0s et5,5s ; l'or n'est pas nettement lisible.",
+        "lower_teeth_attached_to_jaw": "Non vérifiable dans le plan large."
+      },
+      "defects": [
+        {
+          "severity": "major",
+          "range": [
+            3.375,
+            6.25
+          ],
+          "detail": "Marvin démarre légèrement avant la fenêtre approuvée et ferme sa bouche avant la fin prévue de sa réplique."
+        },
+        {
+          "severity": "major",
+          "range": [
+            7.25,
+            11.75
+          ],
+          "detail": "Carla commence ses formes labiales avant8,169s et conserve des mouvements après11,141s : recaler son intervention séparément."
+        },
+        {
+          "severity": "review_required",
+          "range": [
+            3.5,
+            5.5
+          ],
+          "detail": "Vérifier la conservation de grillz dorés : la dentition visible ressemble à une dentition claire dans ces images."
+        }
+      ],
+      "evidence": [
+        "qa_independent/P01_full.jpg",
+        "qa_independent/P01_Mface.jpg",
+        "qa_independent/P01_Cface.jpg"
+      ],
+      "verdict": "Recalage temporel et contrôle grillz avant retenue."
+    },
+    {
+      "shot": "P03",
+      "camera": "C",
+      "approved_intervals": [
+        {
+          "speaker": "Carla",
+          "start": 0.728,
+          "end": 1.422
+        }
+      ],
+      "observed_intervals": [
+        {
+          "speaker": "Carla",
+          "start_approx": 2.25,
+          "end_approx": 3.875,
+          "closed_by_approx": 4
+        }
+      ],
+      "checks": {
+        "before_rest": true,
+        "after_rest": true,
+        "lips_mobile": true,
+        "identity_stable": true
+      },
+      "defects": [
+        {
+          "severity": "blocking",
+          "range": [
+            0.728,
+            3.875
+          ],
+          "detail": "Bouche au repos durant toute la fenêtre de la voix approuvée, puis articulation tardive vers2,25–3,875s. Le brut ne peut pas être posé directement sur « Faut voir » ; raccourcir/recaler son geste oral et recontrôler avec la voix."
+        }
+      ],
+      "evidence": [
+        "qa_independent/P03_full.jpg",
+        "qa_independent/P03_Cface.jpg"
+      ],
+      "verdict": "Brut hors synchronisation ; correction indispensable."
+    },
+    {
+      "shot": "P05",
+      "camera": "C",
+      "approved_intervals": [
+        {
+          "speaker": "Carla",
+          "start": 1.136,
+          "end": 3.706
+        }
+      ],
+      "observed_intervals": [
+        {
+          "speaker": "Carla",
+          "start_approx": 1.625,
+          "end_approx": 3.875,
+          "closed_by_approx": 4
+        }
+      ],
+      "checks": {
+        "before_rest": true,
+        "after_rest": true,
+        "lips_mobile": true,
+        "identity_stable": true
+      },
+      "defects": [
+        {
+          "severity": "major",
+          "range": [
+            1.136,
+            4
+          ],
+          "detail": "Ouverture visible retardée d'environ0,4–0,5s ; fermeture légèrement tardive. Pause labiale visible vers2,5–2,75s à rapprocher de la pause réelle entre les deux phrases."
+        }
+      ],
+      "evidence": [
+        "qa_independent/P05_full.jpg",
+        "qa_independent/P05_Cface.jpg"
+      ],
+      "verdict": "Visuellement exploitable sous réserve de recalage et écoute."
+    },
+    {
+      "shot": "P06",
+      "camera": "M",
+      "approved_intervals": [
+        {
+          "speaker": "Marvin",
+          "start": 0.745,
+          "end": 2.155
+        }
+      ],
+      "observed_intervals": [
+        {
+          "speaker": "Marvin",
+          "start_approx": 1.375,
+          "end_approx": 2.5,
+          "closed_by_approx": 2.625
+        }
+      ],
+      "checks": {
+        "before_rest": true,
+        "after_rest": true,
+        "lips_mobile": true,
+        "jaw_mobile": true,
+        "fixed_gold_block": "Non observé.",
+        "gold_grillz": "Non validés : petits reflets supérieurs blanchâtres vers1,5/1,625/2,5s ; or et rangée inférieure insuffisamment lisibles.",
+        "lower_teeth_attached_to_jaw": "Non vérifiable sur les images.",
+        "gaze": "Tête et regard orientés vers Carla, mais paupières souvent très basses."
+      },
+      "defects": [
+        {
+          "severity": "major",
+          "range": [
+            0.745,
+            2.625
+          ],
+          "detail": "Lèvres presque immobiles jusqu'à~1,375s, soit environ0,63s après le départ approuvé. Articulation principale1,5–2,5s ; fermer plus tôt après recalage."
+        },
+        {
+          "severity": "review_required",
+          "range": [
+            1.5,
+            2.5
+          ],
+          "detail": "Ne pas valider le critère grillz sur la seule disparition du bloc fixe : l'or et le lien des dents du bas à la mâchoire ne sont pas démontrés."
+        },
+        {
+          "severity": "minor",
+          "range": [
+            0,
+            2.125
+          ],
+          "detail": "Paupières très abaissées, notamment0,25–0,5s et1,5–2,0s ; vérifier le jeu du regard en lecture continue."
+        }
+      ],
+      "evidence": [
+        "qa_independent/P06_full.jpg",
+        "qa_independent/P06_Mface.jpg",
+        "qa_independent/P06_1p25.png"
+      ],
+      "verdict": "Recalage requis ; grillz et regard à revoir avant retenue."
+    },
+    {
+      "shot": "P07",
+      "camera": "C",
+      "approved_intervals": [
+        {
+          "speaker": "Carla",
+          "start": 0.771,
+          "end": 2.873
+        }
+      ],
+      "observed_intervals": [
+        {
+          "speaker": "Carla",
+          "start_approx": 0.375,
+          "end_approx": 2.125,
+          "closed_by_approx": 2.25
+        }
+      ],
+      "checks": {
+        "before_rest": true,
+        "after_rest": true,
+        "lips_mobile": true,
+        "identity_stable": true
+      },
+      "defects": [
+        {
+          "severity": "major",
+          "range": [
+            0.375,
+            2.873
+          ],
+          "detail": "Articulation en avance sur la voix approuvée, fin du geste oral vers2,125s contre une voix allant à2,873s. Lèvres ensuite fermées/pincées puis détendues ; pas de deuxième réplique visible."
+        }
+      ],
+      "evidence": [
+        "qa_independent/P07_full.jpg",
+        "qa_independent/P07_Cface.jpg"
+      ],
+      "verdict": "Visuellement exploitable sous réserve de décalage/allongement de l'articulation et écoute."
+    },
+    {
+      "shot": "P08",
+      "camera": "A",
+      "approved_intervals": [
+        {
+          "speaker": "Carla",
+          "start": 2.713,
+          "end": 3.956
+        }
+      ],
+      "observed_intervals": [
+        {
+          "speaker": "Carla",
+          "start_approx": 2.25,
+          "end_approx": 3.5,
+          "closed_by_approx": 3.75
+        }
+      ],
+      "checks": {
+        "before_rest": true,
+        "after_rest": true,
+        "lips_mobile": true,
+        "marvin_silent": true,
+        "positions_stable": true
+      },
+      "defects": [
+        {
+          "severity": "major",
+          "range": [
+            2.25,
+            3.956
+          ],
+          "detail": "Mouvement de Carla environ0,45–0,5s en avance sur la fenêtre approuvée ; durée visuelle proche de celle de la phrase. Recaler vers la droite puis préserver la longue écoute silencieuse."
+        }
+      ],
+      "evidence": [
+        "qa_independent/P08_full.jpg",
+        "qa_independent/P08_Cface.jpg"
+      ],
+      "verdict": "Visuellement exploitable sous réserve de recalage et écoute."
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "version": "V52",
+  "jobs": [
+    {
+      "index": 1,
+      "job_id": "7c2104fe-d685-47b3-9111-7018a409e48d",
+      "status": "completed",
+      "type": "video",
+      "model": "seedance_2_5",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_001512_7c2104fe-d685-47b3-9111-7018a409e48d.mp4",
+      "purpose": "P01 base",
+      "quoted_credits": 91
+    },
+    {
+      "index": 2,
+      "job_id": "21a2a492-93f6-4c3e-9154-27b4c2401c39",
+      "status": "completed",
+      "type": "video",
+      "model": "seedance_2_5",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_001513_21a2a492-93f6-4c3e-9154-27b4c2401c39.mp4",
+      "purpose": "P03 base",
+      "quoted_credits": 35
+    },
+    {
+      "index": 3,
+      "job_id": "49c7af4a-af7f-47e0-9b8a-28c28ebec617",
+      "status": "completed",
+      "type": "video",
+      "model": "seedance_2_5",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_001512_49c7af4a-af7f-47e0-9b8a-28c28ebec617.mp4",
+      "purpose": "P04 base",
+      "quoted_credits": 35
+    },
+    {
+      "index": 4,
+      "job_id": "3ec16b03-04ee-485c-ba57-105a7822bdf7",
+      "status": "completed",
+      "type": "video",
+      "model": "seedance_2_5",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_001514_3ec16b03-04ee-485c-ba57-105a7822bdf7.mp4",
+      "purpose": "P05 base",
+      "quoted_credits": 42
+    },
+    {
+      "index": 5,
+      "job_id": "c76781b7-e2cc-4a45-8a77-a60c3315be5d",
+      "status": "completed",
+      "type": "video",
+      "model": "seedance_2_5",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_001513_c76781b7-e2cc-4a45-8a77-a60c3315be5d.mp4",
+      "purpose": "P06 base",
+      "quoted_credits": 28
+    },
+    {
+      "index": 6,
+      "job_id": "6ad5b056-6309-4031-9b32-ce11e84cbac8",
+      "status": "completed",
+      "type": "video",
+      "model": "seedance_2_5",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_001512_6ad5b056-6309-4031-9b32-ce11e84cbac8.mp4",
+      "purpose": "P07 base",
+      "quoted_credits": 56
+    },
+    {
+      "index": 7,
+      "job_id": "63cd277c-bde0-43b9-ad79-a52383687b09",
+      "status": "completed",
+      "type": "video",
+      "model": "seedance_2_5",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_001517_63cd277c-bde0-43b9-ad79-a52383687b09.mp4",
+      "purpose": "P08 base",
+      "quoted_credits": 98
+    },
+    {
+      "index": 8,
+      "job_id": "67004fba-8b31-4aff-bd20-e05139a5f0dc",
+      "status": "completed",
+      "type": "video",
+      "model": "seedance_2_5",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_004553_67004fba-8b31-4aff-bd20-e05139a5f0dc.mp4",
+      "purpose": "Dylan base",
+      "quoted_credits": 84
+    },
+    {
+      "index": 9,
+      "job_id": "c6d0f007-fdc1-4753-a0d2-2dfa72f35c1a",
+      "status": "completed",
+      "type": "video",
+      "model": "seedance_2_5",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_004631_c6d0f007-fdc1-4753-a0d2-2dfa72f35c1a.mp4",
+      "purpose": "Ji base",
+      "quoted_credits": 119
+    },
+    {
+      "index": 10,
+      "job_id": "14a45630-f0f8-4c8b-9486-5d7cab9501a2",
+      "status": "completed",
+      "type": "video",
+      "model": "sync_so",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_004444_14a45630-f0f8-4c8b-9486-5d7cab9501a2.mp4",
+      "purpose": "P03 Sync point",
+      "quoted_credits": 18.15
+    },
+    {
+      "index": 11,
+      "job_id": "6d085d5b-b416-4939-8b06-89daf615dbdb",
+      "status": "completed",
+      "type": "video",
+      "model": "sync_so",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_004444_6d085d5b-b416-4939-8b06-89daf615dbdb.mp4",
+      "purpose": "P06 Sync point",
+      "quoted_credits": 14.55
+    },
+    {
+      "index": 12,
+      "job_id": "fb9ccd39-c27c-4cc5-8407-22633d187fb4",
+      "status": "completed",
+      "type": "video",
+      "model": "sync_so",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_005414_fb9ccd39-c27c-4cc5-8407-22633d187fb4.mp4",
+      "purpose": "P03 Sync bounding boxes",
+      "quoted_credits": 18.15
+    },
+    {
+      "index": 13,
+      "job_id": "ef2960eb-1d27-4527-a533-1ab3b544d00c",
+      "status": "completed",
+      "type": "video",
+      "model": "sync_so",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_005619_ef2960eb-1d27-4527-a533-1ab3b544d00c.mp4",
+      "purpose": "P04 Sync",
+      "quoted_credits": 18.15
+    },
+    {
+      "index": 14,
+      "job_id": "b70ccea9-6dc4-4f88-9ad9-d2cc8b6acc9d",
+      "status": "completed",
+      "type": "video",
+      "model": "sync_so",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_005620_b70ccea9-6dc4-4f88-9ad9-d2cc8b6acc9d.mp4",
+      "purpose": "Dylan Sync first",
+      "quoted_credits": 43.35
+    },
+    {
+      "index": 15,
+      "job_id": "7027b811-3771-4486-b708-8b791e0021ad",
+      "status": "completed",
+      "type": "video",
+      "model": "sync_so",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_005620_7027b811-3771-4486-b708-8b791e0021ad.mp4",
+      "purpose": "Ji Sync first",
+      "quoted_credits": 61.35
+    },
+    {
+      "index": 16,
+      "job_id": "5e68934a-0c74-429a-a996-74915210209f",
+      "status": "completed",
+      "type": "video",
+      "model": "sync_so",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_010721_5e68934a-0c74-429a-a996-74915210209f.mp4",
+      "purpose": "P01 remap+Sync",
+      "quoted_credits": 46.8
+    },
+    {
+      "index": 17,
+      "job_id": "d0a3cb07-40c0-49e4-9e73-bfaaf412b7ba",
+      "status": "completed",
+      "type": "video",
+      "model": "sync_so",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_010721_d0a3cb07-40c0-49e4-9e73-bfaaf412b7ba.mp4",
+      "purpose": "P03 remap+Sync",
+      "quoted_credits": 18
+    },
+    {
+      "index": 18,
+      "job_id": "e02daf24-e88f-4744-b55f-19a4a15a016c",
+      "status": "completed",
+      "type": "video",
+      "model": "sync_so",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_010722_e02daf24-e88f-4744-b55f-19a4a15a016c.mp4",
+      "purpose": "P05 remap+Sync",
+      "quoted_credits": 21.6
+    },
+    {
+      "index": 19,
+      "job_id": "891ca3a0-a18d-48b7-8622-6a17c9e7b3de",
+      "status": "completed",
+      "type": "video",
+      "model": "sync_so",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_010721_891ca3a0-a18d-48b7-8622-6a17c9e7b3de.mp4",
+      "purpose": "P07 remap+Sync",
+      "quoted_credits": 28.8
+    },
+    {
+      "index": 20,
+      "job_id": "e69533b8-bb34-4dce-a73d-6647a73793db",
+      "status": "completed",
+      "type": "video",
+      "model": "sync_so",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_010720_e69533b8-bb34-4dce-a73d-6647a73793db.mp4",
+      "purpose": "P08 remap+Sync",
+      "quoted_credits": 50.4
+    },
+    {
+      "index": 21,
+      "job_id": "d985300c-7ada-425f-b620-6779f95c2bb4",
+      "status": "completed",
+      "type": "video",
+      "model": "seedance_2_5",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_011857_d985300c-7ada-425f-b620-6779f95c2bb4.mp4",
+      "purpose": "P06 HD gold MASTER",
+      "quoted_credits": 64
+    },
+    {
+      "index": 22,
+      "job_id": "7ff8e3bf-6e86-4cbd-8c76-bb567bba2421",
+      "status": "completed",
+      "type": "video",
+      "model": "sync_so",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_012515_7ff8e3bf-6e86-4cbd-8c76-bb567bba2421.mp4",
+      "purpose": "Dylan remap+Sync",
+      "quoted_credits": 43.2
+    },
+    {
+      "index": 23,
+      "job_id": "c3dde622-8f2e-4eb6-9bd9-b4dad8e7157d",
+      "status": "completed",
+      "type": "video",
+      "model": "sync_so",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_012515_c3dde622-8f2e-4eb6-9bd9-b4dad8e7157d.mp4",
+      "purpose": "Ji remap+Sync",
+      "quoted_credits": 61.2
+    },
+    {
+      "index": 24,
+      "job_id": "6e2cef37-0b9d-40e8-a43e-5779f39e9f4a",
+      "status": "completed",
+      "type": "video",
+      "model": "seedance_2_5",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_012743_6e2cef37-0b9d-40e8-a43e-5779f39e9f4a.mp4",
+      "purpose": "P01 HD gold MASTER",
+      "quoted_credits": 208
+    }
+  ],
+  "total_quoted_credits": 1303.7,
+  "includes_rejected_work_takes": true,
+  "all_generated_audio_discarded_for_final_exports": true,
+  "gallery_displayed_once": true
+}

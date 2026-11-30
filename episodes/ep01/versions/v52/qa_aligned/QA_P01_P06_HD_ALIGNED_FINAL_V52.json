@@ -1,0 +1,142 @@
+{
+  "decision": "ACCEPT_BOTH_HD_ALIGNED_CLIPS_FOR_ASSEMBLY",
+  "scope": "Contrôle visuel des parties utiles à monter : P01 n0–290 et P06 n0–66. Décodage technique de chaque fichier entier.",
+  "method": "Contacts de bouche échantillonnés et contrôle de toutes les images autour des débuts/fins de parole. Contrôle du cadre entier et des visages. Aucun nouvel appel de génération ni retouche effectués par cette QA.",
+  "audio_listened": false,
+  "phoneme_sync_certified": false,
+  "approved_final_audio": "Le parent réintègre le mix approuvé V49 ; ces deux fichiers image sont muets.",
+  "supersedes": "Le verdict P01 blanc/crème concernait le précédent P01_ALIGNED_SYNC_V52.mp4, pas ce nouveau P01_HD_MASTER_ALIGNED_V52.mp4.",
+  "clips": [
+    {
+      "shot": "P01",
+      "source": "/workspace/scratch/4919db443c25/angle_mort/v52/selected/P01_HD_MASTER_ALIGNED_V52.mp4",
+      "sha256": "4973b822388f9970a6b2abd8e8204e72491bcf85cca4d6516bfa1eb4f26e51e0",
+      "status": "ACCEPTED_FOR_ASSEMBLY_VISUAL_SCOPE",
+      "useful_frames": 291,
+      "useful_range_seconds": [
+        0,
+        12.125
+      ],
+      "technical": {
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "frames": 312,
+        "video_duration": 13.0,
+        "audio_stream_count": 0,
+        "full_decode_exit_code": 0,
+        "full_decode_stderr": "",
+        "faststart_moov_before_mdat": true
+      },
+      "visual": {
+        "gold": "L’or reste lisible sur les dents exposées en 720p, avec deux rangées transitoirement distinctes et occlusion variable par les lèvres. Aucun bloc fixe observé.",
+        "marvin_voice_window": [
+          3.582,
+          6.585
+        ],
+        "marvin_observed_opening_approx": 3.5833333333333335,
+        "marvin_end_shape_approx": 6.583333333333333,
+        "marvin_closed_range_approx": [
+          6.708333333333333,
+          6.791666666666667
+        ],
+        "carla_voice_window": [
+          8.169,
+          11.141
+        ],
+        "carla_observed_opening_range_approx": [
+          8.166666666666666,
+          8.208333333333334
+        ],
+        "carla_closed_range_approx": [
+          11.291666666666666,
+          11.333333333333334
+        ],
+        "silences": "Marvin reste au repos pendant Carla ; Carla écoute avant sa propre intervention. Aucun deuxième épisode de parole observé pendant les silences échantillonnés.",
+        "identity_camera": "Visages et tenues cohérents avec les cadres cinéma. Même caméra A, même axe et mêmes positions ; pas de coupe interne ou déplacement apparent."
+      },
+      "raw_hd_anchors": {
+        "source": "raw/P01_HD_MASTER_V52_RAW.mp4",
+        "from": [
+          0,
+          3.4583333333333335,
+          3.5416666666666665,
+          5.958333333333333,
+          6.083333333333333,
+          8.5,
+          8.583333333333334,
+          11.208333333333334,
+          11.333333333333334,
+          13.041666666666666
+        ],
+        "to": [
+          0,
+          3.4583333333333335,
+          3.582,
+          6.585,
+          6.792,
+          8.045,
+          8.169,
+          11.141,
+          11.333333333333334,
+          13
+        ],
+        "notes": "Ancres tirées des contours de bouche des images natives, puis utilisées par root pour le rendu vérifié. Elles placent l’enveloppe de parole et ne constituent pas une analyse phonétique."
+      },
+      "evidence": [
+        "P01_HD_ALIGNED_M_USEFUL_1.jpg",
+        "P01_HD_ALIGNED_M_USEFUL_2.jpg",
+        "P01_HD_ALIGNED_C_USEFUL_1.jpg",
+        "P01_HD_ALIGNED_C_USEFUL_2.jpg",
+        "P01_HD_ALIGNED_FULL_USEFUL.jpg",
+        "P01_HD_M_BOUNDARIES_24fps.jpg",
+        "P01_HD_C_CLOSURE_DETAIL_24fps.jpg"
+      ]
+    },
+    {
+      "shot": "P06",
+      "source": "/workspace/scratch/4919db443c25/angle_mort/v52/selected/P06_HD_MASTER_ALIGNED_V52.mp4",
+      "sha256": "b041bb06a57fee10df8569877de3800f750a40f480f78ec8cb7265e14e551dcd",
+      "status": "ACCEPTED_FOR_ASSEMBLY_VISUAL_SCOPE",
+      "useful_frames": 67,
+      "useful_range_seconds": [
+        0,
+        2.7916666666666665
+      ],
+      "technical": {
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "width": 1280,
+        "height": 720,
+        "fps": "24/1",
+        "frames": 96,
+        "video_duration": 4.0,
+        "audio_stream_count": 0,
+        "full_decode_exit_code": 0,
+        "full_decode_stderr": "",
+        "faststart_moov_before_mdat": true
+      },
+      "visual": {
+        "gold": "Les deux rangées dorées et leurs variations d’occlusion restent lisibles après conversion 720p. Aucun bloc indépendant observé.",
+        "voice_window": [
+          0.745,
+          2.155
+        ],
+        "clear_opening_approx": 0.75,
+        "gold_hidden_by_approx": 2.375,
+        "closed_and_gold_hidden_after_required_2p405": true,
+        "last_useful_frame_reviewed": 66,
+        "silence": "Bouche au repos après fermeture jusqu’à 2,750 s, dernière image utile examinée. Préparation labiale discrète avant la voix.",
+        "identity_camera": "Visage reconnaissable, tête orientée vers Carla, caméra et vêtements conservés.",
+        "eyes": "Yeux ouverts pendant l’attente et à la fin ; paupières fermées ou très abaissées pendant une partie de la phrase, notamment autour de 1,417–1,750 s. Ce jeu a été conservé et signalé, sans prétendre à un contact visuel constant."
+      },
+      "evidence": [
+        "P06_HD_ALIGNED_USEFUL_12fps.jpg",
+        "P06_HD_ALIGNED_CLOSURE_24fps.jpg",
+        "P06_HD_ALIGNED_FACE_GAZE.jpg"
+      ]
+    }
+  ]
+}

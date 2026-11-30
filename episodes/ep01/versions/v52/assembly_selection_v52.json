@@ -1,0 +1,59 @@
+{
+  "status": "exports_verified_archive_authorized",
+  "selected_overrides": {
+    "DYLAN": "v52/synced/DYLAN_ALIGNED_SYNC_V52.mp4",
+    "JI": "v52/synced/JI_ALIGNED_SYNC_V52.mp4",
+    "P01": "v52/selected/P01_HD_MASTER_ALIGNED_V52.mp4",
+    "P06": "v52/selected/P06_HD_MASTER_ALIGNED_V52.mp4"
+  },
+  "selected_input_ids": {
+    "ORIGINAL_YT": "sources/ANGLE_MORT_EP01_YOUTUBE_16x9_V49.mp4",
+    "ORIGINAL_VERTICAL": "archive_sources/ANGLE_MORT_EP01_TIKTOK_9x16_V49.mp4",
+    "DYLAN": "v52/synced/DYLAN_ALIGNED_SYNC_V52.mp4",
+    "JI": "v52/synced/JI_ALIGNED_SYNC_V52.mp4",
+    "WATCH": "qa_v52/WATCH_SOURCE_CROP_UTILITAIRE_V52.mp4",
+    "S06": "qa_v52/FINAL_S06_CONSOLE_V52.mp4",
+    "P02": "outputs/ANGLE_MORT_MARVIN_S08_M2_ESSAI_V51.mp4",
+    "P04": "v52/synced/P04_SYNC_V52.mp4",
+    "P06": "v52/selected/P06_HD_MASTER_ALIGNED_V52.mp4",
+    "P01": "v52/selected/P01_HD_MASTER_ALIGNED_V52.mp4",
+    "P03": "v52/synced/P03_ALIGNED_SYNC_V52.mp4",
+    "P05": "v52/synced/P05_ALIGNED_SYNC_V52.mp4",
+    "P07": "v52/synced/P07_ALIGNED_SYNC_V52.mp4",
+    "P08": "v52/synced/P08_ALIGNED_SYNC_V52.mp4"
+  },
+  "selected_source_hashes": {
+    "qa_v52/FINAL_S06_CONSOLE_V52.mp4": "8330b478fc8db60e0b1882be7bf1fb3ab6eb943295503deb8eb02a053c14cd44",
+    "qa_v52/WATCH_SOURCE_CROP_UTILITAIRE_V52.mp4": "8f7091fb0c87f66e695a1712496f58cc5110a45ef3d05248bab828b98e86c3ac",
+    "v52/selected/P01_HD_MASTER_ALIGNED_V52.mp4": "4973b822388f9970a6b2abd8e8204e72491bcf85cca4d6516bfa1eb4f26e51e0",
+    "v52/selected/P06_HD_MASTER_ALIGNED_V52.mp4": "b041bb06a57fee10df8569877de3800f750a40f480f78ec8cb7265e14e551dcd",
+    "v52/synced/DYLAN_ALIGNED_SYNC_V52.mp4": "846c1a23eafff536be6f8cac8c7810be6079fc549cf06abc9fa63ffc159a052b",
+    "v52/synced/JI_ALIGNED_SYNC_V52.mp4": "ed7d503b9cf6800e2ce2238f23bb02437f77a634cec78f69e2c97f54c1e15643",
+    "v52/synced/P03_ALIGNED_SYNC_V52.mp4": "564129de15e1c0a05832711655604099c3d54bab54b8dd5ef51977d45d3eb13a",
+    "v52/synced/P04_SYNC_V52.mp4": "25fa2aa125ea2c0ed44f7b960ddf323acfdd4aaae9772af52f08bb8648544171",
+    "v52/synced/P05_ALIGNED_SYNC_V52.mp4": "323428695c596002585f97aa99eab06f339cd5ec0cd46cfc17483bc31a075607",
+    "v52/synced/P07_ALIGNED_SYNC_V52.mp4": "5c0508199fbf52d35d2c9fdd8101a61fcf64d40613a010a74c7ad7eed5762cd3",
+    "v52/synced/P08_ALIGNED_SYNC_V52.mp4": "44e8a506c9e2cd0cd2c6562dfe08599dba9b3a0ca071bf840f392c7e31f98097"
+  },
+  "all_generated_source_audio_discarded": true,
+  "audio_source": {
+    "path": "sources/ANGLE_MORT_EP01_YOUTUBE_16x9_V49.mp4",
+    "stream": "a:0",
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "copy_packets": true,
+    "copy_packet_timestamps": true,
+    "source_audio_from_retakes_used": false,
+    "expected_source_sha256": "558169c346047a6cead6f547b1326255dd966db4b01a054ceb8f239001d22dfd"
+  },
+  "rejected_or_intermediate_notes": {
+    "v52/synced/DYLAN_SYNC_V52.mp4": "Écarté : articulation tardive par rapport à la voix originale.",
+    "v52/synced/JI_SYNC_V52.mp4": "Écarté : articulation tardive par rapport à la voix originale.",
+    "v52/synced/P01_ALIGNED_SYNC_V52.mp4": "Écarté pour le montage retenu : dents blanchies malgré le timing réparé.",
+    "qa_v52/grillz_p06/P06_GRILLZ_V52.mp4": "Écarté : coloration jaune appliquée, matière des grillz insuffisante.",
+    "v52/raw/P01_HD_MASTER_V52_RAW.mp4": "Source HD du remappage local ; le RAW n'est pas l'entrée de montage.",
+    "v52/raw/P06_HD_MASTER_V52_RAW.mp4": "Source HD du remappage local ; le RAW décalé n'est pas l'entrée de montage."
+  },
+  "no_global_artistic_validation_claim": true
+}

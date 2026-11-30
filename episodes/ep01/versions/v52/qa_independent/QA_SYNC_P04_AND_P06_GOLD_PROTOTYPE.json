@@ -1,0 +1,28 @@
+{
+  "method": "Inspection visuelle des contacts et captures du prototype; aucun contrôle phonétique à l’écoute.",
+  "P04_SYNC_V52": {
+    "status": "visual_envelope_pass_with_eye_reservation",
+    "approved_voice_seconds": [
+      0.817,
+      3.315
+    ],
+    "observed_articulation_seconds": [
+      0.75,
+      3.417
+    ],
+    "rest_observed_from_seconds": 3.5,
+    "grillz": "Or visible avec dents distinctes, deux rangées perceptibles autour de 2,75–3,25 s; lèvres mobiles et masquage au repos, pas de rectangle doré fixe sur ces images. Anatomie/mouvement individuels des dents non certifiés à cette résolution.",
+    "eye_reservation": "Yeux fermés ou très plissés pendant des périodes proches de 0,75–1,58 s puis 2,42–3,33 s; plus long qu’un clignement court.",
+    "evidence": [
+      "P04_SYNC_mouth_12fps.jpg"
+    ]
+  },
+  "P06_GRILLZ_PROTOTYPE": {
+    "status": "limited_still_frame_review",
+    "evidence": [
+      "../../qa_v52/grillz_p06/P06_GRILLZ_BEFORE_AFTER_MASK.png"
+    ],
+    "observed": "La teinte dorée revient uniquement sur la zone dentaire exposée dans le masque comparatif; pas de bloc ajouté au repos dans les captures.",
+    "limitation": "Captures agrandies très peu résolues; la rangée inférieure et son lien mécanique à la mâchoire ne peuvent pas être certifiés. Pas de contrôle de toute la vidéo prototype."
+  }
+}

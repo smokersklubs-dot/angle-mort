@@ -1,0 +1,18 @@
+{
+  "source": "/workspace/scratch/4919db443c25/angle_mort/v52/synced/P05_ALIGNED_SYNC_V52.mp4",
+  "duration": 6.0,
+  "fps": "24/1",
+  "nb_frames": "144",
+  "full": {
+    "fps": 1,
+    "samples": 6,
+    "decode_stderr": ""
+  },
+  "mouth": {
+    "C": {
+      "fps": 12,
+      "samples": 72,
+      "decode_stderr": ""
+    }
+  }
+}

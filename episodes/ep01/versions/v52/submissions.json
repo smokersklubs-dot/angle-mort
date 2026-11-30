@@ -1,0 +1,147 @@
+[
+  {
+    "jobs": [
+      {
+        "index": 1,
+        "job_id": "7c2104fe-d685-47b3-9111-7018a409e48d",
+        "status": "pending",
+        "adjustments": {
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "audio_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          },
+          "medias[2].role": {
+            "requested": "image",
+            "used": "image_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          }
+        }
+      },
+      {
+        "index": 2,
+        "job_id": "21a2a492-93f6-4c3e-9154-27b4c2401c39",
+        "status": "pending",
+        "adjustments": {
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "audio_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          }
+        }
+      },
+      {
+        "index": 3,
+        "job_id": "49c7af4a-af7f-47e0-9b8a-28c28ebec617",
+        "status": "pending",
+        "adjustments": {
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "audio_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          }
+        }
+      },
+      {
+        "index": 4,
+        "job_id": "3ec16b03-04ee-485c-ba57-105a7822bdf7",
+        "status": "pending",
+        "adjustments": {
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "audio_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          }
+        }
+      },
+      {
+        "index": 5,
+        "job_id": "c76781b7-e2cc-4a45-8a77-a60c3315be5d",
+        "status": "pending",
+        "adjustments": {
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "audio_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          }
+        }
+      },
+      {
+        "index": 6,
+        "job_id": "6ad5b056-6309-4031-9b32-ce11e84cbac8",
+        "status": "pending",
+        "adjustments": {
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "audio_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          }
+        }
+      }
+    ],
+    "submitted_count": 6,
+    "failed_count": 0,
+    "references_read": [
+      {
+        "ref": "quote:W1Ndgv-yW3Nc1f4ZkY-54Q",
+        "chars": 2910,
+        "sha256": "b5b8fc352d7920740379b487c754d339064731e1ef53fc37820402c58b9c8d75"
+      },
+      {
+        "ref": "quote:W81BkISlmIk7m6qU1F1Slg",
+        "chars": 2645,
+        "sha256": "ced570b624551f0c98b62005173c53b57776aafaf9ebecdf3ded16812efb0d58"
+      },
+      {
+        "ref": "quote:fsmBajnwSv5mJb7FfIC-_g",
+        "chars": 2802,
+        "sha256": "5802b3a2db369df2d858345758b5959cffb32de94306814b0473645a0576d2d2"
+      },
+      {
+        "ref": "quote:0aJdG5IeY9NPZGl2VfUyfg",
+        "chars": 2697,
+        "sha256": "eb5cb990b67eac717f33320fbb181c957e55085b9e10543912779d8627069c80"
+      },
+      {
+        "ref": "quote:go-GomshD80k4N7O5OdZ7A",
+        "chars": 2711,
+        "sha256": "1a34fb7570f7dfce6ba4c936db340cc08544a3c3fe192df5899350e7ca59fdd8"
+      },
+      {
+        "ref": "quote:NpQvGrdoYm9REDD0G6Gwhw",
+        "chars": 2681,
+        "sha256": "fba05b80f6583e9a5593cca78e0f9e1a6d899ed5debf87d3beff4ef0e896bc25"
+      }
+    ]
+  },
+  {
+    "jobs": [
+      {
+        "index": 7,
+        "job_id": "63cd277c-bde0-43b9-ad79-a52383687b09",
+        "status": "pending",
+        "adjustments": {
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "audio_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          },
+          "medias[2].role": {
+            "requested": "image",
+            "used": "image_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          }
+        }
+      }
+    ],
+    "submitted_count": 1,
+    "failed_count": 0,
+    "references_read": [
+      {
+        "ref": "quote:x5DAu6TH29cwWn16_YlsZA",
+        "chars": 2940,
+        "sha256": "5fd1967b22f424c661a4a3ae72b38d91f45262f9f0d6a40b1bf56372bae6e3ab"
+      }
+    ]
+  }
+]

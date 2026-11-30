@@ -1,0 +1,130 @@
+{
+  "fps": 24,
+  "segments": [
+    {
+      "name": "original 0:1029",
+      "start_frame": 0,
+      "end_frame_exclusive": 1029,
+      "frames": 1029
+    },
+    {
+      "name": "Dylan 0:159",
+      "start_frame": 1029,
+      "end_frame_exclusive": 1188,
+      "frames": 159
+    },
+    {
+      "name": "montre",
+      "start_frame": 1188,
+      "end_frame_exclusive": 1245,
+      "frames": 57
+    },
+    {
+      "name": "Dylan 188:288",
+      "start_frame": 1245,
+      "end_frame_exclusive": 1345,
+      "frames": 100
+    },
+    {
+      "name": "Ji",
+      "start_frame": 1345,
+      "end_frame_exclusive": 1753,
+      "frames": 408
+    },
+    {
+      "name": "S06",
+      "start_frame": 1753,
+      "end_frame_exclusive": 1993,
+      "frames": 240
+    },
+    {
+      "name": "original 1993:2352",
+      "start_frame": 1993,
+      "end_frame_exclusive": 2352,
+      "frames": 359
+    },
+    {
+      "name": "P01",
+      "start_frame": 2352,
+      "end_frame_exclusive": 2643,
+      "frames": 291
+    },
+    {
+      "name": "P02",
+      "start_frame": 2643,
+      "end_frame_exclusive": 2703,
+      "frames": 60
+    },
+    {
+      "name": "P03",
+      "start_frame": 2703,
+      "end_frame_exclusive": 2814,
+      "frames": 111
+    },
+    {
+      "name": "P04",
+      "start_frame": 2814,
+      "end_frame_exclusive": 2913,
+      "frames": 99
+    },
+    {
+      "name": "P05",
+      "start_frame": 2913,
+      "end_frame_exclusive": 3034,
+      "frames": 121
+    },
+    {
+      "name": "P06",
+      "start_frame": 3034,
+      "end_frame_exclusive": 3101,
+      "frames": 67
+    },
+    {
+      "name": "P07",
+      "start_frame": 3101,
+      "end_frame_exclusive": 3282,
+      "frames": 181
+    },
+    {
+      "name": "P08",
+      "start_frame": 3282,
+      "end_frame_exclusive": 3600,
+      "frames": 318
+    }
+  ],
+  "total_frames": 3600,
+  "duration_seconds": 150.0,
+  "duration_pass": true,
+  "watch_source": "qa_v52/WATCH_SOURCE_CROP_UTILITAIRE_V52.mp4",
+  "watch_source_dimensions": [
+    1280,
+    720
+  ],
+  "watch_source_frames": 57,
+  "watch_source_duration_seconds": 2.375,
+  "rejected_vertical_crop": {
+    "x": 470,
+    "y": 0,
+    "width": 405,
+    "height": 720,
+    "issue": "Le cadran est hors champ, le crop montre essentiellement le dos de la main, source étant déjà agrandie en 16:9."
+  },
+  "recommended_vertical_crop": {
+    "x": 100,
+    "y": 0,
+    "width": 405,
+    "height": 720,
+    "observed": "Cadran entier et essentiel du bracelet conservés aux temps 0, 1 et 2,333 s.",
+    "aspect_ratio": "9:16",
+    "scale": [
+      1080,
+      1920
+    ],
+    "ffmpeg_note": "Utiliser crop exact=1 pour conserver largeur impaire 405 en YUV420."
+  },
+  "evidence": [
+    "WATCH_TIKTOK_CROP_0_1_2p333.jpg",
+    "WATCH_TIKTOK_CROP_X100.jpg"
+  ],
+  "limits": "Contrôle de trois instants de crop montre, aucun rendu d’épisode ni validation globale sonore."
+}

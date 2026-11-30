@@ -1,0 +1,104 @@
+{
+  "remaps": [
+    {
+      "shot": "P01",
+      "duration": 13,
+      "from": [
+        0,
+        3.375,
+        6.125,
+        7.25,
+        11.5,
+        13
+      ],
+      "to": [
+        0,
+        3.5,
+        6.65,
+        8.02,
+        11.25,
+        13
+      ],
+      "filter": "setpts='(if(lt(T,3.375),0+(T-0)*1.037037037037037,if(lt(T,6.125),3.5+(T-3.375)*1.1454545454545455,if(lt(T,7.25),6.65+(T-6.125)*1.2177777777777772,if(lt(T,11.5),8.02+(T-7.25)*0.7600000000000001,11.25+(T-11.5)*1.1666666666666667)))))/TB',minterpolate=fps=24:mi_mode=blend,tpad=stop_mode=clone:stop_duration=0.3,trim=end_frame=312,setpts=N/(24*TB)",
+      "media_id": "46ffd64e-aec6-4d8b-a870-0662fb3ae19d",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/46ffd64e-aec6-4d8b-a870-0662fb3ae19d.mp4"
+    },
+    {
+      "shot": "P03",
+      "duration": 5,
+      "from": [
+        0,
+        2.125,
+        3.917,
+        5
+      ],
+      "to": [
+        0,
+        0.625,
+        1.55,
+        5
+      ],
+      "filter": "setpts='(if(lt(T,2.125),0+(T-0)*0.29411764705882354,if(lt(T,3.917),0.625+(T-2.125)*0.5161830357142858,1.55+(T-3.917)*3.185595567867036)))/TB',minterpolate=fps=24:mi_mode=blend,tpad=stop_mode=clone:stop_duration=0.3,trim=end_frame=120,setpts=N/(24*TB)",
+      "media_id": "e8b73122-afc7-45ea-a9d6-c1139a096843",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/e8b73122-afc7-45ea-a9d6-c1139a096843.mp4"
+    },
+    {
+      "shot": "P05",
+      "duration": 6,
+      "from": [
+        0,
+        1.625,
+        3.875,
+        6
+      ],
+      "to": [
+        0,
+        1.05,
+        3.83,
+        6
+      ],
+      "filter": "setpts='(if(lt(T,1.625),0+(T-0)*0.6461538461538462,if(lt(T,3.875),1.05+(T-1.625)*1.2355555555555557,3.83+(T-3.875)*1.0211764705882354)))/TB',minterpolate=fps=24:mi_mode=blend,tpad=stop_mode=clone:stop_duration=0.3,trim=end_frame=144,setpts=N/(24*TB)",
+      "media_id": "ef714c63-fdfb-4afc-8217-c3913b08349c",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/ef714c63-fdfb-4afc-8217-c3913b08349c.mp4"
+    },
+    {
+      "shot": "P07",
+      "duration": 8,
+      "from": [
+        0,
+        0.375,
+        2.125,
+        8
+      ],
+      "to": [
+        0,
+        0.65,
+        3,
+        8
+      ],
+      "filter": "setpts='(if(lt(T,0.375),0+(T-0)*1.7333333333333334,if(lt(T,2.125),0.65+(T-0.375)*1.342857142857143,3+(T-2.125)*0.851063829787234)))/TB',minterpolate=fps=24:mi_mode=blend,tpad=stop_mode=clone:stop_duration=0.3,trim=end_frame=192,setpts=N/(24*TB)",
+      "media_id": "0a2c5f57-3fc0-493e-beaf-73a3e3a76edd",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/0a2c5f57-3fc0-493e-beaf-73a3e3a76edd.mp4"
+    },
+    {
+      "shot": "P08",
+      "duration": 14,
+      "from": [
+        0,
+        2.25,
+        3.5,
+        14
+      ],
+      "to": [
+        0,
+        2.58,
+        4.08,
+        14
+      ],
+      "filter": "setpts='(if(lt(T,2.25),0+(T-0)*1.1466666666666667,if(lt(T,3.5),2.58+(T-2.25)*1.2,4.08+(T-3.5)*0.9447619047619048)))/TB',minterpolate=fps=24:mi_mode=blend,tpad=stop_mode=clone:stop_duration=0.3,trim=end_frame=336,setpts=N/(24*TB)",
+      "media_id": "11dfc57c-d3be-42dc-a908-a2e4e982ee8a",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/11dfc57c-d3be-42dc-a908-a2e4e982ee8a.mp4"
+    }
+  ],
+  "reason": "Move observed mouth articulation into approved voice windows before dedicated lip sync, to avoid the original mouth continuing to talk in silent areas. Only pictures are retimed; approved audio is not changed."
+}

@@ -1,0 +1,36 @@
+{
+  "output": "/workspace/scratch/4919db443c25/angle_mort/qa_v52/FINAL_S06_CONSOLE_V52.mp4",
+  "source": "/workspace/scratch/4919db443c25/angle_mort/sources/ANGLE_MORT_EP01_YOUTUBE_16x9_V49.mp4",
+  "plate": "/workspace/scratch/4919db443c25/angle_mort/qa_v52/S06_CONSOLE_UTILITAIRE_V52_PLATE.png",
+  "source_sha256": "558169c346047a6cead6f547b1326255dd966db4b01a054ceb8f239001d22dfd",
+  "plate_sha256": "cf8bd9168880a28936feb75e53199b5bd91f14d00d244b3bf3fe9d36e68d6fca",
+  "output_sha256": "8330b478fc8db60e0b1882be7bf1fb3ab6eb943295503deb8eb02a053c14cd44",
+  "source_interval_seconds": [
+    73.04166666666667,
+    83.04166666666667
+  ],
+  "source_frames_inclusive": [
+    1753,
+    1992
+  ],
+  "frame_count": 240,
+  "fps": 24,
+  "duration": 10,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "original_plate_dimensions": [
+    1672,
+    941
+  ],
+  "audio_streams": 0,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "faststart": true,
+  "full_decode": "passed",
+  "notification": "Original source pixels from the corresponding source frame; no text, timing change, invented UI or audio processing.",
+  "geometry": "Source phone bezel tracked by a six-parameter affine transform. Original screen projected into fixed plate glass via homography; rounded 2-pixel feather inside immutable plate bezel.",
+  "tracking_median_residual_max": 3.279644027524408,
+  "qa_limitation": "Tracking residual is an intensity measure, not a certified geometric error. See the separate visual review and decoded-frame evidence."
+}

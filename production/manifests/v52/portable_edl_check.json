@@ -1,0 +1,91 @@
+{
+  "status": "all_portable_edl_inputs_match_rendered_sources",
+  "input_count": 14,
+  "historical_commit": "0b9921cb610eb6baf28ad1d359b7e0c7d4f8421b",
+  "checks": [
+    {
+      "input": "ORIGINAL_YT",
+      "repository_path": "episodes/ep01/versions/v49/ANGLE_MORT_EP01_YOUTUBE_16x9_V49.mp4",
+      "sha256": "558169c346047a6cead6f547b1326255dd966db4b01a054ceb8f239001d22dfd",
+      "verified_location": "existing_commit"
+    },
+    {
+      "input": "ORIGINAL_VERTICAL",
+      "repository_path": "episodes/ep01/versions/v49/ANGLE_MORT_EP01_TIKTOK_9x16_V49.mp4",
+      "sha256": "f95a3a0079b4dc32b40ade868e2a05549543d2c6c59fa32e53a25afc52203cba",
+      "verified_location": "existing_commit"
+    },
+    {
+      "input": "DYLAN",
+      "repository_path": "episodes/ep01/versions/v52/synced/DYLAN_ALIGNED_SYNC_V52.mp4",
+      "sha256": "846c1a23eafff536be6f8cac8c7810be6079fc549cf06abc9fa63ffc159a052b",
+      "verified_location": "staging"
+    },
+    {
+      "input": "JI",
+      "repository_path": "episodes/ep01/versions/v52/synced/JI_ALIGNED_SYNC_V52.mp4",
+      "sha256": "ed7d503b9cf6800e2ce2238f23bb02437f77a634cec78f69e2c97f54c1e15643",
+      "verified_location": "staging"
+    },
+    {
+      "input": "WATCH",
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/WATCH_SOURCE_CROP_UTILITAIRE_V52.mp4",
+      "sha256": "8f7091fb0c87f66e695a1712496f58cc5110a45ef3d05248bab828b98e86c3ac",
+      "verified_location": "staging"
+    },
+    {
+      "input": "S06",
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/FINAL_S06_CONSOLE_V52.mp4",
+      "sha256": "8330b478fc8db60e0b1882be7bf1fb3ab6eb943295503deb8eb02a053c14cd44",
+      "verified_location": "staging"
+    },
+    {
+      "input": "P02",
+      "repository_path": "episodes/ep01/versions/v51/ANGLE_MORT_MARVIN_S08_M2_ESSAI_V51.mp4",
+      "sha256": "42468cb5f2e2e9404d062ecb274ab4a675b110d0a74262bfc06adeea1ea29c9a",
+      "verified_location": "existing_commit"
+    },
+    {
+      "input": "P04",
+      "repository_path": "episodes/ep01/versions/v52/synced/P04_SYNC_V52.mp4",
+      "sha256": "25fa2aa125ea2c0ed44f7b960ddf323acfdd4aaae9772af52f08bb8648544171",
+      "verified_location": "staging"
+    },
+    {
+      "input": "P06",
+      "repository_path": "episodes/ep01/versions/v52/selected/P06_HD_MASTER_ALIGNED_V52.mp4",
+      "sha256": "b041bb06a57fee10df8569877de3800f750a40f480f78ec8cb7265e14e551dcd",
+      "verified_location": "staging"
+    },
+    {
+      "input": "P01",
+      "repository_path": "episodes/ep01/versions/v52/selected/P01_HD_MASTER_ALIGNED_V52.mp4",
+      "sha256": "4973b822388f9970a6b2abd8e8204e72491bcf85cca4d6516bfa1eb4f26e51e0",
+      "verified_location": "staging"
+    },
+    {
+      "input": "P03",
+      "repository_path": "episodes/ep01/versions/v52/synced/P03_ALIGNED_SYNC_V52.mp4",
+      "sha256": "564129de15e1c0a05832711655604099c3d54bab54b8dd5ef51977d45d3eb13a",
+      "verified_location": "staging"
+    },
+    {
+      "input": "P05",
+      "repository_path": "episodes/ep01/versions/v52/synced/P05_ALIGNED_SYNC_V52.mp4",
+      "sha256": "323428695c596002585f97aa99eab06f339cd5ec0cd46cfc17483bc31a075607",
+      "verified_location": "staging"
+    },
+    {
+      "input": "P07",
+      "repository_path": "episodes/ep01/versions/v52/synced/P07_ALIGNED_SYNC_V52.mp4",
+      "sha256": "5c0508199fbf52d35d2c9fdd8101a61fcf64d40613a010a74c7ad7eed5762cd3",
+      "verified_location": "staging"
+    },
+    {
+      "input": "P08",
+      "repository_path": "episodes/ep01/versions/v52/synced/P08_ALIGNED_SYNC_V52.mp4",
+      "sha256": "44e8a506c9e2cd0cd2c6562dfe08599dba9b3a0ca071bf840f392c7e31f98097",
+      "verified_location": "staging"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "scope": "Passages V49 conservés : [0,1029) et [1993,2352) à 24 fps, soit 0–42,875 s et83,041667–98 s.",
+  "sources": [
+    "sources/ANGLE_MORT_EP01_YOUTUBE_16x9_V49.mp4",
+    "archive_sources/ANGLE_MORT_EP01_TIKTOK_9x16_V49.mp4"
+  ],
+  "method": "Inspection directe de21 instants dans les passages conservés, dans les deux formats; ffprobe des flux; statistiques audio sur les deux fenêtres. Contrôle ciblé des anomalies manifestes, pas une certification artistique intégrale.",
+  "video": {
+    "status": "no_manifest_anomaly_observed",
+    "youtube": [
+      1280,
+      720
+    ],
+    "tiktok": [
+      1080,
+      1920
+    ],
+    "fps": 24,
+    "sar": "1:1",
+    "frames_total_source": 3600,
+    "observed": "Pas de déformation manifeste, de bandes ajoutées ou de cadre noir sur les images contrôlées. Les sujets restent lisibles en vertical. Les scènes de station, voiture et épicerie sont présentes dans le même ordre aux mêmes temps.",
+    "evidence": [
+      "V49_KEPT_YT.jpg",
+      "V49_KEPT_TIKTOK.jpg"
+    ]
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "source_duration_seconds": 150,
+    "technical_status": "no_manifest_sample_anomaly",
+    "windows": [
+      {
+        "start": 0,
+        "end": 42.875,
+        "peak_dbfs": -1.268779,
+        "rms_dbfs": -17.411083
+      },
+      {
+        "start": 83.04166666666667,
+        "end": 98,
+        "peak_dbfs": -2.21336,
+        "rms_dbfs": -22.507613
+      }
+    ],
+    "silence_detection": "Aucun silence global détecté sous-55 dB sur au moins0,2 s dans ces fenêtres.",
+    "nan_count": 0,
+    "inf_count": 0,
+    "note": "Mesures de signal uniquement; aucune validation d’intelligibilité ou de synchronisme à l’écoute par cet agent. Le montage conserve les paquets du mix V49 par copie."
+  },
+  "conclusion": "Aucune correction supplémentaire suggérée pour ces passages sur la base de ce contrôle ciblé. Attendre les derniers clips Sync voiture pour leur QA propre."
+}

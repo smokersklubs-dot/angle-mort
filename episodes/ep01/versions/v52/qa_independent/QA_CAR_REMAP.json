@@ -1,0 +1,102 @@
+{
+  "status": "envelope_ready_for_final_lipsync",
+  "shots": [
+    {
+      "index": 22,
+      "shot": "DYLAN",
+      "media_id": "5b73324c-3adb-49d6-9488-aa4d0513724b",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/5b73324c-3adb-49d6-9488-aa4d0513724b.mp4",
+      "local_path": "angle_mort/v52/remapped/DYLAN_REMAP_V52.mp4",
+      "sha256": "14fd4f3cbc27d68890ec99c1f90ddf343954bd1e484ca8dcc55212a4a509b5f2",
+      "upload_http_status": "200",
+      "media_confirm_status": "uploaded",
+      "frames": 288,
+      "fps": 24,
+      "width": 1280,
+      "height": 720,
+      "audio_streams": 0,
+      "visual_remap_from": [
+        0,
+        1.9167,
+        2,
+        2.667,
+        3.0833,
+        12
+      ],
+      "visual_remap_to": [
+        0,
+        0.8,
+        0.95,
+        2.45,
+        2.75,
+        12
+      ],
+      "observed_fixed_face_box": [
+        755,
+        40,
+        1155,
+        410
+      ],
+      "qa": {
+        "status": "envelope_ready_for_final_lipsync",
+        "observed": "Ouverture visible vers0,917 s, fermeture vers2,75–2,833 s; repos avant et après, confirmé par contacts12fps et silences2fps.",
+        "phonetic_sync_certified": false,
+        "evidence": [
+          "qa_independent/DYLAN_REMAP_mouth_0_4_12fps.jpg",
+          "qa_independent/CAR_REMAP_FACE_BOXES.jpg"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "shot": "JI",
+      "media_id": "3980d918-7d53-49ef-b5d1-9366bf618785",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/3980d918-7d53-49ef-b5d1-9366bf618785.mp4",
+      "local_path": "angle_mort/v52/remapped/JI_REMAP_V52.mp4",
+      "sha256": "c4c6a854e88c4fa733b521d1674ffac410e7c2e2481c338a6623b3643e3eab3c",
+      "upload_http_status": "200",
+      "media_confirm_status": "uploaded",
+      "frames": 408,
+      "fps": 24,
+      "width": 1280,
+      "height": 720,
+      "audio_streams": 0,
+      "visual_remap_from": [
+        0,
+        7.1667,
+        7.25,
+        8.417,
+        8.917,
+        9.25,
+        9.5,
+        17
+      ],
+      "visual_remap_to": [
+        0,
+        5.05,
+        5.2,
+        6.69,
+        7.09,
+        8.12,
+        8.35,
+        17
+      ],
+      "observed_fixed_face_box": [
+        0,
+        0,
+        640,
+        715
+      ],
+      "qa": {
+        "status": "envelope_ready_for_final_lipsync",
+        "observed": "Ouverture visible vers5,25 s, fermeture vers8,333–8,417 s; repos avant et après, confirmé par contacts12fps et silences2fps.",
+        "phonetic_sync_certified": false,
+        "evidence": [
+          "qa_independent/JI_REMAP_mouth_4p5_9_12fps.jpg",
+          "qa_independent/CAR_REMAP_FACE_BOXES.jpg"
+        ]
+      }
+    }
+  ],
+  "limits": "Contrôle visuel; rythme et enveloppe corrigés, correspondance phonétique à vérifier après le Sync final avec audio approuvé."
+}

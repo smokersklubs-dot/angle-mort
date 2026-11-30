@@ -1,0 +1,94 @@
+{
+  "results": [
+    {
+      "shot": "DYLAN",
+      "media_id": "5b73324c-3adb-49d6-9488-aa4d0513724b",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/5b73324c-3adb-49d6-9488-aa4d0513724b.mp4",
+      "http_status": "200",
+      "path": "/home/user/angle_mort_v52_car_remap/DYLAN_REMAP_V52.mp4",
+      "size_bytes": 1767660,
+      "sha256": "14fd4f3cbc27d68890ec99c1f90ddf343954bd1e484ca8dcc55212a4a509b5f2",
+      "source_sha256": "669c29c5ee9fe8cb6c28654582e9fae4501a9dea723ad30438560c7a123c63f7",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "24/1",
+            "nb_frames": "288"
+          }
+        ],
+        "format": {
+          "duration": "12.000000"
+        }
+      },
+      "filter": "setpts='(if(lt(T,1.9167),0+(T-0)*0.41738404549486097,if(lt(T,2),0.8+(T-1.9167)*1.8007202881152466,if(lt(T,2.667),0.95+(T-2)*2.2488755622188914,if(lt(T,3.0833),2.45+(T-2.667)*0.7206341580590914,2.75+(T-3.0833)*1.0373792995166373)))))/TB',minterpolate=fps=24:mi_mode=blend,tpad=stop_mode=clone:stop_duration=0.3,trim=end_frame=288,setpts=N/(24*TB)",
+      "from": [
+        0,
+        1.9167,
+        2,
+        2.667,
+        3.0833,
+        12
+      ],
+      "to": [
+        0,
+        0.8,
+        0.95,
+        2.45,
+        2.75,
+        12
+      ],
+      "local_path": "angle_mort/v52/remapped/DYLAN_REMAP_V52.mp4"
+    },
+    {
+      "shot": "JI",
+      "media_id": "3980d918-7d53-49ef-b5d1-9366bf618785",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/3980d918-7d53-49ef-b5d1-9366bf618785.mp4",
+      "http_status": "200",
+      "path": "/home/user/angle_mort_v52_car_remap/JI_REMAP_V52.mp4",
+      "size_bytes": 3329987,
+      "sha256": "c4c6a854e88c4fa733b521d1674ffac410e7c2e2481c338a6623b3643e3eab3c",
+      "source_sha256": "e960cca63e5e25aa4cfba1d1ea2660feaca676ca7c9c7d5abc4b07b1bbf89c1c",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "24/1",
+            "nb_frames": "408"
+          }
+        ],
+        "format": {
+          "duration": "17.000000"
+        }
+      },
+      "filter": "setpts='(if(lt(T,7.1667),0+(T-0)*0.7046478853586727,if(lt(T,7.25),5.05+(T-7.1667)*1.8007202881152422,if(lt(T,8.417),5.2+(T-7.25)*1.2767780634104546,if(lt(T,8.917),6.69+(T-8.417)*0.7999999999999989,if(lt(T,9.25),7.09+(T-8.917)*3.0930930930930893,if(lt(T,9.5),8.12+(T-9.25)*0.9200000000000017,8.35+(T-9.5)*1.1533333333333333)))))))/TB',minterpolate=fps=24:mi_mode=blend,tpad=stop_mode=clone:stop_duration=0.3,trim=end_frame=408,setpts=N/(24*TB)",
+      "from": [
+        0,
+        7.1667,
+        7.25,
+        8.417,
+        8.917,
+        9.25,
+        9.5,
+        17
+      ],
+      "to": [
+        0,
+        5.05,
+        5.2,
+        6.69,
+        7.09,
+        8.12,
+        8.35,
+        17
+      ],
+      "local_path": "angle_mort/v52/remapped/JI_REMAP_V52.mp4"
+    }
+  ]
+}

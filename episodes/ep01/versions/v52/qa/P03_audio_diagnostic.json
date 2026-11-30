@@ -1,0 +1,29 @@
+[
+  {
+    "file": "angle_mort/v52/qa/P03_input_audio.mp3",
+    "duration": 5.0,
+    "peak": 0.5050635933876038,
+    "active": [
+      0.78,
+      1.42
+    ]
+  },
+  {
+    "file": "angle_mort/v52/raw/P03_SEEDANCE_V52_RAW.mp4",
+    "duration": 4.96,
+    "peak": 0.5568228960037231,
+    "active": [
+      3.16,
+      3.7800000000000002
+    ]
+  },
+  {
+    "file": "angle_mort/v52/synced/P03_SYNC_V52.mp4",
+    "duration": 5.056,
+    "peak": 0.505639374256134,
+    "active": [
+      0.78,
+      1.42
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "file": "/workspace/scratch/4919db443c25/angle_mort/v52/qa_exports/TIKTOK_V52_NEW_SHOTS_CONTACT.jpg",
+    "source": "/workspace/scratch/4919db443c25/angle_mort/v52/outputs/ANGLE_MORT_EP01_TIKTOK_9x16_V52.mp4",
+    "frame_indices": [
+      1063,
+      1214,
+      1481,
+      1800,
+      2443,
+      2563,
+      2669,
+      2726,
+      2858,
+      2969,
+      3065,
+      3137,
+      3358,
+      3480,
+      3598
+    ]
+  },
+  {
+    "file": "/workspace/scratch/4919db443c25/angle_mort/v52/qa_exports/TIKTOK_V52_TWO_SHOT_CROP_CUTS.jpg",
+    "source": "/workspace/scratch/4919db443c25/angle_mort/v52/outputs/ANGLE_MORT_EP01_TIKTOK_9x16_V52.mp4",
+    "frame_indices": [
+      2531,
+      2532,
+      3407,
+      3408
+    ]
+  }
+]

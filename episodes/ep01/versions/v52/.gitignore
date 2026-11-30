@@ -1,0 +1,4 @@
+render_work/
+proofs/
+__pycache__/
+*.pyc

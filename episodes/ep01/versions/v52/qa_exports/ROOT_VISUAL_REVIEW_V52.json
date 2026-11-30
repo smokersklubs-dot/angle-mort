@@ -1,0 +1,30 @@
+{
+  "version": "V52",
+  "status": "visual_review_completed",
+  "reviewed_actual_exports": true,
+  "methods": [
+    "36 selected frames across the full YouTube episode",
+    "28 actual frames at 14 edit boundaries, one before and one after each",
+    "15 frames covering the new TikTok shots",
+    "4 frames at the two vertical-crop changes in two-shots",
+    "Prior shot-level mouth and reference reviews recorded separately"
+  ],
+  "observations": {
+    "whole_episode": "Story order and transitions are coherent in the observed frames; no missing or black replacement frame was observed.",
+    "cinema_scene": "Marvin remains screen left and Carla screen right; fixed A/M/C views are consistent across the final 52 seconds. Clothing and facial identities remain coherent in the reviewed views.",
+    "vertical": "Full 9:16 image, no added letterbox or visible stretch. Dylan, Ji, the watch face, phone and intended speakers remain visible. Ji's shot is a close profile crop; the back of the head is intentionally outside the frame.",
+    "mouth": "Selected P01/P02/P04/P06 retain visible gold during speech. P01 and P06 HD takes close and cover the gold at rest. Lower tooth motion and lip occlusion were inspected in the shot-level QA.",
+    "audio": "Technical decoding and original AAC packet identity verified by the assembly report; no claim of a new perceptive listening assessment."
+  },
+  "remaining_limits": [
+    "Some extended blinks / lowered eyelids remain in P04 and P06; head orientation stays toward Carla.",
+    "Mouth motion windows and closures were inspected; phoneme-by-phoneme audiovisual accuracy is not independently certified."
+  ],
+  "evidence": [
+    "YOUTUBE_V52_FULL_FILM_CONTACT.jpg",
+    "YOUTUBE_V52_CUT_PAIRS.jpg",
+    "TIKTOK_V52_NEW_SHOTS_CONTACT.jpg",
+    "TIKTOK_V52_TWO_SHOT_CROP_CUTS.jpg"
+  ],
+  "technical_report": "../outputs/ANGLE_MORT_EP01_QA_V52.json"
+}

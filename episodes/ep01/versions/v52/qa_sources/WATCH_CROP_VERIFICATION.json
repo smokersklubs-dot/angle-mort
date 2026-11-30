@@ -1,0 +1,29 @@
+{
+  "output": "/workspace/scratch/4919db443c25/angle_mort/qa_v52/WATCH_SOURCE_CROP_UTILITAIRE_V52.mp4",
+  "source_interval": [
+    49.5,
+    51.875
+  ],
+  "crop": [
+    384,
+    64,
+    896,
+    504
+  ],
+  "output_size": [
+    1280,
+    720
+  ],
+  "video_frames": "57",
+  "video_duration": "2.375000",
+  "format_duration": "2.375000",
+  "video_codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_codec": "aac",
+  "faststart": true,
+  "decode": "passed",
+  "s06_plate_size": [
+    1672,
+    941
+  ]
+}

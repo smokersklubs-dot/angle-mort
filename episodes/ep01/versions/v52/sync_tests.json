@@ -1,0 +1,148 @@
+{
+  "requests": [
+    {
+      "index": 10,
+      "shot": "P03_SYNC",
+      "params": {
+        "model": "sync_so",
+        "count": 1,
+        "medias": [
+          {
+            "role": "video",
+            "value": "45176625-f32a-493c-a643-c42806b10c52"
+          },
+          {
+            "role": "audio",
+            "value": "c4e45258-1ba3-4f04-8e1f-e30cd37bcc7d"
+          }
+        ],
+        "sync_mode": "silence",
+        "active_speaker_detection": {
+          "frame_number": 0,
+          "coordinates": [
+            950,
+            220
+          ]
+        }
+      }
+    },
+    {
+      "index": 11,
+      "shot": "P06_SYNC",
+      "params": {
+        "model": "sync_so",
+        "count": 1,
+        "medias": [
+          {
+            "role": "video",
+            "value": "f9260c38-714f-44c1-a093-92d1f2b80f17"
+          },
+          {
+            "role": "audio",
+            "value": "1880478e-b5f5-405d-b8bc-e7e86940abc2"
+          }
+        ],
+        "sync_mode": "silence",
+        "active_speaker_detection": {
+          "frame_number": 0,
+          "coordinates": [
+            380,
+            170
+          ]
+        }
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "cost": {
+        "credits": 18.15,
+        "credits_exact": 18.15
+      },
+      "adjustments": {
+        "medias[0].role": {
+          "requested": "video",
+          "used": "input_video",
+          "reason": "Sync Lipsync 3 backend expects schema-key media roles"
+        },
+        "medias[1].role": {
+          "requested": "audio",
+          "used": "input_audio",
+          "reason": "Sync Lipsync 3 backend expects schema-key media roles"
+        }
+      },
+      "quote_ref": "quote:5qpmdSd1j70oL5cYIijzUg"
+    },
+    {
+      "cost": {
+        "credits": 14.55,
+        "credits_exact": 14.55
+      },
+      "adjustments": {
+        "medias[0].role": {
+          "requested": "video",
+          "used": "input_video",
+          "reason": "Sync Lipsync 3 backend expects schema-key media roles"
+        },
+        "medias[1].role": {
+          "requested": "audio",
+          "used": "input_audio",
+          "reason": "Sync Lipsync 3 backend expects schema-key media roles"
+        }
+      },
+      "quote_ref": "quote:UXEBLA5U37I3und0QBz7cg"
+    }
+  ],
+  "submissions": {
+    "jobs": [
+      {
+        "index": 10,
+        "job_id": "14a45630-f0f8-4c8b-9486-5d7cab9501a2",
+        "status": "pending",
+        "adjustments": {
+          "medias[0].role": {
+            "requested": "video",
+            "used": "input_video",
+            "reason": "Sync Lipsync 3 backend expects schema-key media roles"
+          },
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "input_audio",
+            "reason": "Sync Lipsync 3 backend expects schema-key media roles"
+          }
+        }
+      },
+      {
+        "index": 11,
+        "job_id": "6d085d5b-b416-4939-8b06-89daf615dbdb",
+        "status": "pending",
+        "adjustments": {
+          "medias[0].role": {
+            "requested": "video",
+            "used": "input_video",
+            "reason": "Sync Lipsync 3 backend expects schema-key media roles"
+          },
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "input_audio",
+            "reason": "Sync Lipsync 3 backend expects schema-key media roles"
+          }
+        }
+      }
+    ],
+    "submitted_count": 2,
+    "failed_count": 0,
+    "references_read": [
+      {
+        "ref": "quote:5qpmdSd1j70oL5cYIijzUg",
+        "chars": 260,
+        "sha256": "c33a0e82fd5e682da059d8a6e35d7b7772544e46251e614daca0c5f51ac8f5e9"
+      },
+      {
+        "ref": "quote:UXEBLA5U37I3und0QBz7cg",
+        "chars": 260,
+        "sha256": "8543a6f768ae5e2a6006b5cdafe8d52e5283cc5a47bceadee70d9dbfbc852aae"
+      }
+    ]
+  }
+}

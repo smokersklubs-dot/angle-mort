@@ -1,0 +1,68 @@
+{
+  "request": {
+    "index": 9,
+    "shot": "JI_BASE",
+    "source_start": 56.041666666666664,
+    "edit_duration": 17,
+    "params": {
+      "model": "seedance_2_5",
+      "mode": "omni_reference",
+      "count": 1,
+      "duration": 17,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_audio": true,
+      "medias": [
+        {
+          "role": "start_image",
+          "value": "59ca3ff5-1b15-444d-8bfd-16e5eff29edf"
+        },
+        {
+          "role": "audio",
+          "value": "c076f16a-82a3-49be-8adf-08606925d362"
+        }
+      ],
+      "prompt": "ANGLE MORT Episode 1. One continuous photorealistic cinematic close side-profile shot of the van driver Ji, exactly the supplied first frame. Keep this exact older man's facial identity, short hair, beard and moustache, glasses with gold hinges, black clothing, skin texture and proportions. The camera is locked, viewing him from the passenger side. Keep his face on the left looking forward/right toward the road throughout. Preserve the supplied utilitarian van cabin, plain steering wheel, gray simple dashboard, pale tall windscreen, lighting and exterior. No modern luxury interior, new objects, posture change, camera move, cut, zoom or orbit.\nUse the attached approved French voice and its exact silences and cadence. He is silent from 0.00 until about 5.258 seconds, lips gently closed and still at rest. At about 5.258 to 8.146 seconds Ji alone says exactly once: « Si on tourne pour rien, on finit à pied. » Articulate naturally and visibly in precise synchrony, with complete lip contact on P and natural lower jaw motion. Lips return gently together by about 8.4 seconds and remain closed at rest until 17 seconds. Never flap his mouth before or after the sentence. Only quiet breathing and occasional brief blink, minimal natural driver motion. Keep his attention on the road. No added words, no smile, no new gesture, no subtitle, no music, no new sound effect. Preserve believable photographic identity and the exact shot."
+    }
+  },
+  "quote": {
+    "cost": {
+      "credits": 119,
+      "credits_exact": 119
+    },
+    "adjustments": {
+      "medias[1].role": {
+        "requested": "audio",
+        "used": "audio_references",
+        "reason": "Seedance 2.5 backend expects schema-key media roles"
+      }
+    },
+    "quote_ref": "quote:Hw-AOTVwLNlQ-meFOwGY8Q"
+  },
+  "submissions": {
+    "jobs": [
+      {
+        "index": 9,
+        "job_id": "c6d0f007-fdc1-4753-a0d2-2dfa72f35c1a",
+        "status": "pending",
+        "adjustments": {
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "audio_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          }
+        }
+      }
+    ],
+    "submitted_count": 1,
+    "failed_count": 0,
+    "references_read": [
+      {
+        "ref": "quote:Hw-AOTVwLNlQ-meFOwGY8Q",
+        "chars": 1732,
+        "sha256": "90a293d51ec9abbd610c005f3973a7add21579242102fc178dd8721151579bff"
+      }
+    ]
+  },
+  "reason": "First submission failed before a job existed: duration metadata of the uploaded Ji audio could not be determined. Fresh verified 17.04 s MP3 upload."
+}

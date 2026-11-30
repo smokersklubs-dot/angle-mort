@@ -1,0 +1,122 @@
+{
+  "phase": "Exports techniques vérifiés — contrôle V52",
+  "episode_status": "Épisode complet : 3 600 images, 150 s ; sélections finales et réserves visibles consignées",
+  "date": "2026-11-30",
+  "takes": {
+    "DYLAN": {
+      "status": "Retenu"
+    },
+    "JI": {
+      "status": "Retenu"
+    },
+    "WATCH": {
+      "status": "Retenu"
+    },
+    "S06": {
+      "status": "Retenu",
+      "mouth": "Insert sans dialogue visible. Console et téléphone fixes ; contenu et reflets originaux de l’écran animés.",
+      "continuity": "Dix images examinées sans défaut matériel restant ; barre de geste rétablie. Suivi affine avec interpolation, pixels écran non identiques à la source. 240 images décodées sans erreur.",
+      "reference": "qa_v52/FINAL_S06_VISUAL_QA.json ; sélection finale de production"
+    },
+    "P01": {
+      "status": "Retenu",
+      "source": "v52/selected/P01_HD_MASTER_ALIGNED_V52.mp4",
+      "sha256": "4973b822388f9970a6b2abd8e8204e72491bcf85cca4d6516bfa1eb4f26e51e0",
+      "mouth": "Deux rangées dorées lisibles. Lèvres mobiles, exposition et occultation des grillz conservées ; fermeture corrigée. Images recalées sur la voix approuvée, sans nouvelle synthèse de bouche.",
+      "continuity": "Sélection finale : source HD, montage en 720p. Identité, positions et vêtements conservés. Fenêtres visibles vérifiées ; synchronisme phonétique fin non certifié.",
+      "reference": "v52/p01_hd_selected_remap_result.json ; sélection et contrôle visuel finaux de production"
+    },
+    "P03": {
+      "status": "Retenu"
+    },
+    "P04": {
+      "status": "Retenu avec réserve",
+      "continuity": "Prise Sync retenue. Clignements prolongés et contact visuel interrompu ; réserve conservée dans le bilan final."
+    },
+    "P05": {
+      "status": "Retenu"
+    },
+    "P06": {
+      "status": "Retenu avec réserve",
+      "source": "v52/selected/P06_HD_MASTER_ALIGNED_V52.mp4",
+      "sha256": "b041bb06a57fee10df8569877de3800f750a40f480f78ec8cb7265e14e551dcd",
+      "mouth": "Deux rangées dorées lisibles, rangée inférieure liée au mouvement observé de la mâchoire. Occultation et fermeture corrigées ; images recalées sans nouvelle synthèse de bouche.",
+      "continuity": "Identité et tenue cohérentes. Clignements prolongés et contact visuel interrompu. Fenêtre visible vérifiée ; synchronisme phonétique fin non certifié.",
+      "reference": "v52/m6_hd_selected_remap_result.json ; v52/qa_aligned/QA_P06_HD_MASTER_RAW_V52.json ; sélection finale de production"
+    },
+    "P07": {
+      "status": "Retenu avec réserve"
+    },
+    "P08": {
+      "status": "Retenu"
+    }
+  },
+  "input_overrides": {
+    "DYLAN": "v52/synced/DYLAN_ALIGNED_SYNC_V52.mp4",
+    "JI": "v52/synced/JI_ALIGNED_SYNC_V52.mp4",
+    "P01": "v52/selected/P01_HD_MASTER_ALIGNED_V52.mp4",
+    "P06": "v52/selected/P06_HD_MASTER_ALIGNED_V52.mp4"
+  },
+  "qa": {
+    "Dylan et Ji": {
+      "status": "Retenu",
+      "next": "Prises finales retenues ; contrôle de lecture et de conservation du mix dans les exports."
+    },
+    "Carla P03 / P05 / P07 / P08": {
+      "status": "Retenu avec réserve",
+      "next": "Prises ALIGNED Sync retenues. Préparation et fermeture de P07 consignées ; pas de certification phonème par phonème."
+    },
+    "P04 : or et regard": {
+      "status": "Retenu avec réserve",
+      "next": "Prise Sync retenue. Clignements prolongés et regard parfois interrompu restent visibles."
+    },
+    "Audio approuvé": {
+      "status": "Vérifié",
+      "finding": "Master V49 AAC LC 48 kHz stéréo conservé. 7 033 paquets audio ; contenu, horodatages et amorçage identiques dans les deux exports.",
+      "next": "Vérification des paquets et décodage technique réalisés ; ces tests ne constituent pas une nouvelle écoute critique.",
+      "reference": "v52/outputs/ANGLE_MORT_EP01_QA_V52.json"
+    },
+    "Lecture et son des exports": {
+      "status": "Vérifié",
+      "finding": "Deux MP4 de 150 s, 3 600 images à 24 i/s. Décodage complet audio/vidéo réussi, cadence constante, préparation à la lecture progressive vérifiée.",
+      "next": "QA technique complète ; observations artistiques et limites propres aux plans consignées séparément.",
+      "reference": "v52/outputs/ANGLE_MORT_EP01_QA_V52.json"
+    },
+    "Durée du montage": {
+      "status": "Vérifié",
+      "finding": "15 segments YouTube, 17 pièces verticales après recadrages. Les deux exports contiennent 3 600 images à 24 i/s, soit 150 s.",
+      "next": "Découpage et cadence vérifiés sur les fichiers rendus.",
+      "reference": "v52/episode_v52_edl.json ; v52/outputs/ANGLE_MORT_EP01_QA_V52.json"
+    },
+    "Montre verticale": {
+      "next": "Crop 405×720 exact=1 puis 1080×1920 appliqué au montage final.",
+      "reference": "v52/qa_independent/QA_EDL_WATCH_CROP.json ; v52/outputs/ANGLE_MORT_EP01_QA_V52.json"
+    }
+  },
+  "export_report": "v52/outputs/ANGLE_MORT_EP01_QA_V52.json",
+  "audio_status": "Non — mix original V49 conservé et paquets vérifiés",
+  "exports": [
+    {
+      "format": "YouTube 16:9",
+      "filename": "ANGLE_MORT_EP01_YOUTUBE_16x9_V52.mp4",
+      "geometry": "1280×720 / 24 i/s",
+      "duration": 150.0,
+      "status": "Vérifié",
+      "size_bytes": 35969165,
+      "sha256": "94f6d9d725087964b348db726333c77cb5bee20af0ecc268d77242acc6d1c73a",
+      "check": "3 600 images ; décodage audio/vidéo complet réussi. AAC 48 kHz stéréo : paquets et horodatages identiques au master V49. Lecture visuelle sélective, sans certification phonème par phonème.",
+      "url": null
+    },
+    {
+      "format": "TikTok 9:16",
+      "filename": "ANGLE_MORT_EP01_TIKTOK_9x16_V52.mp4",
+      "geometry": "1080×1920 / 24 i/s",
+      "duration": 150.0,
+      "status": "Vérifié",
+      "size_bytes": 69223079,
+      "sha256": "8a5698745f388fe64c2cc7288e40bdfe5e0b7843664cc1f2f0ac1f8309978e2a",
+      "check": "3 600 images ; décodage audio/vidéo complet réussi. AAC 48 kHz stéréo : paquets et horodatages identiques au master V49. Lecture visuelle sélective, sans certification phonème par phonème.",
+      "url": null
+    }
+  ]
+}

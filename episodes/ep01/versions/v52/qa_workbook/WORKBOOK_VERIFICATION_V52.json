@@ -1,0 +1,79 @@
+{
+  "status": "ready_for_delivery",
+  "workbook": "v52/outputs/ANGLE_MORT_CONTROLE_BOUCHE_CAMERAS_V52.xlsx",
+  "workbook_sha256": "55fd5b21d2cb7c02e4cb33195d54c71159d9afdf4bc8b8126a4ba5e2dd283bb8",
+  "workbook_size_bytes": 33255,
+  "source": "outputs/ANGLE_MORT_CONTROLE_BOUCHE_CAMERAS_V51.xlsx",
+  "source_sha256": "315b9332aa5293bc9dd6ec50e604ed4dc8c3a9005a5e2d2d8405ad9d651c02c6",
+  "builder": "v52/scripts/build_control_workbook_v52.mjs",
+  "updates": "v52/control_workbook_updates.json",
+  "added_sheets": [
+    "V52_Prises",
+    "V52_EDL",
+    "V52_QA",
+    "V52_Livraisons"
+  ],
+  "historical_sheets_preserved": [
+    {
+      "sheet": "Bouche_et_raccords",
+      "worksheet_content_and_layout_unchanged": true,
+      "conditional_rules_and_resolved_formats_unchanged": true,
+      "conditional_rule_count": 10
+    },
+    {
+      "sheet": "Plan_3D",
+      "worksheet_content_and_layout_unchanged": true,
+      "conditional_rules_and_resolved_formats_unchanged": true,
+      "conditional_rule_count": 0
+    },
+    {
+      "sheet": "Essai_Marvin_V51",
+      "worksheet_content_and_layout_unchanged": true,
+      "conditional_rules_and_resolved_formats_unchanged": true,
+      "conditional_rule_count": 12
+    }
+  ],
+  "historical_style_prefix_unchanged": {
+    "fonts": true,
+    "fills": true,
+    "borders": true,
+    "cellStyleXfs": true,
+    "cellXfs": true,
+    "cellStyles": true
+  },
+  "values_and_formulas_preserved": [
+    {
+      "sheet": "Bouche_et_raccords",
+      "values_unchanged": true,
+      "formulas_unchanged": true
+    },
+    {
+      "sheet": "Plan_3D",
+      "values_unchanged": true,
+      "formulas_unchanged": true
+    },
+    {
+      "sheet": "Essai_Marvin_V51",
+      "values_unchanged": true,
+      "formulas_unchanged": true
+    }
+  ],
+  "edl_totals": {
+    "frames": 3600,
+    "seconds": 149.99999999999997,
+    "frame_difference": 0,
+    "duration_difference": 0
+  },
+  "formula_error_count": 0,
+  "rendered_and_visually_reviewed": [
+    "V52_Prises!A1:H25",
+    "V52_EDL!A1:L29",
+    "V52_QA!A1:E26",
+    "V52_Livraisons!A1:I32"
+  ],
+  "export_technical_report": "v52/outputs/ANGLE_MORT_EP01_QA_V52.json",
+  "archive_report": "analysis/github_archive_verification.json",
+  "archive_verified_commit": "64afd464c08a9124e0d2ac4c352a694a148148a6",
+  "limits": "Visible performance windows checked; no phoneme-by-phoneme perceptual certification. P04/P06 prolonged blinks and interrupted visual contact retained as stated caveats. P07 timing margins documented.",
+  "external_publication_performed_by_builder": false
+}

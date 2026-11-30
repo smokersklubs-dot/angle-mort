@@ -1,0 +1,11 @@
+{
+  "source_first_frame_rgb_max_abs_diff_to_previously_extracted_n1753": 0,
+  "source_first_frame_rgb_mean_abs_diff": 0.0,
+  "notification_first_fade_source_frame": 1773,
+  "notification_first_fade_output_frame": 20,
+  "notification_fade_end_source_frame": 1835,
+  "notification_fade_end_output_frame": 82,
+  "notification_last_faint_source_frame": 1834,
+  "notification_last_faint_output_frame": 81,
+  "method": "Tracked source notification contrast returns to baseline at n82; source and composite frame indexing is unchanged."
+}

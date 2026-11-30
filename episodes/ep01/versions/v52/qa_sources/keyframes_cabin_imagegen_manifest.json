@@ -1,0 +1,28 @@
+[
+  {
+    "character": "DYLAN",
+    "source_size": [
+      1280,
+      720
+    ],
+    "edited_size": [
+      1672,
+      941
+    ],
+    "path": "/workspace/scratch/4919db443c25/angle_mort/qa_v52/DYLAN_HABITACLE_UTILITAIRE_V52_KEYFRAME.png",
+    "bytes": 1684084
+  },
+  {
+    "character": "JI",
+    "source_size": [
+      1280,
+      720
+    ],
+    "edited_size": [
+      1672,
+      941
+    ],
+    "path": "/workspace/scratch/4919db443c25/angle_mort/qa_v52/JI_HABITACLE_UTILITAIRE_V52_KEYFRAME.png",
+    "bytes": 1787424
+  }
+]

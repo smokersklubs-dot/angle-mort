@@ -1,0 +1,74 @@
+{
+  "source": "angle_mort/sources/ANGLE_MORT_EP01_YOUTUBE_16x9_V49.mp4",
+  "fps": 24,
+  "indexing": "0-based, end exclusive",
+  "dylan": {
+    "shot_in_frame": 1029,
+    "shot_out_frame_exclusive": 1188,
+    "shot_in": 42.875,
+    "shot_out_exclusive": 49.5,
+    "shot_duration": 6.625,
+    "previous_shot": [
+      39.041666666666664,
+      42.875
+    ],
+    "following_shot": [
+      49.5,
+      51.875
+    ],
+    "dialogue_source_window": [
+      43.8,
+      45.56
+    ],
+    "dialogue_relative_to_shot": [
+      0.9249999999999972,
+      2.6850000000000023
+    ],
+    "suggested_useful_window": [
+      43.375,
+      46.375
+    ],
+    "suggested_dialogue_relative_to_useful_window": [
+      0.42499999999999716,
+      2.1850000000000023
+    ],
+    "reference_png": "/workspace/scratch/4919db443c25/angle_mort/qa_v52/DYLAN_SOURCE_REPOS_47p125_F1131.png",
+    "reference_source_time": 47.125,
+    "reference_source_frame": 1131
+  },
+  "ji": {
+    "shot_in_frame": 1345,
+    "shot_out_frame_exclusive": 1753,
+    "shot_in": 56.041666666666664,
+    "shot_out_exclusive": 73.04166666666667,
+    "shot_duration": 17,
+    "previous_shot": [
+      51.875,
+      56.041666666666664
+    ],
+    "following_shot": [
+      73.04166666666667,
+      83.04166666666667
+    ],
+    "dialogue_source_window": [
+      61.3,
+      64.1877
+    ],
+    "dialogue_relative_to_shot": [
+      5.258333333333333,
+      8.146033333333342
+    ],
+    "suggested_useful_window": [
+      60.75,
+      64.75
+    ],
+    "suggested_dialogue_relative_to_useful_window": [
+      0.5499999999999972,
+      3.4377000000000066
+    ],
+    "reference_png": "/workspace/scratch/4919db443c25/angle_mort/qa_v52/JI_SOURCE_REPOS_65p500_F1572.png",
+    "reference_source_time": 65.5,
+    "reference_source_frame": 1572
+  },
+  "limits": "Dialogue windows from workbook are source clip durations, not phoneme-level activity. Existing modern car interior is preserved by these selected frames; inconsistency with utility vehicle shots remains documented."
+}

@@ -1,0 +1,231 @@
+{
+  "version": "V52_ALIGNED_SYNC",
+  "reviewer": "controle_bouche",
+  "method": {
+    "mouth_contacts_fps": 12,
+    "p07_boundaries_fps": 24,
+    "p08_long_silent_tail_fps": 2,
+    "whole_frame_contacts_fps": 1,
+    "audio_listened": false,
+    "phoneme_sync_certified": false,
+    "reference": "production_plan.json approved windows; local film camera references CAM_A_100p8.png and CAM_C_112p7.png",
+    "precision": "Mouth timings approximate ±1/12 s except P07 detailed boundaries at 1/24 s."
+  },
+  "global_visual": {
+    "identities": "Reconnaissables et cohérentes avec les références cinéma ; pas de nouvelle certification MASTER indépendante.",
+    "wardrobe": "Polo noir, chaînes, locks et accessoires de Marvin ; blazer/top beiges, boucles et coiffure de Carla conservés.",
+    "axis": "Marvin à gauche, Carla à droite dans les plans A. Contrechamps C avec Marvin au premier plan gauche et Carla regardant vers lui : aucun franchissement d’axe observé.",
+    "camera": "Pas de coupe interne ou déplacement de caméra évident dans les contacts.",
+    "new_ghost_speech": "Pas de deuxième épisode d’articulation observé pendant les longues plages silencieuses."
+  },
+  "priority_findings": [
+    {
+      "severity": "blocking_for_grillz_requirement",
+      "shot": "P01",
+      "detail": "Dents blanches/crème pendant la parole, aucune matière or clairement lisible."
+    },
+    {
+      "severity": "fine_timing_review",
+      "shot": "P07",
+      "detail": "Préparation environ 0,19–0,23 s avant voix ; fermeture environ 0,21–0,25 s après."
+    }
+  ],
+  "shots": [
+    {
+      "shot": "P01",
+      "camera": "A",
+      "source": "synced/P01_ALIGNED_SYNC_V52.mp4",
+      "status": "TIMING_IMPROVED_GRILLZ_STILL_BLOCKING",
+      "duration": 13,
+      "approved": [
+        {
+          "speaker": "Marvin",
+          "start": 3.582,
+          "end": 6.585
+        },
+        {
+          "speaker": "Carla",
+          "start": 8.169,
+          "end": 11.141
+        }
+      ],
+      "observed": [
+        {
+          "speaker": "Marvin",
+          "start_approx": 3.583,
+          "end_approx": 6.583,
+          "closed_by_approx": 6.667
+        },
+        {
+          "speaker": "Carla",
+          "start_approx": 8.167,
+          "end_approx": 11.25,
+          "closed_by_approx": 11.333
+        }
+      ],
+      "findings": [
+        "Les deux locuteurs restent au repos hors de leur intervention, avec fermeture dans les marges de fin ; pas de seconde parole fantôme observée.",
+        "Marvin écoute Carla bouche fermée.",
+        "La dentition de Marvin est blanche/crème, particulièrement à 4,167–4,417 s. Aucun or nettement identifiable dans ces images.",
+        "Les lèvres et la mâchoire varient ; aucun bloc dentaire figé observé. La rangée inférieure et sa liaison anatomique ne sont pas assez définies pour validation."
+      ],
+      "evidence": [
+        "P01_M_12fps_1.jpg",
+        "P01_M_12fps_2.jpg",
+        "P01_M_12fps_3.jpg",
+        "P01_C_12fps_1.jpg",
+        "P01_C_12fps_2.jpg",
+        "P01_C_12fps_3.jpg",
+        "P01_full_1fps.jpg",
+        "P01_4.25.png"
+      ]
+    },
+    {
+      "shot": "P03",
+      "camera": "C",
+      "source": "synced/P03_ALIGNED_SYNC_V52.mp4",
+      "status": "TIMING_REPAIR_EFFECTIVE",
+      "duration": 5,
+      "approved": [
+        {
+          "speaker": "Carla",
+          "start": 0.728,
+          "end": 1.422
+        }
+      ],
+      "observed": [
+        {
+          "speaker": "Carla",
+          "start_approx": 0.75,
+          "end_approx": 1.5,
+          "closed_by_approx": 1.583
+        }
+      ],
+      "findings": [
+        "Bouche au repos jusqu’à environ 0,667 s ; articulation autour de la voix approuvée.",
+        "L’ancienne articulation tardive vers 2,25–3,9 s a disparu.",
+        "Bouche fermée de 1,583 s jusqu’à 4,917 s dans le contact à 12 i/s. Pas de parole fantôme après."
+      ],
+      "evidence": [
+        "P03_C_12fps_1.jpg",
+        "P03_full_1fps.jpg",
+        "P03_1.png"
+      ]
+    },
+    {
+      "shot": "P05",
+      "camera": "C",
+      "source": "synced/P05_ALIGNED_SYNC_V52.mp4",
+      "status": "TIMING_ENVELOPE_IMPROVED",
+      "duration": 6,
+      "approved": [
+        {
+          "speaker": "Carla",
+          "start": 1.136,
+          "end": 3.706
+        }
+      ],
+      "observed": [
+        {
+          "speaker": "Carla",
+          "start_approx": 1.0,
+          "end_approx": 3.667,
+          "closed_by_approx": 3.75
+        }
+      ],
+      "findings": [
+        "Articulation rapprochée de la fenêtre approuvée, avec préparation labiale d’environ 0,14 s avant la voix.",
+        "Fermeture puis repos continu de 3,75 s à la fin ; pas de seconde réplique visible.",
+        "Une tenue de forme ouverte entre ~1,75 et 2,5 s ne suffit pas à certifier les phonèmes ou la pause entre phrases : contrôle image/voix perceptif encore distinct."
+      ],
+      "evidence": [
+        "P05_C_12fps_1.jpg",
+        "P05_C_12fps_2.jpg",
+        "P05_full_1fps.jpg"
+      ]
+    },
+    {
+      "shot": "P07",
+      "camera": "C",
+      "source": "synced/P07_ALIGNED_SYNC_V52.mp4",
+      "status": "TIMING_IMPROVED_BOUNDARIES_TO_REVIEW",
+      "duration": 8,
+      "approved": [
+        {
+          "speaker": "Carla",
+          "start": 0.771,
+          "end": 2.873
+        }
+      ],
+      "observed": [
+        {
+          "speaker": "Carla",
+          "start_approx": 0.5416666666666666,
+          "end_approx": 3.0416666666666665,
+          "closed_by_approx": 3.125
+        }
+      ],
+      "findings": [
+        "Bouche fermée jusqu’à 0,500 s ; première séparation visible à 0,542 s, ouverture nette à 0,583 s.",
+        "L’avance est donc environ 0,19–0,23 s par rapport à la voix à 0,771 s.",
+        "Dernières formes orales vers 3,0–3,042 s, fermeture 3,083–3,125 s, environ 0,21–0,25 s après la voix.",
+        "Repos continu ensuite jusqu’à la fin, sans autre réplique.",
+        "Cette marge de préparation/fermeture nécessite une lecture avec la voix ; elle ne prouve pas à elle seule une parole fantôme. Ne pas qualifier le synchronisme fin de parfait."
+      ],
+      "evidence": [
+        "P07_C_12fps_1.jpg",
+        "P07_C_12fps_2.jpg",
+        "P07_BOUNDARY_24fps.jpg",
+        "P07_full_1fps.jpg"
+      ]
+    },
+    {
+      "shot": "P08",
+      "camera": "A",
+      "source": "synced/P08_ALIGNED_SYNC_V52.mp4",
+      "status": "TIMING_ENVELOPE_IMPROVED",
+      "duration": 14,
+      "approved": [
+        {
+          "speaker": "Carla",
+          "start": 2.713,
+          "end": 3.956
+        }
+      ],
+      "observed": [
+        {
+          "speaker": "Carla",
+          "start_approx": 2.583,
+          "end_approx": 3.917,
+          "closed_by_approx": 4.083
+        }
+      ],
+      "findings": [
+        "Préparation labiale vers 2,583 s ; prise de parole visuelle située autour de 2,713–3,956 s.",
+        "Fermeture autour de 4,0–4,083 s puis longue écoute silencieuse.",
+        "Marvin reste au repos pendant la réplique de Carla. Les deux bouches restent au repos dans les prélèvements de queue de 5 à 13,5 s."
+      ],
+      "evidence": [
+        "P08_C_12fps_1.jpg",
+        "P08_M_12fps_1.jpg",
+        "P08_END_MOUTH_DETAIL.jpg",
+        "P08_SILENT_TAIL_BOTH_2fps.jpg",
+        "P08_full_1fps.jpg"
+      ]
+    }
+  ],
+  "p01_origin_comparison": {
+    "finding": "La dentition pâle est déjà visible dans le brut Seedance avant remap et Sync. Sync change certaines formes de bouche, mais n’est pas la cause unique de l’absence d’or.",
+    "raw_times": [
+      3.593253968,
+      4.029761905,
+      5.48452381
+    ],
+    "aligned_times": [
+      3.75,
+      4.25,
+      5.9166667
+    ],
+    "evidence": "P01_RAW_REMAP_SYNC_DENTAL_COMPARE.jpg"
+  }
+}

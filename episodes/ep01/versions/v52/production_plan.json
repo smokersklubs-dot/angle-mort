@@ -1,0 +1,340 @@
+{
+  "version": "V52",
+  "requests": [
+    {
+      "index": 1,
+      "shot": "P01",
+      "start": 98,
+      "end": 110.125,
+      "camera": "A",
+      "params": {
+        "model": "seedance_2_5",
+        "mode": "omni_reference",
+        "duration": 13,
+        "resolution": "720p",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "count": 1,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "ec093289-b4da-47e0-a807-33ec04b0c47b"
+          },
+          {
+            "role": "audio",
+            "value": "b58d4af6-594a-44d0-a3ca-e0175247e2b5"
+          },
+          {
+            "role": "image",
+            "value": "168f2c08-e7fd-4f39-b8d7-ea35f9bd52e1"
+          }
+        ],
+        "prompt": "ANGLE MORT Episode 1, corrected cinema footage. Create ONE continuous photorealistic cinematic shot from the supplied first film frame. Preserve the EXACT identities, skin tones, age, face structure, eyes, hair, wardrobe, body proportions and marks of both people. This is the same real cinematic scene, not a new interpretation. Marvin wears his black short-sleeved polo with the same collar and small white chest logo, gold chains, tattoos, locks and sunglasses resting on his head. Carla wears the same light beige blazer, beige top, gold hoop earrings and long braided ponytail. Preserve the original location, natural lighting, background and color grade. Do not change clothes, remove accessories, add props, add text, subtitles, watermarks, people or new action.\nLocked medium two-shot, exactly the first frame's camera, lens and composition. Marvin remains on screen LEFT and Carla on screen RIGHT, facing each other. Same marks throughout. No dolly, zoom, pan, orbit, camera shake, reframing or cut. Only minimal head movement and breathing; no arm gestures, no crossing arms, no hands to the chin.\nThe reference audio is the approved performance. Animate only the speaker's lips and lower jaw precisely in sync, keeping the attached initial silence and timing. Do not shift the audio, add words or change the speaker. Natural independent upper and lower lip motion and modest jaw motion, complete closures for M/B/P and at rest, no silent mouth flapping. Marvin wears fitted polished gold grillz on individual anatomical upper and lower teeth, inside the mouth. Upper teeth remain attached to the upper skull, lower teeth move with his lower jaw. Lips progressively occlude the teeth and fully hide all gold at rest. Subtle metallic gold reflections only where teeth are naturally exposed, never a fixed rectangle, glowing bar, white teeth, painted gold on the lips, or an exaggerated teeth-baring grin. Do not remove his grillz.\nAt 0.00-3.55 s both are silent, lips gently closed. At about 3.582-6.585 s Marvin alone says once: « Carla, dis-moi que t’as du nouveau. Ça passe ou pas ? » At about 8.169-11.141 s Carla alone replies once: « Non. Derrière l’épicerie, c’est bloqué. » Respect the precise reference performance and its pauses. Both return to closed, relaxed mouths between and after their own lines. Marvin listens silently during Carla's reply.\nUse the second image, when provided, only to keep Marvin's face, black polo and grillz consistent; the FIRST image defines the camera and composition. No music or new sound effects."
+      }
+    },
+    {
+      "index": 2,
+      "shot": "P03",
+      "start": 112.625,
+      "end": 117.25,
+      "camera": "C",
+      "params": {
+        "model": "seedance_2_5",
+        "mode": "omni_reference",
+        "duration": 5,
+        "resolution": "720p",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "count": 1,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "27b573db-3996-4102-afd5-3d8737bbb2bf"
+          },
+          {
+            "role": "audio",
+            "value": "c4e45258-1ba3-4f04-8e1f-e30cd37bcc7d"
+          }
+        ],
+        "prompt": "ANGLE MORT Episode 1, corrected cinema footage. Create ONE continuous photorealistic cinematic shot from the supplied first film frame. Preserve the EXACT identities, skin tones, age, face structure, eyes, hair, wardrobe, body proportions and marks of both people. This is the same real cinematic scene, not a new interpretation. Marvin wears his black short-sleeved polo with the same collar and small white chest logo, gold chains, tattoos, locks and sunglasses resting on his head. Carla wears the same light beige blazer, beige top, gold hoop earrings and long braided ponytail. Preserve the original location, natural lighting, background and color grade. Do not change clothes, remove accessories, add props, add text, subtitles, watermarks, people or new action.\nLocked reverse over-Marvin-shoulder close shot of Carla on the RIGHT looking towards Marvin at screen LEFT. Preserve Marvin's foreground shoulder on the left. Camera is exactly fixed with no zoom, dolly, pan, orbit, reframing or cut. Keep her facial identity and expression restrained. No hands to the chin, no crossing arms, no gestures, no entrance or exit.\nThe reference audio is the approved performance. Animate only the speaker's lips and lower jaw precisely in sync, keeping the attached initial silence and timing. Do not shift the audio, add words or change the speaker. Natural independent upper and lower lip motion and modest jaw motion, complete closures for M/B/P and at rest, no silent mouth flapping. Marvin wears fitted polished gold grillz on individual anatomical upper and lower teeth, inside the mouth. Upper teeth remain attached to the upper skull, lower teeth move with his lower jaw. Lips progressively occlude the teeth and fully hide all gold at rest. Subtle metallic gold reflections only where teeth are naturally exposed, never a fixed rectangle, glowing bar, white teeth, painted gold on the lips, or an exaggerated teeth-baring grin. Do not remove his grillz.\nCarla listens with closed lips at the start. At about 0.728-1.422 s Carla alone says exactly once: « Faut voir. » Her lips settle closed by 1.65 s and stay quietly at rest through 5.00 s. Marvin is silent.\nUse the second image, when provided, only to keep Marvin's face, black polo and grillz consistent; the FIRST image defines the camera and composition. No music or new sound effects."
+      }
+    },
+    {
+      "index": 3,
+      "shot": "P04",
+      "start": 117.25,
+      "end": 121.375,
+      "camera": "M",
+      "params": {
+        "model": "seedance_2_5",
+        "mode": "omni_reference",
+        "duration": 5,
+        "resolution": "720p",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "count": 1,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "168f2c08-e7fd-4f39-b8d7-ea35f9bd52e1"
+          },
+          {
+            "role": "audio",
+            "value": "843566a9-79c7-478b-b532-0c4cee776f58"
+          }
+        ],
+        "prompt": "ANGLE MORT Episode 1, corrected cinema footage. Create ONE continuous photorealistic cinematic shot from the supplied first film frame. Preserve the EXACT identities, skin tones, age, face structure, eyes, hair, wardrobe, body proportions and marks of both people. This is the same real cinematic scene, not a new interpretation. Marvin wears his black short-sleeved polo with the same collar and small white chest logo, gold chains, tattoos, locks and sunglasses resting on his head. Carla wears the same light beige blazer, beige top, gold hoop earrings and long braided ponytail. Preserve the original location, natural lighting, background and color grade. Do not change clothes, remove accessories, add props, add text, subtitles, watermarks, people or new action.\nLocked over-Carla-shoulder close shot of Marvin on the LEFT looking towards Carla at screen RIGHT. Preserve the same visible Carla foreground silhouette on the right. Camera is exactly fixed with no zoom, dolly, pan, orbit, reframing or cut. His eyes stay open naturally except brief occasional blinks. No head turn away, no gestures.\nThe reference audio is the approved performance. Animate only the speaker's lips and lower jaw precisely in sync, keeping the attached initial silence and timing. Do not shift the audio, add words or change the speaker. Natural independent upper and lower lip motion and modest jaw motion, complete closures for M/B/P and at rest, no silent mouth flapping. Marvin wears fitted polished gold grillz on individual anatomical upper and lower teeth, inside the mouth. Upper teeth remain attached to the upper skull, lower teeth move with his lower jaw. Lips progressively occlude the teeth and fully hide all gold at rest. Subtle metallic gold reflections only where teeth are naturally exposed, never a fixed rectangle, glowing bar, white teeth, painted gold on the lips, or an exaggerated teeth-baring grin. Do not remove his grillz.\nMarvin starts with his lips gently closed, looking at Carla. At about 0.817-3.315 s Marvin alone says exactly once: « On coupe par les petites rues. On peut pas rester là. » Follow every syllable, pause and cadence of the attached approved French recording. Clear complete lip contact on P and M. His lips settle gently closed by about 3.60 s and stay at rest to 5.00 s. Carla is silent.\nUse the second image, when provided, only to keep Marvin's face, black polo and grillz consistent; the FIRST image defines the camera and composition. No music or new sound effects."
+      }
+    },
+    {
+      "index": 4,
+      "shot": "P05",
+      "start": 121.375,
+      "end": 126.41666666666667,
+      "camera": "C",
+      "params": {
+        "model": "seedance_2_5",
+        "mode": "omni_reference",
+        "duration": 6,
+        "resolution": "720p",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "count": 1,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "27b573db-3996-4102-afd5-3d8737bbb2bf"
+          },
+          {
+            "role": "audio",
+            "value": "b5c01284-bd1b-49b5-9214-f9242c344489"
+          }
+        ],
+        "prompt": "ANGLE MORT Episode 1, corrected cinema footage. Create ONE continuous photorealistic cinematic shot from the supplied first film frame. Preserve the EXACT identities, skin tones, age, face structure, eyes, hair, wardrobe, body proportions and marks of both people. This is the same real cinematic scene, not a new interpretation. Marvin wears his black short-sleeved polo with the same collar and small white chest logo, gold chains, tattoos, locks and sunglasses resting on his head. Carla wears the same light beige blazer, beige top, gold hoop earrings and long braided ponytail. Preserve the original location, natural lighting, background and color grade. Do not change clothes, remove accessories, add props, add text, subtitles, watermarks, people or new action.\nLocked reverse over-Marvin-shoulder close shot of Carla on the RIGHT looking towards Marvin at screen LEFT. Preserve Marvin's foreground shoulder on the left. Camera is exactly fixed with no zoom, dolly, pan, orbit, reframing or cut. Keep her facial identity and expression restrained. No hands to the chin, no crossing arms, no gestures, no entrance or exit.\nThe reference audio is the approved performance. Animate only the speaker's lips and lower jaw precisely in sync, keeping the attached initial silence and timing. Do not shift the audio, add words or change the speaker. Natural independent upper and lower lip motion and modest jaw motion, complete closures for M/B/P and at rest, no silent mouth flapping. Marvin wears fitted polished gold grillz on individual anatomical upper and lower teeth, inside the mouth. Upper teeth remain attached to the upper skull, lower teeth move with his lower jaw. Lips progressively occlude the teeth and fully hide all gold at rest. Subtle metallic gold reflections only where teeth are naturally exposed, never a fixed rectangle, glowing bar, white teeth, painted gold on the lips, or an exaggerated teeth-baring grin. Do not remove his grillz.\nCarla starts silent with lips closed. At about 1.136-3.706 s Carla alone says exactly once: « Tu vois le barrage ? Ils nous attendent au tournant. » Her lips settle closed after the line, by about 4.00 s, and remain at rest through 6.00 s. Marvin is silent.\nUse the second image, when provided, only to keep Marvin's face, black polo and grillz consistent; the FIRST image defines the camera and composition. No music or new sound effects."
+      }
+    },
+    {
+      "index": 5,
+      "shot": "P06",
+      "start": 126.41666666666667,
+      "end": 129.20833333333334,
+      "camera": "M",
+      "params": {
+        "model": "seedance_2_5",
+        "mode": "omni_reference",
+        "duration": 4,
+        "resolution": "720p",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "count": 1,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "168f2c08-e7fd-4f39-b8d7-ea35f9bd52e1"
+          },
+          {
+            "role": "audio",
+            "value": "1880478e-b5f5-405d-b8bc-e7e86940abc2"
+          }
+        ],
+        "prompt": "ANGLE MORT Episode 1, corrected cinema footage. Create ONE continuous photorealistic cinematic shot from the supplied first film frame. Preserve the EXACT identities, skin tones, age, face structure, eyes, hair, wardrobe, body proportions and marks of both people. This is the same real cinematic scene, not a new interpretation. Marvin wears his black short-sleeved polo with the same collar and small white chest logo, gold chains, tattoos, locks and sunglasses resting on his head. Carla wears the same light beige blazer, beige top, gold hoop earrings and long braided ponytail. Preserve the original location, natural lighting, background and color grade. Do not change clothes, remove accessories, add props, add text, subtitles, watermarks, people or new action.\nLocked over-Carla-shoulder close shot of Marvin on the LEFT looking towards Carla at screen RIGHT. Preserve the same visible Carla foreground silhouette on the right. Camera is exactly fixed with no zoom, dolly, pan, orbit, reframing or cut. His eyes stay open naturally except brief occasional blinks. No head turn away, no gestures.\nThe reference audio is the approved performance. Animate only the speaker's lips and lower jaw precisely in sync, keeping the attached initial silence and timing. Do not shift the audio, add words or change the speaker. Natural independent upper and lower lip motion and modest jaw motion, complete closures for M/B/P and at rest, no silent mouth flapping. Marvin wears fitted polished gold grillz on individual anatomical upper and lower teeth, inside the mouth. Upper teeth remain attached to the upper skull, lower teeth move with his lower jaw. Lips progressively occlude the teeth and fully hide all gold at rest. Subtle metallic gold reflections only where teeth are naturally exposed, never a fixed rectangle, glowing bar, white teeth, painted gold on the lips, or an exaggerated teeth-baring grin. Do not remove his grillz.\nMarvin begins with lips together at rest. At about 0.745-2.155 s Marvin alone says exactly once: « Alors tu proposes quoi ? » Follow the attached exact performance, including complete lip contact for P. Lips close naturally by about 2.40 s, then stay relaxed through 4.00 s. Carla remains silent.\nUse the second image, when provided, only to keep Marvin's face, black polo and grillz consistent; the FIRST image defines the camera and composition. No music or new sound effects."
+      }
+    },
+    {
+      "index": 6,
+      "shot": "P07",
+      "start": 129.20833333333334,
+      "end": 136.75,
+      "camera": "C",
+      "params": {
+        "model": "seedance_2_5",
+        "mode": "omni_reference",
+        "duration": 8,
+        "resolution": "720p",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "count": 1,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "27b573db-3996-4102-afd5-3d8737bbb2bf"
+          },
+          {
+            "role": "audio",
+            "value": "3dc3f17c-c260-4f50-a977-937379093ca7"
+          }
+        ],
+        "prompt": "ANGLE MORT Episode 1, corrected cinema footage. Create ONE continuous photorealistic cinematic shot from the supplied first film frame. Preserve the EXACT identities, skin tones, age, face structure, eyes, hair, wardrobe, body proportions and marks of both people. This is the same real cinematic scene, not a new interpretation. Marvin wears his black short-sleeved polo with the same collar and small white chest logo, gold chains, tattoos, locks and sunglasses resting on his head. Carla wears the same light beige blazer, beige top, gold hoop earrings and long braided ponytail. Preserve the original location, natural lighting, background and color grade. Do not change clothes, remove accessories, add props, add text, subtitles, watermarks, people or new action.\nLocked reverse over-Marvin-shoulder close shot of Carla on the RIGHT looking towards Marvin at screen LEFT. Preserve Marvin's foreground shoulder on the left. Camera is exactly fixed with no zoom, dolly, pan, orbit, reframing or cut. Keep her facial identity and expression restrained. No hands to the chin, no crossing arms, no gestures, no entrance or exit.\nThe reference audio is the approved performance. Animate only the speaker's lips and lower jaw precisely in sync, keeping the attached initial silence and timing. Do not shift the audio, add words or change the speaker. Natural independent upper and lower lip motion and modest jaw motion, complete closures for M/B/P and at rest, no silent mouth flapping. Marvin wears fitted polished gold grillz on individual anatomical upper and lower teeth, inside the mouth. Upper teeth remain attached to the upper skull, lower teeth move with his lower jaw. Lips progressively occlude the teeth and fully hide all gold at rest. Subtle metallic gold reflections only where teeth are naturally exposed, never a fixed rectangle, glowing bar, white teeth, painted gold on the lips, or an exaggerated teeth-baring grin. Do not remove his grillz.\nCarla begins with lips gently closed. At about 0.771-2.873 s Carla alone says exactly once: « De réfléchir avant de foncer. » Lips settle closed by about 3.15 s, then she silently holds eye contact with Marvin until 8.00 s. Marvin is silent.\nUse the second image, when provided, only to keep Marvin's face, black polo and grillz consistent; the FIRST image defines the camera and composition. No music or new sound effects."
+      }
+    },
+    {
+      "index": 7,
+      "shot": "P08",
+      "start": 136.75,
+      "end": 150,
+      "camera": "A",
+      "params": {
+        "model": "seedance_2_5",
+        "mode": "omni_reference",
+        "duration": 14,
+        "resolution": "720p",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "count": 1,
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "ec093289-b4da-47e0-a807-33ec04b0c47b"
+          },
+          {
+            "role": "audio",
+            "value": "e480334c-2e3f-4420-b314-b578c078f2f3"
+          },
+          {
+            "role": "image",
+            "value": "168f2c08-e7fd-4f39-b8d7-ea35f9bd52e1"
+          }
+        ],
+        "prompt": "ANGLE MORT Episode 1, corrected cinema footage. Create ONE continuous photorealistic cinematic shot from the supplied first film frame. Preserve the EXACT identities, skin tones, age, face structure, eyes, hair, wardrobe, body proportions and marks of both people. This is the same real cinematic scene, not a new interpretation. Marvin wears his black short-sleeved polo with the same collar and small white chest logo, gold chains, tattoos, locks and sunglasses resting on his head. Carla wears the same light beige blazer, beige top, gold hoop earrings and long braided ponytail. Preserve the original location, natural lighting, background and color grade. Do not change clothes, remove accessories, add props, add text, subtitles, watermarks, people or new action.\nLocked medium two-shot, exactly the first frame's camera, lens and composition. Marvin remains on screen LEFT and Carla on screen RIGHT, facing each other. Same marks throughout. No dolly, zoom, pan, orbit, camera shake, reframing or cut. Only minimal head movement and breathing; no arm gestures, no crossing arms, no hands to the chin.\nThe reference audio is the approved performance. Animate only the speaker's lips and lower jaw precisely in sync, keeping the attached initial silence and timing. Do not shift the audio, add words or change the speaker. Natural independent upper and lower lip motion and modest jaw motion, complete closures for M/B/P and at rest, no silent mouth flapping. Marvin wears fitted polished gold grillz on individual anatomical upper and lower teeth, inside the mouth. Upper teeth remain attached to the upper skull, lower teeth move with his lower jaw. Lips progressively occlude the teeth and fully hide all gold at rest. Subtle metallic gold reflections only where teeth are naturally exposed, never a fixed rectangle, glowing bar, white teeth, painted gold on the lips, or an exaggerated teeth-baring grin. Do not remove his grillz.\nBoth are already in position, silently facing each other. At about 2.713-3.956 s Carla alone says exactly once: « Il sait déjà. » Marvin stays silent, lips closed, listens with a restrained concerned expression. Carla's lips close naturally by about 4.20 s. Both remain in their positions, quietly facing each other, lips at rest, through 14.00 s, with subtle natural breathing and occasional blinks. No exit or entrance, no new dialogue, no action, no cut.\nUse the second image, when provided, only to keep Marvin's face, black polo and grillz consistent; the FIRST image defines the camera and composition. No music or new sound effects."
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "shot": "P01",
+      "index": 1,
+      "result": {
+        "cost": {
+          "credits": 91,
+          "credits_exact": 91
+        },
+        "adjustments": {
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "audio_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          },
+          "medias[2].role": {
+            "requested": "image",
+            "used": "image_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          }
+        },
+        "quote_ref": "quote:W1Ndgv-yW3Nc1f4ZkY-54Q"
+      }
+    },
+    {
+      "shot": "P03",
+      "index": 2,
+      "result": {
+        "cost": {
+          "credits": 35,
+          "credits_exact": 35
+        },
+        "adjustments": {
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "audio_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          }
+        },
+        "quote_ref": "quote:W81BkISlmIk7m6qU1F1Slg"
+      }
+    },
+    {
+      "shot": "P04",
+      "index": 3,
+      "result": {
+        "cost": {
+          "credits": 35,
+          "credits_exact": 35
+        },
+        "adjustments": {
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "audio_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          }
+        },
+        "quote_ref": "quote:fsmBajnwSv5mJb7FfIC-_g"
+      }
+    },
+    {
+      "shot": "P05",
+      "index": 4,
+      "result": {
+        "cost": {
+          "credits": 42,
+          "credits_exact": 42
+        },
+        "adjustments": {
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "audio_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          }
+        },
+        "quote_ref": "quote:0aJdG5IeY9NPZGl2VfUyfg"
+      }
+    },
+    {
+      "shot": "P06",
+      "index": 5,
+      "result": {
+        "cost": {
+          "credits": 28,
+          "credits_exact": 28
+        },
+        "adjustments": {
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "audio_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          }
+        },
+        "quote_ref": "quote:go-GomshD80k4N7O5OdZ7A"
+      }
+    },
+    {
+      "shot": "P07",
+      "index": 6,
+      "result": {
+        "cost": {
+          "credits": 56,
+          "credits_exact": 56
+        },
+        "adjustments": {
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "audio_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          }
+        },
+        "quote_ref": "quote:NpQvGrdoYm9REDD0G6Gwhw"
+      }
+    },
+    {
+      "shot": "P08",
+      "index": 7,
+      "result": {
+        "cost": {
+          "credits": 98,
+          "credits_exact": 98
+        },
+        "adjustments": {
+          "medias[1].role": {
+            "requested": "audio",
+            "used": "audio_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          },
+          "medias[2].role": {
+            "requested": "image",
+            "used": "image_references",
+            "reason": "Seedance 2.5 backend expects schema-key media roles"
+          }
+        },
+        "quote_ref": "quote:x5DAu6TH29cwWn16_YlsZA"
+      }
+    }
+  ]
+}

@@ -1,0 +1,827 @@
+{
+  "snapshot_utc": "2026-11-30T02:09:36.994257+00:00",
+  "files_scanned": 97,
+  "sensitive_field_findings": 0,
+  "credential_pattern_findings": 0,
+  "signed_url_findings": 0,
+  "original_files_modified": false,
+  "stable_library_links_are_provenance_not_credentials": true,
+  "aac_integrity_signature_fields_are_checksums_not_url_signatures": [
+    "audio_signature",
+    "packet_signature",
+    "signature_sha256"
+  ],
+  "files": [
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/AUDIT_S01_S07_V49.md",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/DYLAN_JI_REPRISE_BORNES_V52.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/FINAL_S06_CONSOLE_V52_PROBE.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/FINAL_S06_CONSOLE_V52_PROVENANCE.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/FINAL_S06_CONSOLE_V52_README.md",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/FINAL_S06_VISUAL_QA.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/KEYFRAMES_HABITACLE_V52_PROMPTS.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/RACCORD_HABITACLE_V52.md",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/S06_FRAME_INDEX_CHECK.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/S06_NOTIFICATION_CONTRAST_CHECK.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/S06_PLATE_PROMPT.txt",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/S06_PROPOSITION_CONSOLE_V52.md",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/S06_SCREEN_TRACKING.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/WATCH_CROP_PROBE.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/WATCH_CROP_VERIFICATION.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/audio_peak_check.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/build_s06_composite.py",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/cut_delta_36_76.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/P06_GRILLZ_MASK_TIMING_STATS.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/P06_GRILLZ_PROBE.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/P06_GRILLZ_QA.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/README_P06_GRILLZ_V52.md",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/build_p06_grillz.py",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/keyframes_cabin_imagegen_manifest.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/phone_screen_luminance.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_sources/source_audio_levels.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/REBUILD_V52.md",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/car_aligned_sync_batch.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {
+        "d2ol7oe51mr4n9.cloudfront.net": 2
+      },
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/car_aligned_sync_status.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {
+        "d8j0ntlcm91z4.cloudfront.net": 2
+      },
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/car_production.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/car_remap_sync_inputs.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {
+        "d2ol7oe51mr4n9.cloudfront.net": 2
+      },
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/car_status.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {
+        "d8j0ntlcm91z4.cloudfront.net": 2
+      },
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/car_visual_remap.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {
+        "d2ol7oe51mr4n9.cloudfront.net": 2
+      },
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/control_workbook_updates.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/delivery_v49.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {
+        "d2ol7oe51mr4n9.cloudfront.net": 1,
+        "chatgpt.com": 4
+      },
+      "stable_library_links": 4
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/episode_v52_edl.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/episode_v52_github_edl.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/generation_register_v52.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {
+        "d8j0ntlcm91z4.cloudfront.net": 24
+      },
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/ji_audio_retry.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/m6_hd_material_trial.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {
+        "raw.githubusercontent.com": 1
+      },
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/m6_hd_selected_remap.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/m6_hd_selected_remap_result.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/outputs/ANGLE_MORT_EP01_NOTES_V52.md",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {
+        "github.com": 2
+      },
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/outputs/ANGLE_MORT_EP01_QA_V52.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/outputs/ANGLE_MORT_MARVIN_AVANT_APRES_V52_PROVENANCE.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/p01_hd_material_trial.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {
+        "raw.githubusercontent.com": 1
+      },
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/p01_hd_selected_remap.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/p01_hd_selected_remap_result.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/p03_sync_bbox.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/production_plan.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa/P03_audio_diagnostic.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_aligned/P01_EXTRACTION.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_aligned/P01_HD_PROBE.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_aligned/P03_EXTRACTION.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_aligned/P05_EXTRACTION.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_aligned/P07_EXTRACTION.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_aligned/P08_EXTRACTION.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_aligned/QA_ALIGNED_SYNC_V52.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_aligned/QA_ALIGNED_SYNC_V52.md",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_aligned/QA_P01_P06_HD_ALIGNED_FINAL_V52.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_aligned/QA_P01_P06_HD_ALIGNED_FINAL_V52.md",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_aligned/QA_P06_HD_MASTER_RAW_V52.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_aligned/QA_P06_HD_MASTER_RAW_V52.md",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_aligned/make_contacts.py",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_comparison/COMPARAISON_PROBE.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_comparison/COMPARAISON_QA.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_comparison/COMPARAISON_QA.md",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_comparison/verify_comparison.py",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_exports/ROOT_VISUAL_REVIEW_V52.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_exports/contact_sources.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_exports/contact_sources_tiktok.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_independent/QA_CAR_ALIGNED_SYNC_FINAL.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_independent/QA_CAR_REMAP.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {
+        "d2ol7oe51mr4n9.cloudfront.net": 2
+      },
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_independent/QA_EDL_WATCH_CROP.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_independent/QA_SYNC_BBOX_DYLAN_JI.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_independent/QA_SYNC_P03_P06.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_independent/QA_SYNC_P04_AND_P06_GOLD_PROTOTYPE.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_independent/QA_V49_KEPT_PARTS.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_independent/QA_V52_INDEPENDANTE.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/qa_workbook/WORKBOOK_VERIFICATION_V52.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/reference_vertical_crops.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/scripts/build_control_workbook_v52.mjs",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {
+        "github.com": 4
+      },
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/scripts/build_episode_v52.py",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/scripts/build_marvin_comparison_v52.py",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/scripts/remap_selected_v52.py",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/scripts/review_contacts.py",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/scripts/review_exports_v52.py",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/selection_v52.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/status.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {
+        "d8j0ntlcm91z4.cloudfront.net": 7
+      },
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/submissions.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/sync_active_status.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {
+        "d8j0ntlcm91z4.cloudfront.net": 4
+      },
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/sync_aligned_batch.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/sync_aligned_status.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {
+        "d8j0ntlcm91z4.cloudfront.net": 5
+      },
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/sync_batch2.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/sync_test_status.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {
+        "d8j0ntlcm91z4.cloudfront.net": 2
+      },
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/sync_tests.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {},
+      "stable_library_links": 0
+    },
+    {
+      "repository_path": "episodes/ep01/versions/v52/visual_remap.json",
+      "sensitive_fields": [],
+      "credential_patterns": [],
+      "signed_or_credential_urls": [],
+      "public_url_hosts": {
+        "d2ol7oe51mr4n9.cloudfront.net": 5
+      },
+      "stable_library_links": 0
+    }
+  ]
+}

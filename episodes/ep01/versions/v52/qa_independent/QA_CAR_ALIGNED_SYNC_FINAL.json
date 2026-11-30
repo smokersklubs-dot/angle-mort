@@ -1,0 +1,69 @@
+{
+  "version": "V52",
+  "reviewer": "inventaire_sources",
+  "results": [
+    {
+      "shot": "DYLAN",
+      "path": "angle_mort/v52/synced/DYLAN_ALIGNED_SYNC_V52.mp4",
+      "sha256": "846c1a23eafff536be6f8cac8c7810be6079fc549cf06abc9fa63ffc159a052b",
+      "status": "usable_for_assembly_visual_qa",
+      "frames": 288,
+      "fps": 24,
+      "duration_seconds": 12.0,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "approved_voice_seconds": [
+        0.925,
+        2.685
+      ],
+      "visible_articulation_seconds_approx": [
+        0.917,
+        2.667
+      ],
+      "closed_rest_observed_by_seconds": 2.833,
+      "silence": "Repos confirmé avant la phrase et après la fermeture; pas de nouvelle articulation tardive sur les contacts contrôlés.",
+      "continuity": "Visage, coiffure, vêtement, accessoires et géométrie de l’habitacle cohérents avec la source remappée au début, pendant la parole et en fin. Pas de raccord dur ni de déformation manifeste dans les images contrôlées.",
+      "teeth": "Pas de masse dentaire brillante ou de bloc ajouté manifeste. Profil et faible exposition ne permettent pas de certifier la mécanique de chaque dent.",
+      "evidence": [
+        "DYLAN_FINAL_mouth_0_4_12fps.jpg",
+        "DYLAN_FINAL_CONTINUITY.jpg",
+        "DYLAN_FINAL_rest_4_12_2fps.jpg"
+      ]
+    },
+    {
+      "shot": "JI",
+      "path": "angle_mort/v52/synced/JI_ALIGNED_SYNC_V52.mp4",
+      "sha256": "ed7d503b9cf6800e2ce2238f23bb02437f77a634cec78f69e2c97f54c1e15643",
+      "status": "usable_for_assembly_visual_qa",
+      "frames": 408,
+      "fps": 24,
+      "duration_seconds": 17.0,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "approved_voice_seconds": [
+        5.2583,
+        8.146
+      ],
+      "visible_articulation_seconds_approx": [
+        5.25,
+        8.167
+      ],
+      "closed_rest_observed_by_seconds": 8.417,
+      "silence": "Repos confirmé avant la phrase et après la fermeture; pas de nouvelle articulation tardive sur les contacts contrôlés.",
+      "continuity": "Visage, coiffure, vêtement, accessoires et géométrie de l’habitacle cohérents avec la source remappée au début, pendant la parole et en fin. Pas de raccord dur ni de déformation manifeste dans les images contrôlées.",
+      "teeth": "Pas de masse dentaire brillante ou de bloc ajouté manifeste. Profil et faible exposition ne permettent pas de certifier la mécanique de chaque dent.",
+      "evidence": [
+        "JI_FINAL_mouth_4p5_9_12fps.jpg",
+        "JI_FINAL_CONTINUITY.jpg",
+        "JI_FINAL_rest_2fps.jpg"
+      ]
+    }
+  ],
+  "method": "Inspection des images réelles à12fps autour des voix,2fps dans les silences, comparaison source/remap et Sync final au début/milieu/fin; ffprobe dimensions, fps et compte images.",
+  "verdict": "Les deux derniers Sync voiture sont utilisables au montage sur les critères visuels contrôlés; les décalages majeurs précédemment rejetés sont corrigés.",
+  "limits": "Ce contrôle valide l’enveloppe temporelle visible et la continuité. Il ne certifie pas la correspondance phonétique mot à mot sans écoute audiovisuelle. Incertitude des bornes visuelles environ±0,083s."
+}

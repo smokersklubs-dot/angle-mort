@@ -1,0 +1,28 @@
+{
+  "dylan": {
+    "start": 43.8,
+    "duration": 1.76,
+    "oversampled_peak_dbfs": [
+      -2.2564079761505127,
+      -1.3783457279205322
+    ],
+    "oversampled_samples_over_1_by_channel": [
+      0,
+      0
+    ],
+    "method": "Decoded source AAC, stereo, ffmpeg resampled 192 kHz; estimate, not certified loudness meter"
+  },
+  "ji": {
+    "start": 61.3,
+    "duration": 2.8877,
+    "oversampled_peak_dbfs": [
+      -1.3819645643234253,
+      -1.8615550994873047
+    ],
+    "oversampled_samples_over_1_by_channel": [
+      0,
+      0
+    ],
+    "method": "Decoded source AAC, stereo, ffmpeg resampled 192 kHz; estimate, not certified loudness meter"
+  }
+}

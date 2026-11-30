@@ -1,0 +1,53 @@
+{
+  "reviewer": "inventaire_sources",
+  "method": "Inspection directe de contacts des vrais MP4 : 12 fps autour des phrases, 2 à 4 fps sur silences. Aucune écoute ni certification phonétique. Bornes visuelles approximatives ±0,083 s ou ±0,25 s.",
+  "results": [
+    {
+      "shot": "P03_SYNC_BBOX_V52",
+      "status": "reject_timing",
+      "approved_voice_seconds": [
+        0.728,
+        1.422
+      ],
+      "observed": "Lèvres jointes ou quasi jointes de 0,75 à 1,417 s; pas d’articulation utile nette. Ancienne ouverture très visible de 2,25 à environ 3,75 s, fermeture autour de 3,83–4 s.",
+      "issue": "Articulation maintenue dans le silence; le ciblage BBOX n’a pas résolu le problème visuel.",
+      "evidence": [
+        "P03_BBOX_mouth_12fps.jpg"
+      ]
+    },
+    {
+      "shot": "DYLAN_SYNC_V52",
+      "status": "reject_timing",
+      "approved_voice_seconds": [
+        0.925,
+        2.685
+      ],
+      "observed": "Repos ou lèvres quasi fermées jusqu’à 1,917 s, ouverture nette 2–2,667 s puis refermeture jusqu’à environ 3,083 s. 4–12 s calmes sur contacts à 2 fps.",
+      "issue": "Début utile environ 1 s trop tard; fermeture environ 0,4 s après fin de voix.",
+      "evidence": [
+        "DYLAN_SYNC_mouth_0_4_12fps.jpg",
+        "DYLAN_SYNC_full.jpg"
+      ],
+      "source_frames": 289,
+      "assembly_trim_frames": 288
+    },
+    {
+      "shot": "JI_SYNC_V52",
+      "status": "reject_timing",
+      "approved_voice_seconds": [
+        5.2583,
+        8.146
+      ],
+      "observed": "Repos jusqu’à environ 7,167 s, articulation 7,25–8,417 s puis encore 8,917–9,25 s; repos retrouvé vers 9,5 s.",
+      "issue": "Début utile environ 2 s trop tard et articulation dans le silence après 8,146 s. Vue de profil limite la lecture des phonèmes mais pas le constat de décalage.",
+      "evidence": [
+        "JI_SYNC_mouth_4p5_9_12fps.jpg",
+        "JI_SYNC_silences_4fps.jpg",
+        "JI_SYNC_full.jpg"
+      ],
+      "source_frames": 409,
+      "assembly_trim_frames": 408
+    }
+  ],
+  "next_step": "Réaligner l’enveloppe visuelle sur les fenêtres de voix approuvées, puis contrôler les nouveaux essais Sync avant montage."
+}

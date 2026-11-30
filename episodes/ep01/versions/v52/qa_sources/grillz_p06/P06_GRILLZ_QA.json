@@ -1,0 +1,67 @@
+{
+  "verdict": "REJECTED_AS_FINAL_GRILLZ_CORRECTION",
+  "reason": "Visible upper dental patch is warmed, but remains a soft matte yellow/olive patch. It does not recover metallic reflections or distinct teeth, and no lower dental row is recoverable.",
+  "technical": {
+    "decode_all_frames": 96,
+    "decoder_stderr": "",
+    "frame_size": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration_seconds": 4.0,
+    "faststart_moov_before_mdat": true,
+    "raw_composite_exact_outside_mask": true,
+    "raw_composite_exact_in_ungraded_frames": true,
+    "normal_h264_rgb_roundtrip_on_ungraded_frames": [
+      {
+        "frame": 0,
+        "mean_abs_rgb_roundtrip": 1.2179937065972222,
+        "p99_abs_rgb_roundtrip": 4.0,
+        "max_abs_rgb_roundtrip": 9
+      },
+      {
+        "frame": 17,
+        "mean_abs_rgb_roundtrip": 1.2513885271990741,
+        "p99_abs_rgb_roundtrip": 4.0,
+        "max_abs_rgb_roundtrip": 11
+      },
+      {
+        "frame": 27,
+        "mean_abs_rgb_roundtrip": 1.2572902199074074,
+        "p99_abs_rgb_roundtrip": 4.0,
+        "max_abs_rgb_roundtrip": 10
+      },
+      {
+        "frame": 36,
+        "mean_abs_rgb_roundtrip": 1.2634085648148148,
+        "p99_abs_rgb_roundtrip": 4.0,
+        "max_abs_rgb_roundtrip": 9
+      },
+      {
+        "frame": 52,
+        "mean_abs_rgb_roundtrip": 1.2930823206018518,
+        "p99_abs_rgb_roundtrip": 4.0,
+        "max_abs_rgb_roundtrip": 10
+      },
+      {
+        "frame": 95,
+        "mean_abs_rgb_roundtrip": 1.3347583912037038,
+        "p99_abs_rgb_roundtrip": 4.0,
+        "max_abs_rgb_roundtrip": 13
+      }
+    ],
+    "decode_video_and_audio_exit_code": 0,
+    "decode_video_and_audio_stderr": ""
+  },
+  "visual": {
+    "lips_and_geometry_preserved_by_algorithm": true,
+    "hard_matte_border_observed": false,
+    "new_gold_block_drawn": false,
+    "original_pale_tooth_texture_retained": true,
+    "metallic_grillz_look_established": false,
+    "lower_grillz_verified": false,
+    "audio_perceptually_reviewed": false
+  },
+  "next_step": "Do not propagate to P04. Keep as a documented local prototype; parent decides whether a more reliable source or compositing with real dental detail is warranted."
+}
