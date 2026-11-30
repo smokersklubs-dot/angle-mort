@@ -1,0 +1,378 @@
+{
+  "version": "V47 montage de référence V45",
+  "duration": 150,
+  "fps": 24,
+  "audio_rate": 48000,
+  "scenes": [
+    {
+      "scene": "S01",
+      "start": 0,
+      "end": 12,
+      "start_frame": 0,
+      "end_frame_exclusive": 288,
+      "file": "VIDEO/S01_Station.mp4",
+      "description": "Station",
+      "status": "V45 — scène de référence, non validée"
+    },
+    {
+      "scene": "S02",
+      "start": 12,
+      "end": 26,
+      "start_frame": 288,
+      "end_frame_exclusive": 624,
+      "file": "VIDEO/S02_Automobilistes.mp4",
+      "description": "Automobilistes",
+      "status": "V45 — scène de référence, non validée"
+    },
+    {
+      "scene": "S03",
+      "start": 26,
+      "end": 39,
+      "start_frame": 624,
+      "end_frame_exclusive": 936,
+      "file": "VIDEO/S03_Jauge.mp4",
+      "description": "Jauge",
+      "status": "V45 — scène de référence, non validée"
+    },
+    {
+      "scene": "S04",
+      "start": 39,
+      "end": 56,
+      "start_frame": 936,
+      "end_frame_exclusive": 1344,
+      "file": "VIDEO/S04_Dylan.mp4",
+      "description": "Dylan",
+      "status": "V45 — scène de référence, non validée"
+    },
+    {
+      "scene": "S05",
+      "start": 56,
+      "end": 73,
+      "start_frame": 1344,
+      "end_frame_exclusive": 1752,
+      "file": "VIDEO/S05_Ji.mp4",
+      "description": "Ji",
+      "status": "V45 — scène de référence, non validée"
+    },
+    {
+      "scene": "S06",
+      "start": 73,
+      "end": 83,
+      "start_frame": 1752,
+      "end_frame_exclusive": 1992,
+      "file": "VIDEO/S06_Telephone.mp4",
+      "description": "Telephone",
+      "status": "V45 — scène de référence, non validée"
+    },
+    {
+      "scene": "S07",
+      "start": 83,
+      "end": 98,
+      "start_frame": 1992,
+      "end_frame_exclusive": 2352,
+      "file": "VIDEO/S07_Carla_epicerie.mp4",
+      "description": "Carla_epicerie",
+      "status": "V45 — scène de référence, non validée"
+    },
+    {
+      "scene": "S08",
+      "start": 98,
+      "end": 117,
+      "start_frame": 2352,
+      "end_frame_exclusive": 2808,
+      "file": "VIDEO/S08_Marvin_Carla.mp4",
+      "description": "Marvin_Carla",
+      "status": "V45 — scène de référence, non validée"
+    },
+    {
+      "scene": "S09",
+      "start": 117,
+      "end": 134,
+      "start_frame": 2808,
+      "end_frame_exclusive": 3216,
+      "file": "VIDEO/S09_Desaccord.mp4",
+      "description": "Desaccord",
+      "status": "V45 — scène de référence, non validée"
+    },
+    {
+      "scene": "S10",
+      "start": 134,
+      "end": 150,
+      "start_frame": 3216,
+      "end_frame_exclusive": 3600,
+      "file": "VIDEO/S10_Il_sait_deja.mp4",
+      "description": "Il_sait_deja",
+      "status": "V45 — scène de référence, non validée"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "01_DYLAN",
+      "file": "AUDIO/01_DYLAN.wav"
+    },
+    {
+      "id": "02_JI",
+      "file": "AUDIO/02_JI.wav"
+    },
+    {
+      "id": "03_MARVIN",
+      "file": "AUDIO/03_MARVIN.wav"
+    },
+    {
+      "id": "04_CARLA_ANCIENNE",
+      "file": "AUDIO/04_CARLA_ANCIENNE.wav"
+    },
+    {
+      "id": "05_AMBIANCE_RECONSTITUEE",
+      "file": "AUDIO/05_AMBIANCE_RECONSTITUEE.wav"
+    },
+    {
+      "id": "06_SON_SOURCE_RESIDUEL",
+      "file": "AUDIO/06_SON_SOURCE_RESIDUEL.wav"
+    }
+  ],
+  "cues": [
+    {
+      "scene": "S04",
+      "track": "01_DYLAN",
+      "start": 43.8,
+      "end": 45.56,
+      "text": "On va pas faire le port avec ça.",
+      "status": "Dylan timbre à valider"
+    },
+    {
+      "scene": "S05",
+      "track": "02_JI",
+      "start": 61.3,
+      "end": 64.1877,
+      "text": "Si on tourne pour rien, on finit à pied.",
+      "status": "Marcus grave; texte proposé"
+    },
+    {
+      "scene": "S08",
+      "track": "03_MARVIN",
+      "start": 101.35,
+      "end": 104.85,
+      "text": "Réplique 1",
+      "status": "Voix existante; lipsync/grillz à vérifier"
+    },
+    {
+      "scene": "S08",
+      "track": "04_CARLA_ANCIENNE",
+      "start": 105.9,
+      "end": 109.55,
+      "text": "Non. Derrière l’épicerie, c’est bloqué.",
+      "status": "Ancienne voix — remplacement obligatoire"
+    },
+    {
+      "scene": "S08",
+      "track": "03_MARVIN",
+      "start": 110.55,
+      "end": 112.3,
+      "text": "Même par les petites rues ?",
+      "status": "Voix existante; lipsync/grillz à vérifier"
+    },
+    {
+      "scene": "S08",
+      "track": "04_CARLA_ANCIENNE",
+      "start": 113.1,
+      "end": 114.35,
+      "text": "Faut voir.",
+      "status": "Ancienne voix — remplacement obligatoire"
+    },
+    {
+      "scene": "S09",
+      "track": "03_MARVIN",
+      "start": 117.8,
+      "end": 120.85,
+      "text": "Réplique 1",
+      "status": "Voix existante; lipsync/grillz à vérifier"
+    },
+    {
+      "scene": "S09",
+      "track": "04_CARLA_ANCIENNE",
+      "start": 122.25,
+      "end": 125.35,
+      "text": "Tu vois le barrage ? Ils nous attendent au tournant.",
+      "status": "Ancienne voix — remplacement obligatoire"
+    },
+    {
+      "scene": "S09",
+      "track": "03_MARVIN",
+      "start": 126.9,
+      "end": 128.85,
+      "text": "Alors tu proposes quoi ?",
+      "status": "Voix existante; lipsync/grillz à vérifier"
+    },
+    {
+      "scene": "S09",
+      "track": "04_CARLA_ANCIENNE",
+      "start": 129.7,
+      "end": 132.35,
+      "text": "De réfléchir avant de foncer.",
+      "status": "Ancienne voix — remplacement obligatoire"
+    },
+    {
+      "scene": "S10",
+      "track": "04_CARLA_ANCIENNE",
+      "start": 139.321,
+      "end": 140.7316,
+      "text": "Il sait déjà.",
+      "status": "Ancienne voix; alignement mesuré"
+    }
+  ],
+  "cuts": [
+    {
+      "frame": 289,
+      "time": 12.0417,
+      "score": 46.22
+    },
+    {
+      "frame": 625,
+      "time": 26.0417,
+      "score": 54.87
+    },
+    {
+      "frame": 745,
+      "time": 31.0417,
+      "score": 58.77
+    },
+    {
+      "frame": 937,
+      "time": 39.0417,
+      "score": 58.55
+    },
+    {
+      "frame": 1029,
+      "time": 42.875,
+      "score": 48.09
+    },
+    {
+      "frame": 1188,
+      "time": 49.5,
+      "score": 49.11
+    },
+    {
+      "frame": 1245,
+      "time": 51.875,
+      "score": 54.34
+    },
+    {
+      "frame": 1345,
+      "time": 56.0417,
+      "score": 73.4
+    },
+    {
+      "frame": 1753,
+      "time": 73.0417,
+      "score": 39.13
+    },
+    {
+      "frame": 1993,
+      "time": 83.0417,
+      "score": 64.04
+    },
+    {
+      "frame": 2353,
+      "time": 98.0417,
+      "score": 47.66
+    },
+    {
+      "frame": 2415,
+      "time": 100.625,
+      "score": 31.37
+    },
+    {
+      "frame": 2542,
+      "time": 105.9167,
+      "score": 48.63
+    },
+    {
+      "frame": 2623,
+      "time": 109.2917,
+      "score": 48.97
+    },
+    {
+      "frame": 2695,
+      "time": 112.2917,
+      "score": 46.03
+    },
+    {
+      "frame": 2752,
+      "time": 114.6667,
+      "score": 58.85
+    },
+    {
+      "frame": 2810,
+      "time": 117.0833,
+      "score": 26.59
+    },
+    {
+      "frame": 2924,
+      "time": 121.8333,
+      "score": 70.4
+    },
+    {
+      "frame": 3001,
+      "time": 125.0417,
+      "score": 71.93
+    },
+    {
+      "frame": 3053,
+      "time": 127.2083,
+      "score": 57.36
+    },
+    {
+      "frame": 3091,
+      "time": 128.7917,
+      "score": 58.19
+    },
+    {
+      "frame": 3120,
+      "time": 130.0,
+      "score": 57.66
+    },
+    {
+      "frame": 3172,
+      "time": 132.1667,
+      "score": 56.45
+    },
+    {
+      "frame": 3217,
+      "time": 134.0417,
+      "score": 54.35
+    },
+    {
+      "frame": 3301,
+      "time": 137.5417,
+      "score": 48.79
+    },
+    {
+      "frame": 3446,
+      "time": 143.5833,
+      "score": 29.38
+    },
+    {
+      "frame": 3504,
+      "time": 146.0,
+      "score": 35.84
+    }
+  ],
+  "pending": [
+    {
+      "scene": "S04",
+      "start": 45.5833,
+      "end": 56,
+      "status": "retouche silence Higgsfield 9d9878ea-27fe-4a7d-b1e7-67783b6d3036; non intégrée"
+    },
+    {
+      "scene": "S08–S10",
+      "status": "CARLA STUDIO non disponible dans Higgsfield; ancienne voix à remplacer"
+    },
+    {
+      "scene": "S08–S09",
+      "status": "grillz et synchronisation Marvin non validés"
+    }
+  ],
+  "sum_error": 3.725290298461914e-09
+}

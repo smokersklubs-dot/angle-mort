@@ -1,0 +1,16 @@
+{
+  "project": "ANGLE MORT",
+  "episode": "EP01 - À SEC",
+  "shot_id": "EP01-P01-S10",
+  "scene_version": "THREEJS_PREVIS_V01",
+  "bible_priority": ["ANGLE_MORT_BIBLE_COMPLETE_V22_EP01_GUIDELINES_STORYBOARD.xlsx", "ANGLE_MORT_REGISTRE_CANON_V26_MARVIN_CARLA.xlsx"],
+  "timecode": {"start":"02:14","end":"02:30","duration_seconds":16},
+  "location": "Guadeloupe, EXT ÉPICERIE, continuité S07-S09",
+  "blocking": [
+    {"from":0,"to":5,"label":"Plan d'ensemble","camera":"storefront / two characters / barricades"},
+    {"from":5,"to":10,"label":"Carla","action":"Carla : Il sait déjà","camera":"tight shot Carla, locks and manicure"},
+    {"from":10,"to":16,"label":"Marvin Le M","action":"reaction / no extra revelation","camera":"close-up Marvin face / gold grillz only if teeth shown"}
+  ],
+  "characters":[{"id":"PERS-001","name":"Marvin « Le M »","visual_master":"user-approved original portrait"},{"id":"PERS-004","name":"Carla","visual_master":"user-approved portraits and GIFs"}],
+  "rules":["Three.js is blocking only, not face master","Do not use technical proxy faces in Higgsfield","No mouth animation without correct recorded dialogue","Do not generate next scene before continuity review"]
+}

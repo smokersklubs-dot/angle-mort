@@ -1,0 +1,172 @@
+{
+  "version": "V13",
+  "date": "2026-11-20",
+  "scene": "SET-004 Le Ti Marché",
+  "character": "PERS-001",
+  "source_bible": "PERS-001_Bible_Production_V13_SET004_HIGGSFIELD_COMPLET.xlsx",
+  "glb_production": "02_3D/production/SET004_V5_geometrie_corrigee.glb",
+  "Blender_executed": false,
+  "Cycles_rendered": false,
+  "Higgsfield_imported": false,
+  "approved_by_user_this_turn": false,
+  "identity_master_is_composite": true,
+  "master_crops": [
+    "PERS001_MASTER_FACE_SOURCE_CROP.png",
+    "PERS001_MASTER_FACE_3Q_SOURCE_CROP.png",
+    "PERS001_MASTER_FULLBODY_FRONT_SOURCE_CROP.png",
+    "PERS001_MASTER_FULLBODY_PROFILE_SOURCE_CROP.png",
+    "PERS001_MASTER_FULLBODY_BACK_SOURCE_CROP.png"
+  ],
+  "source_notes": [
+    "Le fichier MASTER est une planche multi-vues; ne jamais confondre avec une image générée nouvelle.",
+    "Dent en or exigée par le canon mais non confirmée visuellement sur MASTER consulté.",
+    "V3 architecture de travail; pas de validation finale de géométrie ou rendu."
+  ],
+  "files": [
+    {
+      "path": "01_BIBLE/PERS-001_Bible_Production_V13_SET004_HIGGSFIELD_COMPLET.xlsx",
+      "sha256": "6208787b6f4f2c80011874cc4473f151d3136faa0d466acff451a08e42798ba6",
+      "bytes": 13117176
+    },
+    {
+      "path": "02_3D/production/SET004_V5_geometrie_corrigee.glb",
+      "sha256": "acb522f79538a80ad29b404923c12c5a26ba6b8df9655e36134689897283772e",
+      "bytes": 83896
+    },
+    {
+      "path": "02_3D/archive/SET004_V4_maquette_3D.glb",
+      "sha256": "392f52aa6f3dfafd2ad07e7ccc03d04640ba315f0da8626bf46e39b6dfd77cda",
+      "bytes": 27720
+    },
+    {
+      "path": "03_BLENDER/SET004_V6_Cinema_Blender.py",
+      "sha256": "e31e33e7e6bde482782523d77b374d363bcb972ee8f10ba3364bde6ca33a99c9",
+      "bytes": 6613
+    },
+    {
+      "path": "03_BLENDER/archive/SET004_V5_Blender_scene.py",
+      "sha256": "e2517d2316e5964eb449b7b6493ca05abea368811fe5c98642a844eb08b52a0a",
+      "bytes": 4550
+    },
+    {
+      "path": "04_PLANS/SET004_V5_plan_technique.png",
+      "sha256": "742348310da7a3444c409856f4ef314d281c59883b9778dd0cb43fbda42edb30",
+      "bytes": 143048
+    },
+    {
+      "path": "04_PLANS/SET004_V4_quatre_facades.png",
+      "sha256": "4308dd633ddc19df26f02dba333d8804f14bf695f0362ff5c3ad9a5b40e12445",
+      "bytes": 105456
+    },
+    {
+      "path": "04_PLANS/archive/SET004_V4_plan_metrique.png",
+      "sha256": "70f7c08df7e4ff10539f55a41cf1be29ec20cbbcd86b40370575611bc3ef77dc",
+      "bytes": 203453
+    },
+    {
+      "path": "05_DECOR_REFERENCES/proposition_V3/a_detailed_infographic_architectural_design_board.png",
+      "sha256": "3daf5ae9875515f9c93996049cc19f562b548ea0b9e6cfaab0907a7af3c3124e",
+      "bytes": 2919586
+    },
+    {
+      "path": "05_DECOR_REFERENCES/archives_non_canoniques/a_detailed_multi_panel_production_bible_layout_for.png",
+      "sha256": "62a051511df2c234cd7967d879d39f5732e87f72dacd99c3ce1cac5f88e4a727",
+      "bytes": 3041465
+    },
+    {
+      "path": "05_DECOR_REFERENCES/archives_non_canoniques/planche_de_décor_le_ti_marché.png",
+      "sha256": "723dde2c63336388e564a9d288b6665d782fb5ec3a34511dc80a522540dba205",
+      "bytes": 3286043
+    },
+    {
+      "path": "06_PERS001_MASTER_SOURCE/PERS-001_MASTER_v001.jpeg",
+      "sha256": "8e2f97ff62cdf36147b5325f2348e921bada82ebd855e928be08b2c6ab16a863",
+      "bytes": 502211
+    },
+    {
+      "path": "06_PERS001_MASTER_SOURCE/mono_vue/PERS001_MASTER_FACE_SOURCE_CROP.png",
+      "sha256": "58607539d010d1f81c3e818e8b739fff0d36d6770a227c4736b4bc94f9cda389",
+      "bytes": 189771
+    },
+    {
+      "path": "06_PERS001_MASTER_SOURCE/mono_vue/PERS001_MASTER_FACE_3Q_SOURCE_CROP.png",
+      "sha256": "d91c95cb49a1246813497fe3f8f2754dd9051a20a263193d4065c8f63db4e530",
+      "bytes": 151843
+    },
+    {
+      "path": "06_PERS001_MASTER_SOURCE/mono_vue/PERS001_MASTER_FULLBODY_FRONT_SOURCE_CROP.png",
+      "sha256": "27ad93a0db42b1e1e5720af9282486ff87a408b5519ec47837732b11e34a37fa",
+      "bytes": 150149
+    },
+    {
+      "path": "06_PERS001_MASTER_SOURCE/mono_vue/PERS001_MASTER_FULLBODY_PROFILE_SOURCE_CROP.png",
+      "sha256": "32dd7bec8549c07e94a3a858929a50e8701a950b7f19c46d80b86a77500d0e3b",
+      "bytes": 133263
+    },
+    {
+      "path": "06_PERS001_MASTER_SOURCE/mono_vue/PERS001_MASTER_FULLBODY_BACK_SOURCE_CROP.png",
+      "sha256": "9a8549aff3353a8e5744fbf260e0d3d248477deaae1061497630ecd57b460f9f",
+      "bytes": 130809
+    },
+    {
+      "path": "07_PERS001_PLANCHES_A_CONTROLER/pers_001_tenue_t01.png",
+      "sha256": "969b36b62ff9b60334ff1669eb17490c77fcd343b072c117379f1b4e97d2f53f",
+      "bytes": 2309847
+    },
+    {
+      "path": "07_PERS001_PLANCHES_A_CONTROLER/pers_001_construction_des_locks_h01.png",
+      "sha256": "f755f20de79bda697a5d771d555dd1eed1a150bd8b5a28b8af9e4eb61697d716",
+      "bytes": 2532696
+    },
+    {
+      "path": "07_PERS001_PLANCHES_A_CONTROLER/pers_001_huit_vues_du_visage.png",
+      "sha256": "5063a73468046da90c34a47882ea913793574b661baa07a2dbb29ed39c4afcb3",
+      "bytes": 2568698
+    },
+    {
+      "path": "07_PERS001_PLANCHES_A_CONTROLER/pers_001_tatouages_visibles.png",
+      "sha256": "94604d05df9762008fdaf5fa410b6238b3918c17096d73459685b8f24c755667",
+      "bytes": 2396607
+    },
+    {
+      "path": "07_PERS001_PLANCHES_A_CONTROLER/pers_001_bouche_et_parole.png",
+      "sha256": "decb3cd3b3f6eee20a5304d75bf5b1e761f39acc8ff86e7bcd339badf4d3dc23",
+      "bytes": 2662653
+    },
+    {
+      "path": "07_PERS001_PLANCHES_A_CONTROLER/pers_001_gestuelle_de_dialogue.png",
+      "sha256": "7c0e7628a1bba4d2593f5a992dd9f4c83d14aeb92690300d50e836687ba20583",
+      "bytes": 2345039
+    },
+    {
+      "path": "07_PERS001_PLANCHES_A_CONTROLER/pers_001_douze_expressions_réalistes.png",
+      "sha256": "621feaf164d9301ec02e3d6100b94a1e6aa541c4a25730d8624ca220753a4407",
+      "bytes": 2470573
+    },
+    {
+      "path": "07_PERS001_PLANCHES_A_CONTROLER/pers_001_cycle_de_marche.png",
+      "sha256": "d13fa9102e34af61c878bdfe14548fc23b5c2045db48cfc30a7e55076eed469d",
+      "bytes": 1873579
+    },
+    {
+      "path": "07_PERS001_PLANCHES_A_CONTROLER/pers_001_planche_de_tenues.png",
+      "sha256": "86db94478efe3fa8c4e7529fa62a8d63f70fa837b6da386777b5afca310e21e6",
+      "bytes": 1895309
+    },
+    {
+      "path": "07_PERS001_PLANCHES_A_CONTROLER/pers_001_mains_et_gestes.png",
+      "sha256": "cb494560f828823d6fa0c794e4abd7744326fc46d5818cf6c94f76559ffdfd49",
+      "bytes": 2269224
+    },
+    {
+      "path": "08_METADONNEES/SET004_V5_manifest.json",
+      "sha256": "3df0c680b96090b9c9fd74908ea8b32632a72b2aada7ba401590d95b17640ca2",
+      "bytes": 1549
+    },
+    {
+      "path": "08_METADONNEES/SET004_V6_QA.json",
+      "sha256": "d01440a6eb9a778373a506a8841f8a68bd1878d757312ac94566720784fe959d",
+      "bytes": 684
+    }
+  ]
+}

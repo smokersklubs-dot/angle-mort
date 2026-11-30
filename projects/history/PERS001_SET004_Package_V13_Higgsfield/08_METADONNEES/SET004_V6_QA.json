@@ -1,0 +1,31 @@
+{
+  "source": "SET004_V5_geometrie_corrigee.glb",
+  "objects": 150,
+  "bounds_m": [
+    [
+      -0.15000000596046448,
+      -0.09000000357627869,
+      -0.2199999988079071
+    ],
+    [
+      12.149999618530273,
+      11.125,
+      4.800000190734863
+    ]
+  ],
+  "blender_executed": false,
+  "renders_executed": false,
+  "script_syntax_valid": true,
+  "master_character_used": false,
+  "camera_count": 6,
+  "lighting_variants": [
+    "JOUR",
+    "SOIR",
+    "NUIT"
+  ],
+  "issues": [
+    "Blender not installed in execution environment",
+    "PBR materials procedural approximations, final textures unvalidated",
+    "Camera visibility and reverse shot lines require Cycles test"
+  ]
+}

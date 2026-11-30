@@ -1,0 +1,42 @@
+{
+  "version": "V36",
+  "status": "PASS_TECH_ONLY",
+  "independent3DLikenessValidated": false,
+  "screenValidatedLipSync": false,
+  "models": [
+    {
+      "name": "MARVIN",
+      "bytes": 772572,
+      "source_sha256": "c1840b2911bf0416bf2ac83e4d478b7b9105e6cfdca50c00c52056998d0eb560",
+      "channels": [
+        "jawOpen",
+        "mouthFunnel",
+        "mouthPucker",
+        "mouthSmile",
+        "mouthClose",
+        "mouthStretch",
+        "mouthPress",
+        "mouthFrown"
+      ],
+      "geometry": "view_constrained_photo_shell",
+      "readyForCinema": false
+    },
+    {
+      "name": "CARLA",
+      "bytes": 774612,
+      "source_sha256": "9d385ad2bebcf5cae05d605f6779d2d83b2413cb0daeb8711029c920e0d56f3f",
+      "channels": [
+        "jawOpen",
+        "mouthFunnel",
+        "mouthPucker",
+        "mouthSmile",
+        "mouthClose",
+        "mouthStretch",
+        "mouthPress",
+        "mouthFrown"
+      ],
+      "geometry": "view_constrained_photo_shell",
+      "readyForCinema": false
+    }
+  ]
+}

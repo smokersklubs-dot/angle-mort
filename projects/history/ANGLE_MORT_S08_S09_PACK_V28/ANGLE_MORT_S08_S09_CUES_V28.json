@@ -1,0 +1,168 @@
+{
+  "project": "ANGLE MORT",
+  "episode": "01 – À SEC",
+  "revision": "V28",
+  "source_file": "ANGLE_MORT_EP01_S08_S09_DIALOGUES_VOIX_QA_V27.xlsx",
+  "canon": "Bible V22 + avenant V26; scripted lines are PROPOSALS, not verbatim source dialogue",
+  "cuts": [
+    {
+      "id": "S08",
+      "global_start_s": 98,
+      "global_end_s": 117,
+      "duration_s": 19,
+      "original_video_id": "cbba9fe8-f975-4013-a16d-4b7a9afcfded"
+    },
+    {
+      "id": "S09",
+      "global_start_s": 117,
+      "global_end_s": 134,
+      "duration_s": 17,
+      "original_video_id": null
+    }
+  ],
+  "voice": {
+    "marvin_heygen_voice_id": "8f9fffa8f8a540efa3709e1a610f4eb8",
+    "status": "proche mais à améliorer, non approuvée",
+    "S08_MA_test_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/74b205b1-9c48-4bbc-8faf-89c819175b6b.mp3",
+    "quota": "HeyGen synthèse gratuite insuffisante (dernier essai), ne pas réessayer sans changement de disponibilité"
+  },
+  "cues": [
+    {
+      "shot": "S08",
+      "cue_id": "VIS-0",
+      "speaker": "Marvin",
+      "start_s": 0,
+      "end_s": 3,
+      "text_or_action": "Arrivée devant l’épicerie; il regarde Carla.",
+      "origin": "Action Bible V22",
+      "audio_status": "SILENCE"
+    },
+    {
+      "shot": "S08",
+      "cue_id": "M-A",
+      "speaker": "Marvin",
+      "start_s": 3,
+      "end_s": 6.375,
+      "text_or_action": "Carla, dis-moi que t’as du nouveau. Ça passe ou pas ?",
+      "origin": "Dialogue proposé",
+      "audio_status": "TEST HEYGEN 3,375 s"
+    },
+    {
+      "shot": "S08",
+      "cue_id": "REACT-1",
+      "speaker": "Carla",
+      "start_s": 6.375,
+      "end_s": 7.25,
+      "text_or_action": "Regarde le barrage; ne parle pas.",
+      "origin": "Raccord proposé",
+      "audio_status": "SILENCE"
+    },
+    {
+      "shot": "S08",
+      "cue_id": "C-A",
+      "speaker": "Carla",
+      "start_s": 7.25,
+      "end_s": 10.25,
+      "text_or_action": "Non. Derrière l’épicerie, c’est bloqué.",
+      "origin": "Dialogue proposé",
+      "audio_status": "ABSENT"
+    },
+    {
+      "shot": "S08",
+      "cue_id": "REACT-2",
+      "speaker": "Marvin",
+      "start_s": 10.25,
+      "end_s": 11.35,
+      "text_or_action": "Regarde la fumée et les pneus.",
+      "origin": "Raccord proposé",
+      "audio_status": "SILENCE"
+    },
+    {
+      "shot": "S08",
+      "cue_id": "M-B",
+      "speaker": "Marvin",
+      "start_s": 11.35,
+      "end_s": 13.5,
+      "text_or_action": "Même par les petites rues ?",
+      "origin": "Dialogue proposé",
+      "audio_status": "ABSENT"
+    },
+    {
+      "shot": "S08",
+      "cue_id": "C-B",
+      "speaker": "Carla",
+      "start_s": 13.5,
+      "end_s": 15.0,
+      "text_or_action": "Faut voir.",
+      "origin": "Dialogue proposé",
+      "audio_status": "ABSENT"
+    },
+    {
+      "shot": "S08",
+      "cue_id": "OUT",
+      "speaker": "Marvin + Carla",
+      "start_s": 15,
+      "end_s": 19,
+      "text_or_action": "Silence tendu, sirène lointaine.",
+      "origin": "Raccord proposé",
+      "audio_status": "SILENCE"
+    },
+    {
+      "shot": "S09",
+      "cue_id": "M-C",
+      "speaker": "Marvin",
+      "start_s": 0,
+      "end_s": 4.2,
+      "text_or_action": "On coupe par les petites rues. On peut pas rester là.",
+      "origin": "Dialogue proposé",
+      "audio_status": "ABSENT"
+    },
+    {
+      "shot": "S09",
+      "cue_id": "C-C",
+      "speaker": "Carla",
+      "start_s": 4.2,
+      "end_s": 8.3,
+      "text_or_action": "Tu vois le barrage ? Ils nous attendent au tournant.",
+      "origin": "Dialogue proposé",
+      "audio_status": "ABSENT"
+    },
+    {
+      "shot": "S09",
+      "cue_id": "M-D",
+      "speaker": "Marvin",
+      "start_s": 8.3,
+      "end_s": 11.3,
+      "text_or_action": "Alors tu proposes quoi ?",
+      "origin": "Dialogue proposé",
+      "audio_status": "ABSENT"
+    },
+    {
+      "shot": "S09",
+      "cue_id": "C-D",
+      "speaker": "Carla",
+      "start_s": 11.3,
+      "end_s": 14.6,
+      "text_or_action": "De réfléchir avant de foncer.",
+      "origin": "Dialogue proposé",
+      "audio_status": "ABSENT"
+    },
+    {
+      "shot": "S09",
+      "cue_id": "END",
+      "speaker": "Marvin + Carla",
+      "start_s": 14.6,
+      "end_s": 17,
+      "text_or_action": "Silence, sirènes lointaines; raccord vers S10.",
+      "origin": "Action inspirée Bible V22",
+      "audio_status": "SILENCE"
+    }
+  ],
+  "production_gates": {
+    "voice_required": "Approbation explicite finale, diction entière",
+    "grillz": "or intégral mâchoire haute ET basse",
+    "lip_sync": "aucun avant audio final",
+    "credit_143": "NON ENGAGÉS",
+    "S09": "NON LANCÉE"
+  }
+}

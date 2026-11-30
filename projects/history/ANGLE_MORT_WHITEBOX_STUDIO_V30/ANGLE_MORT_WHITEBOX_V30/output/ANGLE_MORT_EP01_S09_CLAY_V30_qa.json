@@ -1,0 +1,24 @@
+{
+  "shotId": "EP01-P01-S09",
+  "fps": 24,
+  "frames": 408,
+  "duration": 17,
+  "errors": [],
+  "cautions": [
+    "Viseme timing is a proxy, not approved French phoneme alignment",
+    "Manual identity, mouth and grillz QA not approved for all dialogue turns",
+    "Automated geometry QA does not prove facial fidelity of a generated video"
+  ],
+  "checks": {
+    "speechOnlyOwnMouth": true,
+    "mouthClosedDuringSilence": true,
+    "mouthMovesWhenSpeaking": true,
+    "grillzUpperLowerGeometryPresent": true
+  },
+  "status": "REVIEW",
+  "examinedAt": "2026-11-26T20:29:24.119Z",
+  "exportEngine": "fallback",
+  "timestampUTC": "2026-11-26T20:29:24.121313+00:00",
+  "exportLimitFrames": 408,
+  "approvedAudioIncluded": false
+}

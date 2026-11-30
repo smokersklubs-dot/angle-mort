@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "episodeId": "EP01",
+  "partId": "P01",
+  "fps": 24,
+  "setId": "SET-EPICERIE-S07-S10",
+  "assetPolicy": "private-by-default",
+  "qaStatus": "not_tested",
+  "characterMasters": [
+    {
+      "id": "PERS-001",
+      "name": "Marvin « Le M »",
+      "masterElementId": "eb326baa-0c1d-48ea-9cea-56237c2fa82d",
+      "rigType": "proxy",
+      "fullUpperLowerGoldGrillz": true
+    },
+    {
+      "id": "PERS-004",
+      "name": "Carla",
+      "masterElementId": "d804b586-db15-4767-b2a0-22c0bb7a97c8",
+      "rigType": "proxy"
+    }
+  ],
+  "visemeTimingStatus": "NOT_GENERATED_MANUAL_EDIT_REQUIRED",
+  "sceneCameraPresets": [
+    "MASTER",
+    "MARVIN_FACE_QA",
+    "CARLA_FACE_QA",
+    "OVERHEAD",
+    "SPLIT_QA"
+  ],
+  "shotId": "EP01-P01-S09",
+  "canonTimecode": "01:57-02:14",
+  "durationSec": 17.0,
+  "masterShotType": "shot_reverse_shot",
+  "locationContinuity": "Match S08 and S10 grocery street and screen direction",
+  "approvedAudioMixUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/5d0c9696-eadb-48e7-9996-fc2fcd146e01.mp3",
+  "dialogues": [
+    {
+      "id": "S09-M-C",
+      "speakerId": "PERS-001",
+      "text": "On coupe par les petites rues. On peut pas rester là.",
+      "startSec": 1.0,
+      "endSec": 3.77,
+      "audioApproved": true,
+      "visemes": [],
+      "visemeStatus": "PENDING_PHONETIC_ALIGNMENT",
+      "qa": "NOT_RUN"
+    },
+    {
+      "id": "S09-C-C",
+      "speakerId": "PERS-004",
+      "text": "Tu vois le barrage ? Ils nous attendent au tournant.",
+      "startSec": 5.4,
+      "endSec": 8.48,
+      "audioApproved": true,
+      "visemes": [],
+      "visemeStatus": "PENDING_PHONETIC_ALIGNMENT",
+      "qa": "NOT_RUN"
+    },
+    {
+      "id": "S09-M-D",
+      "speakerId": "PERS-001",
+      "text": "Alors tu proposes quoi ?",
+      "startSec": 10.1,
+      "endSec": 11.75,
+      "audioApproved": true,
+      "visemes": [],
+      "visemeStatus": "PENDING_PHONETIC_ALIGNMENT",
+      "qa": "NOT_RUN"
+    },
+    {
+      "id": "S09-C-D",
+      "speakerId": "PERS-004",
+      "text": "De réfléchir avant de foncer.",
+      "startSec": 12.9,
+      "endSec": 15.49,
+      "audioApproved": true,
+      "visemes": [],
+      "visemeStatus": "PENDING_PHONETIC_ALIGNMENT",
+      "qa": "NOT_RUN"
+    }
+  ],
+  "cameraMasterRule": "Shot/reverse shot as in V22; preserve look direction and 180-degree axis",
+  "note": "Timing from approved mix approximate; verify audio waveform before locking phonemes.",
+  "whiteboxVersion": "V30-MVP",
+  "dialogueAuthoring": "USER_APPROVED_TEXT_AND_AUDIO_V29",
+  "phonemeAlignment": "PROXY_HEURISTIC_NOT_WAVEFORM_ALIGNED",
+  "blocking": {
+    "PERS-001": {
+      "x": 1.2,
+      "z": 0.0,
+      "yaw": -0.44,
+      "height": 1.94,
+      "jawGain": 1.0
+    },
+    "PERS-004": {
+      "x": -1.2,
+      "z": 0.0,
+      "yaw": 0.38,
+      "height": 1.7,
+      "jawGain": 1.0
+    }
+  },
+  "camera": {
+    "fov": 39,
+    "master": [
+      0,
+      2.15,
+      7.8
+    ],
+    "target": [
+      0,
+      1.58,
+      0
+    ],
+    "povDistance": 3.8
+  },
+  "labels": {
+    "PERS-001": "MARVIN « LE M »",
+    "PERS-004": "CARLA"
+  }
+}

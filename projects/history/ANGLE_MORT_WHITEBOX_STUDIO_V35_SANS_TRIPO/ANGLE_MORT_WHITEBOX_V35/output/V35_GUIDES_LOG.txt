@@ -1,0 +1,20 @@
+
+> angle-mort-whitebox-v35@0.6.0 export:guides
+> node tools/export_guides_v35.mjs
+
+[
+  {
+    shot: 'S08',
+    frames: 458,
+    durationSec: 19.042,
+    qa: 'REVIEW',
+    speakers: 4
+  },
+  {
+    shot: 'S09',
+    frames: 408,
+    durationSec: 17,
+    qa: 'REVIEW',
+    speakers: 4
+  }
+]

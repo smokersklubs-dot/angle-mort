@@ -1,0 +1,62 @@
+{
+  "version": "V34",
+  "name": "ANGLE MORT — Tripo head-only diagnostic",
+  "status": "HEAD_ROI_CANDIDATES_NOT_MASTERS",
+  "scope": "S08/S09 · QA geometry only · no photorealistic talking-head certification",
+  "method": "Non-destructive glTF mesh ROI: retain triangles completely within model-local bounding ranges, accounting for Tripo FBX-to-glTF axis rotation (local Z -> vertical world Y).",
+  "derivedFrom": "Tripo H3.1 converted V33; do not overwrite approved portraits V22/V26",
+  "privacy": "Private Higgsfield user media URLs; do not commit this manifest to a public repository.",
+  "previewUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/d23a8249-33ca-4d1c-8a09-b9939ae280cb.png",
+  "actors": {
+    "PERS-001": {
+      "name": "MARVIN « LE M »",
+      "masterElementId": "eb326baa-0c1d-48ea-9cea-56237c2fa82d",
+      "sourceUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/0c8462fa-27a3-4120-9641-6c5860c09556.glb",
+      "cleanUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/e44cac54-760d-4d03-921f-90651ffae028.glb",
+      "sourceFile": "MARVIN_TRIPO_CANDIDATE_V33.glb",
+      "cleanFile": "MARVIN_HEAD_ROI_V34.glb",
+      "sourceVertices": 79057,
+      "cleanVertices": 27965,
+      "sourceTriangles": 101288,
+      "cleanTriangles": 32764,
+      "roi": {
+        "minX": 0.05,
+        "maxX": 0.96,
+        "minY": 0,
+        "maxY": 1,
+        "minZ": 0.58,
+        "maxZ": 1
+      },
+      "jawPresent": false,
+      "morphTargets": 0,
+      "skinCount": 0,
+      "upperGrillzLinked": false,
+      "lowerGrillzLinked": false,
+      "notes": "Source portrait shows cafe setting. Crop removes most table/hands, but face is predominantly a profile view. No internal teeth geometry."
+    },
+    "PERS-004": {
+      "name": "CARLA",
+      "masterElementId": "d804b586-db15-4767-b2a0-22c0bb7a97c8",
+      "sourceUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/e7c1eef3-ec7a-46ed-a306-5739fda3aad9.glb",
+      "cleanUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2f087672-ce28-4e72-9654-d6b3dea16cc6.glb",
+      "sourceFile": "CARLA_TRIPO_CANDIDATE_V33.glb",
+      "cleanFile": "CARLA_HEAD_ROI_V34.glb",
+      "sourceVertices": 68068,
+      "cleanVertices": 30077,
+      "sourceTriangles": 89410,
+      "cleanTriangles": 38505,
+      "roi": {
+        "minX": 0.04,
+        "maxX": 0.98,
+        "minY": 0,
+        "maxY": 1,
+        "minZ": 0.48,
+        "maxZ": 1
+      },
+      "jawPresent": false,
+      "morphTargets": 0,
+      "skinCount": 0,
+      "notes": "Source has a hand by the face. Main hand removed from preview, but head is predominantly side-on and hair/neck are cut at crop boundary."
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": "V33",
+  "status": "CANDIDATES_NOT_APPROVED",
+  "privacy": "Private Higgsfield asset URLs, do not publish publicly",
+  "technicalNote": "Tripo FBX outputs were converted to real embedded glTF2 GLB. Neither candidate has a jaw bone or facial morph targets.",
+  "candidates": {
+    "PERS-001": {
+      "displayName": "MARVIN « LE M »",
+      "cdnUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/0c8462fa-27a3-4120-9641-6c5860c09556.glb",
+      "bytes": 8640800,
+      "tripoJob": "6e13bbdd-2fc5-415a-b3a2-0099844c7d0f",
+      "meshCount": 1,
+      "nodeCount": 2,
+      "textureCount": 3,
+      "morphTargets": 0,
+      "skinCount": 0,
+      "review": "REQUIRED"
+    },
+    "PERS-004": {
+      "displayName": "CARLA",
+      "cdnUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/e7c1eef3-ec7a-46ed-a306-5739fda3aad9.glb",
+      "bytes": 8027004,
+      "tripoJob": "f5a5db9f-32dc-4167-a74b-55c1776d09be",
+      "meshCount": 1,
+      "nodeCount": 2,
+      "textureCount": 3,
+      "morphTargets": 0,
+      "skinCount": 0,
+      "review": "REQUIRED"
+    }
+  }
+}

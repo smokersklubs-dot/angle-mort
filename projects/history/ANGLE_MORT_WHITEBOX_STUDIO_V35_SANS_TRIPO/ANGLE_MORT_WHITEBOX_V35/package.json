@@ -1,0 +1,28 @@
+{
+  "name": "angle-mort-whitebox-v35",
+  "version": "0.6.0",
+  "private": true,
+  "type": "module",
+  "description": "Whitebox S08/S09 with locally procedural face rigs; no external 3D generator",
+  "scripts": {
+    "start": "python3 -m http.server 8765 --bind 127.0.0.1",
+    "test": "node --test tests/*.test.js",
+    "render:s08": "python3 tools/render_animatic.py --scene S08",
+    "render:s09": "python3 tools/render_animatic.py --scene S09",
+    "render:all": "python3 tools/render_animatic.py --scene all",
+    "vendor:three": "node tools/vendor-three.mjs",
+    "build:rigs": "python3 tools/build_procedural_v35.py",
+    "export:guides": "node tools/export_guides_v35.mjs",
+    "build:phonetics": "python3 tools/build_phonetics_v32.py && python3 tools/align_s08_words_v32.py",
+    "audit:phonetics": "python3 tools/audit_phonetics_v32.py",
+    "align:s08": "python3 tools/align_s08_words_v32.py",
+    "validate:rigs": "python3 tools/validate_rigs_v35.py",
+    "export:v35": "node tools/export_guides_v35.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

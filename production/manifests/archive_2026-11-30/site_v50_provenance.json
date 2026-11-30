@@ -1,0 +1,252 @@
+{
+  "project_id": "appgprj_6b0ca3153a5c8191a51cf1ce60ade017",
+  "version_number": 1,
+  "version_id": "appgprj_6b0ca3153a5c8191a51cf1ce60ade017~appgver_3656b33277088191829be2850c02134c",
+  "commit_sha": "4655023af2a6724852926ed6ce980b422eb3c1b3",
+  "live_url": "https://angle-mort-controle-marvin-v50.guccimex.chatgpt.site",
+  "checkout": "/workspace/scratch/4919db443c25/angle_mort_site_source/.sites-checkout",
+  "status": "source_checkout_recovered_by_parent",
+  "scope": "Tracked files only; no Git credentials or ignored local configuration. No edits or redeployment.",
+  "files": [
+    {
+      "path": ".openai/hosting.json",
+      "size_bytes": 106,
+      "sha256": "7e49652f9582082064850d852cb655e395a907a21c32f36fc4347f2afb5e09ee"
+    },
+    {
+      "path": "dist/app.js",
+      "size_bytes": 23792,
+      "sha256": "c869494da2d657ff3328e1cbb5dad884e49e8189a1a990d8dfaea5e89a253456"
+    },
+    {
+      "path": "dist/assets/CARLA_REFERENCE_APPROUVEE.png",
+      "size_bytes": 224126,
+      "sha256": "9d385ad2bebcf5cae05d605f6779d2d83b2413cb0daeb8711029c920e0d56f3f"
+    },
+    {
+      "path": "dist/assets/CONTROLE_MACHOIRE_V50.json",
+      "size_bytes": 5207,
+      "sha256": "428e95dcb692a6965f170e5c52ea01ec2a356e4a9ad6a9b925599d1c320a3f4b"
+    },
+    {
+      "path": "dist/assets/CONTROLE_MACHOIRE_V50.png",
+      "size_bytes": 122813,
+      "sha256": "f26cd5192099787112a0228650aeddbccf5ebcf6b1823d7ac70d80939f1384c2"
+    },
+    {
+      "path": "dist/assets/MARVIN_MASTER_APPROUVE.png",
+      "size_bytes": 322475,
+      "sha256": "eb9ffb60a2a2dee94a40318afa4c3ffcb9c5718f6cc6bc71ff7f57c7b0ef1904"
+    },
+    {
+      "path": "dist/assets/PLAN_CAMERAS_V50.png",
+      "size_bytes": 440262,
+      "sha256": "d93dc17d0b38d71cef13cc59254baea6e475e1db01347b6098dcf12ae3b9d5c3"
+    },
+    {
+      "path": "dist/assets/PLAN_CAMERAS_V50_provenance.json",
+      "size_bytes": 3753,
+      "sha256": "b3dea8d9a6f1700e0a45b32e9797675667b700e8a05dc4392ef665b7b15f27ad"
+    },
+    {
+      "path": "dist/assets/S08_S10_SOURCE_V49.mp4",
+      "size_bytes": 9315664,
+      "sha256": "1bb5d38efd2f608bac55439ea0b82a9661227d7c0b68b6c3a937147295e9262d"
+    },
+    {
+      "path": "dist/assets/audit_artistique_s08_s10.json",
+      "size_bytes": 31687,
+      "sha256": "4ac3098a13a243495dd2807defa4529ff2f8e0ce9b1c476dd75014e1e8b1478b"
+    },
+    {
+      "path": "dist/assets/bible_constraints.json",
+      "size_bytes": 34097,
+      "sha256": "cfb22b304d5488c0a0e87984ee61b672db6cb1a11de3464d2bc99c389d983027"
+    },
+    {
+      "path": "dist/assets/bouche_A_101_104.jpg",
+      "size_bytes": 237828,
+      "sha256": "891c083b69aa12065546929c2199a27ddc53dc607fc47d332dd9a7edb33c0814"
+    },
+    {
+      "path": "dist/assets/bouche_B0_109_110.jpg",
+      "size_bytes": 229619,
+      "sha256": "5ce4ea91519a087325871f03ad4cd2a34ca7067f74e64e7ba305afe2d757d199"
+    },
+    {
+      "path": "dist/assets/bouche_B1_110_112.jpg",
+      "size_bytes": 212158,
+      "sha256": "5d65e3787dae29d7bc9606607fd531233532f9c18f66b73895c2185e0907506e"
+    },
+    {
+      "path": "dist/assets/bouche_C_117_120.jpg",
+      "size_bytes": 226840,
+      "sha256": "4dc6927b8ddf61ee1a6e21447ff1758a8852b4a0cff7fb72ee72962ea0e03af0"
+    },
+    {
+      "path": "dist/assets/bouche_D_126_128.jpg",
+      "size_bytes": 232953,
+      "sha256": "6e86f36e9935427975829de3a81f287f53afcb877eb1fef92b9907190fe23022"
+    },
+    {
+      "path": "dist/assets/bouche_D_PREVIOUS_f30_65.jpg",
+      "size_bytes": 232324,
+      "sha256": "c2b0289fe9121b9f50a0f38df30f0c16f122a916486c42d6601ca20b774b6ffa"
+    },
+    {
+      "path": "dist/assets/bouche_E_140_149.jpg",
+      "size_bytes": 211750,
+      "sha256": "9ce366e5c7eccd3bb5a2e8ce97d6d4ec1598ad8a44bd629b95e49238d807bf4f"
+    },
+    {
+      "path": "dist/assets/bouche_roi.json",
+      "size_bytes": 2401,
+      "sha256": "b5cc7b7fa7898b4223b88fd42fcda72b69d7bb5e4fe282716f7323759693e8c5"
+    },
+    {
+      "path": "dist/assets/coupes_01.jpg",
+      "size_bytes": 471005,
+      "sha256": "9f6f745720f2aa6975a0be15392625657d7304340078267566db3a53c615dadd"
+    },
+    {
+      "path": "dist/assets/coupes_02.jpg",
+      "size_bytes": 449542,
+      "sha256": "1a1ff9fc08f089cde448abc45d8fa4c447d05167375f656460de2f1ea88d692d"
+    },
+    {
+      "path": "dist/assets/coupes_03.jpg",
+      "size_bytes": 423424,
+      "sha256": "610d15769e126b66a3d3f97b9261efdac74cfe7b39e31618ad0fba22fab982fc"
+    },
+    {
+      "path": "dist/assets/coupes_04.jpg",
+      "size_bytes": 455752,
+      "sha256": "3da2f6633c14351145cc4f2d20047be4ddb80ae5cb8a1a4e26f67d142baf5a1b"
+    },
+    {
+      "path": "dist/assets/coupes_05.jpg",
+      "size_bytes": 100929,
+      "sha256": "b4e643a405847a3cb78a5fb027f6db5484548d178f0816b902260f6b82291fb4"
+    },
+    {
+      "path": "dist/assets/marvin_jaw_envelope.json",
+      "size_bytes": 253529,
+      "sha256": "da2aae16259307c0b4aa15562c06031ee820b8ec745300263b28811cdeb9c881"
+    },
+    {
+      "path": "dist/assets/mouth_samples.json",
+      "size_bytes": 5982,
+      "sha256": "435478fc666968eb358bd4b3bf042b5985f6f9991480a7e7ebe931e2c0e33243"
+    },
+    {
+      "path": "dist/assets/plans_01.jpg",
+      "size_bytes": 387779,
+      "sha256": "04ff411c14fec12a8112375926cd7d5f3f462fc1ba8e483a6e07b53c9007005f"
+    },
+    {
+      "path": "dist/assets/plans_02.jpg",
+      "size_bytes": 375757,
+      "sha256": "bd4ddcbbe14f2b1e9f9954d20c5140e3ccd71a1a7f0e2f3f01fd063024285e25"
+    },
+    {
+      "path": "dist/assets/plans_03.jpg",
+      "size_bytes": 346638,
+      "sha256": "3e2e5f5faf078c98352c1581b75903dc8a1d4d2d9b9e5d7bb1bf9dbf847bc336"
+    },
+    {
+      "path": "dist/assets/plans_04.jpg",
+      "size_bytes": 346486,
+      "sha256": "4b9839eb2e5a7eb2d55c3c08de46c2108246c40e90aa49b520952d3dbea17f41"
+    },
+    {
+      "path": "dist/assets/plans_05.jpg",
+      "size_bytes": 395798,
+      "sha256": "d66d8a1b4532b479e654083b6e4043cab93cf5d0ab249e4e0a0cb14110dcb0a4"
+    },
+    {
+      "path": "dist/assets/plans_06.jpg",
+      "size_bytes": 207812,
+      "sha256": "ccfa476a61e31d9eb67d7b8652beac23319a2a9167b803e715682cc6fc781846"
+    },
+    {
+      "path": "dist/assets/preuve_bouche_B.jpg",
+      "size_bytes": 146339,
+      "sha256": "b5729e87a295c9190a167c34a6d38b1d8f97026071911998826bafb534d37774"
+    },
+    {
+      "path": "dist/assets/preuve_bouche_C.jpg",
+      "size_bytes": 151472,
+      "sha256": "f110c1d0015cc0eb541620af04906ce69639513c5404e30de734c286f314d50f"
+    },
+    {
+      "path": "dist/assets/preuve_bouche_D.jpg",
+      "size_bytes": 156167,
+      "sha256": "1e1313e20a7d4edb1b660714832b04014929da6ada3aee6e03e2c477b9728072"
+    },
+    {
+      "path": "dist/assets/proposed_shots.json",
+      "size_bytes": 7363,
+      "sha256": "c6ca6357b3b753b57acb21fbf347b04fe1e20d90d221a1ef246f303c948f0d40"
+    },
+    {
+      "path": "dist/assets/retakes_v50.json",
+      "size_bytes": 8353,
+      "sha256": "53b4793178d4c87444806f9b1736c63576e860fcd6975b72634c8fd31c2a99de"
+    },
+    {
+      "path": "dist/assets/shot_inventory.json",
+      "size_bytes": 4242,
+      "sha256": "d22da5d40041f47d77db06bb4b3b36f05b36e0edec7eaeb3b4108ffefaff9292"
+    },
+    {
+      "path": "dist/assets/verification_3d.json",
+      "size_bytes": 1423,
+      "sha256": "17dca471d12a9888b0841309e5c75deebfb6106b724f4fa83a3baa559cef4fa7"
+    },
+    {
+      "path": "dist/index.html",
+      "size_bytes": 11969,
+      "sha256": "6dece7d197f65ecba3cc83e581637395e4b46475403ee1296253004325060a87"
+    },
+    {
+      "path": "dist/mouth-rig.js",
+      "size_bytes": 8142,
+      "sha256": "ccb23c7231f79c1a5880b01391e4e315fbcdbf8805921727bcbdcefa5e742402"
+    },
+    {
+      "path": "dist/plan-geometry.js",
+      "size_bytes": 1275,
+      "sha256": "ccaae6bd81cf82b3951b760d492164702b1541cf912d9542b2902ce5d57c8448"
+    },
+    {
+      "path": "dist/style.css",
+      "size_bytes": 11593,
+      "sha256": "d91ef6f46db51a163fa6481338f3ec6717bcdb790f5497dc7a9bda762617d9af"
+    },
+    {
+      "path": "dist/vendor/LICENSE.three.txt",
+      "size_bytes": 1081,
+      "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454"
+    },
+    {
+      "path": "dist/vendor/build/three.module.js",
+      "size_bytes": 1314681,
+      "sha256": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb"
+    },
+    {
+      "path": "dist/vendor/examples/jsm/controls/OrbitControls.js",
+      "size_bytes": 32134,
+      "sha256": "80efaadea4f8a636a65fb0bd08bfef62f3d93a0bb94e2e7500f23176c5c07f4e"
+    },
+    {
+      "path": "package.json",
+      "size_bytes": 119,
+      "sha256": "a72372597161bd1e704da12deb5119ed85225e9fd80eede728102716165ff5d0"
+    },
+    {
+      "path": "scripts/verify-plan.mjs",
+      "size_bytes": 4071,
+      "sha256": "f877c6d8e535f54b06a22738eac0a48292e16cafe3f05312cfb77b7627b84a72"
+    }
+  ]
+}

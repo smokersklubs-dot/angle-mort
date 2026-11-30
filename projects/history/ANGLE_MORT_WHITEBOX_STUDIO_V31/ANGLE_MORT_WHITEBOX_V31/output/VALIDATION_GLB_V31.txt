@@ -1,0 +1,2 @@
+MARVIN_CLAY_TECH_RIG_V31.glb VALID meshes= 41 morph_channels= 6 nodes= 47
+CARLA_CLAY_TECH_RIG_V31.glb VALID meshes= 30 morph_channels= 6 nodes= 34

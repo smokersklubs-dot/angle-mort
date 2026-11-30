@@ -1,0 +1,51 @@
+{
+  "animation_preview": {
+    "title": "S10 16 secondes Three.js",
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/8192c7aa-520b-44ab-92ca-09a54f660fdc.mp4",
+    "duration_seconds": 16,
+    "resolution": "1280x720",
+    "status": "PREVIS_VALIDATED_TECHNICAL_ONLY"
+  },
+  "threejs_keyframes": [
+    {
+      "shot": "S10-A",
+      "time_s": 2.5,
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/368a4cb6-7892-40be-ac30-522c0a7ae9a5.png"
+    },
+    {
+      "shot": "S10-B",
+      "time_s": 7.0,
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/bb387779-1517-4469-a63a-0c29961b1fcc.png"
+    },
+    {
+      "shot": "S10-C",
+      "time_s": 13.0,
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/5e6cc561-e393-4786-b06e-f6e669a7b452.png"
+    }
+  ],
+  "higgsfield_draft": {
+    "model": "seedance_2_5",
+    "job_id": "4567cbdb-32df-43a8-b399-8d5aa1fe266a",
+    "duration_seconds": 16,
+    "resolution": "480p",
+    "draft": true,
+    "estimated_credit_cost": 48,
+    "status": "SUBMITTED_AWAITING_QA"
+  },
+  "higgsfield_ref_ids": {
+    "marvin_approved_portrait": "8c14bd4e-f1c8-48d9-bef3-489e50c21fd2",
+    "carla_face": "8f23cda9-0aba-4bfa-9923-c1860b9d186c",
+    "carla_action": "78e9bc5f-6d63-4f73-b0f6-bd66a277fe2e",
+    "previous_scene_s09": "b0861674-363f-4740-9a56-570c3cfea65b"
+  },
+  "quality_requirements": [
+    "carla single line Il sait déjà; no invented dialog",
+    "voice Carla not confirmed -> silent acting plate",
+    "Marvin silent reaction only",
+    "no teeth white / maintain two-row gold grillz",
+    "do not reuse proxy faces in Higgsfield",
+    "continuity with S09 setting and blocking",
+    "photo master Marvin prioritized over alternate older images",
+    "review 480p before upscale"
+  ]
+}

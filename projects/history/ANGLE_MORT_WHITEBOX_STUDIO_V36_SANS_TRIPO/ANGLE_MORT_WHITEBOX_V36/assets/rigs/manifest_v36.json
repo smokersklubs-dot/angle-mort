@@ -1,0 +1,38 @@
+{
+  "version": "V36",
+  "generationProvider": "LOCAL_PROCEDURAL_NO_EXTERNAL_3D",
+  "actors": [
+    {
+      "name": "MARVIN",
+      "actorId": "PERS-001",
+      "model": "assets/rigs/MARVIN_PHOTO_PROXY_FACIAL_RIG_V36.glb",
+      "kind": "MASTER_PHOTO_CURVED_SHELL",
+      "source": "APPROVED_IMAGE_PIXELS",
+      "headViews": "FRONT_AND_LIMITED_THREE_QUARTER",
+      "full360": false,
+      "realAnatomicalHead": false,
+      "rig": {
+        "jaw": true,
+        "morphTargets": 8,
+        "grillzUpperAndLower": true
+      },
+      "finalApproved": false
+    },
+    {
+      "name": "CARLA",
+      "actorId": "PERS-004",
+      "model": "assets/rigs/CARLA_PHOTO_PROXY_FACIAL_RIG_V36.glb",
+      "kind": "MASTER_PHOTO_CURVED_SHELL",
+      "source": "APPROVED_IMAGE_PIXELS",
+      "headViews": "FRONT_AND_LIMITED_THREE_QUARTER",
+      "full360": false,
+      "realAnatomicalHead": false,
+      "rig": {
+        "jaw": true,
+        "morphTargets": 8,
+        "grillzUpperAndLower": false
+      },
+      "finalApproved": false
+    }
+  ]
+}

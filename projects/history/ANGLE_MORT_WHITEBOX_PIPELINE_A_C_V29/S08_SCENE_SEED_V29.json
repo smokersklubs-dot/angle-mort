@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "episodeId": "EP01",
+  "partId": "P01",
+  "fps": 24,
+  "setId": "SET-EPICERIE-S07-S10",
+  "assetPolicy": "private-by-default",
+  "qaStatus": "not_tested",
+  "characterMasters": [
+    {
+      "id": "PERS-001",
+      "name": "Marvin « Le M »",
+      "masterElementId": "eb326baa-0c1d-48ea-9cea-56237c2fa82d",
+      "rigType": "proxy",
+      "fullUpperLowerGoldGrillz": true
+    },
+    {
+      "id": "PERS-004",
+      "name": "Carla",
+      "masterElementId": "d804b586-db15-4767-b2a0-22c0bb7a97c8",
+      "rigType": "proxy"
+    }
+  ],
+  "visemeTimingStatus": "NOT_GENERATED_MANUAL_EDIT_REQUIRED",
+  "sceneCameraPresets": [
+    "MASTER",
+    "MARVIN_FACE_QA",
+    "CARLA_FACE_QA",
+    "OVERHEAD",
+    "SPLIT_QA"
+  ],
+  "shotId": "EP01-P01-S08",
+  "canonTimecode": "01:38-01:57",
+  "durationSec": 19.042,
+  "masterShotType": "medium_two_shot",
+  "locationContinuity": "S07-S10 same grocery street",
+  "approvedAudioMixUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2fbd86e9-b1e3-44d9-8268-1b386ecb8227.mp3",
+  "originalVideoReferenceUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261123_134143_cbba9fe8-f975-4013-a16d-4b7a9afcfded.mp4",
+  "dialogues": [
+    {
+      "id": "S08-M-A",
+      "speakerId": "PERS-001",
+      "text": "Carla, dis-moi que t'as du nouveau. Ça passe ou pas ?",
+      "startSec": 3.5,
+      "endSec": 6.74,
+      "audioApproved": true,
+      "visemes": [],
+      "visemeStatus": "PENDING_PHONETIC_ALIGNMENT",
+      "qa": "NOT_RUN"
+    },
+    {
+      "id": "S08-C-A",
+      "speakerId": "PERS-004",
+      "text": "Non. Derrière l'épicerie, c'est bloqué.",
+      "startSec": 8.1,
+      "endSec": 11.5,
+      "audioApproved": true,
+      "visemes": [],
+      "visemeStatus": "PENDING_PHONETIC_ALIGNMENT",
+      "qa": "NOT_RUN"
+    },
+    {
+      "id": "S08-M-B",
+      "speakerId": "PERS-001",
+      "text": "Même par les petites rues ?",
+      "startSec": 12.8,
+      "endSec": 14.37,
+      "audioApproved": true,
+      "visemes": [],
+      "visemeStatus": "PENDING_PHONETIC_ALIGNMENT",
+      "qa": "NOT_RUN"
+    },
+    {
+      "id": "S08-C-B",
+      "speakerId": "PERS-004",
+      "text": "Faut voir.",
+      "startSec": 15.2,
+      "endSec": 16.35,
+      "audioApproved": true,
+      "visemes": [],
+      "visemeStatus": "PENDING_PHONETIC_ALIGNMENT",
+      "qa": "NOT_RUN"
+    }
+  ],
+  "cameraMasterRule": "Keep medium two-shot; closeups only for QA unless approved",
+  "note": "Timing from approved mix approximate; verify audio waveform before locking phonemes."
+}

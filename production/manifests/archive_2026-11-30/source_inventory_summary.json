@@ -1,0 +1,55 @@
+{
+  "created_at_utc": "2026-11-30T00:20:59.690972+00:00",
+  "scope": "Recovered ANGLE MORT production files, historical references, media and code. The currently edited episode is not automatically marked approved by this inventory.",
+  "library_records": 321,
+  "library_materialized_records": 321,
+  "local_files": 974,
+  "total_bytes_with_copies": 2601677418,
+  "unique_sha256": 599,
+  "unique_content_bytes": 2422421109,
+  "exact_duplicate_groups": 170,
+  "file_types": {
+    "(none)": 14,
+    ".bat": 9,
+    ".cjs": 1,
+    ".css": 8,
+    ".csv": 4,
+    ".gif": 50,
+    ".glb": 33,
+    ".html": 12,
+    ".jpeg": 2,
+    ".jpg": 79,
+    ".js": 69,
+    ".json": 110,
+    ".md": 69,
+    ".mjs": 13,
+    ".mlt": 1,
+    ".mp3": 7,
+    ".mp4": 51,
+    ".pdf": 1,
+    ".png": 198,
+    ".py": 70,
+    ".sh": 8,
+    ".srt": 1,
+    ".txt": 52,
+    ".wav": 10,
+    ".xlsx": 60,
+    ".zip": 42
+  },
+  "files_over_100_mib": [
+    {
+      "path": "archive_sources/ANGLE_MORT_PACK_MULTIPISTE_V47.zip",
+      "size_bytes": 187464162,
+      "sha256": "ad6ff036a00d4f822344cf3e08ea9caaae12940a7278e41a1b5181e05f36cb28",
+      "library_file_id": null,
+      "library_file_version": null
+    }
+  ],
+  "notes": [
+    "ZIP archives and extracted project trees are both inventoried. Identical bytes are reported by SHA256; no source files are deleted.",
+    "ANGLE_MORT_PACK_MULTIPISTE_V47.zip exceeds 100 MiB. Its 30 members are also available as individual files; original archive checksum and member list are retained.",
+    "Historical .gitignore files may exclude assets-private/masters. Explicit archive backup must include those references.",
+    "No ANGLE MORT native .blend was located; Blender Python scripts and GLB assets were recovered.",
+    "The complete V50 site source checkout was recovered separately at commit 4655023af2a6724852926ed6ce980b422eb3c1b3. Its tracked files, SHA256 values and source path are inventoried separately in site_v50_provenance.json."
+  ]
+}

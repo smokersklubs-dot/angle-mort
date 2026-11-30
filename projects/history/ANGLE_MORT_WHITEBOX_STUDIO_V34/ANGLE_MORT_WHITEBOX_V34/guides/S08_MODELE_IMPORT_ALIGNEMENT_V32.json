@@ -1,0 +1,576 @@
+{
+  "schemaVersion": "whitebox-alignment-v1",
+  "shotId": "EP01-P01-S08",
+  "fps": 24,
+  "note": "Import the corrected frame-accurate cues. Review in camera QA before approving.",
+  "dialogues": [
+    {
+      "id": "S08-M-A",
+      "speakerId": "PERS-001",
+      "cues": [
+        {
+          "startSec": 3.5,
+          "endSec": 3.5833333333333335,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "Carla",
+          "phoneme": "k"
+        },
+        {
+          "startSec": 3.5833333333333335,
+          "endSec": 3.75,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "Carla",
+          "phoneme": "a"
+        },
+        {
+          "startSec": 3.75,
+          "endSec": 3.875,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "Carla",
+          "phoneme": "ʁl"
+        },
+        {
+          "startSec": 3.875,
+          "endSec": 4.041666666666667,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "Carla",
+          "phoneme": "a"
+        },
+        {
+          "startSec": 4.041666666666667,
+          "endSec": 4.125,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "dis-moi",
+          "phoneme": "d"
+        },
+        {
+          "startSec": 4.125,
+          "endSec": 4.291666666666667,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "dis-moi",
+          "phoneme": "i"
+        },
+        {
+          "startSec": 4.291666666666667,
+          "endSec": 4.375,
+          "shape": "M",
+          "weight": 0.34,
+          "word": "dis-moi",
+          "phoneme": "m"
+        },
+        {
+          "startSec": 4.375,
+          "endSec": 4.541666666666667,
+          "shape": "U",
+          "weight": 0.7,
+          "word": "dis-moi",
+          "phoneme": "w"
+        },
+        {
+          "startSec": 4.541666666666667,
+          "endSec": 4.708333333333333,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "dis-moi",
+          "phoneme": "a"
+        },
+        {
+          "startSec": 4.708333333333333,
+          "endSec": 4.791666666666667,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "que",
+          "phoneme": "k"
+        },
+        {
+          "startSec": 4.791666666666667,
+          "endSec": 4.958333333333333,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "que",
+          "phoneme": "ə"
+        },
+        {
+          "startSec": 4.958333333333333,
+          "endSec": 5.041666666666667,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "t'as",
+          "phoneme": "t"
+        },
+        {
+          "startSec": 5.041666666666667,
+          "endSec": 5.208333333333333,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "t'as",
+          "phoneme": "a"
+        },
+        {
+          "startSec": 5.208333333333333,
+          "endSec": 5.291666666666667,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "du",
+          "phoneme": "d"
+        },
+        {
+          "startSec": 5.291666666666667,
+          "endSec": 5.458333333333333,
+          "shape": "U",
+          "weight": 0.7,
+          "word": "du",
+          "phoneme": "y"
+        },
+        {
+          "startSec": 5.458333333333333,
+          "endSec": 5.541666666666667,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "nouveau",
+          "phoneme": "n"
+        },
+        {
+          "startSec": 5.541666666666667,
+          "endSec": 5.708333333333333,
+          "shape": "U",
+          "weight": 0.7,
+          "word": "nouveau",
+          "phoneme": "u"
+        },
+        {
+          "startSec": 5.708333333333333,
+          "endSec": 5.791666666666667,
+          "shape": "F",
+          "weight": 0.48,
+          "word": "nouveau",
+          "phoneme": "v"
+        },
+        {
+          "startSec": 5.791666666666667,
+          "endSec": 5.916666666666667,
+          "shape": "O",
+          "weight": 0.78,
+          "word": "nouveau",
+          "phoneme": "o"
+        },
+        {
+          "startSec": 5.916666666666667,
+          "endSec": 6,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "Ça",
+          "phoneme": "s"
+        },
+        {
+          "startSec": 6,
+          "endSec": 6.125,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "Ça",
+          "phoneme": "a"
+        },
+        {
+          "startSec": 6.125,
+          "endSec": 6.208333333333333,
+          "shape": "M",
+          "weight": 0.34,
+          "word": "passe",
+          "phoneme": "p"
+        },
+        {
+          "startSec": 6.208333333333333,
+          "endSec": 6.333333333333333,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "passe",
+          "phoneme": "a"
+        },
+        {
+          "startSec": 6.333333333333333,
+          "endSec": 6.416666666666667,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "passe",
+          "phoneme": "s"
+        },
+        {
+          "startSec": 6.416666666666667,
+          "endSec": 6.541666666666667,
+          "shape": "U",
+          "weight": 0.7,
+          "word": "ou",
+          "phoneme": "u"
+        },
+        {
+          "startSec": 6.541666666666667,
+          "endSec": 6.625,
+          "shape": "M",
+          "weight": 0.34,
+          "word": "pas",
+          "phoneme": "p"
+        },
+        {
+          "startSec": 6.625,
+          "endSec": 6.75,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "pas",
+          "phoneme": "a"
+        }
+      ]
+    },
+    {
+      "id": "S08-C-A",
+      "speakerId": "PERS-004",
+      "cues": [
+        {
+          "startSec": 8.083333333333334,
+          "endSec": 8.208333333333334,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "Non",
+          "phoneme": "n"
+        },
+        {
+          "startSec": 8.208333333333334,
+          "endSec": 8.416666666666666,
+          "shape": "O",
+          "weight": 0.78,
+          "word": "Non",
+          "phoneme": "ɔ"
+        },
+        {
+          "startSec": 8.416666666666666,
+          "endSec": 8.541666666666666,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "Derrière",
+          "phoneme": "d"
+        },
+        {
+          "startSec": 8.541666666666666,
+          "endSec": 8.75,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "Derrière",
+          "phoneme": "ɛ"
+        },
+        {
+          "startSec": 8.75,
+          "endSec": 8.958333333333334,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "Derrière",
+          "phoneme": "ʁj"
+        },
+        {
+          "startSec": 8.958333333333334,
+          "endSec": 9.166666666666666,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "Derrière",
+          "phoneme": "ɛ"
+        },
+        {
+          "startSec": 9.166666666666666,
+          "endSec": 9.291666666666666,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "Derrière",
+          "phoneme": "ʁ"
+        },
+        {
+          "startSec": 9.291666666666666,
+          "endSec": 9.416666666666666,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "l'épicerie",
+          "phoneme": "l"
+        },
+        {
+          "startSec": 9.416666666666666,
+          "endSec": 9.625,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "l'épicerie",
+          "phoneme": "e"
+        },
+        {
+          "startSec": 9.625,
+          "endSec": 9.75,
+          "shape": "M",
+          "weight": 0.34,
+          "word": "l'épicerie",
+          "phoneme": "p"
+        },
+        {
+          "startSec": 9.75,
+          "endSec": 9.958333333333334,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "l'épicerie",
+          "phoneme": "i"
+        },
+        {
+          "startSec": 9.958333333333334,
+          "endSec": 10.166666666666666,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "l'épicerie",
+          "phoneme": "sʁ"
+        },
+        {
+          "startSec": 10.166666666666666,
+          "endSec": 10.375,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "l'épicerie",
+          "phoneme": "i"
+        },
+        {
+          "startSec": 10.375,
+          "endSec": 10.5,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "c'est",
+          "phoneme": "s"
+        },
+        {
+          "startSec": 10.5,
+          "endSec": 10.708333333333334,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "c'est",
+          "phoneme": "ɛ"
+        },
+        {
+          "startSec": 10.708333333333334,
+          "endSec": 10.833333333333334,
+          "shape": "M",
+          "weight": 0.34,
+          "word": "bloqué",
+          "phoneme": "b"
+        },
+        {
+          "startSec": 10.833333333333334,
+          "endSec": 10.958333333333334,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "bloqué",
+          "phoneme": "l"
+        },
+        {
+          "startSec": 10.958333333333334,
+          "endSec": 11.166666666666666,
+          "shape": "O",
+          "weight": 0.78,
+          "word": "bloqué",
+          "phoneme": "ɔ"
+        },
+        {
+          "startSec": 11.166666666666666,
+          "endSec": 11.291666666666666,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "bloqué",
+          "phoneme": "k"
+        },
+        {
+          "startSec": 11.291666666666666,
+          "endSec": 11.5,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "bloqué",
+          "phoneme": "e"
+        }
+      ]
+    },
+    {
+      "id": "S08-M-B",
+      "speakerId": "PERS-001",
+      "cues": [
+        {
+          "startSec": 12.791666666666666,
+          "endSec": 12.916666666666666,
+          "shape": "M",
+          "weight": 0.34,
+          "word": "Même",
+          "phoneme": "m"
+        },
+        {
+          "startSec": 12.916666666666666,
+          "endSec": 13.041666666666666,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "Même",
+          "phoneme": "ɛ"
+        },
+        {
+          "startSec": 13.041666666666666,
+          "endSec": 13.166666666666666,
+          "shape": "M",
+          "weight": 0.34,
+          "word": "Même",
+          "phoneme": "m"
+        },
+        {
+          "startSec": 13.166666666666666,
+          "endSec": 13.25,
+          "shape": "M",
+          "weight": 0.34,
+          "word": "par",
+          "phoneme": "p"
+        },
+        {
+          "startSec": 13.25,
+          "endSec": 13.375,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "par",
+          "phoneme": "a"
+        },
+        {
+          "startSec": 13.375,
+          "endSec": 13.458333333333334,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "par",
+          "phoneme": "ʁ"
+        },
+        {
+          "startSec": 13.458333333333334,
+          "endSec": 13.541666666666666,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "les",
+          "phoneme": "l"
+        },
+        {
+          "startSec": 13.541666666666666,
+          "endSec": 13.666666666666666,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "les",
+          "phoneme": "e"
+        },
+        {
+          "startSec": 13.666666666666666,
+          "endSec": 13.75,
+          "shape": "M",
+          "weight": 0.34,
+          "word": "petites",
+          "phoneme": "p"
+        },
+        {
+          "startSec": 13.75,
+          "endSec": 13.875,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "petites",
+          "phoneme": "ə"
+        },
+        {
+          "startSec": 13.875,
+          "endSec": 13.958333333333334,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "petites",
+          "phoneme": "t"
+        },
+        {
+          "startSec": 13.958333333333334,
+          "endSec": 14.083333333333334,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "petites",
+          "phoneme": "i"
+        },
+        {
+          "startSec": 14.083333333333334,
+          "endSec": 14.166666666666666,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "petites",
+          "phoneme": "t"
+        },
+        {
+          "startSec": 14.166666666666666,
+          "endSec": 14.25,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "rues",
+          "phoneme": "ʁ"
+        },
+        {
+          "startSec": 14.25,
+          "endSec": 14.375,
+          "shape": "U",
+          "weight": 0.7,
+          "word": "rues",
+          "phoneme": "y"
+        }
+      ]
+    },
+    {
+      "id": "S08-C-B",
+      "speakerId": "PERS-004",
+      "cues": [
+        {
+          "startSec": 15.208333333333334,
+          "endSec": 15.333333333333334,
+          "shape": "F",
+          "weight": 0.48,
+          "word": "Faut",
+          "phoneme": "f"
+        },
+        {
+          "startSec": 15.333333333333334,
+          "endSec": 15.583333333333334,
+          "shape": "O",
+          "weight": 0.78,
+          "word": "Faut",
+          "phoneme": "o"
+        },
+        {
+          "startSec": 15.583333333333334,
+          "endSec": 15.708333333333334,
+          "shape": "F",
+          "weight": 0.48,
+          "word": "voir",
+          "phoneme": "v"
+        },
+        {
+          "startSec": 15.708333333333334,
+          "endSec": 15.958333333333334,
+          "shape": "U",
+          "weight": 0.7,
+          "word": "voir",
+          "phoneme": "w"
+        },
+        {
+          "startSec": 15.958333333333334,
+          "endSec": 16.208333333333332,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "voir",
+          "phoneme": "a"
+        },
+        {
+          "startSec": 16.208333333333332,
+          "endSec": 16.333333333333332,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "voir",
+          "phoneme": "ʁ"
+        }
+      ]
+    }
+  ]
+}

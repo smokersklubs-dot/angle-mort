@@ -1,0 +1,22 @@
+{
+  "project": "ANGLE MORT",
+  "character": "PERS-003 Dylan",
+  "status": "procedural blockout - not final 3D production",
+  "height_m": 1.78,
+  "asset_files": [
+    "DYLAN_01_CORPS_TETE_CORNROWS.glb",
+    "DYLAN_02_VETEMENTS_MODULAIRES.glb",
+    "DYLAN_03_BIJOUX_SEPARES.glb",
+    "DYLAN_04_TMAX_BLOCAGE_3D.glb"
+  ],
+  "assembled_preview": "DYLAN_ASSEMBLAGE_PREVIEW.glb",
+  "face_likeness_verified": false,
+  "rigged": false,
+  "animations": false,
+  "reference_images": [
+    "DYLAN_REF_01_TETE_ANGLES.png",
+    "DYLAN_REF_02_CORPS_ANATOMIE.png",
+    "DYLAN_REF_03_MAINS_BIJOUX.png",
+    "DYLAN_REF_04_TMAX_VETEMENTS.png"
+  ]
+}

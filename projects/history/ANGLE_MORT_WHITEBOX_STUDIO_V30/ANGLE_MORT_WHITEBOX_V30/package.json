@@ -1,0 +1,17 @@
+{
+  "name": "angle-mort-whitebox-v30",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ANGLE MORT — Three.js/WebGL dialogue previs pilot S08 and S09",
+  "scripts": {
+    "start": "python3 -m http.server 8765 --bind 127.0.0.1",
+    "test": "node --test tests/*.test.js",
+    "render:s08": "python3 tools/render_animatic.py --scene S08",
+    "render:s09": "python3 tools/render_animatic.py --scene S09",
+    "render:all": "python3 tools/render_animatic.py --scene all",
+    "vendor:three": "node tools/vendor-three.mjs"
+  },
+  "dependencies": {"three": "0.170.0"},
+  "engines": {"node": ">=20"}
+}

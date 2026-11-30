@@ -1,0 +1,186 @@
+{
+  "archive": "angle_mort/archive_sources/ANGLE_MORT_PACK_MULTIPISTE_V47.zip",
+  "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/8acb5546-3bf8-46cd-9631-0a8ea0d89411.zip",
+  "entries": [
+    {
+      "name": "MONTAGE/",
+      "size": 0,
+      "compressed": 0,
+      "crc32": "00000000"
+    },
+    {
+      "name": "MONTAGE/AUDIO/",
+      "size": 0,
+      "compressed": 0,
+      "crc32": "00000000"
+    },
+    {
+      "name": "MONTAGE/AUDIO/01_DYLAN.wav",
+      "size": 57600058,
+      "compressed": 881539,
+      "crc32": "d26bdbcc"
+    },
+    {
+      "name": "MONTAGE/AUDIO/02_JI.wav",
+      "size": 57600058,
+      "compressed": 1102877,
+      "crc32": "1cd8b5a4"
+    },
+    {
+      "name": "MONTAGE/AUDIO/03_MARVIN.wav",
+      "size": 57600058,
+      "compressed": 2180484,
+      "crc32": "3f804f8b"
+    },
+    {
+      "name": "MONTAGE/AUDIO/04_CARLA_ANCIENNE.wav",
+      "size": 57600058,
+      "compressed": 2581178,
+      "crc32": "73b007a0"
+    },
+    {
+      "name": "MONTAGE/AUDIO/05_AMBIANCE_RECONSTITUEE.wav",
+      "size": 57600058,
+      "compressed": 30800729,
+      "crc32": "3655e548"
+    },
+    {
+      "name": "MONTAGE/AUDIO/06_SON_SOURCE_RESIDUEL.wav",
+      "size": 57600058,
+      "compressed": 39574373,
+      "crc32": "71ce81ab"
+    },
+    {
+      "name": "MONTAGE/CAMERAS_WEBGL.json",
+      "size": 5452,
+      "compressed": 1080,
+      "crc32": "67a77eb9"
+    },
+    {
+      "name": "MONTAGE/COUPES_DETECTEES.csv",
+      "size": 559,
+      "compressed": 300,
+      "crc32": "fe17de22"
+    },
+    {
+      "name": "MONTAGE/DIALOGUES.csv",
+      "size": 1137,
+      "compressed": 555,
+      "crc32": "8e4545fb"
+    },
+    {
+      "name": "MONTAGE/LIRE_MOI.txt",
+      "size": 1092,
+      "compressed": 690,
+      "crc32": "f5ac7825"
+    },
+    {
+      "name": "MONTAGE/MONTAGE_EP01.mlt",
+      "size": 8850,
+      "compressed": 1179,
+      "crc32": "48c3dee2"
+    },
+    {
+      "name": "MONTAGE/REFERENCES/",
+      "size": 0,
+      "compressed": 0,
+      "crc32": "00000000"
+    },
+    {
+      "name": "MONTAGE/REFERENCES/EP01_V45.mp4",
+      "size": 29435580,
+      "compressed": 29387292,
+      "crc32": "cfe5a63a"
+    },
+    {
+      "name": "MONTAGE/REFERENCES/MIX_V45_REFERENCE.wav",
+      "size": 57600058,
+      "compressed": 32142450,
+      "crc32": "417bcf3e"
+    },
+    {
+      "name": "MONTAGE/SCENES.csv",
+      "size": 1079,
+      "compressed": 378,
+      "crc32": "3fe52a5b"
+    },
+    {
+      "name": "MONTAGE/TIMELINE.json",
+      "size": 8281,
+      "compressed": 1974,
+      "crc32": "c600cd3f"
+    },
+    {
+      "name": "MONTAGE/VIDEO/",
+      "size": 0,
+      "compressed": 0,
+      "crc32": "00000000"
+    },
+    {
+      "name": "MONTAGE/VIDEO/MASTER_IMAGE.mp4",
+      "size": 24592114,
+      "compressed": 24565741,
+      "crc32": "e60db8e4"
+    },
+    {
+      "name": "MONTAGE/VIDEO/S01_Station.mp4",
+      "size": 2788345,
+      "compressed": 2785976,
+      "crc32": "f03eee24"
+    },
+    {
+      "name": "MONTAGE/VIDEO/S02_Automobilistes.mp4",
+      "size": 2339556,
+      "compressed": 2337153,
+      "crc32": "f2d6f4a9"
+    },
+    {
+      "name": "MONTAGE/VIDEO/S03_Jauge.mp4",
+      "size": 1450765,
+      "compressed": 1448001,
+      "crc32": "7cb58a2f"
+    },
+    {
+      "name": "MONTAGE/VIDEO/S04_Dylan.mp4",
+      "size": 2382482,
+      "compressed": 2379128,
+      "crc32": "10e031c7"
+    },
+    {
+      "name": "MONTAGE/VIDEO/S05_Ji.mp4",
+      "size": 2675875,
+      "compressed": 2672497,
+      "crc32": "e39a2f5e"
+    },
+    {
+      "name": "MONTAGE/VIDEO/S06_Telephone.mp4",
+      "size": 1359408,
+      "compressed": 1357366,
+      "crc32": "9e3891fb"
+    },
+    {
+      "name": "MONTAGE/VIDEO/S07_Carla_epicerie.mp4",
+      "size": 3201659,
+      "compressed": 3199000,
+      "crc32": "2c5e7147"
+    },
+    {
+      "name": "MONTAGE/VIDEO/S08_Marvin_Carla.mp4",
+      "size": 3255411,
+      "compressed": 3251738,
+      "crc32": "38b28fdb"
+    },
+    {
+      "name": "MONTAGE/VIDEO/S09_Desaccord.mp4",
+      "size": 2863383,
+      "compressed": 2860649,
+      "crc32": "a74e3a57"
+    },
+    {
+      "name": "MONTAGE/VIDEO/S10_Il_sait_deja.mp4",
+      "size": 1947260,
+      "compressed": 1944341,
+      "crc32": "1311ac4d"
+    }
+  ]
+}

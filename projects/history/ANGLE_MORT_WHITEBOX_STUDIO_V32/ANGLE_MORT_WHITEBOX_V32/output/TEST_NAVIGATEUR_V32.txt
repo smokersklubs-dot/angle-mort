@@ -1,0 +1,2 @@
+Browser smoke PASS: S08/S09, IPA cues, dialogue camera, mouth HUD, speaker isolation, JSON export, scene QA.
+Renderer: fallback

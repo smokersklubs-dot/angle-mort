@@ -1,0 +1,170 @@
+{
+  "project": "ANGLE MORT",
+  "version": "V50",
+  "date": "2026-11-29",
+  "status": "Implantation proposée du gabarit Three.js ; film V49 inchangé. Aucune mesure du lieu réel ni validation de lipsync.",
+  "view": "Projection orthographique du dessus sur X/Z ; Y est la hauteur. +X à droite, +Z vers le bas du schéma.",
+  "units": "Unités du gabarit affichées en mètres dans l’outil ; toutes les dimensions sont proposées.",
+  "state": "Réglages par défaut uniquement : azimut de chaque caméra 0 degré ; les réglages locaux du navigateur ne sont pas inclus.",
+  "sources": [
+    {
+      "path": "/workspace/sites/angle-mort-controle-marvin-v50/dist/plan-geometry.js",
+      "sha256": "ccaae6bd81cf82b3951b760d492164702b1541cf912d9542b2902ce5d57c8448",
+      "selection": "ACTORS, DEFAULT_CAMERAS, cameraData(), axisChecks()"
+    },
+    {
+      "path": "/workspace/sites/angle-mort-controle-marvin-v50/dist/app.js",
+      "sha256": "c869494da2d657ff3328e1cbb5dad884e49e8189a1a990d8dfaea5e89a253456",
+      "selection": "init3d() : bloc wall (épicerie) et trottoir #7e857f"
+    }
+  ],
+  "actors": {
+    "marvin": {
+      "position": [
+        -1,
+        0,
+        -1.35
+      ],
+      "yaw": 1.5707963267948966
+    },
+    "carla": {
+      "position": [
+        1,
+        0,
+        -1.35
+      ],
+      "yaw": -1.5707963267948966
+    }
+  },
+  "camera_defaults": {
+    "wide": {
+      "focal": 50,
+      "yaw": 0,
+      "height": 1.55
+    },
+    "marvin": {
+      "focal": 65,
+      "yaw": 0,
+      "height": 1.65
+    },
+    "carla": {
+      "focal": 65,
+      "yaw": 0,
+      "height": 1.65
+    }
+  },
+  "cameras": [
+    {
+      "id": "wide",
+      "position": [
+        0,
+        1.55,
+        4.800000000000001
+      ],
+      "target": [
+        0,
+        1.15,
+        -1.35
+      ],
+      "focal": 50,
+      "axisSide": 6.15
+    },
+    {
+      "id": "marvin",
+      "position": [
+        1.15,
+        1.65,
+        1.6999999999999997
+      ],
+      "target": [
+        -0.66,
+        1.5,
+        -1.35
+      ],
+      "focal": 65,
+      "axisSide": 3.05
+    },
+    {
+      "id": "carla",
+      "position": [
+        -1.15,
+        1.65,
+        1.6999999999999997
+      ],
+      "target": [
+        0.66,
+        1.5,
+        -1.35
+      ],
+      "focal": 65,
+      "axisSide": 3.05
+    }
+  ],
+  "store": {
+    "dimensions": [
+      10,
+      3.6,
+      3
+    ],
+    "center": [
+      0,
+      1.8,
+      -5.2
+    ],
+    "x_extent": [
+      -5,
+      5
+    ],
+    "z_extent": [
+      -6.7,
+      -3.7
+    ],
+    "facade_z": -3.7,
+    "note": "Emprise du corps du bâtiment ; enseigne, débord du toit, vitrages et détails exclus du plan simplifié."
+  },
+  "sidewalk": {
+    "dimensions": [
+      13,
+      0.16,
+      3.1
+    ],
+    "center": [
+      0,
+      0.02,
+      -2.1
+    ],
+    "x_extent": [
+      -6.5,
+      6.5
+    ],
+    "z_extent": [
+      -3.6500000000000004,
+      -0.55
+    ]
+  },
+  "axis": {
+    "z": -1.35,
+    "x_extent": [
+      -1,
+      1
+    ],
+    "camera_side": "z > -1.35",
+    "all_cameras_same_side": true
+  },
+  "measured_in_model": {
+    "actors_separation": 2,
+    "actors_to_facade": 2.35,
+    "camera_distance_to_axis": {
+      "wide": 6.15,
+      "marvin": 3.05,
+      "carla": 3.05
+    }
+  },
+  "limits": [
+    "Le schéma ne certifie ni le décor réel ni l’implantation du film existant.",
+    "Les lignes colorées sont les directions de visée, pas les limites de champ.",
+    "Les dimensions du trottoir et du bâtiment proviennent du décor proposé dans app.js.",
+    "Les focales sont les paramètres de l’outil. Les cadres 16:9 et 9:16 ne sont pas représentés.",
+    "Les positions de cible diffèrent volontairement des racines des acteurs, comme dans cameraData()."
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "source": "Three.js S10 V02 — géométrie et caméras originales",
+  "version": "V45 — conducteur proposé, non rendu cinéma final",
+  "duration": 52,
+  "offset": 98,
+  "shots": [
+    {
+      "id": "S08-A",
+      "from_": 0,
+      "to": 3.25,
+      "subject": "wide",
+      "name": "Arrivée de Marvin, tension",
+      "camera": [
+        5,
+        3.3,
+        8.8
+      ],
+      "target": [
+        0,
+        1.55,
+        -2
+      ],
+      "fov": 36
+    },
+    {
+      "id": "S08-B",
+      "from_": 3.25,
+      "to": 6.9,
+      "subject": "marvin",
+      "name": "Marvin — première réplique",
+      "camera": [
+        2.1,
+        2.7,
+        1.75
+      ],
+      "target": [
+        1.39,
+        2.15,
+        -1.39
+      ],
+      "fov": 26
+    },
+    {
+      "id": "S08-C",
+      "from_": 6.9,
+      "to": 11.4,
+      "subject": "carla",
+      "name": "Carla — réponse et réaction",
+      "camera": [
+        -0.82,
+        2.65,
+        1.55
+      ],
+      "target": [
+        -1.26,
+        2.13,
+        -1.48
+      ],
+      "fov": 27
+    },
+    {
+      "id": "S08-D",
+      "from_": 11.4,
+      "to": 14.4,
+      "subject": "marvin",
+      "name": "Marvin — deuxième réplique",
+      "camera": [
+        2.1,
+        2.7,
+        1.75
+      ],
+      "target": [
+        1.39,
+        2.15,
+        -1.39
+      ],
+      "fov": 26
+    },
+    {
+      "id": "S08-E",
+      "from_": 14.4,
+      "to": 16.6,
+      "subject": "carla",
+      "name": "Carla — Faut voir",
+      "camera": [
+        -0.82,
+        2.65,
+        1.55
+      ],
+      "target": [
+        -1.26,
+        2.13,
+        -1.48
+      ],
+      "fov": 27
+    },
+    {
+      "id": "S08-F",
+      "from_": 16.6,
+      "to": 19,
+      "subject": "wide",
+      "name": "Silence et barrage",
+      "camera": [
+        5,
+        3.3,
+        8.8
+      ],
+      "target": [
+        0,
+        1.55,
+        -2
+      ],
+      "fov": 36
+    },
+    {
+      "id": "S09-A",
+      "from_": 19,
+      "to": 23.35,
+      "subject": "marvin",
+      "name": "Marvin — petites rues",
+      "camera": [
+        2.1,
+        2.7,
+        1.75
+      ],
+      "target": [
+        1.39,
+        2.15,
+        -1.39
+      ],
+      "fov": 26
+    },
+    {
+      "id": "S09-B",
+      "from_": 23.35,
+      "to": 27.4,
+      "subject": "carla",
+      "name": "Carla — le barrage",
+      "camera": [
+        -0.82,
+        2.65,
+        1.55
+      ],
+      "target": [
+        -1.26,
+        2.13,
+        -1.48
+      ],
+      "fov": 27
+    },
+    {
+      "id": "S09-C",
+      "from_": 27.4,
+      "to": 30.75,
+      "subject": "marvin",
+      "name": "Marvin — question",
+      "camera": [
+        2.1,
+        2.7,
+        1.75
+      ],
+      "target": [
+        1.39,
+        2.15,
+        -1.39
+      ],
+      "fov": 26
+    },
+    {
+      "id": "S09-D",
+      "from_": 30.75,
+      "to": 34.45,
+      "subject": "carla",
+      "name": "Carla — réponse",
+      "camera": [
+        -0.82,
+        2.65,
+        1.55
+      ],
+      "target": [
+        -1.26,
+        2.13,
+        -1.48
+      ],
+      "fov": 27
+    },
+    {
+      "id": "S09-E",
+      "from_": 34.45,
+      "to": 36,
+      "subject": "wide",
+      "name": "Silence de transition",
+      "camera": [
+        5,
+        3.3,
+        8.8
+      ],
+      "target": [
+        0,
+        1.55,
+        -2
+      ],
+      "fov": 36
+    },
+    {
+      "id": "S10-A",
+      "from_": 36,
+      "to": 41,
+      "subject": "wide",
+      "name": "Tension — ensemble, caméra V02",
+      "camera": [
+        5,
+        3.3,
+        8.8
+      ],
+      "target": [
+        0,
+        1.55,
+        -2
+      ],
+      "fov": 36
+    },
+    {
+      "id": "S10-B",
+      "from_": 41,
+      "to": 46,
+      "subject": "carla",
+      "name": "Carla — Il sait déjà, caméra V02",
+      "camera": [
+        -0.82,
+        2.65,
+        1.55
+      ],
+      "target": [
+        -1.26,
+        2.13,
+        -1.48
+      ],
+      "fov": 27
+    },
+    {
+      "id": "S10-C",
+      "from_": 46,
+      "to": 52,
+      "subject": "marvin",
+      "name": "Marvin — réaction, caméra V02",
+      "camera": [
+        2.1,
+        2.7,
+        1.75
+      ],
+      "target": [
+        1.39,
+        2.15,
+        -1.39
+      ],
+      "fov": 26
+    }
+  ],
+  "voices": [
+    {
+      "start": 3.58,
+      "end": 6.59,
+      "speaker": "Marvin",
+      "name": "S08 / réplique 1"
+    },
+    {
+      "start": 8.17,
+      "end": 11.14,
+      "speaker": "Carla",
+      "name": "S08 / réplique 1"
+    },
+    {
+      "start": 12.83,
+      "end": 14.02,
+      "speaker": "Marvin",
+      "name": "S08 / réplique 2"
+    },
+    {
+      "start": 15.35,
+      "end": 16.05,
+      "speaker": "Carla",
+      "name": "S08 / réplique 2"
+    },
+    {
+      "start": 20.07,
+      "end": 22.56,
+      "speaker": "Marvin",
+      "name": "S09 / réplique 1"
+    },
+    {
+      "start": 24.51,
+      "end": 27.08,
+      "speaker": "Carla",
+      "name": "S09 / réplique 1"
+    },
+    {
+      "start": 29.16,
+      "end": 30.57,
+      "speaker": "Marvin",
+      "name": "S09 / réplique 2"
+    },
+    {
+      "start": 31.98,
+      "end": 34.08,
+      "speaker": "Carla",
+      "name": "S09 / réplique 2"
+    },
+    {
+      "start": 41.46,
+      "end": 42.71,
+      "speaker": "Carla",
+      "name": "S10 / Il sait déjà"
+    }
+  ],
+  "note": "Cadrages proposés S08–S09, S10 hérité de la V02; pas de preuve de transposition dans les images cinéma."
+}

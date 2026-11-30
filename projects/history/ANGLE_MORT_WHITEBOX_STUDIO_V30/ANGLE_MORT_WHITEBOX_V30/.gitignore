@@ -1,0 +1,8 @@
+node_modules/
+assets-private/*
+!assets-private/README.txt
+output/*
+!output/.gitkeep
+.env
+.DS_Store
+*.log

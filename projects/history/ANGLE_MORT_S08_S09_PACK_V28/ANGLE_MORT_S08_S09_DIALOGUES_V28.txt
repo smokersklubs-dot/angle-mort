@@ -1,0 +1,18 @@
+ANGLE MORT — EP01 — S08+S09 — V28
+Bible V22 + canon V26. Tous les dialogues ci-dessous sont des PROPOSITIONS.
+
+S08 VIS-0 0.000–3.000s | Marvin | Arrivée devant l’épicerie; il regarde Carla. | AUDIO: SILENCE
+S08 M-A 3.000–6.375s | Marvin | Carla, dis-moi que t’as du nouveau. Ça passe ou pas ? | AUDIO: TEST HEYGEN 3,375 s
+S08 REACT-1 6.375–7.250s | Carla | Regarde le barrage; ne parle pas. | AUDIO: SILENCE
+S08 C-A 7.250–10.250s | Carla | Non. Derrière l’épicerie, c’est bloqué. | AUDIO: ABSENT
+S08 REACT-2 10.250–11.350s | Marvin | Regarde la fumée et les pneus. | AUDIO: SILENCE
+S08 M-B 11.350–13.500s | Marvin | Même par les petites rues ? | AUDIO: ABSENT
+S08 C-B 13.500–15.000s | Carla | Faut voir. | AUDIO: ABSENT
+S08 OUT 15.000–19.000s | Marvin + Carla | Silence tendu, sirène lointaine. | AUDIO: SILENCE
+S09 M-C 0.000–4.200s | Marvin | On coupe par les petites rues. On peut pas rester là. | AUDIO: ABSENT
+S09 C-C 4.200–8.300s | Carla | Tu vois le barrage ? Ils nous attendent au tournant. | AUDIO: ABSENT
+S09 M-D 8.300–11.300s | Marvin | Alors tu proposes quoi ? | AUDIO: ABSENT
+S09 C-D 11.300–14.600s | Carla | De réfléchir avant de foncer. | AUDIO: ABSENT
+S09 END 14.600–17.000s | Marvin + Carla | Silence, sirènes lointaines; raccord vers S10. | AUDIO: SILENCE
+
+BLOQUANTS: voix non approuvée, nouvelles voix non générées, aucun lipsync. 143 crédits retouche S08 non engagés.

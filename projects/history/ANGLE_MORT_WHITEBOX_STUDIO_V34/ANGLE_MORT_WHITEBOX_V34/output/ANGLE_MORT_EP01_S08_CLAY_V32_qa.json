@@ -1,0 +1,31 @@
+{
+  "shotId": "EP01-P01-S08",
+  "fps": 24,
+  "frames": 458,
+  "duration": 19.042,
+  "errors": [],
+  "cautions": [
+    "Viseme timing is a proxy, not approved French phoneme alignment",
+    "Manual identity, mouth and grillz QA not approved for all dialogue turns",
+    "Automated geometry QA does not prove facial fidelity of a generated video"
+  ],
+  "checks": {
+    "speechOnlyOwnMouth": true,
+    "mouthClosedDuringSilence": true,
+    "mouthMovesWhenSpeaking": true,
+    "grillzUpperLowerGeometryPresent": true
+  },
+  "status": "REVIEW",
+  "examinedAt": "2026-11-26T20:52:20.051Z",
+  "technicalTimingStatus": "REVIEW",
+  "rigDiagnostics": {},
+  "facialMasterReady": false,
+  "finalRenderReady": false,
+  "rigNotice": "Technical clay rigs are not validated actor likenesses; real MASTER models required",
+  "phoneticAlignment": "S08_WHISPER_BASE_WORD_TIMESTAMP_APPROX_PLUS_ESPEAK_FR_PHONEMES_NOT_VERIFIED",
+  "alignmentIsVerified": false,
+  "exportEngine": "fallback",
+  "timestampUTC": "2026-11-26T20:52:20.057451+00:00",
+  "exportLimitFrames": 458,
+  "approvedAudioIncluded": false
+}

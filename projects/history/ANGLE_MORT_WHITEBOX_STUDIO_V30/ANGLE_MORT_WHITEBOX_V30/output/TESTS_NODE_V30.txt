@@ -1,0 +1,76 @@
+TAP version 13
+# Subtest: S08 shot manifest and duration
+ok 1 - S08 shot manifest and duration
+  ---
+  duration_ms: 4.127201
+  type: 'test'
+  ...
+# Subtest: S08 speaker isolation
+ok 2 - S08 speaker isolation
+  ---
+  duration_ms: 2.737485
+  type: 'test'
+  ...
+# Subtest: S08 open on speech (interior) and closed in silence
+ok 3 - S08 open on speech (interior) and closed in silence
+  ---
+  duration_ms: 1.08036
+  type: 'test'
+  ...
+# Subtest: S08 geometry grillz rule and review not final PASS
+ok 4 - S08 geometry grillz rule and review not final PASS
+  ---
+  duration_ms: 2.851449
+  type: 'test'
+  ...
+# Subtest: S08 cue editable frame precision
+ok 5 - S08 cue editable frame precision
+  ---
+  duration_ms: 0.69793
+  type: 'test'
+  ...
+# Subtest: S09 shot manifest and duration
+ok 6 - S09 shot manifest and duration
+  ---
+  duration_ms: 0.311899
+  type: 'test'
+  ...
+# Subtest: S09 speaker isolation
+ok 7 - S09 speaker isolation
+  ---
+  duration_ms: 1.526021
+  type: 'test'
+  ...
+# Subtest: S09 open on speech (interior) and closed in silence
+ok 8 - S09 open on speech (interior) and closed in silence
+  ---
+  duration_ms: 0.544303
+  type: 'test'
+  ...
+# Subtest: S09 geometry grillz rule and review not final PASS
+ok 9 - S09 geometry grillz rule and review not final PASS
+  ---
+  duration_ms: 2.095624
+  type: 'test'
+  ...
+# Subtest: S09 cue editable frame precision
+ok 10 - S09 cue editable frame precision
+  ---
+  duration_ms: 1.690686
+  type: 'test'
+  ...
+# Subtest: S08 camera is wide, S09 camera uses dialogue cuts
+ok 11 - S08 camera is wide, S09 camera uses dialogue cuts
+  ---
+  duration_ms: 0.992053
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 93.020974

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ANGLE MORT — V34 / Head Geometry Lab</title>
+<link rel="stylesheet" href="head-lab.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head><body>
+<header class="lab-top"><div class="brand"><div class="mark">AM°</div><div><strong>ANGLE MORT</strong><small>HEAD GEOMETRY LAB · V34</small></div></div><div class="status" id="labStatus">Initialisation WebGL…</div><a class="back" href="index.html">↩ Studio S08 / S09</a></header>
+<main class="lab-grid">
+<section class="left">
+  <h1>Nettoyage 3D<br><span>Marvin & Carla</span></h1>
+  <p>Comparaison entre le modèle Tripo V33 original et la tête isolée V34. <strong>Aucun des deux n'est encore un modèle facial prêt au cinéma.</strong></p>
+  <label for="actor">Personnage</label><select id="actor"><option value="PERS-001">MARVIN « LE M » / PERS-001</option><option value="PERS-004">CARLA / PERS-004</option></select>
+  <label for="yaw">Rotation pour vérifier le volume <output id="yawValue">0°</output></label><input id="yaw" type="range" min="-180" max="180" value="0" step="1">
+  <label for="zoom">Zoom de contrôle <output id="zoomValue">4.3</output></label><input id="zoom" type="range" min="2.7" max="8.0" value="4.3" step="0.1">
+  <div class="toggles"><label><input type="checkbox" id="showOriginal" checked> V33 source</label><label><input type="checkbox" id="showHead" checked> V34 tête isolée</label><label><input type="checkbox" id="wireframe"> Maillage</label></div>
+  <div class="buttonrow"><button id="front">Face</button><button id="profile">Profil</button><button id="threeQuarter">¾</button><button id="capture">Capture PNG</button></div>
+  <hr>
+  <h2>Référence canonique</h2>
+  <p class="small">Charge ici un portrait MASTER depuis ton PC pour vérifier les ressemblances. <strong>Aucun envoi réseau de ton image</strong>.</p>
+  <label class="upload" for="masterImage">Charger une image MASTER locale</label><input hidden id="masterImage" type="file" accept="image/png,image/jpeg,image/webp">
+  <div class="master" id="masterPreview">Aucune référence locale choisie</div>
+  <p class="small">Ne jamais accepter automatiquement un modèle en raison d'une ressemblance sur une seule vue.</p>
+</section>
+<section class="viewer">
+  <div class="view-head"><div><small>APERÇU GÉOMÉTRIQUE · THREE.JS / WEBGL2</small><h2>V33 contre V34</h2></div><span>Rotation synchronisée</span></div>
+  <div class="viewframe"><img id="staticPreview" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/d23a8249-33ca-4d1c-8a09-b9939ae280cb.png" alt="Aperçu réel des têtes nettoyées, avant le chargement WebGL"/><canvas id="canvas" aria-label="Comparaison interactive de modèles Tripo source et tête isolée"></canvas><div class="viewlabels"><span>V33 · SOURCE</span><span>V34 · TÊTE ROI</span></div><div class="viewfoot">Glisser pour tourner · Molette pour zoomer · Cliquer sur la tête droite pour placer un repère</div></div>
+  <div class="metrics"><div><span>TRIANGLES SOURCE</span><strong id="sourceTriangles">—</strong></div><div><span>TRIANGLES TÊTE</span><strong id="headTriangles">—</strong></div><div><span>GEOM. RETENUE</span><strong id="retained">—</strong></div><div><span>MORPH TARGETS</span><strong>0</strong></div></div>
+  <div class="caution">Cette reconstruction est essentiellement de profil. Le modèle V34 ne possède ni mâchoire mobile ni expressions faciales. L'outil sert à préparer les repères et identifier les défauts, pas à produire une animation labiale finale.</div>
+</section>
+<aside class="right">
+  <h2>Repères faciaux</h2><p class="small">Après avoir choisi un repère, clique sur la surface de la tête <strong>V34 (à droite)</strong>. Le clic enregistre une position 3D utile au futur rig facial. Ce n'est pas une détection automatique.</p>
+  <label for="landmark">Repère à placer</label>
+  <select id="landmark"><option value="mouth_center">Centre de la bouche</option><option value="mouth_left">Coin gauche bouche</option><option value="mouth_right">Coin droit bouche</option><option value="chin">Menton</option><option value="jaw_hinge">Articulation mandibule</option></select>
+  <div class="landmarks" id="landmarkList">Aucun repère enregistré</div>
+  <div class="buttonstack"><button id="exportLandmarks">Exporter repères JSON</button><button id="exportAudit">Exporter audit de rig JSON</button><button id="resetLandmarks">Réinitialiser les repères</button></div>
+  <hr>
+  <h2>Verrous cinéma</h2>
+  <div class="flag">✗ Mâchoire mobile absente</div><div class="flag">✗ Visèmes A/E/O/U/M/F/S absents</div><div class="flag">✗ Dents / grillz riggés absents</div><div class="flag">✗ Fidélité MASTER non validée</div><div class="flag">✗ Lipsync réel non validé</div>
+  <p class="small">La prochaine passe requiert une topologie faciale compatible avec les déformations, un squelette mandibulaire et une vérification sur les références validées.</p>
+</aside>
+</main>
+<footer>ANGLE MORT · Préproduction privée · V22 / V26 / V34 · Jamais de certification MASTER automatique.</footer>
+<script type="module" src="src/head-lab.js"></script>
+</body></html>

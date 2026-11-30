@@ -1,0 +1,24 @@
+ANGLE MORT — S10 — Three.js PREVIS V02
+
+Objectif: cadrer et verrouiller les 16 secondes de EP01-P01-S10 avant le rendu cinéma.
+
+Ouvrir ANGLE_MORT_S10_PREVIS_THREEJS_V02.html depuis un navigateur ayant accès à internet.
+Les modules Three.js sont chargés depuis jsDelivr (v0.169.0) ; une connexion est nécessaire.
+Le bouton 01/02/03 commute les angles ; la timeline permet de lire/scrubber. Exporter 3 PNG pour les keyframes.
+Les fichiers images assets/ sont les références maître approuvées, pas des textures à transposer sur les proxys.
+
+A: 0-5 sec tension | B: 5-10 sec Carla « Il sait déjà » | C: 10-16 sec Marvin réaction.
+La voix de Carla n'est pas encore fixée. Ne pas générer une bouche qui parle au hasard.
+
+Fichiers: HTML interactif, SHOTLIST JSON, CAMERAS CSV, 2 images MASTER.
+Sources: Bible V22, avenant des noms V26. Original V22 conservé sans modification.
+
+
+RÉSULTATS DISPONIBLES :
+- Animatique 3D 16 s: https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/8192c7aa-520b-44ab-92ca-09a54f660fdc.mp4
+- Three.js keyframe A: https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/368a4cb6-7892-40be-ac30-522c0a7ae9a5.png
+- Three.js keyframe B: https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/bb387779-1517-4469-a63a-0c29961b1fcc.png
+- Three.js keyframe C: https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/5e6cc561-e393-4786-b06e-f6e669a7b452.png
+- Job Higgsfield brouillon S10: 4567cbdb-32df-43a8-b399-8d5aa1fe266a (480p pour économie de crédits)
+
+IMPORTANT : clips de prévisualisation et références seulement ; ne pas qualifier de version diffusion.

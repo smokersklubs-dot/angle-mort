@@ -1,0 +1,1065 @@
+{
+  "schema_version": 1,
+  "project": "ANGLE MORT",
+  "date": "2026-11-29",
+  "scope": [
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+  ],
+  "purpose": "Contraintes pour audit de continuité et gabarit technique Three.js de mâchoire. Ce fichier ne crée ni nouvelle Bible ni identité MASTER.",
+  "current_user_steering": {
+    "priority": "Bouche de Marvin bloquée et toutes les dents visibles : corriger le mécanisme de mâchoire et l’occlusion dans un gabarit technique, en préservant le visage MASTER.",
+    "source": "Instruction utilisateur transmise par root dans cette session",
+    "scope_change": "Prévisualisation Three.js explicitement autorisée. Aucune nouvelle identité MASTER autorisée."
+  },
+  "source_precedence": [
+    "Instructions utilisateur actuelles et sources MASTER approuvées.",
+    "Noms et production actuels : V47/V48 et livraison V49.",
+    "Règles de personnages V22/V19 compatibles avec les noms PERS-001/PERS-004 actuels.",
+    "V46/S10 V02 : paramètres historiques de prévisualisation, non validés comme géométrie physique ou film final.",
+    "Anciens onglets génériques contradictoires : archives, ne pas réappliquer au canon récent."
+  ],
+  "sources": [
+    {
+      "id": "bible_v48",
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/sources/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+      "sha256": "aa821ccb150212090796840a67e730feb6e22de01b62e8854c9f0dafb5dffa20",
+      "modified_by_audit": false
+    },
+    {
+      "id": "v46_archive",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/98785673-a9b4-4447-b45f-36d43444fa2b.zip",
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/V46_WEBGL_HISTORIQUE.zip",
+      "sha256": "32ec7161c108f765862e782f11262430cf3f9998e85e617dafb3d4aa900b95f5",
+      "status": "Existing historical archive retrieved read-only"
+    },
+    {
+      "id": "v46_code",
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/v46_original/index.html",
+      "status": "Existing Three.js code, not executed or edited by this audit"
+    },
+    {
+      "id": "v46_conductor",
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/v46_original/CONDUCTEUR.json",
+      "status": "14 historical reference shots over 52 seconds; 98-second global offset"
+    },
+    {
+      "id": "v32_protocol",
+      "name": "PROCHAINE_ETAPE_MASTERS_3D_V32.md",
+      "library_file_id": "libfile_fde3_f-125a3b952e708191892aa88f5ee116d5_66126816b5c081919fbe393f02f5c765",
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/source_reports/PROCHAINE_ETAPE_MASTERS_3D_V32.md",
+      "status": "Existing technical recommendations, not evidence of a validated facial rig"
+    },
+    {
+      "id": "v33_report",
+      "name": "RAPPORT_3D_MASTERS_V33.md",
+      "library_file_id": "libfile_fde3_f-f1a15489f3548191bfd7f1a8f6b26112_66126816b5c081919fbe393f02f5c765",
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/source_reports/RAPPORT_3D_MASTERS_V33.md",
+      "status": "Candidates explicitly refused as MASTER 3D; zero facial morphs and zero skin"
+    },
+    {
+      "id": "v49_delivery_audio_transcription",
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/delivery/v49_delivery_data.json",
+      "status": "Current supplied text checked by root against existing audio for the first Marvin lines in S08 and S09"
+    }
+  ],
+  "characters": {
+    "Marvin": {
+      "canonical_id": "PERS-001",
+      "current_name": "Marvin « Le M »",
+      "former_names": [
+        "Jonathan « Jo »",
+        "Dorian"
+      ],
+      "name_mapping_source": {
+        "source_id": "bible_v48",
+        "sheet": "V47_07_VOIX_MASTER",
+        "cells": "A2:H7"
+      },
+      "higgsfield_master_reference_id": "eb326baa-0c1d-48ea-9cea-56237c2fa82d",
+      "master_id_source": "v33_report",
+      "historical_pack_reference_image": "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/v46_original/assets/MARVIN_MASTER_APPROUVE.png",
+      "image_scope": "Fichier existant portant le label MASTER_APPROUVE dans le pack. Portrait du GIF original Le Ti Marché. Son nom ne valide ni géométrie de bouche 3D ni dentition nouvelle.",
+      "confirmed_identity_rules": [
+        {
+          "id": "marvin_face",
+          "statement": "Conserver le visage des GIFs d’origine, longues locks, morphologie musclée et tatouages validés. Ne pas inventer de tatouages faciaux.",
+          "status": "confirmed_written",
+          "sources": [
+            {
+              "source_id": "bible_v48",
+              "sheet": "AM_V22_GUIDELINES",
+              "cells": "B11:E11"
+            },
+            {
+              "source_id": "bible_v48",
+              "sheet": "AM_V22_CANON",
+              "cells": "A5:H5"
+            }
+          ]
+        },
+        {
+          "id": "marvin_accessories",
+          "statement": "Chaîne or et tatouages des références visuelles originales. Ne pas échanger les accessoires avec Ji ou Dylan.",
+          "status": "confirmed_written",
+          "sources": [
+            {
+              "source_id": "bible_v48",
+              "sheet": "AM_V19_ACCESSOIRES",
+              "cells": "A11:D11"
+            },
+            {
+              "source_id": "bible_v48",
+              "sheet": "AM_V19_ACCESSOIRES",
+              "cells": "A18:D18"
+            }
+          ]
+        },
+        {
+          "id": "marvin_voice",
+          "statement": "Voix existante conservée, à ne pas remplacer sans validation.",
+          "status": "confirmed_written",
+          "sources": [
+            {
+              "source_id": "bible_v48",
+              "sheet": "V47_07_VOIX_MASTER",
+              "cells": "A7:H7"
+            }
+          ]
+        }
+      ],
+      "grillz": {
+        "upper_required": true,
+        "lower_required": true,
+        "material": "or poli",
+        "stones": false,
+        "wear_condition": "Portés en permanence, y compris pendant les dialogues, les sourires et la colère.",
+        "white_teeth_substitution_allowed": false,
+        "tooth_count_per_arch": null,
+        "dental_numbering": null,
+        "individual_tooth_shapes": null,
+        "jaw_pivot_measured_position": null,
+        "constant_full_exposure_required": false,
+        "visibility_interpretation": "Le port permanent n’impose pas une exposition permanente. Le repos hors réplique et les fermetures labiales documentées interdisent de traiter toutes les dents constamment visibles comme un canon.",
+        "visibility_interpretation_status": "Reasoned interpretation of the written mouth-rest and lip-closure rules, aligned with current user correction; not a new tooth-count specification",
+        "sources": [
+          {
+            "source_id": "bible_v48",
+            "sheet": "AM_V19_ACCESSOIRES",
+            "cells": "A9:D9"
+          },
+          {
+            "source_id": "bible_v48",
+            "sheet": "AM_V19_VISUELS",
+            "cells": "A6:D6"
+          },
+          {
+            "source_id": "bible_v48",
+            "sheet": "AM_V22_GUIDELINES",
+            "cells": "B12:E12"
+          },
+          {
+            "source_id": "bible_v48",
+            "sheet": "AM_V22_QA_RACCORDS",
+            "cells": "A6:F6"
+          },
+          {
+            "source_id": "bible_v48",
+            "sheet": "V48_00_VALIDATION",
+            "cells": "A17:G17"
+          }
+        ]
+      }
+    },
+    "Carla": {
+      "canonical_id": "PERS-004",
+      "current_name": "Carla",
+      "former_names": [
+        "Karla",
+        "Naïa"
+      ],
+      "name_mapping_source": {
+        "source_id": "bible_v48",
+        "sheet": "V47_07_VOIX_MASTER",
+        "cells": "A2:H8"
+      },
+      "higgsfield_master_reference_id": "d804b586-db15-4767-b2a0-22c0bb7a97c8",
+      "master_id_source": "v33_report",
+      "historical_pack_reference_image": "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/v46_original/assets/CARLA_REFERENCE_APPROUVEE.png",
+      "height_m": 1.78,
+      "height_source": {
+        "source_id": "bible_v48",
+        "sheet": "AM_V22_CANON",
+        "cells": "A8:H8"
+      },
+      "confirmed_identity_rules": [
+        {
+          "id": "carla_face_hair",
+          "statement": "Visage de référence, Guadeloupéenne, silhouette sportive, longues locks coiffées. Ne pas remplacer les locks par des cheveux ondulés.",
+          "status": "confirmed_written",
+          "sources": [
+            {
+              "source_id": "bible_v48",
+              "sheet": "AM_V22_CANON",
+              "cells": "A8:H8"
+            },
+            {
+              "source_id": "bible_v48",
+              "sheet": "AM_V22_GUIDELINES",
+              "cells": "B16:E16"
+            }
+          ]
+        },
+        {
+          "id": "carla_accessories",
+          "statement": "Manucure impeccable, bijoux de luxe sobres. Modèles précis de bijoux à confirmer. Talons Louboutin hors action.",
+          "status": "confirmed_written",
+          "sources": [
+            {
+              "source_id": "bible_v48",
+              "sheet": "AM_V19_ACCESSOIRES",
+              "cells": "A15:D17"
+            },
+            {
+              "source_id": "bible_v48",
+              "sheet": "AM_V22_CANON",
+              "cells": "A8:H8"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "mouth_technical_requirements": {
+    "status": "Existing written technical guidance plus explicitly labeled acceptance proposals; not proof of a MASTER rig",
+    "documented_guidance": [
+      {
+        "id": "upper_parent",
+        "statement": "grillz_upper attaché au crâne / Head ou à la dentition supérieure.",
+        "status": "historical_technical_requirement",
+        "sources": [
+          "v32_protocol, étape 5",
+          "v33_report, prochaine passe étape 3"
+        ]
+      },
+      {
+        "id": "lower_parent",
+        "statement": "grillz_lower sous Jaw, pas sous Root ni sous Head.",
+        "status": "historical_technical_requirement",
+        "sources": [
+          "v32_protocol, étape 5",
+          "v33_report, prochaine passe étape 3"
+        ]
+      },
+      {
+        "id": "separate_anatomy",
+        "statement": "Séparer maxillaires, dentitions supérieure et inférieure, langue. Pivot Jaw à la charnière mandibulaire.",
+        "status": "historical_technical_requirement",
+        "sources": [
+          "v32_protocol, étapes 3–5"
+        ]
+      },
+      {
+        "id": "morph_targets",
+        "statement": "Au minimum jawOpen, mouthFunnel, mouthPucker, mouthSmile, mouthClose, mouthStretch.",
+        "status": "historical_technical_requirement",
+        "sources": [
+          "v32_protocol, étape 4"
+        ]
+      },
+      {
+        "id": "gold_visible",
+        "statement": "Les grillz visibles restent métalliques dorés. Pas de dents blanches à travers la géométrie.",
+        "status": "historical_technical_requirement",
+        "sources": [
+          "v32_protocol, étape 5",
+          {
+            "source_id": "bible_v48",
+            "sheet": "AM_V22_GUIDELINES",
+            "cells": "B12:E12"
+          }
+        ]
+      },
+      {
+        "id": "rest",
+        "statement": "Repos hors fenêtre de la propre réplique. Aucun mouvement de parole pendant les répliques de l’autre personnage.",
+        "status": "confirmed_written",
+        "sources": [
+          {
+            "source_id": "bible_v48",
+            "sheet": "V47_02_DIALOGUES",
+            "cells": "K7:K15"
+          },
+          "v32_protocol, critères de passage"
+        ]
+      },
+      {
+        "id": "lip_closure",
+        "statement": "M/B/P : lèvres jointes. O : arrondi. OU : arrondi serré. F/V : contact lèvre inférieure/dents. Interpoler les visèmes en gardant l’identité.",
+        "status": "legacy_generic_motion_guidance_not_tooth_canon",
+        "sources": [
+          {
+            "source_id": "bible_v48",
+            "sheet": "06_VISAGE_PAROLE",
+            "cells": "A2"
+          },
+          {
+            "source_id": "bible_v48",
+            "sheet": "06_VISAGE_PAROLE",
+            "cells": "H10:L13"
+          }
+        ]
+      }
+    ],
+    "proposed_acceptance_checks_for_current_technical_jaw_demo": [
+      "La fermeture labiale masque effectivement la dentition dans le rendu et par depth testing, sans mettre toutes les dents en surimpression.",
+      "La rangée inférieure suit exclusivement Jaw ; la rangée supérieure reste liée au crâne.",
+      "La bouche revient au repos entre les quatre interventions de Marvin, sans sourire dentaire figé.",
+      "Les poses A/E/O/U/M/F montrent des formes distinctes avec transitions continues.",
+      "Le gabarit est étiqueté technique. Il ne remplace ni le visage MASTER ni une validation du lipsync cinéma."
+    ],
+    "acceptance_checks_status": "Implementation acceptance criteria proposed for the current authorized technical audit; not claimed as previously measured"
+  },
+  "environment": {
+    "setting_id": "SET-EP01-02",
+    "name": "Épicerie / rue latérale",
+    "time_of_day": "Matin, dans la continuité de l’aube",
+    "world_context": "Guadeloupe contemporaine 2026, chaleur humide, crise de pénurie",
+    "confirmed_elements": [
+      "devanture",
+      "route principale",
+      "rue latérale",
+      "fumée",
+      "pneus",
+      "barricades observées par Carla"
+    ],
+    "continuity_rules": [
+      "Conserver axes, enseignes, géométrie et météo entre plans.",
+      "Épicerie cohérente avec la station.",
+      "Caméra alignée avec le locuteur et respect de l’axe 180°."
+    ],
+    "sources": [
+      {
+        "source_id": "bible_v48",
+        "sheet": "AM_V22_EP01_ASSETS",
+        "cells": "A6:G6"
+      },
+      {
+        "source_id": "bible_v48",
+        "sheet": "AM_V22_EP01_SHOTLIST",
+        "cells": "A11:K14"
+      },
+      {
+        "source_id": "bible_v48",
+        "sheet": "AM_V22_GUIDELINES",
+        "cells": "B17:E18"
+      },
+      {
+        "source_id": "bible_v48",
+        "sheet": "V47_06_QA_BLOQUANTS",
+        "cells": "A15:I15"
+      }
+    ],
+    "canonical_real_world_dimensions": null,
+    "canonical_real_world_character_coordinates": null,
+    "canonical_road_bearing_degrees": null,
+    "historical_previs_geometry": {
+      "source_id": "v46_code",
+      "status": "Actual values in existing code. Technical layout only, not physical canon.",
+      "units": "Unités de scène. Le code V46 ne déclare pas une calibration métrique.",
+      "up_axis": "Y",
+      "actors": {
+        "Carla": {
+          "root_position": [
+            -1.27,
+            0,
+            -1.42
+          ],
+          "rotation_y_radians": -0.5
+        },
+        "Marvin": {
+          "root_position": [
+            1.38,
+            0,
+            -1.35
+          ],
+          "rotation_y_radians": 0.5
+        }
+      },
+      "store_main_block": {
+        "dimensions": [
+          10,
+          4.5,
+          4
+        ],
+        "position": [
+          0,
+          2.2,
+          -6.1
+        ]
+      },
+      "roof": {
+        "dimensions": [
+          11,
+          0.3,
+          4.65
+        ],
+        "position": [
+          0,
+          4.62,
+          -6
+        ]
+      },
+      "road_block": {
+        "dimensions": [
+          15,
+          0.02,
+          20
+        ],
+        "position": [
+          0,
+          0,
+          7
+        ]
+      },
+      "curb_block": {
+        "dimensions": [
+          20,
+          0.18,
+          4
+        ],
+        "position": [
+          0,
+          0.05,
+          -3.25
+        ]
+      },
+      "store_sign": {
+        "text": "ÉPICERIE",
+        "plane_dimensions": [
+          5.8,
+          1.02
+        ],
+        "position": [
+          -0.4,
+          3.96,
+          -3.5
+        ]
+      },
+      "door_block": {
+        "dimensions": [
+          2,
+          2.7,
+          0.09
+        ],
+        "position": [
+          3.6,
+          1.35,
+          -4.02
+        ]
+      },
+      "barrier_horizontal_centers": [
+        [
+          -4.2,
+          0.79,
+          1.6
+        ],
+        [
+          -0.95,
+          0.79,
+          1.6
+        ],
+        [
+          2.3,
+          0.79,
+          1.6
+        ]
+      ],
+      "tires_positions": [
+        [
+          -2.2,
+          0.35,
+          2.8
+        ],
+        [
+          -1.3,
+          0.35,
+          2.0
+        ],
+        [
+          -0.6,
+          0.35,
+          2.6
+        ]
+      ],
+      "character_geometry_limit": "Capsules et sphères, tête centrée à y=2.52 de rayon 0.34. Aucune bouche, dentition, mâchoire articulée ou morph target dans le code V46. Ce gabarit ne suit pas la taille canonique de Carla 1.78 m.",
+      "camera_side_observation": "Les trois positions caméra documentées sont du côté z positif des personnages et regardent vers z négatif. C’est une observation du code, pas une orientation géographique réelle."
+    }
+  },
+  "scene_timeline": [
+    {
+      "scene": "S07",
+      "start_seconds": 83.0,
+      "end_seconds": 98.0,
+      "duration_seconds": 15.0,
+      "setting": "EXT ÉPICERIE",
+      "characters": "Carla",
+      "camera_description": "Ensemble / détail",
+      "historical_qa_note": "Ambiance rue; continuité géographique",
+      "source": {
+        "source_id": "bible_v48",
+        "sheet": "V47_01_TIMELINE",
+        "cells": "A11:M11"
+      }
+    },
+    {
+      "scene": "S08",
+      "start_seconds": 98.0,
+      "end_seconds": 117.0,
+      "duration_seconds": 19.0,
+      "setting": "EXT ÉPICERIE",
+      "characters": "Marvin / Carla",
+      "camera_description": "Plan moyen deux personnages",
+      "historical_qa_note": "Grillz et lèvres; Carla ancienne voix",
+      "source": {
+        "source_id": "bible_v48",
+        "sheet": "V47_01_TIMELINE",
+        "cells": "A12:M12"
+      }
+    },
+    {
+      "scene": "S09",
+      "start_seconds": 117.0,
+      "end_seconds": 134.0,
+      "duration_seconds": 17.0,
+      "setting": "EXT ÉPICERIE",
+      "characters": "Marvin / Carla",
+      "camera_description": "Champ / contrechamp",
+      "historical_qa_note": "Raccords parasites V45 corrigés; dernier plan Marvin original",
+      "source": {
+        "source_id": "bible_v48",
+        "sheet": "V47_01_TIMELINE",
+        "cells": "A13:M13"
+      }
+    },
+    {
+      "scene": "S10",
+      "start_seconds": 134.0,
+      "end_seconds": 150.0,
+      "duration_seconds": 16.0,
+      "setting": "EXT ÉPICERIE",
+      "characters": "Marvin / Carla",
+      "camera_description": "Carla puis réaction Marvin",
+      "historical_qa_note": "Carla ancienne voix; respect des 3 cadrages prévu à contrôler",
+      "source": {
+        "source_id": "bible_v48",
+        "sheet": "V47_01_TIMELINE",
+        "cells": "A14:M14"
+      }
+    }
+  ],
+  "dialogues_S08_S10": [
+    {
+      "scene": "S08",
+      "speaker": "Marvin",
+      "clip_start_seconds": 101.35,
+      "clip_end_seconds": 104.85,
+      "voice_activity_start_seconds": 101.58244,
+      "voice_activity_end_seconds": 104.58521,
+      "text": "Carla, dis-moi que t’as du nouveau. Ça passe ou pas ?",
+      "text_source": "v49_delivery_audio_transcription",
+      "bible_text": "Réplique 1 (texte exact non transcrit)",
+      "mouth_rule": "Repos hors fenêtre; validation visuelle requise",
+      "timing_limit": "Fenêtre audio indicative. Pas un alignement phonème par phonème.",
+      "source": {
+        "source_id": "bible_v48",
+        "sheet": "V47_02_DIALOGUES",
+        "cells": "A7:K7"
+      }
+    },
+    {
+      "scene": "S08",
+      "speaker": "Carla",
+      "clip_start_seconds": 105.9,
+      "clip_end_seconds": 109.55,
+      "voice_activity_start_seconds": 106.16869,
+      "voice_activity_end_seconds": 109.1408,
+      "text": "Non. Derrière l’épicerie, c’est bloqué.",
+      "text_source": "bible_v48",
+      "bible_text": "Non. Derrière l’épicerie, c’est bloqué.",
+      "mouth_rule": "Repos hors fenêtre; validation visuelle requise",
+      "timing_limit": "Fenêtre audio indicative. Pas un alignement phonème par phonème.",
+      "source": {
+        "source_id": "bible_v48",
+        "sheet": "V47_02_DIALOGUES",
+        "cells": "A8:K8"
+      }
+    },
+    {
+      "scene": "S08",
+      "speaker": "Marvin",
+      "clip_start_seconds": 110.55,
+      "clip_end_seconds": 112.3,
+      "voice_activity_start_seconds": 110.8306,
+      "voice_activity_end_seconds": 112.022,
+      "text": "Même par les petites rues ?",
+      "text_source": "bible_v48",
+      "bible_text": "Même par les petites rues ?",
+      "mouth_rule": "Repos hors fenêtre; validation visuelle requise",
+      "timing_limit": "Fenêtre audio indicative. Pas un alignement phonème par phonème.",
+      "source": {
+        "source_id": "bible_v48",
+        "sheet": "V47_02_DIALOGUES",
+        "cells": "A9:K9"
+      }
+    },
+    {
+      "scene": "S08",
+      "speaker": "Carla",
+      "clip_start_seconds": 113.1,
+      "clip_end_seconds": 114.35,
+      "voice_activity_start_seconds": 113.3525,
+      "voice_activity_end_seconds": 114.0464,
+      "text": "Faut voir.",
+      "text_source": "bible_v48",
+      "bible_text": "Faut voir.",
+      "mouth_rule": "Repos hors fenêtre; validation visuelle requise",
+      "timing_limit": "Fenêtre audio indicative. Pas un alignement phonème par phonème.",
+      "source": {
+        "source_id": "bible_v48",
+        "sheet": "V47_02_DIALOGUES",
+        "cells": "A10:K10"
+      }
+    },
+    {
+      "scene": "S09",
+      "speaker": "Marvin",
+      "clip_start_seconds": 117.8,
+      "clip_end_seconds": 120.85,
+      "voice_activity_start_seconds": 118.06742,
+      "voice_activity_end_seconds": 120.56487,
+      "text": "On coupe par les petites rues. On peut pas rester là.",
+      "text_source": "v49_delivery_audio_transcription",
+      "bible_text": "Réplique 1 (texte exact non transcrit)",
+      "mouth_rule": "Repos hors fenêtre; validation visuelle requise",
+      "timing_limit": "Fenêtre audio indicative. Pas un alignement phonème par phonème.",
+      "source": {
+        "source_id": "bible_v48",
+        "sheet": "V47_02_DIALOGUES",
+        "cells": "A11:K11"
+      }
+    },
+    {
+      "scene": "S09",
+      "speaker": "Carla",
+      "clip_start_seconds": 122.25,
+      "clip_end_seconds": 125.35,
+      "voice_activity_start_seconds": 122.51108,
+      "voice_activity_end_seconds": 125.08083,
+      "text": "Tu vois le barrage ? Ils nous attendent au tournant.",
+      "text_source": "bible_v48",
+      "bible_text": "Tu vois le barrage ? Ils nous attendent au tournant.",
+      "mouth_rule": "Repos hors fenêtre; validation visuelle requise",
+      "timing_limit": "Fenêtre audio indicative. Pas un alignement phonème par phonème.",
+      "source": {
+        "source_id": "bible_v48",
+        "sheet": "V47_02_DIALOGUES",
+        "cells": "A12:K12"
+      }
+    },
+    {
+      "scene": "S09",
+      "speaker": "Marvin",
+      "clip_start_seconds": 126.9,
+      "clip_end_seconds": 128.85,
+      "voice_activity_start_seconds": 127.1616,
+      "voice_activity_end_seconds": 128.5716,
+      "text": "Alors tu proposes quoi ?",
+      "text_source": "bible_v48",
+      "bible_text": "Alors tu proposes quoi ?",
+      "mouth_rule": "Repos hors fenêtre; validation visuelle requise",
+      "timing_limit": "Fenêtre audio indicative. Pas un alignement phonème par phonème.",
+      "source": {
+        "source_id": "bible_v48",
+        "sheet": "V47_02_DIALOGUES",
+        "cells": "A13:K13"
+      }
+    },
+    {
+      "scene": "S09",
+      "speaker": "Carla",
+      "clip_start_seconds": 129.7,
+      "clip_end_seconds": 132.35,
+      "voice_activity_start_seconds": 129.9796,
+      "voice_activity_end_seconds": 132.0816,
+      "text": "De réfléchir avant de foncer.",
+      "text_source": "bible_v48",
+      "bible_text": "De réfléchir avant de foncer.",
+      "mouth_rule": "Repos hors fenêtre; validation visuelle requise",
+      "timing_limit": "Fenêtre audio indicative. Pas un alignement phonème par phonème.",
+      "source": {
+        "source_id": "bible_v48",
+        "sheet": "V47_02_DIALOGUES",
+        "cells": "A14:K14"
+      }
+    },
+    {
+      "scene": "S10",
+      "speaker": "Carla",
+      "clip_start_seconds": 139.321,
+      "clip_end_seconds": 140.7316,
+      "voice_activity_start_seconds": 139.463,
+      "voice_activity_end_seconds": 140.706,
+      "text": "Il sait déjà.",
+      "text_source": "bible_v48",
+      "bible_text": "Il sait déjà.",
+      "mouth_rule": "Repos hors fenêtre; validation visuelle requise",
+      "timing_limit": "Fenêtre audio indicative. Pas un alignement phonème par phonème.",
+      "source": {
+        "source_id": "bible_v48",
+        "sheet": "V47_02_DIALOGUES",
+        "cells": "A15:K15"
+      }
+    }
+  ],
+  "historical_camera_shots": [
+    {
+      "id": "S08-A",
+      "global_start_seconds": 98,
+      "global_end_seconds": 101.25,
+      "subject": "wide",
+      "action": "Arrivée de Marvin, tension",
+      "camera_position": [
+        5,
+        3.3,
+        8.8
+      ],
+      "target_position": [
+        0,
+        1.55,
+        -2
+      ],
+      "vertical_fov_degrees": 36,
+      "status": "historical_previsualization_not_film_master",
+      "origin": "Proposition V45",
+      "source_id": "v46_conductor"
+    },
+    {
+      "id": "S08-B",
+      "global_start_seconds": 101.25,
+      "global_end_seconds": 104.9,
+      "subject": "marvin",
+      "action": "Marvin — première réplique",
+      "camera_position": [
+        2.1,
+        2.7,
+        1.75
+      ],
+      "target_position": [
+        1.39,
+        2.15,
+        -1.39
+      ],
+      "vertical_fov_degrees": 26,
+      "status": "historical_previsualization_not_film_master",
+      "origin": "Proposition V45",
+      "source_id": "v46_conductor"
+    },
+    {
+      "id": "S08-C",
+      "global_start_seconds": 104.9,
+      "global_end_seconds": 109.4,
+      "subject": "carla",
+      "action": "Carla — réponse et réaction",
+      "camera_position": [
+        -0.82,
+        2.65,
+        1.55
+      ],
+      "target_position": [
+        -1.26,
+        2.13,
+        -1.48
+      ],
+      "vertical_fov_degrees": 27,
+      "status": "historical_previsualization_not_film_master",
+      "origin": "Proposition V45",
+      "source_id": "v46_conductor"
+    },
+    {
+      "id": "S08-D",
+      "global_start_seconds": 109.4,
+      "global_end_seconds": 112.4,
+      "subject": "marvin",
+      "action": "Marvin — deuxième réplique",
+      "camera_position": [
+        2.1,
+        2.7,
+        1.75
+      ],
+      "target_position": [
+        1.39,
+        2.15,
+        -1.39
+      ],
+      "vertical_fov_degrees": 26,
+      "status": "historical_previsualization_not_film_master",
+      "origin": "Proposition V45",
+      "source_id": "v46_conductor"
+    },
+    {
+      "id": "S08-E",
+      "global_start_seconds": 112.4,
+      "global_end_seconds": 114.6,
+      "subject": "carla",
+      "action": "Carla — Faut voir",
+      "camera_position": [
+        -0.82,
+        2.65,
+        1.55
+      ],
+      "target_position": [
+        -1.26,
+        2.13,
+        -1.48
+      ],
+      "vertical_fov_degrees": 27,
+      "status": "historical_previsualization_not_film_master",
+      "origin": "Proposition V45",
+      "source_id": "v46_conductor"
+    },
+    {
+      "id": "S08-F",
+      "global_start_seconds": 114.6,
+      "global_end_seconds": 117,
+      "subject": "wide",
+      "action": "Silence et barrage",
+      "camera_position": [
+        5,
+        3.3,
+        8.8
+      ],
+      "target_position": [
+        0,
+        1.55,
+        -2
+      ],
+      "vertical_fov_degrees": 36,
+      "status": "historical_previsualization_not_film_master",
+      "origin": "Proposition V45",
+      "source_id": "v46_conductor"
+    },
+    {
+      "id": "S09-A",
+      "global_start_seconds": 117,
+      "global_end_seconds": 121.35,
+      "subject": "marvin",
+      "action": "Marvin — petites rues",
+      "camera_position": [
+        2.1,
+        2.7,
+        1.75
+      ],
+      "target_position": [
+        1.39,
+        2.15,
+        -1.39
+      ],
+      "vertical_fov_degrees": 26,
+      "status": "historical_previsualization_not_film_master",
+      "origin": "Proposition V45",
+      "source_id": "v46_conductor"
+    },
+    {
+      "id": "S09-B",
+      "global_start_seconds": 121.35,
+      "global_end_seconds": 125.4,
+      "subject": "carla",
+      "action": "Carla — le barrage",
+      "camera_position": [
+        -0.82,
+        2.65,
+        1.55
+      ],
+      "target_position": [
+        -1.26,
+        2.13,
+        -1.48
+      ],
+      "vertical_fov_degrees": 27,
+      "status": "historical_previsualization_not_film_master",
+      "origin": "Proposition V45",
+      "source_id": "v46_conductor"
+    },
+    {
+      "id": "S09-C",
+      "global_start_seconds": 125.4,
+      "global_end_seconds": 128.75,
+      "subject": "marvin",
+      "action": "Marvin — question",
+      "camera_position": [
+        2.1,
+        2.7,
+        1.75
+      ],
+      "target_position": [
+        1.39,
+        2.15,
+        -1.39
+      ],
+      "vertical_fov_degrees": 26,
+      "status": "historical_previsualization_not_film_master",
+      "origin": "Proposition V45",
+      "source_id": "v46_conductor"
+    },
+    {
+      "id": "S09-D",
+      "global_start_seconds": 128.75,
+      "global_end_seconds": 132.45,
+      "subject": "carla",
+      "action": "Carla — réponse",
+      "camera_position": [
+        -0.82,
+        2.65,
+        1.55
+      ],
+      "target_position": [
+        -1.26,
+        2.13,
+        -1.48
+      ],
+      "vertical_fov_degrees": 27,
+      "status": "historical_previsualization_not_film_master",
+      "origin": "Proposition V45",
+      "source_id": "v46_conductor"
+    },
+    {
+      "id": "S09-E",
+      "global_start_seconds": 132.45,
+      "global_end_seconds": 134,
+      "subject": "wide",
+      "action": "Silence de transition",
+      "camera_position": [
+        5,
+        3.3,
+        8.8
+      ],
+      "target_position": [
+        0,
+        1.55,
+        -2
+      ],
+      "vertical_fov_degrees": 36,
+      "status": "historical_previsualization_not_film_master",
+      "origin": "Proposition V45",
+      "source_id": "v46_conductor"
+    },
+    {
+      "id": "S10-A",
+      "global_start_seconds": 134,
+      "global_end_seconds": 139,
+      "subject": "wide",
+      "action": "Tension — ensemble, caméra V02",
+      "camera_position": [
+        5,
+        3.3,
+        8.8
+      ],
+      "target_position": [
+        0,
+        1.55,
+        -2
+      ],
+      "vertical_fov_degrees": 36,
+      "status": "historical_previsualization_not_film_master",
+      "origin": "S10 V02 hérité",
+      "source_id": "v46_conductor"
+    },
+    {
+      "id": "S10-B",
+      "global_start_seconds": 139,
+      "global_end_seconds": 144,
+      "subject": "carla",
+      "action": "Carla — Il sait déjà, caméra V02",
+      "camera_position": [
+        -0.82,
+        2.65,
+        1.55
+      ],
+      "target_position": [
+        -1.26,
+        2.13,
+        -1.48
+      ],
+      "vertical_fov_degrees": 27,
+      "status": "historical_previsualization_not_film_master",
+      "origin": "S10 V02 hérité",
+      "source_id": "v46_conductor"
+    },
+    {
+      "id": "S10-C",
+      "global_start_seconds": 144,
+      "global_end_seconds": 150,
+      "subject": "marvin",
+      "action": "Marvin — réaction, caméra V02",
+      "camera_position": [
+        2.1,
+        2.7,
+        1.75
+      ],
+      "target_position": [
+        1.39,
+        2.15,
+        -1.39
+      ],
+      "vertical_fov_degrees": 26,
+      "status": "historical_previsualization_not_film_master",
+      "origin": "S10 V02 hérité",
+      "source_id": "v46_conductor"
+    }
+  ],
+  "historical_camera_limit": "S08/S09 sont proposés ; S10 hérite de S10 V02. Tous les plans sont Non transposé / QA dans la Bible. Les coupes caméra de ce conducteur ne doivent pas être assimilées aux coupes réelles de la vidéo V49.",
+  "legacy_conflicts": [
+    {
+      "issue": "Une seule dent supérieure or / pas de grillz dans les anciens onglets génériques",
+      "archival_sources": [
+        {
+          "source_id": "bible_v48",
+          "sheet": "01_IDENTITE_MASTER",
+          "cells": "A10:F10"
+        },
+        {
+          "source_id": "bible_v48",
+          "sheet": "13_PROMPT_LOCK",
+          "cells": "A8:B8"
+        },
+        {
+          "source_id": "bible_v48",
+          "sheet": "36_QA_EXPORT",
+          "cells": "A6:D6"
+        }
+      ],
+      "current_resolution": "Ne pas appliquer à Marvin actuel : V19/V22 puis V47/V48 imposent grillz or haut et bas."
+    },
+    {
+      "issue": "V22 décrit encore 600 s et quatre parties",
+      "current_resolution": "Le périmètre opérationnel V47/V48/V49 de l’épisode livré est S01–S10 / 150 s. Ne pas ajouter P02 sur cette base historique."
+    },
+    {
+      "issue": "Fichier nommé MASTER et candidat 3D",
+      "current_resolution": "La dénomination ne certifie pas le rig. V33 refuse les candidats Tripo pour le lipsync et conserve les portraits MASTER comme référence."
+    }
+  ],
+  "not_specified_or_not_validated": [
+    "Nombre de dents visibles ou couvertes par rangée, numérotation dentaire, topologie précise des grillz.",
+    "Dimensions anatomiques 3D mesurées de la bouche, position exacte du pivot Jaw et limites angulaires.",
+    "Courbes phonémiques exactes ou visèmes validés pour chaque syllabe des quatre répliques de Marvin.",
+    "Dimensions physiques de l’épicerie, largeur de la rue, trottoir, portes et distance précise entre personnages.",
+    "Coordonnées géographiques réelles, cap de la rue et correspondance métrique du décor WebGL.",
+    "Trajectoire détaillée d’entrée de Marvin et placement Three.js S07 : aucun conducteur S07 dans le pack V46.",
+    "Modèles précis des bijoux de Carla et choix de chaussures spécifique aux plans S07–S10.",
+    "Validation artistique finale des bouches, grillz, regards, axes et continuité. Aucun GO de lipsync accordé par cet audit."
+  ]
+}

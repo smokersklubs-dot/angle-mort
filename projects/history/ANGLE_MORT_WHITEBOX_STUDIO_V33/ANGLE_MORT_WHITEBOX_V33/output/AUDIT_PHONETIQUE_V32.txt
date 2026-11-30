@@ -1,0 +1,10 @@
+S08 S08-M-A 10 mots 27 visèmes 3.25–6.50s
+S08 S08-C-A 5 mots 20 visèmes 7.71–11.04s
+S08 S08-M-B 5 mots 15 visèmes 12.58–14.00s
+S08 S08-C-B 2 mots 6 visèmes 15.21–15.92s
+S08 : OK données prévisionnelles, QA audio et visages PAS validée
+S09 S09-M-C 11 mots 27 visèmes 1.00–3.77s
+S09 S09-C-C 9 mots 25 visèmes 5.40–8.48s
+S09 S09-M-D 4 mots 15 visèmes 10.10–11.75s
+S09 S09-C-D 5 mots 19 visèmes 12.90–15.49s
+S09 : OK données prévisionnelles, QA audio et visages PAS validée

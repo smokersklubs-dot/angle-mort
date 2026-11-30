@@ -1,0 +1,11 @@
+﻿scene,start,end,start_frame,end_frame_exclusive,file,description,status
+S01,0,12,0,288,VIDEO/S01_Station.mp4,Station,"V45 — scène de référence, non validée"
+S02,12,26,288,624,VIDEO/S02_Automobilistes.mp4,Automobilistes,"V45 — scène de référence, non validée"
+S03,26,39,624,936,VIDEO/S03_Jauge.mp4,Jauge,"V45 — scène de référence, non validée"
+S04,39,56,936,1344,VIDEO/S04_Dylan.mp4,Dylan,"V45 — scène de référence, non validée"
+S05,56,73,1344,1752,VIDEO/S05_Ji.mp4,Ji,"V45 — scène de référence, non validée"
+S06,73,83,1752,1992,VIDEO/S06_Telephone.mp4,Telephone,"V45 — scène de référence, non validée"
+S07,83,98,1992,2352,VIDEO/S07_Carla_epicerie.mp4,Carla_epicerie,"V45 — scène de référence, non validée"
+S08,98,117,2352,2808,VIDEO/S08_Marvin_Carla.mp4,Marvin_Carla,"V45 — scène de référence, non validée"
+S09,117,134,2808,3216,VIDEO/S09_Desaccord.mp4,Desaccord,"V45 — scène de référence, non validée"
+S10,134,150,3216,3600,VIDEO/S10_Il_sait_deja.mp4,Il_sait_deja,"V45 — scène de référence, non validée"

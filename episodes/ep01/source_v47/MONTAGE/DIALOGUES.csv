@@ -1,0 +1,12 @@
+﻿scene,track,start,end,text,status
+S04,01_DYLAN,43.8,45.56,On va pas faire le port avec ça.,Dylan timbre à valider
+S05,02_JI,61.3,64.1877,"Si on tourne pour rien, on finit à pied.",Marcus grave; texte proposé
+S08,03_MARVIN,101.35,104.85,Réplique 1,Voix existante; lipsync/grillz à vérifier
+S08,04_CARLA_ANCIENNE,105.9,109.55,"Non. Derrière l’épicerie, c’est bloqué.",Ancienne voix — remplacement obligatoire
+S08,03_MARVIN,110.55,112.3,Même par les petites rues ?,Voix existante; lipsync/grillz à vérifier
+S08,04_CARLA_ANCIENNE,113.1,114.35,Faut voir.,Ancienne voix — remplacement obligatoire
+S09,03_MARVIN,117.8,120.85,Réplique 1,Voix existante; lipsync/grillz à vérifier
+S09,04_CARLA_ANCIENNE,122.25,125.35,Tu vois le barrage ? Ils nous attendent au tournant.,Ancienne voix — remplacement obligatoire
+S09,03_MARVIN,126.9,128.85,Alors tu proposes quoi ?,Voix existante; lipsync/grillz à vérifier
+S09,04_CARLA_ANCIENNE,129.7,132.35,De réfléchir avant de foncer.,Ancienne voix — remplacement obligatoire
+S10,04_CARLA_ANCIENNE,139.321,140.7316,Il sait déjà.,Ancienne voix; alignement mesuré

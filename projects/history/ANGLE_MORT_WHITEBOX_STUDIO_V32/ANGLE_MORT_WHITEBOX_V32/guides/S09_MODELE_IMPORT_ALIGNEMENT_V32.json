@@ -1,0 +1,720 @@
+{
+  "schemaVersion": "whitebox-alignment-v1",
+  "shotId": "EP01-P01-S09",
+  "fps": 24,
+  "note": "Import the corrected frame-accurate cues. Review in camera QA before approving.",
+  "dialogues": [
+    {
+      "id": "S09-M-C",
+      "speakerId": "PERS-001",
+      "cues": [
+        {
+          "startSec": 1,
+          "endSec": 1.125,
+          "shape": "O",
+          "weight": 0.78,
+          "word": "On",
+          "phoneme": "ɔ"
+        },
+        {
+          "startSec": 1.125,
+          "endSec": 1.2083333333333333,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "coupe",
+          "phoneme": "k"
+        },
+        {
+          "startSec": 1.2083333333333333,
+          "endSec": 1.3333333333333333,
+          "shape": "U",
+          "weight": 0.7,
+          "word": "coupe",
+          "phoneme": "u"
+        },
+        {
+          "startSec": 1.3333333333333333,
+          "endSec": 1.4166666666666667,
+          "shape": "M",
+          "weight": 0.34,
+          "word": "coupe",
+          "phoneme": "p"
+        },
+        {
+          "startSec": 1.4166666666666667,
+          "endSec": 1.5,
+          "shape": "M",
+          "weight": 0.34,
+          "word": "par",
+          "phoneme": "p"
+        },
+        {
+          "startSec": 1.5,
+          "endSec": 1.625,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "par",
+          "phoneme": "a"
+        },
+        {
+          "startSec": 1.625,
+          "endSec": 1.7083333333333333,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "par",
+          "phoneme": "ʁ"
+        },
+        {
+          "startSec": 1.7083333333333333,
+          "endSec": 1.7916666666666667,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "les",
+          "phoneme": "l"
+        },
+        {
+          "startSec": 1.7916666666666667,
+          "endSec": 1.9166666666666667,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "les",
+          "phoneme": "e"
+        },
+        {
+          "startSec": 1.9166666666666667,
+          "endSec": 2,
+          "shape": "M",
+          "weight": 0.34,
+          "word": "petites",
+          "phoneme": "p"
+        },
+        {
+          "startSec": 2,
+          "endSec": 2.125,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "petites",
+          "phoneme": "ə"
+        },
+        {
+          "startSec": 2.125,
+          "endSec": 2.2083333333333335,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "petites",
+          "phoneme": "t"
+        },
+        {
+          "startSec": 2.2083333333333335,
+          "endSec": 2.3333333333333335,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "petites",
+          "phoneme": "i"
+        },
+        {
+          "startSec": 2.3333333333333335,
+          "endSec": 2.4166666666666665,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "petites",
+          "phoneme": "t"
+        },
+        {
+          "startSec": 2.4166666666666665,
+          "endSec": 2.5,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "rues",
+          "phoneme": "ʁ"
+        },
+        {
+          "startSec": 2.5,
+          "endSec": 2.625,
+          "shape": "U",
+          "weight": 0.7,
+          "word": "rues",
+          "phoneme": "y"
+        },
+        {
+          "startSec": 2.625,
+          "endSec": 2.75,
+          "shape": "O",
+          "weight": 0.78,
+          "word": "On",
+          "phoneme": "ɔ"
+        },
+        {
+          "startSec": 2.75,
+          "endSec": 2.8333333333333335,
+          "shape": "M",
+          "weight": 0.34,
+          "word": "peut",
+          "phoneme": "p"
+        },
+        {
+          "startSec": 2.8333333333333335,
+          "endSec": 2.9583333333333335,
+          "shape": "O",
+          "weight": 0.78,
+          "word": "peut",
+          "phoneme": "ø"
+        },
+        {
+          "startSec": 2.9583333333333335,
+          "endSec": 3.0416666666666665,
+          "shape": "M",
+          "weight": 0.34,
+          "word": "pas",
+          "phoneme": "p"
+        },
+        {
+          "startSec": 3.0416666666666665,
+          "endSec": 3.1666666666666665,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "pas",
+          "phoneme": "a"
+        },
+        {
+          "startSec": 3.1666666666666665,
+          "endSec": 3.25,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "rester",
+          "phoneme": "ʁ"
+        },
+        {
+          "startSec": 3.25,
+          "endSec": 3.375,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "rester",
+          "phoneme": "ɛ"
+        },
+        {
+          "startSec": 3.375,
+          "endSec": 3.4583333333333335,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "rester",
+          "phoneme": "st"
+        },
+        {
+          "startSec": 3.4583333333333335,
+          "endSec": 3.5833333333333335,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "rester",
+          "phoneme": "e"
+        },
+        {
+          "startSec": 3.5833333333333335,
+          "endSec": 3.6666666666666665,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "là",
+          "phoneme": "l"
+        },
+        {
+          "startSec": 3.6666666666666665,
+          "endSec": 3.75,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "là",
+          "phoneme": "a"
+        }
+      ]
+    },
+    {
+      "id": "S09-C-C",
+      "speakerId": "PERS-004",
+      "cues": [
+        {
+          "startSec": 5.416666666666667,
+          "endSec": 5.5,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "Tu",
+          "phoneme": "t"
+        },
+        {
+          "startSec": 5.5,
+          "endSec": 5.666666666666667,
+          "shape": "U",
+          "weight": 0.7,
+          "word": "Tu",
+          "phoneme": "y"
+        },
+        {
+          "startSec": 5.666666666666667,
+          "endSec": 5.75,
+          "shape": "F",
+          "weight": 0.48,
+          "word": "vois",
+          "phoneme": "v"
+        },
+        {
+          "startSec": 5.75,
+          "endSec": 5.916666666666667,
+          "shape": "U",
+          "weight": 0.7,
+          "word": "vois",
+          "phoneme": "w"
+        },
+        {
+          "startSec": 5.916666666666667,
+          "endSec": 6.083333333333333,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "vois",
+          "phoneme": "a"
+        },
+        {
+          "startSec": 6.083333333333333,
+          "endSec": 6.166666666666667,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "le",
+          "phoneme": "l"
+        },
+        {
+          "startSec": 6.166666666666667,
+          "endSec": 6.333333333333333,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "le",
+          "phoneme": "ə"
+        },
+        {
+          "startSec": 6.333333333333333,
+          "endSec": 6.416666666666667,
+          "shape": "M",
+          "weight": 0.34,
+          "word": "barrage",
+          "phoneme": "b"
+        },
+        {
+          "startSec": 6.416666666666667,
+          "endSec": 6.583333333333333,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "barrage",
+          "phoneme": "a"
+        },
+        {
+          "startSec": 6.583333333333333,
+          "endSec": 6.666666666666667,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "barrage",
+          "phoneme": "ʁ"
+        },
+        {
+          "startSec": 6.666666666666667,
+          "endSec": 6.833333333333333,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "barrage",
+          "phoneme": "a"
+        },
+        {
+          "startSec": 6.833333333333333,
+          "endSec": 6.916666666666667,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "barrage",
+          "phoneme": "ʒ"
+        },
+        {
+          "startSec": 6.916666666666667,
+          "endSec": 7.083333333333333,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "Ils",
+          "phoneme": "i"
+        },
+        {
+          "startSec": 7.083333333333333,
+          "endSec": 7.166666666666667,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "Ils",
+          "phoneme": "l"
+        },
+        {
+          "startSec": 7.166666666666667,
+          "endSec": 7.25,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "nous",
+          "phoneme": "n"
+        },
+        {
+          "startSec": 7.25,
+          "endSec": 7.416666666666667,
+          "shape": "U",
+          "weight": 0.7,
+          "word": "nous",
+          "phoneme": "u"
+        },
+        {
+          "startSec": 7.416666666666667,
+          "endSec": 7.583333333333333,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "attendent",
+          "phoneme": "a"
+        },
+        {
+          "startSec": 7.583333333333333,
+          "endSec": 7.666666666666667,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "attendent",
+          "phoneme": "t"
+        },
+        {
+          "startSec": 7.666666666666667,
+          "endSec": 7.833333333333333,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "attendent",
+          "phoneme": "ɑ"
+        },
+        {
+          "startSec": 7.833333333333333,
+          "endSec": 7.916666666666667,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "attendent",
+          "phoneme": "d"
+        },
+        {
+          "startSec": 7.916666666666667,
+          "endSec": 8.041666666666666,
+          "shape": "O",
+          "weight": 0.78,
+          "word": "au",
+          "phoneme": "o"
+        },
+        {
+          "startSec": 8.041666666666666,
+          "endSec": 8.125,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "tournant",
+          "phoneme": "t"
+        },
+        {
+          "startSec": 8.125,
+          "endSec": 8.25,
+          "shape": "U",
+          "weight": 0.7,
+          "word": "tournant",
+          "phoneme": "u"
+        },
+        {
+          "startSec": 8.25,
+          "endSec": 8.375,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "tournant",
+          "phoneme": "ʁn"
+        },
+        {
+          "startSec": 8.375,
+          "endSec": 8.5,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "tournant",
+          "phoneme": "ɑ"
+        }
+      ]
+    },
+    {
+      "id": "S09-M-D",
+      "speakerId": "PERS-001",
+      "cues": [
+        {
+          "startSec": 10.083333333333334,
+          "endSec": 10.25,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "Alors",
+          "phoneme": "a"
+        },
+        {
+          "startSec": 10.25,
+          "endSec": 10.333333333333334,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "Alors",
+          "phoneme": "l"
+        },
+        {
+          "startSec": 10.333333333333334,
+          "endSec": 10.5,
+          "shape": "O",
+          "weight": 0.78,
+          "word": "Alors",
+          "phoneme": "ɔ"
+        },
+        {
+          "startSec": 10.5,
+          "endSec": 10.583333333333334,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "Alors",
+          "phoneme": "ʁ"
+        },
+        {
+          "startSec": 10.583333333333334,
+          "endSec": 10.666666666666666,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "tu",
+          "phoneme": "t"
+        },
+        {
+          "startSec": 10.666666666666666,
+          "endSec": 10.833333333333334,
+          "shape": "U",
+          "weight": 0.7,
+          "word": "tu",
+          "phoneme": "y"
+        },
+        {
+          "startSec": 10.833333333333334,
+          "endSec": 10.916666666666666,
+          "shape": "M",
+          "weight": 0.34,
+          "word": "proposes",
+          "phoneme": "p"
+        },
+        {
+          "startSec": 10.916666666666666,
+          "endSec": 11,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "proposes",
+          "phoneme": "ʁ"
+        },
+        {
+          "startSec": 11,
+          "endSec": 11.125,
+          "shape": "O",
+          "weight": 0.78,
+          "word": "proposes",
+          "phoneme": "ɔ"
+        },
+        {
+          "startSec": 11.125,
+          "endSec": 11.208333333333334,
+          "shape": "M",
+          "weight": 0.34,
+          "word": "proposes",
+          "phoneme": "p"
+        },
+        {
+          "startSec": 11.208333333333334,
+          "endSec": 11.333333333333334,
+          "shape": "O",
+          "weight": 0.78,
+          "word": "proposes",
+          "phoneme": "o"
+        },
+        {
+          "startSec": 11.333333333333334,
+          "endSec": 11.416666666666666,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "proposes",
+          "phoneme": "z"
+        },
+        {
+          "startSec": 11.416666666666666,
+          "endSec": 11.5,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "quoi",
+          "phoneme": "k"
+        },
+        {
+          "startSec": 11.5,
+          "endSec": 11.625,
+          "shape": "U",
+          "weight": 0.7,
+          "word": "quoi",
+          "phoneme": "w"
+        },
+        {
+          "startSec": 11.625,
+          "endSec": 11.75,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "quoi",
+          "phoneme": "a"
+        }
+      ]
+    },
+    {
+      "id": "S09-C-D",
+      "speakerId": "PERS-004",
+      "cues": [
+        {
+          "startSec": 12.916666666666666,
+          "endSec": 13.041666666666666,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "De",
+          "phoneme": "d"
+        },
+        {
+          "startSec": 13.041666666666666,
+          "endSec": 13.208333333333334,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "De",
+          "phoneme": "ə"
+        },
+        {
+          "startSec": 13.208333333333334,
+          "endSec": 13.333333333333334,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "réfléchir",
+          "phoneme": "ʁ"
+        },
+        {
+          "startSec": 13.333333333333334,
+          "endSec": 13.5,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "réfléchir",
+          "phoneme": "e"
+        },
+        {
+          "startSec": 13.5,
+          "endSec": 13.625,
+          "shape": "F",
+          "weight": 0.48,
+          "word": "réfléchir",
+          "phoneme": "f"
+        },
+        {
+          "startSec": 13.625,
+          "endSec": 13.75,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "réfléchir",
+          "phoneme": "l"
+        },
+        {
+          "startSec": 13.75,
+          "endSec": 13.916666666666666,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "réfléchir",
+          "phoneme": "e"
+        },
+        {
+          "startSec": 13.916666666666666,
+          "endSec": 14.041666666666666,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "réfléchir",
+          "phoneme": "ʃ"
+        },
+        {
+          "startSec": 14.041666666666666,
+          "endSec": 14.208333333333334,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "réfléchir",
+          "phoneme": "i"
+        },
+        {
+          "startSec": 14.208333333333334,
+          "endSec": 14.333333333333334,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "réfléchir",
+          "phoneme": "ʁ"
+        },
+        {
+          "startSec": 14.333333333333334,
+          "endSec": 14.5,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "avant",
+          "phoneme": "a"
+        },
+        {
+          "startSec": 14.5,
+          "endSec": 14.583333333333334,
+          "shape": "F",
+          "weight": 0.48,
+          "word": "avant",
+          "phoneme": "v"
+        },
+        {
+          "startSec": 14.583333333333334,
+          "endSec": 14.75,
+          "shape": "A",
+          "weight": 0.85,
+          "word": "avant",
+          "phoneme": "ɑ"
+        },
+        {
+          "startSec": 14.75,
+          "endSec": 14.833333333333334,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "de",
+          "phoneme": "d"
+        },
+        {
+          "startSec": 14.833333333333334,
+          "endSec": 15,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "de",
+          "phoneme": "ə"
+        },
+        {
+          "startSec": 15,
+          "endSec": 15.083333333333334,
+          "shape": "F",
+          "weight": 0.48,
+          "word": "foncer",
+          "phoneme": "f"
+        },
+        {
+          "startSec": 15.083333333333334,
+          "endSec": 15.25,
+          "shape": "O",
+          "weight": 0.78,
+          "word": "foncer",
+          "phoneme": "ɔ"
+        },
+        {
+          "startSec": 15.25,
+          "endSec": 15.333333333333334,
+          "shape": "S",
+          "weight": 0.3,
+          "word": "foncer",
+          "phoneme": "s"
+        },
+        {
+          "startSec": 15.333333333333334,
+          "endSec": 15.5,
+          "shape": "E",
+          "weight": 0.67,
+          "word": "foncer",
+          "phoneme": "e"
+        }
+      ]
+    }
+  ]
+}

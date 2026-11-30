@@ -1,0 +1,121 @@
+{
+  "project": "ANGLE MORT",
+  "episode": "EP01 — À SEC",
+  "scene": "EP01-P01-S10",
+  "version": "THREEJS_PREVIS_V02",
+  "canonical_sources": [
+    "ANGLE_MORT_BIBLE_COMPLETE_V22_EP01_GUIDELINES_STORYBOARD.xlsx",
+    "ANGLE_MORT_REGISTRE_CANON_V26_MARVIN_CARLA.xlsx"
+  ],
+  "scene_clock": {
+    "start": "02:14",
+    "end": "02:30",
+    "duration_seconds": 16
+  },
+  "format": {
+    "aspect": "16:9",
+    "preview_res": "1280x720",
+    "frame_rate": 24
+  },
+  "location": {
+    "name": "EXT ÉPICERIE",
+    "country": "Guadeloupe (France)",
+    "time": "aube",
+    "continuity_from": [
+      "S07",
+      "S08",
+      "S09"
+    ],
+    "roadblock": true,
+    "smoke": true,
+    "shop_geometry_lock": true
+  },
+  "performers": [
+    {
+      "id": "PERS-004",
+      "name": "Carla",
+      "visual_master": "assets/CARLA_REFERENCE_APPROUVEE.png",
+      "costume": "veste beige, longues locks, manucure",
+      "lip_sync": "ONLY with validated final voice"
+    },
+    {
+      "id": "PERS-001",
+      "name": "Marvin « Le M »",
+      "visual_master": "assets/MARVIN_MASTER_APPROUVE.png",
+      "costume": "polo noir, longues locks, chaîne, grillz haut et bas permanents",
+      "lip_sync": "NO SPEECH IN S10"
+    }
+  ],
+  "shots": [
+    {
+      "id": "S10-A",
+      "start": 0,
+      "end": 5,
+      "label": "Tension après le désaccord",
+      "fov_degrees": 36,
+      "camera": [
+        5,
+        3.3,
+        8.8
+      ],
+      "target": [
+        0,
+        1.55,
+        -2
+      ],
+      "action": "Carla et Marvin se font face; regard tendu; ni dialogue ni nouvelle information"
+    },
+    {
+      "id": "S10-B",
+      "start": 5,
+      "end": 10,
+      "label": "Carla : Il sait déjà",
+      "fov_degrees": 27,
+      "camera": [
+        -0.82,
+        2.65,
+        1.55
+      ],
+      "target": [
+        -1.26,
+        2.13,
+        -1.48
+      ],
+      "action": "Carla prononce Il sait déjà avec sa voix à définir, puis silence",
+      "dialogue": {
+        "text": "Il sait déjà",
+        "status": "reference audio required",
+        "speaking_character": "PERS-004"
+      }
+    },
+    {
+      "id": "S10-C",
+      "start": 10,
+      "end": 16,
+      "label": "Marvin réaction",
+      "fov_degrees": 26,
+      "camera": [
+        2.1,
+        2.7,
+        1.75
+      ],
+      "target": [
+        1.39,
+        2.15,
+        -1.39
+      ],
+      "action": "Très gros plan Marvin silencieux, regard change, tension; pas de sourire ni grillz inventés"
+    }
+  ],
+  "quality_gates": [
+    "Carla visage MASTER inchangé",
+    "Marvin visage MASTER inchangé",
+    "grillz haut et bas conservés si bouche visible",
+    "aucune parole inventée",
+    "raccord spatial à S09",
+    "paysage et épicerie stables",
+    "pas de musique commerciale",
+    "dialogue Carla non généré avant validation voix"
+  ],
+  "note": "Prévisualisation technique Three.js : les personnages sont des proxys, pas des visages 3D finaux. La vraie animation labiale doit être produite à partir de la piste voix approuvée."
+}

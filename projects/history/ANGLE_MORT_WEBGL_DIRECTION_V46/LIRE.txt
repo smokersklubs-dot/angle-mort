@@ -1,0 +1,5 @@
+ANGLE MORT — EP01 / S08-S10.
+Ouvrir via un serveur local (python -m http.server 8000 depuis ce dossier puis http://localhost:8000).
+Le fichier MP4 V45 est la référence vidéo actuelle. Les caméras sont guidées par les voix sur la même horloge.
+S08/S09 : conducteur caméra proposé, pas un montage final. S10 : trois caméras issues de la prévisualisation existante.
+Les personnages 3D sont uniquement des guides techniques, pas les visages MASTER. Pas de nouveau rig.

@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mlt producer="tractor" LC_NUMERIC="C" version="7.24.0" root=".">
+  <profile description="HD 720p24" width="1280" height="720" frame_rate_num="24" frame_rate_den="1" progressive="1" sample_aspect_num="1" sample_aspect_den="1" display_aspect_num="16" display_aspect_den="9" colorspace="709" />
+  <chain id="v0" out="287">
+    <property name="resource">VIDEO/S01_Station.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="audio_index">-1</property>
+    <property name="set.test_audio">1</property>
+  </chain>
+  <chain id="v1" out="335">
+    <property name="resource">VIDEO/S02_Automobilistes.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="audio_index">-1</property>
+    <property name="set.test_audio">1</property>
+  </chain>
+  <chain id="v2" out="311">
+    <property name="resource">VIDEO/S03_Jauge.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="audio_index">-1</property>
+    <property name="set.test_audio">1</property>
+  </chain>
+  <chain id="v3" out="407">
+    <property name="resource">VIDEO/S04_Dylan.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="audio_index">-1</property>
+    <property name="set.test_audio">1</property>
+  </chain>
+  <chain id="v4" out="407">
+    <property name="resource">VIDEO/S05_Ji.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="audio_index">-1</property>
+    <property name="set.test_audio">1</property>
+  </chain>
+  <chain id="v5" out="239">
+    <property name="resource">VIDEO/S06_Telephone.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="audio_index">-1</property>
+    <property name="set.test_audio">1</property>
+  </chain>
+  <chain id="v6" out="359">
+    <property name="resource">VIDEO/S07_Carla_epicerie.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="audio_index">-1</property>
+    <property name="set.test_audio">1</property>
+  </chain>
+  <chain id="v7" out="455">
+    <property name="resource">VIDEO/S08_Marvin_Carla.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="audio_index">-1</property>
+    <property name="set.test_audio">1</property>
+  </chain>
+  <chain id="v8" out="407">
+    <property name="resource">VIDEO/S09_Desaccord.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="audio_index">-1</property>
+    <property name="set.test_audio">1</property>
+  </chain>
+  <chain id="v9" out="383">
+    <property name="resource">VIDEO/S10_Il_sait_deja.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="audio_index">-1</property>
+    <property name="set.test_audio">1</property>
+  </chain>
+  <chain id="a0" out="3599">
+    <property name="resource">AUDIO/01_DYLAN.wav</property>
+    <property name="mlt_service">avformat</property>
+    <property name="video_index">-1</property>
+    <property name="set.test_image">1</property>
+  </chain>
+  <chain id="a1" out="3599">
+    <property name="resource">AUDIO/02_JI.wav</property>
+    <property name="mlt_service">avformat</property>
+    <property name="video_index">-1</property>
+    <property name="set.test_image">1</property>
+  </chain>
+  <chain id="a2" out="3599">
+    <property name="resource">AUDIO/03_MARVIN.wav</property>
+    <property name="mlt_service">avformat</property>
+    <property name="video_index">-1</property>
+    <property name="set.test_image">1</property>
+  </chain>
+  <chain id="a3" out="3599">
+    <property name="resource">AUDIO/04_CARLA_ANCIENNE.wav</property>
+    <property name="mlt_service">avformat</property>
+    <property name="video_index">-1</property>
+    <property name="set.test_image">1</property>
+  </chain>
+  <chain id="a4" out="3599">
+    <property name="resource">AUDIO/05_AMBIANCE_RECONSTITUEE.wav</property>
+    <property name="mlt_service">avformat</property>
+    <property name="video_index">-1</property>
+    <property name="set.test_image">1</property>
+  </chain>
+  <chain id="a5" out="3599">
+    <property name="resource">AUDIO/06_SON_SOURCE_RESIDUEL.wav</property>
+    <property name="mlt_service">avformat</property>
+    <property name="video_index">-1</property>
+    <property name="set.test_image">1</property>
+  </chain>
+  <producer id="black" out="3599">
+    <property name="resource">0</property>
+    <property name="mlt_service">color</property>
+  </producer>
+  <playlist id="background">
+    <entry producer="black" in="0" out="3599" />
+  </playlist>
+  <playlist id="video">
+    <property name="shotcut:name">V1 IMAGE</property>
+    <property name="shotcut:trackHeight">64</property>
+    <property name="shotcut:video">1</property>
+    <entry producer="v0" in="0" out="287" />
+    <entry producer="v1" in="0" out="335" />
+    <entry producer="v2" in="0" out="311" />
+    <entry producer="v3" in="0" out="407" />
+    <entry producer="v4" in="0" out="407" />
+    <entry producer="v5" in="0" out="239" />
+    <entry producer="v6" in="0" out="359" />
+    <entry producer="v7" in="0" out="455" />
+    <entry producer="v8" in="0" out="407" />
+    <entry producer="v9" in="0" out="383" />
+  </playlist>
+  <playlist id="atrack0">
+    <property name="shotcut:name">01_DYLAN</property>
+    <property name="shotcut:audio">1</property>
+    <entry producer="a0" in="0" out="3599" />
+  </playlist>
+  <playlist id="atrack1">
+    <property name="shotcut:name">02_JI</property>
+    <property name="shotcut:audio">1</property>
+    <entry producer="a1" in="0" out="3599" />
+  </playlist>
+  <playlist id="atrack2">
+    <property name="shotcut:name">03_MARVIN</property>
+    <property name="shotcut:audio">1</property>
+    <entry producer="a2" in="0" out="3599" />
+  </playlist>
+  <playlist id="atrack3">
+    <property name="shotcut:name">04_CARLA_ANCIENNE</property>
+    <property name="shotcut:audio">1</property>
+    <entry producer="a3" in="0" out="3599" />
+  </playlist>
+  <playlist id="atrack4">
+    <property name="shotcut:name">05_AMBIANCE_RECONSTITUEE</property>
+    <property name="shotcut:audio">1</property>
+    <entry producer="a4" in="0" out="3599" />
+  </playlist>
+  <playlist id="atrack5">
+    <property name="shotcut:name">06_SON_SOURCE_RESIDUEL</property>
+    <property name="shotcut:audio">1</property>
+    <entry producer="a5" in="0" out="3599" />
+  </playlist>
+  <tractor id="tractor" in="0" out="3599">
+    <property name="shotcut">1</property>
+    <track producer="background" />
+    <track producer="video" />
+    <track producer="atrack0" hide="video" />
+    <track producer="atrack1" hide="video" />
+    <track producer="atrack2" hide="video" />
+    <track producer="atrack3" hide="video" />
+    <track producer="atrack4" hide="video" />
+    <track producer="atrack5" hide="video" />
+    <transition in="0" out="3599">
+      <property name="mlt_service">mix</property>
+      <property name="a_track">0</property>
+      <property name="b_track">1</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+    </transition>
+    <transition in="0" out="3599">
+      <property name="mlt_service">mix</property>
+      <property name="a_track">0</property>
+      <property name="b_track">2</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+    </transition>
+    <transition in="0" out="3599">
+      <property name="mlt_service">mix</property>
+      <property name="a_track">0</property>
+      <property name="b_track">3</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+    </transition>
+    <transition in="0" out="3599">
+      <property name="mlt_service">mix</property>
+      <property name="a_track">0</property>
+      <property name="b_track">4</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+    </transition>
+    <transition in="0" out="3599">
+      <property name="mlt_service">mix</property>
+      <property name="a_track">0</property>
+      <property name="b_track">5</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+    </transition>
+    <transition in="0" out="3599">
+      <property name="mlt_service">mix</property>
+      <property name="a_track">0</property>
+      <property name="b_track">6</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+    </transition>
+    <transition in="0" out="3599">
+      <property name="mlt_service">mix</property>
+      <property name="a_track">0</property>
+      <property name="b_track">7</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+    </transition>
+  </tractor>
+</mlt>

@@ -1,0 +1,480 @@
+{
+  "records": [
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/0c8462fa-27a3-4120-9641-6c5860c09556.glb",
+      "provenance": [
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V33.zip!ANGLE_MORT_WHITEBOX_V33/assets/candidates/manifest_v33.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V34.zip!ANGLE_MORT_WHITEBOX_V34/assets/candidates/manifest_v33.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V34.zip!ANGLE_MORT_WHITEBOX_V34/assets/heads/manifest_v34.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V33/ANGLE_MORT_WHITEBOX_V33/assets/candidates/manifest_v33.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V34/ANGLE_MORT_WHITEBOX_V34/assets/candidates/manifest_v33.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V34/ANGLE_MORT_WHITEBOX_V34/assets/heads/manifest_v34.json"
+      ],
+      "path": "archive_sources/referenced_assets/0c8462fa-27a3-4120-9641-6c5860c09556.glb",
+      "status": "downloaded",
+      "size_bytes": 8640800,
+      "sha256": "47db31c9c4b80b646f1b652243809fbc910a2d87b6117e61284d16113e5635dd"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2c248ca5-22a8-4a6f-baf8-982c57597c8b.mp4",
+      "provenance": [
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx!xl/worksheets/sheet136.xml",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx!xl/worksheets/sheet136.xml"
+      ],
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V44.mp4",
+      "status": "downloaded",
+      "size_bytes": 9766037,
+      "sha256": "65e94ae1598125490a0739a94bdb6e5d20d565c0057766bf79bb0493f825a9d6"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2eb26f4e-7c0b-457e-a5b1-5647eabf7b28.mp3",
+      "provenance": [
+        "archive_sources/ANGLE_MORT_EP01_S08_S09_DIALOGUES_VOIX_QA_V27.xlsx!xl/worksheets/sheet3.xml",
+        "archive_sources/ANGLE_MORT_EP01_S08_S09_PACK_PRODUCTION_V28.xlsx!xl/worksheets/sheet3.xml",
+        "archive_sources/extracted_projects/ANGLE_MORT_S08_S09_PACK_V28/ANGLE_MORT_EP01_S08_S09_PACK_PRODUCTION_V28.xlsx!xl/worksheets/sheet3.xml"
+      ],
+      "path": "archive_sources/referenced_assets/2eb26f4e-7c0b-457e-a5b1-5647eabf7b28.mp3",
+      "status": "downloaded",
+      "size_bytes": 519981,
+      "sha256": "07864f0e46254cf669736e82d326f35355d424341d80548ed7c8f51857ccbdea"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2ee09e30-7743-4965-8ae6-3b9716b68f49.mp4",
+      "provenance": [
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx!xl/worksheets/sheet136.xml",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx!xl/worksheets/sheet138.xml",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx!xl/worksheets/sheet136.xml",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx!xl/worksheets/sheet138.xml"
+      ],
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V46.mp4",
+      "status": "downloaded",
+      "size_bytes": 3782055,
+      "sha256": "867c664b31b8cef1e560699a133688b73b250132dda5fa79d2587a74461c6c7d"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2f087672-ce28-4e72-9654-d6b3dea16cc6.glb",
+      "provenance": [
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V34.zip!ANGLE_MORT_WHITEBOX_V34/assets/heads/manifest_v34.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V34/ANGLE_MORT_WHITEBOX_V34/assets/heads/manifest_v34.json"
+      ],
+      "path": "archive_sources/referenced_assets/2f087672-ce28-4e72-9654-d6b3dea16cc6.glb",
+      "status": "downloaded",
+      "size_bytes": 9451260,
+      "sha256": "1ceaad5e4e031344ded442f527359e9968fb861ae8d9434b2916b073c7972702"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2fbd86e9-b1e3-44d9-8268-1b386ecb8227.mp3",
+      "provenance": [
+        "archive_sources/ANGLE_MORT_EP01_S08_WHITEBOX_GUIDE_V31.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_PIPELINE_A_C_V29.zip!PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_PIPELINE_A_C_V29.zip!PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_PIPELINE_A_C_V29.zip!S08_SCENE_SEED_V29.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V30.zip!ANGLE_MORT_WHITEBOX_V30/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V30.zip!ANGLE_MORT_WHITEBOX_V30/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V30.zip!ANGLE_MORT_WHITEBOX_V30/scenes/S08.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V30.zip!ANGLE_MORT_WHITEBOX_V30/scenes/S08_V29_SOURCE.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V31.zip!ANGLE_MORT_WHITEBOX_V31/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V31.zip!ANGLE_MORT_WHITEBOX_V31/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V31.zip!ANGLE_MORT_WHITEBOX_V31/guides/ANGLE_MORT_EP01_S08_WHITEBOX_GUIDE_V31.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V31.zip!ANGLE_MORT_WHITEBOX_V31/scenes/S08.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V31.zip!ANGLE_MORT_WHITEBOX_V31/scenes/S08_V29_SOURCE.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V32.zip!ANGLE_MORT_WHITEBOX_V32/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V32.zip!ANGLE_MORT_WHITEBOX_V32/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V32.zip!ANGLE_MORT_WHITEBOX_V32/guides/ANGLE_MORT_EP01_S08_WHITEBOX_GUIDE_V32.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V32.zip!ANGLE_MORT_WHITEBOX_V32/scenes/S08.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V32.zip!ANGLE_MORT_WHITEBOX_V32/scenes/S08_V29_SOURCE.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V33.zip!ANGLE_MORT_WHITEBOX_V33/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V33.zip!ANGLE_MORT_WHITEBOX_V33/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V33.zip!ANGLE_MORT_WHITEBOX_V33/guides/ANGLE_MORT_EP01_S08_WHITEBOX_GUIDE_V32.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V33.zip!ANGLE_MORT_WHITEBOX_V33/scenes/S08.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V33.zip!ANGLE_MORT_WHITEBOX_V33/scenes/S08_V29_SOURCE.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V34.zip!ANGLE_MORT_WHITEBOX_V34/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V34.zip!ANGLE_MORT_WHITEBOX_V34/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V34.zip!ANGLE_MORT_WHITEBOX_V34/guides/ANGLE_MORT_EP01_S08_WHITEBOX_GUIDE_V32.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V34.zip!ANGLE_MORT_WHITEBOX_V34/scenes/S08.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V34.zip!ANGLE_MORT_WHITEBOX_V34/scenes/S08_V29_SOURCE.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V35/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V35/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V35/guides/ANGLE_MORT_EP01_S08_WHITEBOX_GUIDE_V35.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V35/scenes/S08.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V35/scenes/S08_V29_SOURCE.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V36/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V36/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V36/guides/ANGLE_MORT_EP01_S08_WHITEBOX_GUIDE_V35.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V36/scenes/S08.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V36/scenes/S08_V29_SOURCE.json",
+        "archive_sources/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_PIPELINE_A_C_V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_PIPELINE_A_C_V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_PIPELINE_A_C_V29/S08_SCENE_SEED_V29.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V30/ANGLE_MORT_WHITEBOX_V30/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V30/ANGLE_MORT_WHITEBOX_V30/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V30/ANGLE_MORT_WHITEBOX_V30/scenes/S08.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V30/ANGLE_MORT_WHITEBOX_V30/scenes/S08_V29_SOURCE.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V31/ANGLE_MORT_WHITEBOX_V31/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V31/ANGLE_MORT_WHITEBOX_V31/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V31/ANGLE_MORT_WHITEBOX_V31/guides/ANGLE_MORT_EP01_S08_WHITEBOX_GUIDE_V31.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V31/ANGLE_MORT_WHITEBOX_V31/scenes/S08.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V31/ANGLE_MORT_WHITEBOX_V31/scenes/S08_V29_SOURCE.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V32/ANGLE_MORT_WHITEBOX_V32/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V32/ANGLE_MORT_WHITEBOX_V32/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V32/ANGLE_MORT_WHITEBOX_V32/guides/ANGLE_MORT_EP01_S08_WHITEBOX_GUIDE_V32.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V32/ANGLE_MORT_WHITEBOX_V32/scenes/S08.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V32/ANGLE_MORT_WHITEBOX_V32/scenes/S08_V29_SOURCE.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V33/ANGLE_MORT_WHITEBOX_V33/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V33/ANGLE_MORT_WHITEBOX_V33/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V33/ANGLE_MORT_WHITEBOX_V33/guides/ANGLE_MORT_EP01_S08_WHITEBOX_GUIDE_V32.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V33/ANGLE_MORT_WHITEBOX_V33/scenes/S08.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V33/ANGLE_MORT_WHITEBOX_V33/scenes/S08_V29_SOURCE.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V34/ANGLE_MORT_WHITEBOX_V34/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V34/ANGLE_MORT_WHITEBOX_V34/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V34/ANGLE_MORT_WHITEBOX_V34/guides/ANGLE_MORT_EP01_S08_WHITEBOX_GUIDE_V32.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V34/ANGLE_MORT_WHITEBOX_V34/scenes/S08.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V34/ANGLE_MORT_WHITEBOX_V34/scenes/S08_V29_SOURCE.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V35/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V35/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V35/guides/ANGLE_MORT_EP01_S08_WHITEBOX_GUIDE_V35.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V35/scenes/S08.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V35/scenes/S08_V29_SOURCE.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V36/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V36/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V36/guides/ANGLE_MORT_EP01_S08_WHITEBOX_GUIDE_V35.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V36/scenes/S08.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V36/scenes/S08_V29_SOURCE.json"
+      ],
+      "path": "archive_sources/referenced_assets/2fbd86e9-b1e3-44d9-8268-1b386ecb8227.mp3",
+      "status": "downloaded",
+      "size_bytes": 609837,
+      "sha256": "5d75582793f94f6d03e39395b75c15a701aa8ebc70eca553b287ffb0bfa3c7fd"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/368a4cb6-7892-40be-ac30-522c0a7ae9a5.png",
+      "provenance": [
+        "archive_sources/ANGLE_MORT_S10_PREVIS_THREEJS_V02_COMPLET.zip!ANGLE_MORT_S10_PREVIS_V02/ANGLE_MORT_S10_REFERENCES_AND_STATUS.json",
+        "archive_sources/ANGLE_MORT_S10_PREVIS_THREEJS_V02_COMPLET.zip!ANGLE_MORT_S10_PREVIS_V02/LIRE_AVANT_PRODUCTION.txt",
+        "archive_sources/extracted_projects/ANGLE_MORT_S10_PREVIS_THREEJS_V02_COMPLET/ANGLE_MORT_S10_PREVIS_V02/ANGLE_MORT_S10_REFERENCES_AND_STATUS.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_S10_PREVIS_THREEJS_V02_COMPLET/ANGLE_MORT_S10_PREVIS_V02/LIRE_AVANT_PRODUCTION.txt"
+      ],
+      "path": "archive_sources/referenced_assets/368a4cb6-7892-40be-ac30-522c0a7ae9a5.png",
+      "status": "downloaded",
+      "size_bytes": 250129,
+      "sha256": "d6143ac6c30bb7524fbffb6655cca8fd681757de4297f14c9db0e6a1f4b09e8d"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/37f3084d-d47b-4e19-80ca-d612cc15d7eb.mp4",
+      "provenance": [
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx!xl/worksheets/sheet136.xml",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx!xl/worksheets/sheet136.xml"
+      ],
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V44A.mp4",
+      "status": "downloaded",
+      "size_bytes": 30181963,
+      "sha256": "a39483ab0273eac12d0224d0be43a0904c1bb0345c6445efb42e4c6e2ca6f3de"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/49cc7553-ec8f-434b-9cda-6df6948bf901.mp4",
+      "provenance": [
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx!xl/worksheets/sheet136.xml",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx!xl/worksheets/sheet138.xml",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx!xl/worksheets/sheet136.xml",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx!xl/worksheets/sheet138.xml"
+      ],
+      "path": "archive_sources/ANGLE_MORT_PACK_MULTIPISTE_V47/MONTAGE/REFERENCES/EP01_V45.mp4",
+      "status": "already_materialized_in_v47",
+      "size_bytes": 29435580,
+      "sha256": "d7bbfd9207ac0055407be281a0b8a672299072f1693c63b1498685440a6bac56"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/5d0c9696-eadb-48e7-9996-fc2fcd146e01.mp3",
+      "provenance": [
+        "archive_sources/ANGLE_MORT_EP01_S09_WHITEBOX_GUIDE_V31.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_PIPELINE_A_C_V29.zip!PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_PIPELINE_A_C_V29.zip!PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_PIPELINE_A_C_V29.zip!S09_SCENE_SEED_V29.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V30.zip!ANGLE_MORT_WHITEBOX_V30/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V30.zip!ANGLE_MORT_WHITEBOX_V30/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V30.zip!ANGLE_MORT_WHITEBOX_V30/scenes/S09.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V30.zip!ANGLE_MORT_WHITEBOX_V30/scenes/S09_V29_SOURCE.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V31.zip!ANGLE_MORT_WHITEBOX_V31/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V31.zip!ANGLE_MORT_WHITEBOX_V31/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V31.zip!ANGLE_MORT_WHITEBOX_V31/guides/ANGLE_MORT_EP01_S09_WHITEBOX_GUIDE_V31.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V31.zip!ANGLE_MORT_WHITEBOX_V31/scenes/S09.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V31.zip!ANGLE_MORT_WHITEBOX_V31/scenes/S09_V29_SOURCE.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V32.zip!ANGLE_MORT_WHITEBOX_V32/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V32.zip!ANGLE_MORT_WHITEBOX_V32/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V32.zip!ANGLE_MORT_WHITEBOX_V32/guides/ANGLE_MORT_EP01_S09_WHITEBOX_GUIDE_V32.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V32.zip!ANGLE_MORT_WHITEBOX_V32/scenes/S09.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V32.zip!ANGLE_MORT_WHITEBOX_V32/scenes/S09_V29_SOURCE.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V33.zip!ANGLE_MORT_WHITEBOX_V33/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V33.zip!ANGLE_MORT_WHITEBOX_V33/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V33.zip!ANGLE_MORT_WHITEBOX_V33/guides/ANGLE_MORT_EP01_S09_WHITEBOX_GUIDE_V32.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V33.zip!ANGLE_MORT_WHITEBOX_V33/scenes/S09.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V33.zip!ANGLE_MORT_WHITEBOX_V33/scenes/S09_V29_SOURCE.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V34.zip!ANGLE_MORT_WHITEBOX_V34/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V34.zip!ANGLE_MORT_WHITEBOX_V34/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V34.zip!ANGLE_MORT_WHITEBOX_V34/guides/ANGLE_MORT_EP01_S09_WHITEBOX_GUIDE_V32.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V34.zip!ANGLE_MORT_WHITEBOX_V34/scenes/S09.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V34.zip!ANGLE_MORT_WHITEBOX_V34/scenes/S09_V29_SOURCE.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V35/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V35/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V35/guides/ANGLE_MORT_EP01_S09_WHITEBOX_GUIDE_V35.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V35/scenes/S09.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V35/scenes/S09_V29_SOURCE.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V36/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V36/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V36/guides/ANGLE_MORT_EP01_S09_WHITEBOX_GUIDE_V35.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V36/scenes/S09.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO.zip!ANGLE_MORT_WHITEBOX_V36/scenes/S09_V29_SOURCE.json",
+        "archive_sources/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_PIPELINE_A_C_V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_PIPELINE_A_C_V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_PIPELINE_A_C_V29/S09_SCENE_SEED_V29.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V30/ANGLE_MORT_WHITEBOX_V30/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V30/ANGLE_MORT_WHITEBOX_V30/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V30/ANGLE_MORT_WHITEBOX_V30/scenes/S09.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V30/ANGLE_MORT_WHITEBOX_V30/scenes/S09_V29_SOURCE.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V31/ANGLE_MORT_WHITEBOX_V31/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V31/ANGLE_MORT_WHITEBOX_V31/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V31/ANGLE_MORT_WHITEBOX_V31/guides/ANGLE_MORT_EP01_S09_WHITEBOX_GUIDE_V31.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V31/ANGLE_MORT_WHITEBOX_V31/scenes/S09.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V31/ANGLE_MORT_WHITEBOX_V31/scenes/S09_V29_SOURCE.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V32/ANGLE_MORT_WHITEBOX_V32/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V32/ANGLE_MORT_WHITEBOX_V32/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V32/ANGLE_MORT_WHITEBOX_V32/guides/ANGLE_MORT_EP01_S09_WHITEBOX_GUIDE_V32.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V32/ANGLE_MORT_WHITEBOX_V32/scenes/S09.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V32/ANGLE_MORT_WHITEBOX_V32/scenes/S09_V29_SOURCE.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V33/ANGLE_MORT_WHITEBOX_V33/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V33/ANGLE_MORT_WHITEBOX_V33/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V33/ANGLE_MORT_WHITEBOX_V33/guides/ANGLE_MORT_EP01_S09_WHITEBOX_GUIDE_V32.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V33/ANGLE_MORT_WHITEBOX_V33/scenes/S09.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V33/ANGLE_MORT_WHITEBOX_V33/scenes/S09_V29_SOURCE.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V34/ANGLE_MORT_WHITEBOX_V34/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V34/ANGLE_MORT_WHITEBOX_V34/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V34/ANGLE_MORT_WHITEBOX_V34/guides/ANGLE_MORT_EP01_S09_WHITEBOX_GUIDE_V32.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V34/ANGLE_MORT_WHITEBOX_V34/scenes/S09.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V34/ANGLE_MORT_WHITEBOX_V34/scenes/S09_V29_SOURCE.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V35/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V35/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V35/guides/ANGLE_MORT_EP01_S09_WHITEBOX_GUIDE_V35.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V35/scenes/S09.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V35_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V35/scenes/S09_V29_SOURCE.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V36/docs/V29/PLAN_A_PIPELINE_WHITEBOX_ANGLE_MORT_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V36/docs/V29/PROMPT_C_CODEX_CLAUDE_WHITEBOX_V29.md",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V36/guides/ANGLE_MORT_EP01_S09_WHITEBOX_GUIDE_V35.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V36/scenes/S09.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V36_SANS_TRIPO/ANGLE_MORT_WHITEBOX_V36/scenes/S09_V29_SOURCE.json"
+      ],
+      "path": "archive_sources/referenced_assets/5d0c9696-eadb-48e7-9996-fc2fcd146e01.mp3",
+      "status": "downloaded",
+      "size_bytes": 546093,
+      "sha256": "50226327747369ffe48cdb96b6bb450ef55e0cfe8fa444219775c8d15252cf21"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/5e6cc561-e393-4786-b06e-f6e669a7b452.png",
+      "provenance": [
+        "archive_sources/ANGLE_MORT_S10_PREVIS_THREEJS_V02_COMPLET.zip!ANGLE_MORT_S10_PREVIS_V02/ANGLE_MORT_S10_REFERENCES_AND_STATUS.json",
+        "archive_sources/ANGLE_MORT_S10_PREVIS_THREEJS_V02_COMPLET.zip!ANGLE_MORT_S10_PREVIS_V02/LIRE_AVANT_PRODUCTION.txt",
+        "archive_sources/extracted_projects/ANGLE_MORT_S10_PREVIS_THREEJS_V02_COMPLET/ANGLE_MORT_S10_PREVIS_V02/ANGLE_MORT_S10_REFERENCES_AND_STATUS.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_S10_PREVIS_THREEJS_V02_COMPLET/ANGLE_MORT_S10_PREVIS_V02/LIRE_AVANT_PRODUCTION.txt"
+      ],
+      "path": "archive_sources/referenced_assets/5e6cc561-e393-4786-b06e-f6e669a7b452.png",
+      "status": "downloaded",
+      "size_bytes": 163931,
+      "sha256": "bfecef3e07d10fb24ebeba30954102c1f77accd4ca27e25fe9c731fe21e6b59c"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/6503ea57-9a66-4b4b-8c65-019e3177b66e.mp4",
+      "provenance": [
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx!xl/worksheets/sheet136.xml",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx!xl/worksheets/sheet136.xml"
+      ],
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V41.mp4",
+      "status": "downloaded",
+      "size_bytes": 27709672,
+      "sha256": "27131fff0fc7bb693c433265ab4e0cfa2fc01181c2c9be835ea3c387eaa688de"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/74b205b1-9c48-4bbc-8faf-89c819175b6b.mp3",
+      "provenance": [
+        "archive_sources/ANGLE_MORT_EP01_S08_S09_DIALOGUES_VOIX_QA_V27.xlsx!xl/worksheets/sheet3.xml",
+        "archive_sources/ANGLE_MORT_EP01_S08_S09_PACK_PRODUCTION_V28.xlsx!xl/worksheets/sheet3.xml",
+        "archive_sources/ANGLE_MORT_S08_S09_PACK_V28.zip!ANGLE_MORT_S08_S09_CUES_V28.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_S08_S09_PACK_V28/ANGLE_MORT_EP01_S08_S09_PACK_PRODUCTION_V28.xlsx!xl/worksheets/sheet3.xml",
+        "archive_sources/extracted_projects/ANGLE_MORT_S08_S09_PACK_V28/ANGLE_MORT_S08_S09_CUES_V28.json"
+      ],
+      "path": "archive_sources/referenced_assets/74b205b1-9c48-4bbc-8faf-89c819175b6b.mp3",
+      "status": "downloaded",
+      "size_bytes": 109869,
+      "sha256": "cb33f9c9923d04b0736dd0cfcd0a7cd9e9ee635c47208b91e3f286ea7fa5bd83"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/8192c7aa-520b-44ab-92ca-09a54f660fdc.mp4",
+      "provenance": [
+        "archive_sources/ANGLE_MORT_S10_PREVIS_THREEJS_V02_COMPLET.zip!ANGLE_MORT_S10_PREVIS_V02/ANGLE_MORT_S10_REFERENCES_AND_STATUS.json",
+        "archive_sources/ANGLE_MORT_S10_PREVIS_THREEJS_V02_COMPLET.zip!ANGLE_MORT_S10_PREVIS_V02/LIRE_AVANT_PRODUCTION.txt",
+        "archive_sources/extracted_projects/ANGLE_MORT_S10_PREVIS_THREEJS_V02_COMPLET/ANGLE_MORT_S10_PREVIS_V02/ANGLE_MORT_S10_REFERENCES_AND_STATUS.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_S10_PREVIS_THREEJS_V02_COMPLET/ANGLE_MORT_S10_PREVIS_V02/LIRE_AVANT_PRODUCTION.txt"
+      ],
+      "path": "archive_sources/referenced_assets/8192c7aa-520b-44ab-92ca-09a54f660fdc.mp4",
+      "status": "downloaded",
+      "size_bytes": 507035,
+      "sha256": "107742fe27aa7605aba38830183521af7f6e163e8274d66fb66486b69a76df04"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/8acb5546-3bf8-46cd-9631-0a8ea0d89411.zip",
+      "provenance": [
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx!xl/worksheets/sheet136.xml",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx!xl/worksheets/sheet138.xml",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx!xl/worksheets/sheet136.xml",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx!xl/worksheets/sheet138.xml"
+      ],
+      "path": "archive_sources/ANGLE_MORT_PACK_MULTIPISTE_V47.zip",
+      "status": "already_materialized",
+      "size_bytes": 187464162,
+      "sha256": "ad6ff036a00d4f822344cf3e08ea9caaae12940a7278e41a1b5181e05f36cb28"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/98785673-a9b4-4447-b45f-36d43444fa2b.zip",
+      "provenance": [
+        "archive_sources/ANGLE_MORT_DOSSIER_CONTROLE_V50.zip!sources/bible_constraints.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_DOSSIER_CONTROLE_V50/sources/bible_constraints.json",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx!xl/worksheets/sheet138.xml",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx!xl/worksheets/sheet138.xml"
+      ],
+      "path": "archive_sources/historical_media/ANGLE_MORT_WEBGL_DIRECTION_V46.zip",
+      "status": "downloaded",
+      "size_bytes": 10239015,
+      "sha256": "32ec7161c108f765862e782f11262430cf3f9998e85e617dafb3d4aa900b95f5"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/a992c567-a750-4d75-b74f-f02665a49ae9.mp4",
+      "provenance": [
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx!xl/worksheets/sheet136.xml",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx!xl/worksheets/sheet136.xml"
+      ],
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V40.mp4",
+      "status": "downloaded",
+      "size_bytes": 27712275,
+      "sha256": "bf6d25237f67e72c30f8fc54709b840a3d40ca8d8050ffdb068caf7dedad0c81"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/b53a9588-9c28-43dc-9e19-30f3c5437cae.mp4",
+      "provenance": [
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx!xl/worksheets/sheet136.xml",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx!xl/worksheets/sheet136.xml"
+      ],
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V42A.mp4",
+      "status": "downloaded",
+      "size_bytes": 28107017,
+      "sha256": "cfd1c224cab145c16c72f308540ae15ec7879962654626ebe78fbb037b543a3c"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/bb387779-1517-4469-a63a-0c29961b1fcc.png",
+      "provenance": [
+        "archive_sources/ANGLE_MORT_S10_PREVIS_THREEJS_V02_COMPLET.zip!ANGLE_MORT_S10_PREVIS_V02/ANGLE_MORT_S10_REFERENCES_AND_STATUS.json",
+        "archive_sources/ANGLE_MORT_S10_PREVIS_THREEJS_V02_COMPLET.zip!ANGLE_MORT_S10_PREVIS_V02/LIRE_AVANT_PRODUCTION.txt",
+        "archive_sources/extracted_projects/ANGLE_MORT_S10_PREVIS_THREEJS_V02_COMPLET/ANGLE_MORT_S10_PREVIS_V02/ANGLE_MORT_S10_REFERENCES_AND_STATUS.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_S10_PREVIS_THREEJS_V02_COMPLET/ANGLE_MORT_S10_PREVIS_V02/LIRE_AVANT_PRODUCTION.txt"
+      ],
+      "path": "archive_sources/referenced_assets/bb387779-1517-4469-a63a-0c29961b1fcc.png",
+      "status": "downloaded",
+      "size_bytes": 168649,
+      "sha256": "d3f0a987aff5adbe0ab0890aa648176038a5035fe65010cb32b61dadb599e9fa"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/c1dd2e11-2188-45da-a5d9-10df60b27c8f.mp4",
+      "provenance": [
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx!xl/worksheets/sheet136.xml",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx!xl/worksheets/sheet136.xml"
+      ],
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V43.mp4",
+      "status": "downloaded",
+      "size_bytes": 30388950,
+      "sha256": "ba0c28f4ca923ecf5bd0ee683e56e7871e96e7c4ba8ac511ba0c3d6f2fa63705"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/caaac7fc-8b73-4680-91eb-d2d9ed0d8f5c.mp4",
+      "provenance": [
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx!xl/worksheets/sheet138.xml",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx!xl/worksheets/sheet138.xml"
+      ],
+      "path": "archive_sources/historical_media/ANGLE_MORT_DYLAN_REACTION_SOURCE.mp4",
+      "status": "downloaded",
+      "size_bytes": 1581277,
+      "sha256": "e93021e6c68c2cad3c5bb8e09e1c9f6ef4b0ee9d0ac7d827d8322bbbe028f04b"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/cf204bf3-600c-4de2-bbe7-77a828a03e1a.mp4",
+      "provenance": [
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx!xl/worksheets/sheet136.xml",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx!xl/worksheets/sheet136.xml"
+      ],
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V39.mp4",
+      "status": "downloaded",
+      "size_bytes": 25446657,
+      "sha256": "5483281d29bc0423a9d62af8ea6d59e58ee7f80a679c40d51e3f47d97b7297d4"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/d23a8249-33ca-4d1c-8a09-b9939ae280cb.png",
+      "provenance": [
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V34.zip!ANGLE_MORT_WHITEBOX_V34/assets/heads/manifest_v34.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V34.zip!ANGLE_MORT_WHITEBOX_V34/head-lab.html",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V34/ANGLE_MORT_WHITEBOX_V34/assets/heads/manifest_v34.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V34/ANGLE_MORT_WHITEBOX_V34/head-lab.html"
+      ],
+      "path": "archive_sources/referenced_assets/d23a8249-33ca-4d1c-8a09-b9939ae280cb.png",
+      "status": "downloaded",
+      "size_bytes": 182890,
+      "sha256": "1ff03c13e7058a5d7b7aa9175f8b94cbf57f6e1b5658640ac514ce482136dfac"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/e44cac54-760d-4d03-921f-90651ffae028.glb",
+      "provenance": [
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V34.zip!ANGLE_MORT_WHITEBOX_V34/assets/heads/manifest_v34.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V34/ANGLE_MORT_WHITEBOX_V34/assets/heads/manifest_v34.json"
+      ],
+      "path": "archive_sources/referenced_assets/e44cac54-760d-4d03-921f-90651ffae028.glb",
+      "status": "downloaded",
+      "size_bytes": 9928584,
+      "sha256": "f2678a06804c048dd7fed36c8547b621f30eaf872dd6180848a654dd1cbd9f22"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/e7c1eef3-ec7a-46ed-a306-5739fda3aad9.glb",
+      "provenance": [
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V33.zip!ANGLE_MORT_WHITEBOX_V33/assets/candidates/manifest_v33.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V34.zip!ANGLE_MORT_WHITEBOX_V34/assets/candidates/manifest_v33.json",
+        "archive_sources/ANGLE_MORT_WHITEBOX_STUDIO_V34.zip!ANGLE_MORT_WHITEBOX_V34/assets/heads/manifest_v34.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V33/ANGLE_MORT_WHITEBOX_V33/assets/candidates/manifest_v33.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V34/ANGLE_MORT_WHITEBOX_V34/assets/candidates/manifest_v33.json",
+        "archive_sources/extracted_projects/ANGLE_MORT_WHITEBOX_STUDIO_V34/ANGLE_MORT_WHITEBOX_V34/assets/heads/manifest_v34.json"
+      ],
+      "path": "archive_sources/referenced_assets/e7c1eef3-ec7a-46ed-a306-5739fda3aad9.glb",
+      "status": "downloaded",
+      "size_bytes": 8027004,
+      "sha256": "d36092bd77016e11008b372459051269ff387556da96acb5f802cbf2efe1eaa6"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/e9d11427-9613-41f3-9cad-0cbc1dfd771b.mp4",
+      "provenance": [
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx!xl/worksheets/sheet136.xml",
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx!xl/worksheets/sheet136.xml"
+      ],
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V42B.mp4",
+      "status": "downloaded",
+      "size_bytes": 28879441,
+      "sha256": "2ec0e3a4174a3b59b835d61e8ef7ff641dc43ae7c9c577e93a0e9186f97d81ee"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/fae40574-6bda-4fa7-9a1c-647d6d3e16b0.mp4",
+      "provenance": [
+        "sources/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx!xl/worksheets/sheet141.xml",
+        "sources/ANGLE_MORT_EP01_DOSSIER_LIVRAISON_V49.zip!delivery/v49_delivery_data.json",
+        "sources/ANGLE_MORT_EP01_LIVRAISONS_V49.xlsx!xl/worksheets/sheet1.xml"
+      ],
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V48.mp4",
+      "status": "downloaded",
+      "size_bytes": 29359171,
+      "sha256": "9909e309c43485be445c22d305742f61bc5bcadbfbce47aa0eeadf24048974c4"
+    }
+  ]
+}

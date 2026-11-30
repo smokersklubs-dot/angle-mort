@@ -1,0 +1,542 @@
+{
+  "records": [
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/cf204bf3-600c-4de2-bbe7-77a828a03e1a.mp4",
+      "provenance": [
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "5",
+          "cells": {
+            "A5": "V39",
+            "B5": "Assemblage des dix scènes",
+            "C5": "150",
+            "D5": "S04/S05 sans dialogue",
+            "E5": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/cf204bf3-600c-4de2-bbe7-77a828a03e1a.mp4"
+          }
+        },
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "5",
+          "cells": {
+            "A5": "V39",
+            "B5": "Assemblage des dix scènes",
+            "C5": "150",
+            "D5": "S04/S05 sans dialogue",
+            "E5": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/cf204bf3-600c-4de2-bbe7-77a828a03e1a.mp4"
+          }
+        }
+      ],
+      "label": "V39",
+      "filename": "ANGLE_MORT_EP01_V39.mp4",
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V39.mp4",
+      "status": "downloaded",
+      "size_bytes": 25446657,
+      "sha256": "5483281d29bc0423a9d62af8ea6d59e58ee7f80a679c40d51e3f47d97b7297d4"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/a992c567-a750-4d75-b74f-f02665a49ae9.mp4",
+      "provenance": [
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "6",
+          "cells": {
+            "A6": "V40",
+            "B6": "Retouches répétitions S08–S10",
+            "C6": "150",
+            "D6": "Dialogue absent S04/S05; ambiance provisoire",
+            "E6": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/a992c567-a750-4d75-b74f-f02665a49ae9.mp4"
+          }
+        },
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "6",
+          "cells": {
+            "A6": "V40",
+            "B6": "Retouches répétitions S08–S10",
+            "C6": "150",
+            "D6": "Dialogue absent S04/S05; ambiance provisoire",
+            "E6": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/a992c567-a750-4d75-b74f-f02665a49ae9.mp4"
+          }
+        }
+      ],
+      "label": "V40",
+      "filename": "ANGLE_MORT_EP01_V40.mp4",
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V40.mp4",
+      "status": "downloaded",
+      "size_bytes": 27712275,
+      "sha256": "bf6d25237f67e72c30f8fc54709b840a3d40ca8d8050ffdb068caf7dedad0c81"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/6503ea57-9a66-4b4b-8c65-019e3177b66e.mp4",
+      "provenance": [
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "7",
+          "cells": {
+            "A7": "V41",
+            "B7": "Ajout voix Dylan et Ji",
+            "C7": "150",
+            "D7": "Lipsync non validé; ancienne Carla",
+            "E7": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/6503ea57-9a66-4b4b-8c65-019e3177b66e.mp4"
+          }
+        },
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "7",
+          "cells": {
+            "A7": "V41",
+            "B7": "Ajout voix Dylan et Ji",
+            "C7": "150",
+            "D7": "Lipsync non validé; ancienne Carla",
+            "E7": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/6503ea57-9a66-4b4b-8c65-019e3177b66e.mp4"
+          }
+        }
+      ],
+      "label": "V41",
+      "filename": "ANGLE_MORT_EP01_V41.mp4",
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V41.mp4",
+      "status": "downloaded",
+      "size_bytes": 27709672,
+      "sha256": "27131fff0fc7bb693c433265ab4e0cfa2fc01181c2c9be835ea3c387eaa688de"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/b53a9588-9c28-43dc-9e19-30f3c5437cae.mp4",
+      "provenance": [
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "8",
+          "cells": {
+            "A8": "V42A",
+            "B8": "HeyGen lipsync Dylan/Ji",
+            "C8": "150",
+            "D8": "Marquage HeyGen signalé par utilisateur",
+            "E8": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/b53a9588-9c28-43dc-9e19-30f3c5437cae.mp4"
+          }
+        },
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "8",
+          "cells": {
+            "A8": "V42A",
+            "B8": "HeyGen lipsync Dylan/Ji",
+            "C8": "150",
+            "D8": "Marquage HeyGen signalé par utilisateur",
+            "E8": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/b53a9588-9c28-43dc-9e19-30f3c5437cae.mp4"
+          }
+        }
+      ],
+      "label": "V42A",
+      "filename": "ANGLE_MORT_EP01_V42A.mp4",
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V42A.mp4",
+      "status": "downloaded",
+      "size_bytes": 28107017,
+      "sha256": "cfd1c224cab145c16c72f308540ae15ec7879962654626ebe78fbb037b543a3c"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/e9d11427-9613-41f3-9cad-0cbc1dfd771b.mp4",
+      "provenance": [
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "9",
+          "cells": {
+            "A9": "V42B",
+            "B9": "Ambiances continues; retrait inserts HeyGen",
+            "C9": "150",
+            "D9": "Retour aux prises originales; lipsync à refaire",
+            "E9": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/e9d11427-9613-41f3-9cad-0cbc1dfd771b.mp4"
+          }
+        },
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "9",
+          "cells": {
+            "A9": "V42B",
+            "B9": "Ambiances continues; retrait inserts HeyGen",
+            "C9": "150",
+            "D9": "Retour aux prises originales; lipsync à refaire",
+            "E9": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/e9d11427-9613-41f3-9cad-0cbc1dfd771b.mp4"
+          }
+        }
+      ],
+      "label": "V42B",
+      "filename": "ANGLE_MORT_EP01_V42B.mp4",
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V42B.mp4",
+      "status": "downloaded",
+      "size_bytes": 28879441,
+      "sha256": "2ec0e3a4174a3b59b835d61e8ef7ff641dc43ae7c9c577e93a0e9186f97d81ee"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/c1dd2e11-2188-45da-a5d9-10df60b27c8f.mp4",
+      "provenance": [
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "10",
+          "cells": {
+            "A10": "V43",
+            "B10": "Seedance retouches Dylan/Ji; roulement utilitaire",
+            "C10": "150",
+            "D10": "Rendus intégrés; QA visuelle non validée",
+            "E10": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/c1dd2e11-2188-45da-a5d9-10df60b27c8f.mp4"
+          }
+        },
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "10",
+          "cells": {
+            "A10": "V43",
+            "B10": "Seedance retouches Dylan/Ji; roulement utilitaire",
+            "C10": "150",
+            "D10": "Rendus intégrés; QA visuelle non validée",
+            "E10": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/c1dd2e11-2188-45da-a5d9-10df60b27c8f.mp4"
+          }
+        }
+      ],
+      "label": "V43",
+      "filename": "ANGLE_MORT_EP01_V43.mp4",
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V43.mp4",
+      "status": "downloaded",
+      "size_bytes": 30388950,
+      "sha256": "ba0c28f4ca923ecf5bd0ee683e56e7871e96e7c4ba8ac511ba0c3d6f2fa63705"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2c248ca5-22a8-4a6f-baf8-982c57597c8b.mp4",
+      "provenance": [
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "11",
+          "cells": {
+            "A11": "V44",
+            "B11": "Mix rue, sirènes, retouches Marvin",
+            "C11": "52",
+            "D11": "Extrait; ancienne Carla",
+            "E11": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2c248ca5-22a8-4a6f-baf8-982c57597c8b.mp4"
+          }
+        },
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "11",
+          "cells": {
+            "A11": "V44",
+            "B11": "Mix rue, sirènes, retouches Marvin",
+            "C11": "52",
+            "D11": "Extrait; ancienne Carla",
+            "E11": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2c248ca5-22a8-4a6f-baf8-982c57597c8b.mp4"
+          }
+        }
+      ],
+      "label": "V44",
+      "filename": "ANGLE_MORT_EP01_V44.mp4",
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V44.mp4",
+      "status": "downloaded",
+      "size_bytes": 9766037,
+      "sha256": "65e94ae1598125490a0739a94bdb6e5d20d565c0057766bf79bb0493f825a9d6"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/37f3084d-d47b-4e19-80ca-d612cc15d7eb.mp4",
+      "provenance": [
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "12",
+          "cells": {
+            "A12": "V44A",
+            "B12": "Marvin A/C intégrés, B partiel, D original",
+            "C12": "150",
+            "D12": "Voix / caméra encore non validées",
+            "E12": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/37f3084d-d47b-4e19-80ca-d612cc15d7eb.mp4"
+          }
+        },
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "12",
+          "cells": {
+            "A12": "V44A",
+            "B12": "Marvin A/C intégrés, B partiel, D original",
+            "C12": "150",
+            "D12": "Voix / caméra encore non validées",
+            "E12": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/37f3084d-d47b-4e19-80ca-d612cc15d7eb.mp4"
+          }
+        }
+      ],
+      "label": "V44A",
+      "filename": "ANGLE_MORT_EP01_V44A.mp4",
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V44A.mp4",
+      "status": "downloaded",
+      "size_bytes": 30181963,
+      "sha256": "a39483ab0273eac12d0224d0be43a0904c1bb0345c6445efb42e4c6e2ca6f3de"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/49cc7553-ec8f-434b-9cda-6df6948bf901.mp4",
+      "provenance": [
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "13",
+          "cells": {
+            "A13": "V45",
+            "B13": "Deux raccords parasites retirés",
+            "C13": "150",
+            "D13": "Base image et audio du montage V47",
+            "E13": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/49cc7553-ec8f-434b-9cda-6df6948bf901.mp4"
+          }
+        },
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx",
+          "sheet": "V47_10_ASSETS_LIENS",
+          "row": "6",
+          "cells": {
+            "A6": "Épisode 1 V45",
+            "B6": "MP4",
+            "C6": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/49cc7553-ec8f-434b-9cda-6df6948bf901.mp4",
+            "D6": "Base image / audio 150 s"
+          }
+        },
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "13",
+          "cells": {
+            "A13": "V45",
+            "B13": "Deux raccords parasites retirés",
+            "C13": "150",
+            "D13": "Base image et audio du montage V47",
+            "E13": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/49cc7553-ec8f-434b-9cda-6df6948bf901.mp4"
+          }
+        },
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+          "sheet": "V47_10_ASSETS_LIENS",
+          "row": "6",
+          "cells": {
+            "A6": "Épisode 1 V45",
+            "B6": "MP4",
+            "C6": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/49cc7553-ec8f-434b-9cda-6df6948bf901.mp4",
+            "D6": "Base image / audio 150 s"
+          }
+        }
+      ],
+      "label": "V45",
+      "filename": "ANGLE_MORT_EP01_V45.mp4",
+      "path": "archive_sources/ANGLE_MORT_PACK_MULTIPISTE_V47/MONTAGE/REFERENCES/EP01_V45.mp4",
+      "status": "already_materialized_in_v47",
+      "size_bytes": 29435580,
+      "sha256": "d7bbfd9207ac0055407be281a0b8a672299072f1693c63b1498685440a6bac56"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2ee09e30-7743-4965-8ae6-3b9716b68f49.mp4",
+      "provenance": [
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "14",
+          "cells": {
+            "A14": "V46",
+            "B14": "Direction WebGL : 14 plans",
+            "C14": "52",
+            "D14": "Comparaison technique, pas film final",
+            "E14": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2ee09e30-7743-4965-8ae6-3b9716b68f49.mp4"
+          }
+        },
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx",
+          "sheet": "V47_10_ASSETS_LIENS",
+          "row": "8",
+          "cells": {
+            "A8": "Comparaison WebGL V46",
+            "B8": "MP4",
+            "C8": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2ee09e30-7743-4965-8ae6-3b9716b68f49.mp4",
+            "D8": "52 s; gauche film / droite référence"
+          }
+        },
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "14",
+          "cells": {
+            "A14": "V46",
+            "B14": "Direction WebGL : 14 plans",
+            "C14": "52",
+            "D14": "Comparaison technique, pas film final",
+            "E14": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2ee09e30-7743-4965-8ae6-3b9716b68f49.mp4"
+          }
+        },
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+          "sheet": "V47_10_ASSETS_LIENS",
+          "row": "8",
+          "cells": {
+            "A8": "Comparaison WebGL V46",
+            "B8": "MP4",
+            "C8": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/2ee09e30-7743-4965-8ae6-3b9716b68f49.mp4",
+            "D8": "52 s; gauche film / droite référence"
+          }
+        }
+      ],
+      "label": "V46",
+      "filename": "ANGLE_MORT_EP01_V46.mp4",
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V46.mp4",
+      "status": "downloaded",
+      "size_bytes": 3782055,
+      "sha256": "867c664b31b8cef1e560699a133688b73b250132dda5fa79d2587a74461c6c7d"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/8acb5546-3bf8-46cd-9631-0a8ea0d89411.zip",
+      "provenance": [
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "15",
+          "cells": {
+            "A15": "V47",
+            "B15": "Dossier multipiste (V45 + WAV + données caméra)",
+            "C15": "150",
+            "D15": "Pas de nouvel export vidéo V47 définitif",
+            "E15": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/8acb5546-3bf8-46cd-9631-0a8ea0d89411.zip"
+          }
+        },
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx",
+          "sheet": "V47_10_ASSETS_LIENS",
+          "row": "5",
+          "cells": {
+            "A5": "Montage complet multipiste",
+            "B5": "ZIP, 179 Mo",
+            "C5": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/8acb5546-3bf8-46cd-9631-0a8ea0d89411.zip",
+            "D5": "10 clips + 6 WAV + MLT + JSON + CSV + référence"
+          }
+        },
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+          "sheet": "V47_08_VERSIONS",
+          "row": "15",
+          "cells": {
+            "A15": "V47",
+            "B15": "Dossier multipiste (V45 + WAV + données caméra)",
+            "C15": "150",
+            "D15": "Pas de nouvel export vidéo V47 définitif",
+            "E15": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/8acb5546-3bf8-46cd-9631-0a8ea0d89411.zip"
+          }
+        },
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+          "sheet": "V47_10_ASSETS_LIENS",
+          "row": "5",
+          "cells": {
+            "A5": "Montage complet multipiste",
+            "B5": "ZIP, 179 Mo",
+            "C5": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/8acb5546-3bf8-46cd-9631-0a8ea0d89411.zip",
+            "D5": "10 clips + 6 WAV + MLT + JSON + CSV + référence"
+          }
+        }
+      ],
+      "label": "V47",
+      "filename": "ANGLE_MORT_PACK_MULTIPISTE_V47.zip",
+      "path": "archive_sources/ANGLE_MORT_PACK_MULTIPISTE_V47.zip",
+      "status": "already_materialized",
+      "size_bytes": 187464162,
+      "sha256": "ad6ff036a00d4f822344cf3e08ea9caaae12940a7278e41a1b5181e05f36cb28"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/98785673-a9b4-4447-b45f-36d43444fa2b.zip",
+      "provenance": [
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx",
+          "sheet": "V47_10_ASSETS_LIENS",
+          "row": "7",
+          "cells": {
+            "A7": "Projet direction caméra WebGL V46",
+            "B7": "ZIP",
+            "C7": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/98785673-a9b4-4447-b45f-36d43444fa2b.zip",
+            "D7": "14 cadrages; S08–S10"
+          }
+        },
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+          "sheet": "V47_10_ASSETS_LIENS",
+          "row": "7",
+          "cells": {
+            "A7": "Projet direction caméra WebGL V46",
+            "B7": "ZIP",
+            "C7": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/98785673-a9b4-4447-b45f-36d43444fa2b.zip",
+            "D7": "14 cadrages; S08–S10"
+          }
+        }
+      ],
+      "label": "Projet direction caméra WebGL V46",
+      "filename": "ANGLE_MORT_WEBGL_DIRECTION_V46.zip",
+      "path": "archive_sources/historical_media/ANGLE_MORT_WEBGL_DIRECTION_V46.zip",
+      "status": "downloaded",
+      "size_bytes": 10239015,
+      "sha256": "32ec7161c108f765862e782f11262430cf3f9998e85e617dafb3d4aa900b95f5"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/caaac7fc-8b73-4680-91eb-d2d9ed0d8f5c.mp4",
+      "provenance": [
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx",
+          "sheet": "V47_10_ASSETS_LIENS",
+          "row": "11",
+          "cells": {
+            "A11": "Dylan réaction source",
+            "B11": "MP4",
+            "C11": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/caaac7fc-8b73-4680-91eb-d2d9ed0d8f5c.mp4",
+            "D11": "Source 10,4167 s, non corrigée"
+          }
+        },
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+          "sheet": "V47_10_ASSETS_LIENS",
+          "row": "11",
+          "cells": {
+            "A11": "Dylan réaction source",
+            "B11": "MP4",
+            "C11": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/caaac7fc-8b73-4680-91eb-d2d9ed0d8f5c.mp4",
+            "D11": "Source 10,4167 s, non corrigée"
+          }
+        }
+      ],
+      "label": "Dylan réaction source",
+      "filename": "ANGLE_MORT_DYLAN_REACTION_SOURCE.mp4",
+      "path": "archive_sources/historical_media/ANGLE_MORT_DYLAN_REACTION_SOURCE.mp4",
+      "status": "downloaded",
+      "size_bytes": 1581277,
+      "sha256": "e93021e6c68c2cad3c5bb8e09e1c9f6ef4b0ee9d0ac7d827d8322bbbe028f04b"
+    },
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/fae40574-6bda-4fa7-9a1c-647d6d3e16b0.mp4",
+      "provenance": [
+        {
+          "workbook": "ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+          "sheet": "V48_00_VALIDATION",
+          "row": "5",
+          "cells": {
+            "A5": "Contrôles à clôturer",
+            "B5": "14",
+            "C5": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/fae40574-6bda-4fa7-9a1c-647d6d3e16b0.mp4"
+          }
+        }
+      ],
+      "label": "Contrôles à clôturer",
+      "filename": "ANGLE_MORT_EP01_V48.mp4",
+      "path": "archive_sources/historical_media/ANGLE_MORT_EP01_V48.mp4",
+      "status": "downloaded",
+      "size_bytes": 29359171,
+      "sha256": "9909e309c43485be445c22d305742f61bc5bcadbfbce47aa0eeadf24048974c4"
+    }
+  ]
+}

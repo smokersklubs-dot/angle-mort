@@ -9,8 +9,10 @@ import os
 import re
 import shutil
 import subprocess
+import tarfile
 import urllib.parse
 import urllib.request
+import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -104,6 +106,100 @@ def materialize(entry: dict, target: Path) -> set[Path]:
     return set(parts)
 
 
+def restore_aliases(entry: dict, target: Path, seen_targets: set[Path]) -> None:
+    for alias in entry.get("aliases", []):
+        alias_path = safe_path(alias)
+        if alias_path in seen_targets:
+            raise ValueError("Duplicate alias target in batch")
+        seen_targets.add(alias_path)
+        if alias_path.exists():
+            verify_file(alias_path, entry["size_bytes"], entry["sha256"])
+        else:
+            alias_path.parent.mkdir(parents=True, exist_ok=True)
+            os.link(target, alias_path)
+
+
+def restore_stream(entry: dict, source, seen_targets: set[Path]) -> dict:
+    """Write one declared archive member, never arbitrary archive paths."""
+    target = safe_path(entry["path"])
+    if target in seen_targets:
+        raise ValueError("Duplicate archive target in batch")
+    seen_targets.add(target)
+    size, sha = entry["size_bytes"], entry["sha256"]
+    if not isinstance(size, int) or not 0 <= size < MAX_GIT_FILE:
+        raise ValueError("An archive member exceeds the Git file limit")
+    if not re.fullmatch(r"[a-f0-9]{64}", sha):
+        raise ValueError("Invalid archive member SHA256")
+    if target.exists():
+        verify_file(target, size, sha)
+    else:
+        target.parent.mkdir(parents=True, exist_ok=True)
+        temporary = target.with_name(target.name + ".assembling")
+        try:
+            with temporary.open("wb") as output:
+                bounded_copy(source, output, size)
+            verify_file(temporary, size, sha)
+            temporary.replace(target)
+        finally:
+            temporary.unlink(missing_ok=True)
+    restore_aliases(entry, target, seen_targets)
+    report = {k: entry[k] for k in ("path", "size_bytes", "sha256", "git_blob_sha") if k in entry}
+    report["status"] = "restored_and_verified"
+    if entry.get("aliases"):
+        report["aliases"] = entry["aliases"]
+    return report
+
+
+def restore_zip_members(archive: Path, members: list[dict], seen_targets: set[Path]) -> list[dict]:
+    reports = []
+    with zipfile.ZipFile(archive) as source:
+        for entry in members:
+            metadata = source.getinfo(entry["member_name"])
+            if metadata.is_dir() or metadata.file_size != entry["size_bytes"]:
+                raise ValueError("ZIP member metadata mismatch")
+            with source.open(metadata) as stream:
+                report = restore_stream(entry, stream, seen_targets)
+            report["source_archive"] = archive.name
+            report["member_name"] = entry["member_name"]
+            reports.append(report)
+    return reports
+
+
+def restore_bundle(bundle: dict, seen_targets: set[Path]) -> tuple[list[dict], set[Path]]:
+    """Expand a checksum-verified, deduplicated tar.xz transport bundle."""
+    name = bundle["sha256"]
+    if not re.fullmatch(r"[a-f0-9]{64}", name):
+        raise ValueError("Invalid bundle SHA256")
+    packed = ROOT / ".archive-transport" / (name + ".tar.xz")
+    if bundle["size_bytes"] >= 2 * 1024**3:
+        raise ValueError("Transport bundle exceeds 2 GiB")
+    parts = materialize(bundle, packed)
+    entries = {entry["member_name"]: entry for entry in bundle["files"]}
+    if len(entries) != len(bundle["files"]):
+        raise ValueError("Duplicate bundle member name")
+    restored = set()
+    reports = []
+    try:
+        with tarfile.open(packed, "r|xz") as source:
+            for member in source:
+                if not member.isfile() or member.name not in entries or member.name in restored:
+                    raise ValueError("Unexpected or duplicate member in transport bundle")
+                entry = entries[member.name]
+                if member.size != entry["size_bytes"]:
+                    raise ValueError("Transport member size mismatch")
+                stream = source.extractfile(member)
+                if stream is None:
+                    raise ValueError("Unreadable transport member")
+                with stream:
+                    reports.append(restore_stream(entry, stream, seen_targets))
+                restored.add(member.name)
+        if restored != set(entries):
+            raise ValueError("Missing transport members")
+    finally:
+        packed.unlink(missing_ok=True)
+    return reports, parts
+
+
 def publish_release(entry: dict, target: Path) -> dict:
     """Archive an oversized original ZIP as a native GitHub release asset."""
     release = entry["release"]
@@ -162,7 +258,7 @@ def restore_batch(queue_file: Path) -> int:
     reports = []
     consumed_parts = set()
     seen_targets = set()
-    for entry in data["files"]:
+    for entry in data.get("files", []):
         is_release = "release" in entry
         if is_release:
             asset_name = entry["release"]["asset_name"]
@@ -182,25 +278,26 @@ def restore_batch(queue_file: Path) -> int:
         if not re.fullmatch(r"[a-f0-9]{64}", expected_sha):
             raise ValueError("Invalid SHA-256")
         consumed_parts.update(materialize(entry, target))
+        if entry.get("archive_members"):
+            reports.extend(restore_zip_members(target, entry["archive_members"], seen_targets))
         report = {"path": entry["path"], "size_bytes": expected_size, "sha256": expected_sha,
                   "git_blob_sha": entry.get("git_blob_sha"), "status": "restored_and_verified"}
         if is_release:
             report.update(publish_release(entry, target))
         else:
             aliases = entry.get("aliases", [])
-            for alias in aliases:
-                alias_path = safe_path(alias)
-                if alias_path in seen_targets:
-                    raise ValueError("Duplicate alias target in batch")
-                seen_targets.add(alias_path)
-                if alias_path.exists():
-                    verify_file(alias_path, expected_size, expected_sha)
-                else:
-                    alias_path.parent.mkdir(parents=True, exist_ok=True)
-                    os.link(target, alias_path)
+            restore_aliases(entry, target, seen_targets)
             if aliases:
                 report["aliases"] = aliases
         reports.append(report)
+    for bundle in data.get("bundles", []):
+        bundle_reports, bundle_parts = restore_bundle(bundle, seen_targets)
+        reports.extend(bundle_reports)
+        consumed_parts.update(bundle_parts)
+    for archive in data.get("zip_sources", []):
+        source = safe_path(archive["path"])
+        verify_file(source, archive["size_bytes"], archive["sha256"])
+        reports.extend(restore_zip_members(source, archive["members"], seen_targets))
     report = {"schema_version": 1, "batch_id": batch_id, "status": "restored_and_verified", "files": reports}
     report_dir = ROOT / "production/manifests/restored"
     report_dir.mkdir(parents=True, exist_ok=True)

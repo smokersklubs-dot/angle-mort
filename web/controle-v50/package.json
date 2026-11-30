@@ -1,0 +1,1 @@
+{"name":"angle-mort-controle-marvin","private":true,"type":"module","scripts":{"test":"node scripts/verify-plan.mjs"}}

@@ -1,0 +1,212 @@
+{
+  "status": "PROPOSITION D’ANIMATIQUE — ce document ne décrit pas le film existant et ne valide pas son lipsync.",
+  "absolute_start": 98,
+  "absolute_end": 150,
+  "fps": 24,
+  "shot_count": 8,
+  "geography": {
+    "axis": "Marvin ↔ Carla",
+    "camera_side": "Toutes les caméras restent dans le même demi-espace par rapport à cet axe ; coordonnées à définir dans Three.js.",
+    "screen_left": "Marvin",
+    "screen_right": "Carla",
+    "marvin_eyeline": "Vers Carla, à droite de l’écran.",
+    "carla_eyeline": "Vers Marvin, à gauche de l’écran.",
+    "camera_reuse": "Une caméra à deux, une caméra Marvin et une caméra Carla. Réutilisation exacte des deux caméras de champ/contrechamp.",
+    "foreground_shoulders": "Facultatives : Carla au bord droit des plans Marvin ; Marvin au bord gauche des plans Carla."
+  },
+  "constraints": [
+    "Conserver les visages MASTER, les voix, les paroles et leurs temps.",
+    "Aucune génération de voix ou de vidéo cinéma.",
+    "Aucun raccord ne coupe une fenêtre parlée.",
+    "Le pilote RMS de mâchoire est indicatif et ne constitue pas une animation phonémique."
+  ],
+  "dialogue_windows": [
+    {
+      "id": "S08_M1",
+      "acteur": "Marvin",
+      "start": 101.58244,
+      "end": 104.58521,
+      "text": "Carla, dis-moi que t’as du nouveau. Ça passe ou pas ?"
+    },
+    {
+      "id": "S08_C1",
+      "acteur": "Carla",
+      "start": 106.16869,
+      "end": 109.1408,
+      "text": "Non. Derrière l’épicerie, c’est bloqué."
+    },
+    {
+      "id": "S08_M2",
+      "acteur": "Marvin",
+      "start": 110.8306,
+      "end": 112.022,
+      "text": "Même par les petites rues ?"
+    },
+    {
+      "id": "S08_C2",
+      "acteur": "Carla",
+      "start": 113.3525,
+      "end": 114.0464,
+      "text": "Faut voir."
+    },
+    {
+      "id": "S09_M1",
+      "acteur": "Marvin",
+      "start": 118.06742,
+      "end": 120.56487,
+      "text": "On coupe par les petites rues. On peut pas rester là."
+    },
+    {
+      "id": "S09_C1",
+      "acteur": "Carla",
+      "start": 122.51108,
+      "end": 125.08083,
+      "text": "Tu vois le barrage ? Ils nous attendent au tournant."
+    },
+    {
+      "id": "S09_M2",
+      "acteur": "Marvin",
+      "start": 127.1616,
+      "end": 128.5716,
+      "text": "Alors tu proposes quoi ?"
+    },
+    {
+      "id": "S09_C2",
+      "acteur": "Carla",
+      "start": 129.9796,
+      "end": 132.0816,
+      "text": "De réfléchir avant de foncer."
+    },
+    {
+      "id": "S10_C1",
+      "acteur": "Carla",
+      "start": 139.463,
+      "end": 140.706,
+      "text": "Il sait déjà."
+    }
+  ],
+  "shots": [
+    {
+      "id": "P01",
+      "start": 98.0,
+      "end": 110.125,
+      "start_frame": 2352,
+      "end_frame_exclusive": 2643,
+      "acteur": "Marvin et Carla",
+      "plan": "Plan rapproché à deux",
+      "objectif": "Installer les positions et laisser jouer les deux premières répliques dans un cadre commun.",
+      "mm_equivalent": 50,
+      "dialogue_ids": [
+        "S08_M1",
+        "S08_C1"
+      ],
+      "notes": "Marvin à gauche, Carla à droite. Le changement de locuteur se lit par les regards et les réactions dans le même plan. Caméra stable ; aucun raccord pendant ces deux phrases."
+    },
+    {
+      "id": "P02",
+      "start": 110.125,
+      "end": 112.625,
+      "start_frame": 2643,
+      "end_frame_exclusive": 2703,
+      "acteur": "Marvin",
+      "plan": "Plan rapproché poitrine",
+      "objectif": "Isoler la question sur les petites rues sans changer sa direction de regard.",
+      "mm_equivalent": 65,
+      "dialogue_ids": [
+        "S08_M2"
+      ],
+      "notes": "Marvin dans la moitié gauche, regard vers la droite. Épaule de Carla facultative au bord droit. Repos de bouche avant la question, fermeture après la voix."
+    },
+    {
+      "id": "P03",
+      "start": 112.625,
+      "end": 117.25,
+      "start_frame": 2703,
+      "end_frame_exclusive": 2814,
+      "acteur": "Carla",
+      "plan": "Plan rapproché poitrine",
+      "objectif": "Laisser « Faut voir » et sa réaction se prolonger avant la proposition de Marvin.",
+      "mm_equivalent": 65,
+      "dialogue_ids": [
+        "S08_C2"
+      ],
+      "notes": "Carla dans la moitié droite, regard vers la gauche. Épaule de Marvin facultative au bord gauche. Conserver le regard pendant le silence ; pas de raccord supplémentaire de réaction."
+    },
+    {
+      "id": "P04",
+      "start": 117.25,
+      "end": 121.375,
+      "start_frame": 2814,
+      "end_frame_exclusive": 2913,
+      "acteur": "Marvin",
+      "plan": "Plan rapproché poitrine",
+      "objectif": "Porter sa proposition de passage et conserver la fin de sa phrase dans le même cadre.",
+      "mm_equivalent": 65,
+      "dialogue_ids": [
+        "S09_M1"
+      ],
+      "notes": "Réutiliser exactement la caméra et le regard du plan 2. Aucun changement de côté, de hauteur ou de taille au raccord."
+    },
+    {
+      "id": "P05",
+      "start": 121.375,
+      "end": 126.41666666666667,
+      "start_frame": 2913,
+      "end_frame_exclusive": 3034,
+      "acteur": "Carla",
+      "plan": "Plan rapproché poitrine",
+      "objectif": "Faire entendre le barrage et l’objection sans créer un nouvel axe vers le décor.",
+      "mm_equivalent": 65,
+      "dialogue_ids": [
+        "S09_C1"
+      ],
+      "notes": "Réutiliser exactement la caméra du plan 3. Carla reste tournée vers Marvin ; la mention du barrage ne déclenche ni insert ni nouveau contrechamp."
+    },
+    {
+      "id": "P06",
+      "start": 126.41666666666667,
+      "end": 129.20833333333334,
+      "start_frame": 3034,
+      "end_frame_exclusive": 3101,
+      "acteur": "Marvin",
+      "plan": "Plan rapproché poitrine",
+      "objectif": "Laisser sa question et une courte réaction lisibles.",
+      "mm_equivalent": 65,
+      "dialogue_ids": [
+        "S09_M2"
+      ],
+      "notes": "Même caméra que les plans 2 et 4. Regard continu vers Carla à droite. Mâchoire au repos après « quoi » ; les dents ne doivent pas rester affichées par défaut."
+    },
+    {
+      "id": "P07",
+      "start": 129.20833333333334,
+      "end": 136.75,
+      "start_frame": 3101,
+      "end_frame_exclusive": 3282,
+      "acteur": "Carla",
+      "plan": "Plan rapproché poitrine",
+      "objectif": "Donner son poids à « réfléchir avant de foncer » puis tenir le silence de tension.",
+      "mm_equivalent": 65,
+      "dialogue_ids": [
+        "S09_C2"
+      ],
+      "notes": "Même caméra que les plans 3 et 5. Pas de nouvelle réplique ni de geste inventé. Maintenir le regard vers Marvin pendant la réaction."
+    },
+    {
+      "id": "P08",
+      "start": 136.75,
+      "end": 150.0,
+      "start_frame": 3282,
+      "end_frame_exclusive": 3600,
+      "acteur": "Carla et Marvin",
+      "plan": "Plan rapproché à deux",
+      "objectif": "Réunir les personnages avant « Il sait déjà » puis conserver leur réaction finale.",
+      "mm_equivalent": 50,
+      "dialogue_ids": [
+        "S10_C1"
+      ],
+      "notes": "Reprendre la géographie du plan 1 : Marvin à gauche, Carla à droite, tous deux visibles. Carla porte la dernière réplique ; Marvin réagit bouche fermée. Tenir le cadre jusqu’à150 s ; cette tenue est une proposition d’animatique, pas un constat du montage existant."
+    }
+  ],
+  "dialogue_cut_conflicts": []
+}

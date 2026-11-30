@@ -1,0 +1,58 @@
+{
+  "pass": true,
+  "shots": 8,
+  "seconds": 52,
+  "frameSamples": 1248,
+  "offVoiceClosedFrames": 1052,
+  "articulatedFrames": 148,
+  "cutsInsideDialogue": 0,
+  "upperAttachedToHead": true,
+  "lowerAttachedToJaw": true,
+  "lowerFollowsJaw": true,
+  "upperRemainsOnHead": true,
+  "closedPoseHidesGrillz": true,
+  "axisSameSideAtSliderLimits": true,
+  "screenPositions": {
+    "marvin": -0.46531163201422193,
+    "carla": 0.46531163201422193
+  },
+  "defaultHeadCentersWithinBothFormats": {
+    "16:9": {
+      "wide_marvin": {
+        "x": -0.4658532860959613,
+        "y": 0.38016121828971583
+      },
+      "wide_carla": {
+        "x": 0.4658532860959613,
+        "y": 0.38016121828971583
+      },
+      "marvin_marvin": {
+        "x": -0.29205739606236775,
+        "y": 0.20817861143311422
+      },
+      "carla_carla": {
+        "x": 0.29205739606236775,
+        "y": 0.20817861143311422
+      }
+    },
+    "9:16": {
+      "wide_marvin": {
+        "x": -0.8281836197261533,
+        "y": 0.21384068528796513
+      },
+      "wide_carla": {
+        "x": 0.8281836197261533,
+        "y": 0.21384068528796513
+      },
+      "marvin_marvin": {
+        "x": -0.5192131485553203,
+        "y": 0.11710046893112674
+      },
+      "carla_carla": {
+        "x": 0.5192131485553203,
+        "y": 0.11710046893112674
+      }
+    }
+  },
+  "limits": "Technical rig and geography checks only; no certification of source-film lip sync."
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="color-scheme" content="dark"/>
+<title>ANGLE MORT — WHITEBOX STUDIO V32</title>
+<link rel="stylesheet" href="styles.css"/>
+<!-- GLTFLoader uses the Three.js bare specifier; vendor:three copies the offline modules. -->
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<div id="app" class="app">
+ <header class="topbar">
+  <div class="brand"><div class="brandmark">AM<span>°</span></div><div class="brandtext"><strong>ANGLE MORT</strong><small>WHITEBOX STUDIO <i>V32 • PHONÉTIQUE</i></small></div></div>
+  <div class="project-center"><span class="overline">PRODUCTION</span><strong>ÉP. 01 <span>/</span> « À SEC »</strong><span class="muted">P01 · SET ÉPICERIE</span></div>
+  <div class="top-actions"><span id="engineBadge" class="tinybadge">Chargement moteur…</span><span id="saveBadge" class="tinybadge green">LOCAL · PRIVÉ</span></div>
+ </header>
+ <main class="main-layout">
+  <aside class="sidebar sidebar-left">
+   <div class="panelhead"><span class="overline">01 / SÉQUENCE</span><h2>Plan de travail</h2></div>
+   <label class="fieldlabel" for="shotSelect">PLAN CANONIQUE</label>
+   <select id="shotSelect" class="control"><option value="S08">S08 · Marvin & Carla · 19 s</option><option value="S09">S09 · Désaccord · 17 s</option></select>
+   <div class="scene-meta"><span class="label">TIME CODE</span><strong id="canonTimecode">01:38 → 01:57</strong><span id="shotType" class="micro">Plan moyen · 2 personnages</span></div>
+   <div class="rule"></div>
+   <div class="panelhead small"><span class="overline">02 / CAMÉRA</span><h3>Points de vue</h3></div>
+   <div class="camera-buttons" id="cameraButtons">
+    <button class="cam active" data-camera="MASTER">Caméra maître</button>
+    <button class="cam" data-camera="DIALOGUE_QA">Suivi automatique locuteur (QA)</button>
+    <button class="cam" data-camera="MARVIN_FACE_QA">Visage Marvin</button>
+    <button class="cam" data-camera="CARLA_FACE_QA">Visage Carla</button>
+    <button class="cam" data-camera="SPLIT_QA">Visages côte à côte</button>
+    <button class="cam" data-camera="OVERHEAD">Vue du dessus</button>
+   </div>
+   <div class="rule"></div>
+   <div class="panelhead small"><span class="overline">03 / BLOCKING</span><h3>Placement 3D</h3></div>
+   <div id="blockingControls" class="blocking"></div>
+   <div class="rule"></div>
+   <div class="panelhead small"><span class="overline">04 / RIG FACIAL</span><h3>Modèles GLB</h3></div>
+   <div class="rigtools">
+     <button id="demoRigsBtn" type="button">RECHARGER RIGS CLAY V32</button>
+     <label for="marvinGlb" class="rig-upload">MARVIN · IMPORTER UN GLB</label>
+     <input id="marvinGlb" type="file" accept=".glb,model/gltf-binary" hidden/>
+     <label for="carlaGlb" class="rig-upload">CARLA · IMPORTER UN GLB</label>
+     <input id="carlaGlb" type="file" accept=".glb,model/gltf-binary" hidden/>
+     <div id="rigStatuses" class="rig-status" aria-live="polite">Chargement des rigs techniques…</div>
+   </div>
+   <div class="note">Les GLB fournis sont des <b>RIGS CLAY TECHNIQUES</b> : mâchoire et morph targets testables, mais aucun visage MASTER 3D n'existe encore dans ce pack. Un vrai GLB approuvé reste nécessaire avant le rendu final.</div>
+  </aside>
+  <section class="workbench">
+   <div class="view-header"><div><span class="overline">PRÉVIS / WEBGL</span><h2 id="viewportTitle">S08 <span>—</span> Dialogue épicerie</h2></div><div class="viewport-labels"><span class="tag gold">MARVIN · PERS-001</span><span class="tag purple">CARLA · PERS-004</span></div></div>
+   <div id="viewport" class="viewport"><canvas id="sceneCanvas" aria-label="Whitebox 3D Three.js de la scène"></canvas><div class="reticle">+</div><div class="vp-top"><span id="cameraName">CAM 01 / MASTER</span><span>24 FPS · 16:9</span></div><div class="vp-bottom"><span id="timecodeView">00:00:00</span><span id="speakerInfo">SILENCE · REPOS</span></div><div id="mouthQA" class="mouth-qa" aria-live="polite">MARVIN ◯ &nbsp; CARLA ◯</div><div id="engineNotice" class="engine-notice hidden">Aperçu 2.5D de secours — installer Three.js pour WebGL 3D</div></div>
+   <div class="transport"><button id="backFrame" title="Reculer de 1 image">−1f</button><button id="playBtn" class="play" title="Lecture / pause">▶ LECTURE</button><button id="forwardFrame" title="Avancer de 1 image">+1f</button><div class="transport-time"><strong id="clockCurrent">00:00:00</strong><span>/</span><span id="clockTotal">00:19:01</span></div><label class="speed">VITESSE<select id="speedSelect" class="control"><option value="0.25">0,25×</option><option value="0.5">0,5×</option><option value="1" selected>1×</option></select></label><button id="snapshotBtn" title="Capture PNG du plan">CAPTURE PNG</button></div>
+   <div class="timeline"><div class="tl-heading"><span class="overline">05 / TIMELINE</span><span class="micro">Clique sur une piste pour déplacer la tête de lecture</span></div><div class="ruler" id="ruler"></div><div class="tl-inner"><div id="playhead" class="playhead"></div><div class="track" id="trackMarvin"><span class="track-label">MARVIN</span><div class="track-events"></div></div><div class="track" id="trackCarla"><span class="track-label">CARLA</span><div class="track-events"></div></div><div class="track" id="trackVisemes"><span class="track-label">PHONÈMES</span><div class="track-events"></div></div><input id="scrubber" aria-label="Scrubber temporel" type="range" min="0" max="19.042" step="0.001" value="0"/></div></div>
+   <div class="audio-row"><div><span class="overline">AUDIO MASTER APPROUVÉ</span><div class="audio-status" id="audioStatus">Prêt à charger la piste du plan</div></div><div class="audio-tools"><button id="audioLoadBtn">CHARGER AUDIO</button><input id="audioFile" type="file" accept="audio/*" hidden/><button id="audioMuteBtn">MUET</button></div><audio id="approvedAudio" preload="metadata" controls></audio></div>
+  </section>
+  <aside class="sidebar sidebar-right">
+   <div class="panelhead"><span class="overline">06 / DIALOGUES</span><h2>Contrôle vocal</h2></div>
+   <div id="dialogueList" class="dialogue-list"></div>
+   <div class="rule"></div>
+   <div class="panelhead small"><span class="overline">07 / ANIMATION</span><h3>Visèmes & mâchoire</h3></div>
+   <div class="alignment-help">PRÉ-ALIGNEMENT IPA FRANÇAIS · estimation du texte, non alignée à la forme d’onde. Importer un alignement précis pour remplacer les estimations.</div>
+   <div class="alignment-actions"><button id="importAlignmentBtn" type="button">IMPORTER ALIGNEMENT JSON</button><input type="file" id="alignmentFile" accept=".json,application/json" hidden/></div>
+   <div id="phonemeInfo" class="phoneme-info">Sélectionne une réplique pour afficher ses mots et phonèmes.</div>
+   <div id="visemeEditor" class="viseme-editor"><div class="note">Choisis une réplique, puis un visème dans la timeline pour corriger sa forme et son intensité.</div></div>
+   <div class="rule"></div>
+   <div class="panelhead small"><span class="overline">08 / RAPPORT</span><h3>QA technique</h3></div>
+   <div id="qaBox" class="qa-box"></div>
+   <div class="export-buttons"><button id="exportSceneBtn">EXPORTER SCÈNE JSON</button><button id="exportQABtn">EXPORTER QA JSON</button><button id="exportCueBtn">EXPORTER VISEMES JSON</button></div>
+  </aside>
+ </main>
+ <footer><span>ANGLE MORT © Préproduction privée · Bible V22 + Canon V26 + V32</span><span id="footerStatus">PROXY : non validé comme master facial</span><span>ESPACE · LECTURE/PAUSE <b>← →</b> · IMAGE PAR IMAGE</span></footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body></html>

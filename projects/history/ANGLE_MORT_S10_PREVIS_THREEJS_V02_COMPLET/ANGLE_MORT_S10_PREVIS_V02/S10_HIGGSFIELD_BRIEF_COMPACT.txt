@@ -1,0 +1,16 @@
+ANGLE MORT — S10 — FICHE HIGGSFIELD COMPACTE (référence : SHOTLIST_V02.json)
+
+ID : EP01-P01-S10 | Timecode : 02:14–02:30 | 16 secondes | 16:9
+
+CAMÉRAS THREE.JS :
+- S10-A : 00–05 s | plan d'ensemble, conflit suspendu | Cam [5,3.3,8.8] | lookAt [0,1.55,-2] | FOV 36°
+- S10-B : 05–10 s | Carla gros plan, « Il sait déjà » | Cam [-0.82,2.65,1.55] | lookAt [-1.26,2.13,-1.48] | FOV 27°
+- S10-C : 10–16 s | Marvin « Le M » réaction muette | Cam [2.1,2.7,1.75] | lookAt [1.39,2.15,-1.39] | FOV 26°
+
+RÉFÉRENCES VISUELLES: les deux images MASTER dans assets/ ont priorité pour les visages.
+Les trois PNG Three.js sont des repères de géométrie et de caméra, pas de rendu 3D final.
+Décor inchangé : épicerie Guadeloupe, aube, pneus, fumée, barrières; continuité S09.
+Ne pas donner de voix improvisée à Carla: sa voix reste à sélectionner/valider.
+Marvin : aucune parole, aucun mouvement de bouche inventé; si dents visibles, grillz or haut et bas.
+
+Mode de production: prévis Three.js 16 s -> brouillon Seedance 2.5 480p -> QA -> version cinéma finale -> voix approuvée -> lip-sync.

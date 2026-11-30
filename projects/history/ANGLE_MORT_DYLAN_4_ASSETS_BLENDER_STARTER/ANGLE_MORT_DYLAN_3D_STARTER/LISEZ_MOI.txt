@@ -1,0 +1,22 @@
+ANGLE MORT — PERS-003 DYLAN | Kit 3D de préproduction
+========================================================
+CONTENU
+- 4 fichiers GLB séparés (corps/tête/tresses, vêtements, bijoux, TMAX)
+- DYLAN_ASSEMBLAGE_PREVIEW.glb : aperçu assemblé, scooter décalé à droite
+- blender/assembler_dylan_blender.py : script d'assemblage dans Blender 4.2+
+- references/ : planches visuelles utilisées comme guide
+
+UTILISATION
+1. Décompresser tout le dossier sans modifier son arborescence.
+2. Dans Blender, onglet Scripting, ouvrir blender/assembler_dylan_blender.py et exécuter.
+3. Le script crée une scène indépendante et enregistre ANGLE_MORT_DYLAN_BLOCKOUT.blend.
+4. Contrôler visuellement les 4 collections et remplacer les maillages par des modèles haute fidélité.
+
+LIMITE IMPORTANTE
+Les GLB sont des BLOCKOUTS 3D PROCEDURAUX, pas une reconstruction photoréaliste des images.
+Ils n'ont PAS de rig, skin weights, blendshapes, textures 4K ni animation.
+Les dimensions, le visage, les cornrows, les détails des bijoux et le TMAX ne sont pas
+validés comme modèles définitifs. Le TMAX est une silhouette approximative, non un CAD Yamaha.
+Les assets peuvent être déplacés/modifiés séparément dans Blender.
+AUCUNE Rolex Cartier ni grillz n'a été ajoutée à Dylan.
+Pour la série, retopologie, UV/PBR, vrai sculpt, rig et tests d'animation restent à faire.

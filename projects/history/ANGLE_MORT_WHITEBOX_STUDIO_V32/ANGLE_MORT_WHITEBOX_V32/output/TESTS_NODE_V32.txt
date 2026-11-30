@@ -1,0 +1,248 @@
+
+> angle-mort-whitebox-v32@0.3.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: S08 V32 uses IPA-derived shapes instead of cyclic proxy
+ok 1 - S08 V32 uses IPA-derived shapes instead of cyclic proxy
+  ---
+  duration_ms: 10.21559
+  type: 'test'
+  ...
+# Subtest: S08 every one-frame phoneme is observable and the other speaker is silent
+ok 2 - S08 every one-frame phoneme is observable and the other speaker is silent
+  ---
+  duration_ms: 3.469876
+  type: 'test'
+  ...
+# Subtest: S08 dialogue QA closeup follows actual speaker
+ok 3 - S08 dialogue QA closeup follows actual speaker
+  ---
+  duration_ms: 1.435087
+  type: 'test'
+  ...
+# Subtest: S08 import alignment preserves speaker, master and requires QA
+ok 4 - S08 import alignment preserves speaker, master and requires QA
+  ---
+  duration_ms: 2.549216
+  type: 'test'
+  ...
+# Subtest: S08 rejects invalid overlap and off-grid phonemes
+ok 5 - S08 rejects invalid overlap and off-grid phonemes
+  ---
+  duration_ms: 2.118328
+  type: 'test'
+  ...
+# Subtest: S09 V32 uses IPA-derived shapes instead of cyclic proxy
+ok 6 - S09 V32 uses IPA-derived shapes instead of cyclic proxy
+  ---
+  duration_ms: 3.077718
+  type: 'test'
+  ...
+# Subtest: S09 every one-frame phoneme is observable and the other speaker is silent
+ok 7 - S09 every one-frame phoneme is observable and the other speaker is silent
+  ---
+  duration_ms: 4.264226
+  type: 'test'
+  ...
+# Subtest: S09 dialogue QA closeup follows actual speaker
+ok 8 - S09 dialogue QA closeup follows actual speaker
+  ---
+  duration_ms: 1.703755
+  type: 'test'
+  ...
+# Subtest: S09 import alignment preserves speaker, master and requires QA
+ok 9 - S09 import alignment preserves speaker, master and requires QA
+  ---
+  duration_ms: 3.214222
+  type: 'test'
+  ...
+# Subtest: S09 rejects invalid overlap and off-grid phonemes
+ok 10 - S09 rejects invalid overlap and off-grid phonemes
+  ---
+  duration_ms: 1.26395
+  type: 'test'
+  ...
+# Subtest: Morph alias jawOpen
+ok 11 - Morph alias jawOpen
+  ---
+  duration_ms: 0.979208
+  type: 'test'
+  ...
+# Subtest: Morph alias viseme_aa
+ok 12 - Morph alias viseme_aa
+  ---
+  duration_ms: 0.180386
+  type: 'test'
+  ...
+# Subtest: Morph alias mouthSmileLeft
+ok 13 - Morph alias mouthSmileLeft
+  ---
+  duration_ms: 0.123476
+  type: 'test'
+  ...
+# Subtest: Morph alias viseme_PP
+ok 14 - Morph alias viseme_PP
+  ---
+  duration_ms: 0.079251
+  type: 'test'
+  ...
+# Subtest: Morph alias mouthFunnel
+ok 15 - Morph alias mouthFunnel
+  ---
+  duration_ms: 0.069681
+  type: 'test'
+  ...
+# Subtest: Morph alias mouthPucker
+ok 16 - Morph alias mouthPucker
+  ---
+  duration_ms: 0.067461
+  type: 'test'
+  ...
+# Subtest: Morph alias mouthStretchRight
+ok 17 - Morph alias mouthStretchRight
+  ---
+  duration_ms: 0.061904
+  type: 'test'
+  ...
+# Subtest: Morph alias viseme_O
+ok 18 - Morph alias viseme_O
+  ---
+  duration_ms: 0.061319
+  type: 'test'
+  ...
+# Subtest: Quiet people never articulate
+ok 19 - Quiet people never articulate
+  ---
+  duration_ms: 1.0537
+  type: 'test'
+  ...
+# Subtest: Each vowel has distinct phoneme geometry
+ok 20 - Each vowel has distinct phoneme geometry
+  ---
+  duration_ms: 0.434014
+  type: 'test'
+  ...
+# Subtest: Gold grillz are two separate groups
+ok 21 - Gold grillz are two separate groups
+  ---
+  duration_ms: 0.328573
+  type: 'test'
+  ...
+# Subtest: Rig scan detects Marvin dual grillz and jaw + all six shapes
+ok 22 - Rig scan detects Marvin dual grillz and jaw + all six shapes
+  ---
+  duration_ms: 0.43636
+  type: 'test'
+  ...
+# Subtest: Rig scan refuses missing mouth geometry, prevents false cinematic PASS
+ok 23 - Rig scan refuses missing mouth geometry, prevents false cinematic PASS
+  ---
+  duration_ms: 0.167586
+  type: 'test'
+  ...
+# Subtest: Mesh facial morphs are updated to target pose and closed in silence
+ok 24 - Mesh facial morphs are updated to target pose and closed in silence
+  ---
+  duration_ms: 0.196348
+  type: 'test'
+  ...
+# Subtest: PERS-001 baked GLB has valid embedded glTF 2.0
+ok 25 - PERS-001 baked GLB has valid embedded glTF 2.0
+  ---
+  duration_ms: 1.780506
+  type: 'test'
+  ...
+# Subtest: PERS-004 baked GLB has valid embedded glTF 2.0
+ok 26 - PERS-004 baked GLB has valid embedded glTF 2.0
+  ---
+  duration_ms: 0.421841
+  type: 'test'
+  ...
+# Subtest: Rejects malformed or externalized GLB
+ok 27 - Rejects malformed or externalized GLB
+  ---
+  duration_ms: 0.407434
+  type: 'test'
+  ...
+# Subtest: Lower grillz must follow jaw, not head root
+ok 28 - Lower grillz must follow jaw, not head root
+  ---
+  duration_ms: 0.293065
+  type: 'test'
+  ...
+# Subtest: S08 shot manifest and duration
+ok 29 - S08 shot manifest and duration
+  ---
+  duration_ms: 5.641347
+  type: 'test'
+  ...
+# Subtest: S08 speaker isolation
+ok 30 - S08 speaker isolation
+  ---
+  duration_ms: 6.457721
+  type: 'test'
+  ...
+# Subtest: S08 open on speech (interior) and closed in silence
+ok 31 - S08 open on speech (interior) and closed in silence
+  ---
+  duration_ms: 3.934206
+  type: 'test'
+  ...
+# Subtest: S08 geometry grillz rule and review not final PASS
+ok 32 - S08 geometry grillz rule and review not final PASS
+  ---
+  duration_ms: 4.125708
+  type: 'test'
+  ...
+# Subtest: S08 cue editable frame precision
+ok 33 - S08 cue editable frame precision
+  ---
+  duration_ms: 2.809004
+  type: 'test'
+  ...
+# Subtest: S09 shot manifest and duration
+ok 34 - S09 shot manifest and duration
+  ---
+  duration_ms: 2.285836
+  type: 'test'
+  ...
+# Subtest: S09 speaker isolation
+ok 35 - S09 speaker isolation
+  ---
+  duration_ms: 5.079139
+  type: 'test'
+  ...
+# Subtest: S09 open on speech (interior) and closed in silence
+ok 36 - S09 open on speech (interior) and closed in silence
+  ---
+  duration_ms: 1.422472
+  type: 'test'
+  ...
+# Subtest: S09 geometry grillz rule and review not final PASS
+ok 37 - S09 geometry grillz rule and review not final PASS
+  ---
+  duration_ms: 5.510865
+  type: 'test'
+  ...
+# Subtest: S09 cue editable frame precision
+ok 38 - S09 cue editable frame precision
+  ---
+  duration_ms: 3.036533
+  type: 'test'
+  ...
+# Subtest: S08 camera is wide, S09 camera uses dialogue cuts
+ok 39 - S08 camera is wide, S09 camera uses dialogue cuts
+  ---
+  duration_ms: 2.951373
+  type: 'test'
+  ...
+1..39
+# tests 39
+# suites 0
+# pass 39
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 167.160924

@@ -1,0 +1,8 @@
+ANGLE MORT — ÉPISODE 1 / MONTAGE MULTIPISTE V47
+150 secondes ; 24 images/s ; 48 kHz stéréo. Base image V45, sans retouche V47 Dylan non encore intégrée.
+1. Importer les 10 clips VIDEO S01 à S10 dans cet ordre. Les pistes WAV commencent toutes à 00:00:00.
+2. Importer les 6 WAV dans des pistes audio distinctes à gain unitaire. Le mix PCM de référence est la somme des 6 pistes, à l'erreur d'arrondi flottant près.
+3. La piste 04 est l'ANCIENNE Carla. Ne pas la valider comme nouvelle voix. Le son résiduel peut contenir des voix ou bruitages non isolés, notamment les prises natives et un reliquat de séparation. Pour remplacer une voix, contrôler aussi le résiduel.
+4. MONTAGE_EP01.mlt : projet Shotcut proposé ; XML vérifié, ouverture dans Shotcut non testée. Import WAV + clips manuel compatible avec d'autres logiciels.
+5. TIMELINE.json et CSV : scènes, dialogues et coupes mesurées. CAMERAS_WEBGL.json : conducteur prévu, non transposé intégralement dans le film.
+6. La nouvelle voix de Carla, le lipsync et les grillz ne sont pas validés. Aucun épisode 2.

@@ -1,0 +1,20 @@
+{
+  "pipeline": "MANUAL_PROCEDURAL_THREE_JS_WEBGL_ONLY",
+  "external3dProviderUsed": false,
+  "isPhotorealistic": false,
+  "approvedFaceMasters3D": false,
+  "actors": {
+    "PERS-001": {
+      "filename": "MARVIN_PROCEDURAL_FACIAL_RIG_V35.glb",
+      "jaw": "Jaw",
+      "upper": "grillz_upper",
+      "lower": "grillz_lower"
+    },
+    "PERS-004": {
+      "filename": "CARLA_PROCEDURAL_FACIAL_RIG_V35.glb",
+      "jaw": "Jaw"
+    }
+  },
+  "externalGeneratorOutputsExcluded": true,
+  "mustVerifyS08S09Live": true
+}

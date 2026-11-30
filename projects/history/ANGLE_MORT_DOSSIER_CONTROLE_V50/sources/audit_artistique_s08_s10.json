@@ -1,0 +1,683 @@
+{
+  "title": "ANGLE MORT — Audit visuel artistique S08–S10 / bouche Marvin",
+  "source": "/workspace/scratch/7cb5457c53e6/angle_mort/outputs/ANGLE_MORT_EP01_YOUTUBE_16x9_V49.mp4",
+  "source_properties": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "duration_seconds": 150
+  },
+  "film_status": "FILM NON CORRIGÉ — aucune génération et aucune modification du montage effectuées par cet audit",
+  "scope_seconds": [
+    98,
+    150
+  ],
+  "methods": [
+    "17 plans : images début/milieu/fin et image précédant la première coupe, soit52 images source.",
+    "Contacts avant/après chacune des17 coupes listées. Les6 planches de plans et5 planches de coupes ont été regardées.",
+    "Six fenêtres chronologiques de bouche, chacune12 échantillons (71 images uniques), regardées.",
+    "Trois planches de preuve B/C/D de8 échantillons chacune regardées.",
+    "Comparaison visuelle de12 images f30–65 du fichier MARVIN_D_PREVIOUS, durée3,709s, sans remplacement du film."
+  ],
+  "prioritized_risks": [
+    {
+      "id": "R1_MOUTH",
+      "priority": 1,
+      "status": "observed",
+      "title": "Exposition prolongée des grillz et des deux rangées de dents de Marvin",
+      "observations": [
+        "B : aspect de grille dorée entière et presque identique sur tous les échantillons de 109,292 à 110,708 s, tandis que la tête tourne ; fermeture observée à 110,875 s.",
+        "B : nouvelle exposition des deux rangées aux échantillons 111,333 ; 111,458 ; 111,625 ; 111,792 s.",
+        "C : grille visible à 118,917 s puis bloc rectangulaire très lumineux sur les huit images de 119,750 à 120,583 s ; lèvres presque jointes à 120,833 s.",
+        "D : forte ouverture au départ 127,208–127,417 s ; lèvres arrondies et dents largement masquées vers 127,625–127,958 s ; petite barre supérieure visible de façon prolongée dans les échantillons 128,333–128,750 s. D n’est pas figé sur toute sa durée.",
+        "A101,333–104,833 : formes de bouche variables ; pas de plateau de deux rangées équivalent établi. Réactions140–149,5 : lèvres jointes, pas de même grille exposée observée."
+      ],
+      "evidence": [
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/preuve_bouche_B.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/preuve_bouche_C.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/preuve_bouche_D.jpg"
+      ],
+      "repair_target": [
+        "Reprendre en priorité les plans B2623–2695 et C2810–2924, puis contrôler D3053–3091.",
+        "Conserver le visage MASTER ; séparer mâchoire, lèvres et rangées dentaires dans le contrôle 3D. Dents/grillz derrière les lèvres, occlusion par les lèvres, rangée inférieure liée à la mandibule.",
+        "Retour explicite à une bouche de repos hors parole ; paramètres d’ouverture et de fermeture indépendants. Aucun plan ne doit garder une pose de dents exposées par défaut.",
+        "Contrôler le matériau métallique sans émission artificielle et conserver des limites spatiales des dents cohérentes avec la bouche. Les valeurs exactes restent à établir sur la référence MASTER."
+      ],
+      "uncertainty": "Les images seules ne prouvent pas un décalage phonémique. Aucun alignement phonème-audio ni certification lipsync n’a été effectué."
+    },
+    {
+      "id": "R2_AXIS",
+      "priority": 1,
+      "status": "observed_screen_reversals_inferred_axis_risk",
+      "title": "Inversions répétées des places écran et des directions de regard",
+      "cut_frames": [
+        2415,
+        2924,
+        3001,
+        3053,
+        3091,
+        3120,
+        3172
+      ],
+      "cut_seconds": [
+        100.625,
+        121.83333333333333,
+        125.04166666666667,
+        127.20833333333333,
+        128.79166666666666,
+        130.0,
+        132.16666666666666
+      ],
+      "observations": [
+        "À100,625 s : Carla passe de gauche à droite et Marvin de droite à gauche, avec la même façade toujours derrière eux et sans marche de croisement montrée.",
+        "S09 alterne Carla-gauche/Marvin-droite et Marvin-gauche/Carla-droite à121,833 ;125,042 ;127,208 ;128,792 s ; le gros plan130,000 et le retour132,167 inversent à nouveau la direction du regard de Carla.",
+        "Les raccords105,917 ;109,292 ;112,292 de S08 conservent en revanche Marvin à gauche et Carla à droite."
+      ],
+      "repair_target": [
+        "Définir une seule ligne d’action par les positions monde des deux acteurs.",
+        "Garder toutes les caméras de dialogue dans un même demi-plan ; une éventuelle traversée doit être montrée par un mouvement continu ou un plan axial préparé.",
+        "Choisir et maintenir une paire de places écran. Une proposition simple fondée sur le plan large S09 est Carla gauche / Marvin droite."
+      ],
+      "uncertainty": "Les caméras et leurs coordonnées originales ne sont pas connues. Les inversions écran sont observées ; la géométrie 3D exacte du franchissement reste une inférence."
+    },
+    {
+      "id": "R3_ACTION",
+      "priority": 2,
+      "status": "observed",
+      "title": "Réinitialisation de la mise en place et rupture de pose",
+      "ranges_frames": [
+        [
+          2752,
+          2810
+        ],
+        [
+          3217,
+          3301
+        ]
+      ],
+      "observations": [
+        "À114,667 s, la conversation est coupée vers une façade initialement vide. Carla entre à nouveau par la droite avant que le duo réapparaisse à117,083 s.",
+        "À134,042 s, Carla passe des bras croisés à une pose main sous le menton avec regard proche caméra ; à137,542 s on revient au duo. Le geste de transition n’est pas montré."
+      ],
+      "repair_target": [
+        "Conserver les racines des personnages à leurs marques pendant la conversation ; n’animer que les mouvements motivés.",
+        "Employer un plan de réaction provenant de la même action et du même axe.",
+        "Si la main au menton est conservée, animer le trajet et le retour du bras dans la continuité, en dirigeant le regard vers Marvin."
+      ],
+      "uncertainty": "Une ellipse volontaire pourrait expliquer certains changements, mais elle n’est pas signalée dans les images et affaiblit la continuité de cette conversation."
+    },
+    {
+      "id": "R4_COSTUME",
+      "priority": 2,
+      "status": "observed_and_suspected_details_separated",
+      "title": "État variable de la tenue et des accessoires de Marvin",
+      "observations_confirmed": [
+        "À100,583 s (fin arrivée), le pantalon visible est bleu ; à117,083–121,792 s, le pantalon est clair/beige.",
+        "Le haut noir de P02 montre une encolure et un torse différents du polo à col, boutons et logo très lisibles de P04/P10."
+      ],
+      "observations_requiring_master_comparison": [
+        "Les lunettes sont nettement posées au sommet de la tête dans P04/P10/P15 ; elles ne se distinguent pas dans plusieurs plans de rue et sur le sommet exposé du P16 après143,583 s. Aucun retrait n’est montré. Une partie des différences peut dépendre de l’angle/occlusion.",
+        "Familles de coiffures conservées : locks/tresses longues pour Marvin, queue haute et bagues dorées pour Carla. Les détails précis, mèches et dimensions doivent être comparés aux MASTER ; cette inspection ne valide pas leur identité exacte."
+      ],
+      "repair_target": [
+        "Verrouiller un seul état costume/accessoires issu du MASTER approuvé pour toute la scène.",
+        "Attacher lunettes, bijoux et coiffure aux mêmes objets/repères 3D à chaque caméra.",
+        "Ne pas ajouter ou supprimer automatiquement des accessoires selon le plan."
+      ],
+      "uncertainty": "Pas de mesure biométrique ni de comparaison directe avec tous les fichiers MASTER dans cet audit ; ne pas confondre variation d’objectif et changement de visage."
+    },
+    {
+      "id": "R5_SPACE_LIGHT",
+      "priority": 2,
+      "status": "observed_background_variation_spatial_relation_unknown",
+      "title": "Décor et lumière sans raccord spatial suffisamment stable",
+      "observations": [
+        "Les plans alternent façade de l’épicerie, clôture verte/arbres, fond brumeux doré, perspective profonde de rue, puis maison basse avec voiture bleue.",
+        "Le portrait de Carla134,042–137,542 s est plus net et éclairé différemment que le duo sombre devant l’épicerie qui suit.",
+        "La façade conserve des repères forts : enseigne ÉPICERIE, bandeaux bleu/jaune, porte et vitrine, bordure, pneus et fumée. Ces repères peuvent servir à ancrer le décor."
+      ],
+      "repair_target": [
+        "Créer un seul décor 3D : façade, trottoir, rue, clôture, maisons, pneus et barrières à coordonnées fixes.",
+        "Laisser le changement de fond provenir uniquement de la caméra ; ne pas permuter le décor entre les champs.",
+        "Fixer une même direction solaire, exposition, brouillard et état de fumée pour l’unité de temps.",
+        "Afficher au besoin vue de dessus, frustums et positions des yeux pour contrôler les relations avant de relancer une image cinéma."
+      ],
+      "uncertainty": "Une variation de fond peut être naturelle dans un champ/contrechamp. Il n’est pas possible de déduire des distances métriques, un cap géographique ou la trajectoire exacte de caméra à partir de ces seuls plans."
+    }
+  ],
+  "shots": [
+    {
+      "shot": 1,
+      "start": 2353,
+      "end_exclusive": 2415,
+      "seconds": [
+        98.04166666666667,
+        100.625
+      ],
+      "samples": [
+        2353,
+        2383,
+        2414
+      ],
+      "start_timecode_24fps": "00:01:38:01",
+      "end_timecode_24fps_exclusive": "00:01:40:15",
+      "scene": "S08",
+      "screen_positions_observed": "Carla gauche, Marvin entre par droite",
+      "eyelines_observed": "Carla dos/trois-quarts vers droite, Marvin vers Carla",
+      "background_observed": "Façade épicerie, bordure, pneus, barrières, fumée",
+      "notes": "L’arrivée est lisible, mais les places écran sont inversées au plan suivant.",
+      "evidence_frames": [
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2353.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2383.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2414.jpg"
+      ]
+    },
+    {
+      "shot": 2,
+      "start": 2415,
+      "end_exclusive": 2542,
+      "seconds": [
+        100.625,
+        105.91666666666667
+      ],
+      "samples": [
+        2415,
+        2478,
+        2541
+      ],
+      "start_timecode_24fps": "00:01:40:15",
+      "end_timecode_24fps_exclusive": "00:01:45:22",
+      "scene": "S08",
+      "screen_positions_observed": "Marvin gauche, Carla droite",
+      "eyelines_observed": "Marvin vers droite, Carla vers gauche",
+      "background_observed": "Même façade épicerie derrière les deux",
+      "notes": "Raccord à 100,625 : inversion sans déplacement ou traversée d’axe montré ; Marvin en haut noir sans col/logo aussi visibles que dans P04.",
+      "evidence_frames": [
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2415.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2478.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2541.jpg"
+      ]
+    },
+    {
+      "shot": 3,
+      "start": 2542,
+      "end_exclusive": 2623,
+      "seconds": [
+        105.91666666666667,
+        109.29166666666667
+      ],
+      "samples": [
+        2542,
+        2582,
+        2622
+      ],
+      "start_timecode_24fps": "00:01:45:22",
+      "end_timecode_24fps_exclusive": "00:01:49:07",
+      "scene": "S08",
+      "screen_positions_observed": "Marvin amorce gauche, Carla droite",
+      "eyelines_observed": "Carla vers gauche/Marvin",
+      "background_observed": "Clôture verte et arbres",
+      "notes": "Champ sur Carla ; axe écran de P02 conservé. Position de clôture à établir dans le décor 3D.",
+      "evidence_frames": [
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2542.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2582.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2622.jpg"
+      ]
+    },
+    {
+      "shot": 4,
+      "start": 2623,
+      "end_exclusive": 2695,
+      "seconds": [
+        109.29166666666667,
+        112.29166666666667
+      ],
+      "samples": [
+        2623,
+        2658,
+        2694
+      ],
+      "start_timecode_24fps": "00:01:49:07",
+      "end_timecode_24fps_exclusive": "00:01:52:07",
+      "scene": "S08",
+      "screen_positions_observed": "Marvin gauche, Carla amorce droite",
+      "eyelines_observed": "Marvin vers droite/Carla",
+      "background_observed": "Maison claire, barrières et fumée",
+      "notes": "Polo à col et logo, lunettes au sommet ; deux rangées de grillz visibles en plateau au début puis retour de la grille pendant la réplique.",
+      "evidence_frames": [
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2623.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2658.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2694.jpg"
+      ]
+    },
+    {
+      "shot": 5,
+      "start": 2695,
+      "end_exclusive": 2752,
+      "seconds": [
+        112.29166666666667,
+        114.66666666666667
+      ],
+      "samples": [
+        2695,
+        2723,
+        2751
+      ],
+      "start_timecode_24fps": "00:01:52:07",
+      "end_timecode_24fps_exclusive": "00:01:54:16",
+      "scene": "S08",
+      "screen_positions_observed": "Marvin amorce gauche, Carla droite",
+      "eyelines_observed": "Carla vers gauche/Marvin",
+      "background_observed": "Clôture verte et arbres",
+      "notes": "Raccord de regard cohérent avec P04 au niveau écran.",
+      "evidence_frames": [
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2695.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2723.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2751.jpg"
+      ]
+    },
+    {
+      "shot": 6,
+      "start": 2752,
+      "end_exclusive": 2810,
+      "seconds": [
+        114.66666666666667,
+        117.08333333333333
+      ],
+      "samples": [
+        2752,
+        2780,
+        2809
+      ],
+      "start_timecode_24fps": "00:01:54:16",
+      "end_timecode_24fps_exclusive": "00:01:57:02",
+      "scene": "transition S08-S09",
+      "screen_positions_observed": "Plan initialement vide ; Carla entre par droite",
+      "eyelines_observed": "Carla se dirige dans le plan",
+      "background_observed": "Façade épicerie large, pneus, barrières, voitures",
+      "notes": "Le duo disparaît après sa conversation ; réentrée de Carla puis duo rétabli à la coupe suivante. Impression de recommencement.",
+      "evidence_frames": [
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2752.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2780.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2809.jpg"
+      ]
+    },
+    {
+      "shot": 7,
+      "start": 2810,
+      "end_exclusive": 2924,
+      "seconds": [
+        117.08333333333333,
+        121.83333333333333
+      ],
+      "samples": [
+        2810,
+        2866,
+        2923
+      ],
+      "start_timecode_24fps": "00:01:57:02",
+      "end_timecode_24fps_exclusive": "00:02:01:20",
+      "scene": "S09",
+      "screen_positions_observed": "Carla gauche, Marvin droite",
+      "eyelines_observed": "Carla vers droite, Marvin vers gauche",
+      "background_observed": "Façade épicerie",
+      "notes": "Pantalon de Marvin clair/beige alors que l’arrivée P01 montre un jean bleu ; grille dorée surdimensionnée visible à plusieurs moments, surtout 119,75–120,583.",
+      "evidence_frames": [
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2810.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2866.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2923.jpg"
+      ]
+    },
+    {
+      "shot": 8,
+      "start": 2924,
+      "end_exclusive": 3001,
+      "seconds": [
+        121.83333333333333,
+        125.04166666666667
+      ],
+      "samples": [
+        2924,
+        2962,
+        3000
+      ],
+      "start_timecode_24fps": "00:02:01:20",
+      "end_timecode_24fps_exclusive": "00:02:05:01",
+      "scene": "S09",
+      "screen_positions_observed": "Marvin amorce gauche, Carla droite",
+      "eyelines_observed": "Carla vers gauche/Marvin",
+      "background_observed": "Fond très brumeux/chaud, palmiers et barrière",
+      "notes": "Inversion des places écran à 121,833. Les bras de Carla sont croisés.",
+      "evidence_frames": [
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2924.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f2962.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3000.jpg"
+      ]
+    },
+    {
+      "shot": 9,
+      "start": 3001,
+      "end_exclusive": 3053,
+      "seconds": [
+        125.04166666666667,
+        127.20833333333333
+      ],
+      "samples": [
+        3001,
+        3026,
+        3052
+      ],
+      "start_timecode_24fps": "00:02:05:01",
+      "end_timecode_24fps_exclusive": "00:02:07:05",
+      "scene": "S09",
+      "screen_positions_observed": "Carla gauche, Marvin droite",
+      "eyelines_observed": "Carla vers droite, Marvin vers gauche",
+      "background_observed": "Longue perspective de rue avec trottoirs, poteaux et voitures",
+      "notes": "Nouvelle inversion à 125,042 ; direction de rue à relier spatialement à la façade. Le rapprochement de Marvin est visible dans les poses.",
+      "evidence_frames": [
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3001.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3026.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3052.jpg"
+      ]
+    },
+    {
+      "shot": 10,
+      "start": 3053,
+      "end_exclusive": 3091,
+      "seconds": [
+        127.20833333333333,
+        128.79166666666666
+      ],
+      "samples": [
+        3053,
+        3071,
+        3090
+      ],
+      "start_timecode_24fps": "00:02:07:05",
+      "end_timecode_24fps_exclusive": "00:02:08:19",
+      "scene": "S09",
+      "screen_positions_observed": "Marvin gauche, Carla amorce droite",
+      "eyelines_observed": "Marvin vers droite/Carla",
+      "background_observed": "Rue/arbres/ciel, autre orientation",
+      "notes": "Nouvelle inversion à 127,208 ; lunettes/polo clairement visibles. Bouche variable, forte exposition des dents au début et petite barre supérieure prolongée à la fin.",
+      "evidence_frames": [
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3053.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3071.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3090.jpg"
+      ]
+    },
+    {
+      "shot": 11,
+      "start": 3091,
+      "end_exclusive": 3120,
+      "seconds": [
+        128.79166666666666,
+        130.0
+      ],
+      "samples": [
+        3091,
+        3105,
+        3119
+      ],
+      "start_timecode_24fps": "00:02:08:19",
+      "end_timecode_24fps_exclusive": "00:02:10:00",
+      "scene": "S09",
+      "screen_positions_observed": "Carla gauche, Marvin droite",
+      "eyelines_observed": "Carla vers droite, Marvin vers gauche",
+      "background_observed": "Longue perspective de rue",
+      "notes": "Nouvelle inversion à 128,792 ; Marvin se penche vers Carla et gesticule, Carla garde les bras croisés.",
+      "evidence_frames": [
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3091.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3105.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3119.jpg"
+      ]
+    },
+    {
+      "shot": 12,
+      "start": 3120,
+      "end_exclusive": 3172,
+      "seconds": [
+        130.0,
+        132.16666666666666
+      ],
+      "samples": [
+        3120,
+        3145,
+        3171
+      ],
+      "start_timecode_24fps": "00:02:10:00",
+      "end_timecode_24fps_exclusive": "00:02:12:04",
+      "scene": "S09",
+      "screen_positions_observed": "Carla gros plan, Marvin amorce gauche",
+      "eyelines_observed": "Carla regarde vers haut-gauche/Marvin",
+      "background_observed": "Fond chaud/brumeux très flou",
+      "notes": "Regard opposé au plan de rue précédent à 130,000 ; image ne fournit pas de raccord de mouvement de caméra.",
+      "evidence_frames": [
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3120.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3145.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3171.jpg"
+      ]
+    },
+    {
+      "shot": 13,
+      "start": 3172,
+      "end_exclusive": 3217,
+      "seconds": [
+        132.16666666666666,
+        134.04166666666666
+      ],
+      "samples": [
+        3172,
+        3194,
+        3216
+      ],
+      "start_timecode_24fps": "00:02:12:04",
+      "end_timecode_24fps_exclusive": "00:02:14:01",
+      "scene": "S09",
+      "screen_positions_observed": "Carla gauche, Marvin droite",
+      "eyelines_observed": "Carla vers droite, Marvin vers gauche",
+      "background_observed": "Longue perspective de rue",
+      "notes": "Retour à l’orientation de P11 à 132,167 ; gestes et rapprochement de Marvin poursuivis.",
+      "evidence_frames": [
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3172.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3194.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3216.jpg"
+      ]
+    },
+    {
+      "shot": 14,
+      "start": 3217,
+      "end_exclusive": 3301,
+      "seconds": [
+        134.04166666666666,
+        137.54166666666666
+      ],
+      "samples": [
+        3217,
+        3258,
+        3300
+      ],
+      "start_timecode_24fps": "00:02:14:01",
+      "end_timecode_24fps_exclusive": "00:02:17:13",
+      "scene": "transition S09-S10",
+      "screen_positions_observed": "Carla seule",
+      "eyelines_observed": "Regard proche de l’objectif, légèrement de biais",
+      "background_observed": "Maison basse, palmier, voiture bleue",
+      "notes": "À 134,042 : pose main sous menton sans action de raccord depuis les bras croisés. Portrait semblable au plan déjà vu juste avant 98,042.",
+      "evidence_frames": [
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3217.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3258.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3300.jpg"
+      ]
+    },
+    {
+      "shot": 15,
+      "start": 3301,
+      "end_exclusive": 3446,
+      "seconds": [
+        137.54166666666666,
+        143.58333333333334
+      ],
+      "samples": [
+        3301,
+        3373,
+        3445
+      ],
+      "start_timecode_24fps": "00:02:17:13",
+      "end_timecode_24fps_exclusive": "00:02:23:14",
+      "scene": "S10",
+      "screen_positions_observed": "Carla gauche, Marvin droite",
+      "eyelines_observed": "Carla vers droite/Marvin, Marvin vers gauche/Carla",
+      "background_observed": "Façade épicerie, mêmes grandes balises",
+      "notes": "Retour au duo devant la façade à 137,542. Lèvres de Marvin jointes sur les échantillons de réaction ; lunettes visibles au sommet de la tête.",
+      "evidence_frames": [
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3301.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3373.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3445.jpg"
+      ]
+    },
+    {
+      "shot": 16,
+      "start": 3446,
+      "end_exclusive": 3504,
+      "seconds": [
+        143.58333333333334,
+        146.0
+      ],
+      "samples": [
+        3446,
+        3474,
+        3503
+      ],
+      "start_timecode_24fps": "00:02:23:14",
+      "end_timecode_24fps_exclusive": "00:02:26:00",
+      "scene": "S10",
+      "screen_positions_observed": "Carla gauche proche, Marvin droite plus frontal",
+      "eyelines_observed": "Marvin regarde Carla, petit geste de main",
+      "background_observed": "Façade épicerie à angle légèrement différent",
+      "notes": "À 143,583 : lunettes précédemment visibles ne se distinguent plus sur la partie exposée du sommet ; vérifier la continuité accessoire. Pas de plateau de grillz exposé vu.",
+      "evidence_frames": [
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3446.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3474.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3503.jpg"
+      ]
+    },
+    {
+      "shot": 17,
+      "start": 3504,
+      "end_exclusive": 3600,
+      "seconds": [
+        146.0,
+        150.0
+      ],
+      "samples": [
+        3504,
+        3551,
+        3599
+      ],
+      "start_timecode_24fps": "00:02:26:00",
+      "end_timecode_24fps_exclusive": "00:02:30:00",
+      "scene": "S10",
+      "screen_positions_observed": "Marvin gros plan, fragment de Carla tout à gauche",
+      "eyelines_observed": "Marvin vers gauche/Carla",
+      "background_observed": "Façade épicerie",
+      "notes": "Réaction finale calme ; bouche fermée sur les échantillons, fondu sombre en fin. Sommet de tête partiellement hors cadre, lunettes non évaluables.",
+      "evidence_frames": [
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3504.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3551.jpg",
+        "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/frames/f3599.jpg"
+      ]
+    }
+  ],
+  "mouth_roi_file": "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/bouche_roi.json",
+  "mouth_previous_d_comparison": {
+    "source": "/workspace/scratch/7cb5457c53e6/angle_mort/sources/MARVIN_D_PREVIOUS.mp4",
+    "frames": [
+      30,
+      33,
+      36,
+      40,
+      43,
+      46,
+      49,
+      52,
+      55,
+      59,
+      62,
+      65
+    ],
+    "evidence": "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/bouche_D_PREVIOUS_f30_65.jpg",
+    "observed": "Formes de bouche très proches du plan D actuel : forte ouverture au début, lèvres arrondies au milieu, petite barre supérieure persistante vers la fin. Pas d’amélioration évidente du défaut observé par simple substitution. Pas de comparaison pixel-à-pixel ni de validation de synchronisme."
+  },
+  "stable_layout_proposal": {
+    "status": "proposal_for_control_scene_not_recovered_measurement",
+    "coordinate_convention": "x suit la façade, y vertical, z va de la façade vers la caméra principale/rue. Unités proposées en mètres, non mesurées.",
+    "anchors_proposed": {
+      "facade_plane_z": 0,
+      "curb_z": 3.2,
+      "carla_root": [
+        -0.8,
+        0,
+        5.5
+      ],
+      "marvin_root": [
+        0.8,
+        0,
+        5.5
+      ],
+      "main_camera": [
+        0,
+        1.65,
+        10.5
+      ]
+    },
+    "gaze_targets": "Chaque acteur regarde un repère proche des yeux de l’autre ; conserver les positions monde. Les inclinaisons de buste ne déplacent pas les racines.",
+    "camera_half_plane": "Conserver z>5.5 pour toutes les caméras de dialogue dans cette proposition ; vérifier les directions écran sur chaque cadre final.",
+    "environment_lock": [
+      "Façade et enseigne uniques",
+      "Trottoir et rue continus",
+      "Pneus/barrières fixes",
+      "Clôture verte placée une fois après choix de la géographie",
+      "Lumière et fumée partagées entre caméras"
+    ],
+    "distance_control": "La distance1,6m proposée entre racines est un réglage de départ, pas une distance déduite des plans. Adapter à la dramaturgie et au MASTER en gardant la même valeur entre les prises."
+  },
+  "evidence_files": {
+    "proofs": [
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/preuve_bouche_B.jpg",
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/preuve_bouche_C.jpg",
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/preuve_bouche_D.jpg"
+    ],
+    "shot_contact_sheets": [
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/plans_01.jpg",
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/plans_02.jpg",
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/plans_03.jpg",
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/plans_04.jpg",
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/plans_05.jpg",
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/plans_06.jpg"
+    ],
+    "cut_contact_sheets": [
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/coupes_01.jpg",
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/coupes_02.jpg",
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/coupes_03.jpg",
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/coupes_04.jpg",
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/coupes_05.jpg"
+    ],
+    "mouth_contact_sheets": [
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/bouche_A_101_104.jpg",
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/bouche_B0_109_110.jpg",
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/bouche_B1_110_112.jpg",
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/bouche_C_117_120.jpg",
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/bouche_D_126_128.jpg",
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/bouche_D_PREVIOUS_f30_65.jpg",
+      "/workspace/scratch/7cb5457c53e6/angle_mort/threejs_audit/visuel/bouche_E_140_149.jpg"
+    ]
+  },
+  "limitations": [
+    "Inspection visuelle de séquences d’images ; pas de lecture synchronisée de la parole avec analyse phonémique.",
+    "Les bornes des anomalies sont celles des images observées ; aucun instant intermédiaire non inspecté n’est présenté comme vérifié.",
+    "Aucun diagnostic de rig exact à partir des images : l’apparence de bouche figée est constatée, la cause technique reste à confirmer.",
+    "Positions métriques, focales et géographie originales inconnues. Le schéma proposé sert à reconstruire une scène cohérente, pas à revendiquer une photogrammétrie.",
+    "Les visages MASTER et dialogues approuvés restent la référence ; l’audit ne crée pas de nouveau visage ni de nouvelle voix."
+  ]
+}

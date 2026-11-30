@@ -1,0 +1,99 @@
+{
+  "source_width": 1280,
+  "source_height": 720,
+  "fps": 24,
+  "coordinate_system": "top-left pixels; rect [x,y,width,height]",
+  "intervals": "start inclusive, end exclusive",
+  "purpose": "Source-video mouth inset for inspection; no altered film",
+  "rois": [
+    {
+      "id": "MARVIN_A",
+      "start": 100.625,
+      "end": 105.91666666666667,
+      "start_frame": 2415,
+      "end_frame_exclusive": 2542,
+      "rect": [
+        250,
+        120,
+        300,
+        260
+      ],
+      "note": "Deux premières questions ; pas de plateau complet des deux rangées établi par cet échantillon."
+    },
+    {
+      "id": "MARVIN_B",
+      "start": 109.29166666666667,
+      "end": 112.29166666666667,
+      "start_frame": 2623,
+      "end_frame_exclusive": 2695,
+      "rect": [
+        290,
+        115,
+        320,
+        280
+      ],
+      "priority": "P1",
+      "anomaly_windows_sampled": [
+        [
+          109.29166666666667,
+          110.70833333333333
+        ],
+        [
+          111.33333333333333,
+          111.79166666666667
+        ]
+      ],
+      "note": "Grille supérieure et inférieure entière, lumineuse et persistante malgré le changement de pose de tête."
+    },
+    {
+      "id": "MARVIN_C",
+      "start": 117.08333333333333,
+      "end": 121.83333333333333,
+      "start_frame": 2810,
+      "end_frame_exclusive": 2924,
+      "rect": [
+        500,
+        150,
+        340,
+        280
+      ],
+      "priority": "P1",
+      "anomaly_windows_sampled": [
+        [
+          118.91666666666667,
+          118.91666666666667
+        ],
+        [
+          119.75,
+          120.58333333333333
+        ]
+      ],
+      "note": "Deux rangées dorées forment un bloc rectangulaire très lumineux ; contraste brusque avec le reste du visage."
+    },
+    {
+      "id": "MARVIN_D",
+      "start": 127.20833333333333,
+      "end": 128.79166666666666,
+      "start_frame": 3053,
+      "end_frame_exclusive": 3091,
+      "rect": [
+        360,
+        110,
+        350,
+        300
+      ],
+      "priority": "P2",
+      "anomaly_windows_sampled": [
+        [
+          127.20833333333333,
+          127.41666666666667
+        ],
+        [
+          128.33333333333334,
+          128.75
+        ]
+      ],
+      "note": "Bouche variable, forte exposition au début puis petite barre supérieure prolongée à la fin ; pas figée pendant tout le plan."
+    }
+  ]
+}

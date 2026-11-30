@@ -1,0 +1,2 @@
+Browser smoke PASS: S08/S09, camera QA, speaker isolation, cue editing, JSON export, scene QA.
+Renderer: fallback

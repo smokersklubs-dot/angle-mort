@@ -11,5 +11,6 @@ __pycache__/
 .cache/
 tmp/
 /.archive-release/
+/.archive-transport/
 *.assembling
 *.transport
