@@ -4,11 +4,18 @@ Projet de production de l’épisode 1 : sources cinéma, voix, références des
 
 ## État au 30 novembre 2026
 
-L’épisode de référence V49 dure 2 min 30. Ses 52 dernières secondes demandent encore des corrections de continuité et d’articulation.
+L’épisode 1 V52 est produit dans les deux formats : **150 secondes, 3 600 images à 24 images/s**, avec le mix AAC approuvé de V49 copié sans réencodage. Les reprises de Dylan/Ji dans l’utilitaire, le raccord montre, le plan console S06 et le bloc final Marvin–Carla sont intégrés.
 
-Le premier essai de reprise concerne Marvin : « Même par les petites rues ? », plan P02 de 110,125 à 112,625 s. Le candidat Seedance V51 améliore la fermeture des lèvres. Le candidat MAGI-2 a été conservé pour comparaison mais n’a pas été retenu à cause du rendu des grillz. Ces essais ne constituent pas un épisode intégral corrigé.
+- [Film YouTube 16:9](episodes/ep01/versions/v52/outputs/ANGLE_MORT_EP01_YOUTUBE_16x9_V52.mp4)
+- [Film TikTok 9:16 plein cadre](episodes/ep01/versions/v52/outputs/ANGLE_MORT_EP01_TIKTOK_9x16_V52.mp4)
+- [Comparaison cinéma Marvin avant/après](episodes/ep01/versions/v52/outputs/ANGLE_MORT_MARVIN_AVANT_APRES_V52.mp4)
+- [Classeur de contrôle V52](episodes/ep01/versions/v52/outputs/ANGLE_MORT_CONTROLE_BOUCHE_CAMERAS_V52.xlsx)
+- [Notes de livraison et limites](episodes/ep01/versions/v52/outputs/ANGLE_MORT_EP01_NOTES_V52.md)
+- [Sources, choix de prises et reproduction du montage](episodes/ep01/versions/v52/README.md)
 
-Les vrais fichiers sont archivés dans le dépôt : vidéos, audio, images, classeurs et scripts. Les liens contenus dans les documents sont des références complémentaires. Le manifeste indique les empreintes SHA-256 et la provenance des fichiers sauvegardés.
+Les deux exports ont passé le décodage complet, le contrôle de cadence et de durée, le contrôle faststart et la comparaison des 7 033 paquets AAC à la source. Les planches du film complet, les paires de raccords et les nouveaux cadrages verticaux ont été examinés. Les limites d’articulation et de regard relevées restent explicites dans le registre de sélection ; les contrôles ne valent pas certification de chaque phonème.
+
+Les vrais fichiers sont archivés dans le dépôt : vidéos, audio, images, classeurs et scripts. Les URL de provenance ne remplacent pas les médias. Les essais écartés restent disponibles avec leurs décisions de contrôle. Les sources historiques et la V49 sont conservées.
 
 ## Sauvegarde des sources vérifiée
 
@@ -20,7 +27,7 @@ L’archive multipiste V47 originale dépasse la taille admise pour un fichier G
 
 Le [rapport de vérification](production/manifests/archive_2026-11-30/verification.json) couvre les **1 034 entrées** du périmètre source, site et audits. Le [mapping des fichiers](production/manifests/archive_2026-11-30/repository_mapping.json) relie les chemins d’origine aux emplacements du dépôt. Les parties de transfert ont été retirées de l’arbre courant après la reconstruction et le contrôle des fichiers finaux.
 
-Cette sauvegarde historique couvre les sources jusqu’aux essais V51. Les nouveaux fichiers de production V52 sont ajoutés après stabilisation du montage et des rapports correspondants.
+Cette sauvegarde historique couvre les sources jusqu’aux essais V51. Le lot V52 possède son propre [mapping](production/manifests/v52/repository_mapping.json), son [contrôle des métadonnées](production/manifests/v52/security_review.json) et son rapport de vérification après restauration. Les deux périmètres restent identifiables séparément.
 
 ## Organisation
 
@@ -31,6 +38,7 @@ Cette sauvegarde historique couvre les sources jusqu’aux essais V51. Les nouve
 | `episodes/ep01/versions/v49` | Épisode de référence et dossier de livraison |
 | `episodes/ep01/versions/v50` | Contrôle bouche et caméras |
 | `episodes/ep01/versions/v51` | Essai Marvin, comparaison des modèles et sources de travail |
+| `episodes/ep01/versions/v52` | Épisode repris, exports, comparaison Marvin, sources, essais et contrôles |
 | `episodes/ep01/source_v47` | Dossier multipiste : scènes, WAV, montage et données caméra |
 | `episodes/ep01/history` | Montages cinéma historiques V39 à V48 |
 | `web/controle-v50` | Source suivie du contrôle Three.js bouche et caméras |

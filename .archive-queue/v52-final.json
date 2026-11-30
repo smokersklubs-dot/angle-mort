@@ -1,0 +1,790 @@
+{
+  "schema_version": 2,
+  "batch_id": "v52-complete-2026-11-30",
+  "files": [],
+  "bundles": [
+    {
+      "size_bytes": 7500508,
+      "sha256": "777c86837a0e63dc096053b9fdebd29c138588abd6db114fc3dae3b00d52d349",
+      "parts": [
+        {
+          "path": ".archive-parts/v52-final/part_00000.bin",
+          "size_bytes": 7500508,
+          "sha256": "777c86837a0e63dc096053b9fdebd29c138588abd6db114fc3dae3b00d52d349"
+        }
+      ],
+      "files": [
+        {
+          "member_name": "004d98985131b839a2733aee9ecf997a86d78610060585b353194fb41e547463",
+          "path": "episodes/ep01/versions/v52/visual_remap.json",
+          "size_bytes": 3657,
+          "sha256": "004d98985131b839a2733aee9ecf997a86d78610060585b353194fb41e547463",
+          "git_blob_sha": "b75b219b8755a034ec21406117cc5641cd7094f0"
+        },
+        {
+          "member_name": "020d25b5779aa592b63cb302ee0dbb8b9dc2d0e64de4bfda147830b81bfe5e21",
+          "path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/P06_GRILLZ_MASK_TIMING_STATS.json",
+          "size_bytes": 33108,
+          "sha256": "020d25b5779aa592b63cb302ee0dbb8b9dc2d0e64de4bfda147830b81bfe5e21",
+          "git_blob_sha": "0c83a47b8950eb76e2213062076b0a6cc6c12c02"
+        },
+        {
+          "member_name": "02f3e896ac5885744a5cb79ce8da62cdd7b2e490dcf46a44a94ce3205603e35e",
+          "path": "episodes/ep01/versions/v52/REBUILD_V52.md",
+          "size_bytes": 3487,
+          "sha256": "02f3e896ac5885744a5cb79ce8da62cdd7b2e490dcf46a44a94ce3205603e35e",
+          "git_blob_sha": "779411d17a8119be34b97b3e5998db2833619b62"
+        },
+        {
+          "member_name": "04c6cb3e9acce5d0e4d402a71379e47e840a944227b1578c844639ee96eb3c15",
+          "path": "episodes/ep01/versions/v52/sync_active_status.json",
+          "size_bytes": 1420,
+          "sha256": "04c6cb3e9acce5d0e4d402a71379e47e840a944227b1578c844639ee96eb3c15",
+          "git_blob_sha": "b3cbdefd7cc12fbd62d2ffde1bd514a93054baac"
+        },
+        {
+          "member_name": "0ca39d80a36821890d30d2c83fa6334680b1ec0dd5a76cb096473baec923955b",
+          "path": "episodes/ep01/versions/v52/qa_comparison/COMPARAISON_MOUTH_QA_PAGE_2.jpg",
+          "size_bytes": 161910,
+          "sha256": "0ca39d80a36821890d30d2c83fa6334680b1ec0dd5a76cb096473baec923955b",
+          "git_blob_sha": "f22f458871576c692be3e12a93d864d65183905c"
+        },
+        {
+          "member_name": "0d6e185aadf875dd1d352153614c476c539bbf80af39f39abf8e019534888fb2",
+          "path": "episodes/ep01/versions/v52/qa_aligned/QA_P01_P06_HD_ALIGNED_FINAL_V52.md",
+          "size_bytes": 2886,
+          "sha256": "0d6e185aadf875dd1d352153614c476c539bbf80af39f39abf8e019534888fb2",
+          "git_blob_sha": "b5b56a8cc3e909f9aa9a5dfd23685d5bc9bd6b88"
+        },
+        {
+          "member_name": "0d779c785193ee2b7531d13e2e9226e54661bb6b5d838367723603d903b86f99",
+          "path": "episodes/ep01/versions/v52/sync_test_status.json",
+          "size_bytes": 1176,
+          "sha256": "0d779c785193ee2b7531d13e2e9226e54661bb6b5d838367723603d903b86f99",
+          "git_blob_sha": "2f42a023bfe1aa755341f1284475062633258e6d"
+        },
+        {
+          "member_name": "10eff670540062f7b8c1d9f60f2f12368e1a83d41de64ee82878c45fdb14032c",
+          "path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/P06_GRILLZ_PROBE.json",
+          "size_bytes": 3599,
+          "sha256": "10eff670540062f7b8c1d9f60f2f12368e1a83d41de64ee82878c45fdb14032c",
+          "git_blob_sha": "53dcafaf2e66b3d6c653d1be1cb15d2b4fe094d6"
+        },
+        {
+          "member_name": "112e6e49b18e1f53ea665d19a305b17ef6a3dceafce03951be5c1585788a6312",
+          "path": "episodes/ep01/versions/v52/ji_audio_retry.json",
+          "size_bytes": 3190,
+          "sha256": "112e6e49b18e1f53ea665d19a305b17ef6a3dceafce03951be5c1585788a6312",
+          "git_blob_sha": "3fff989c87496764f8f6eb9d503624d7e3b76f5e"
+        },
+        {
+          "member_name": "122ec72a8c6e7ef771064e57e25573ed48355ac096aa58e2424e535dc8feaf07",
+          "path": "episodes/ep01/versions/v52/car_visual_remap.json",
+          "size_bytes": 3145,
+          "sha256": "122ec72a8c6e7ef771064e57e25573ed48355ac096aa58e2424e535dc8feaf07",
+          "git_blob_sha": "9c31e9be7ed9cb3bf9812b352057442ecc5df745"
+        },
+        {
+          "member_name": "14f9beaaec56e41fc559b99793ff6726f86ea78151ffc15514e4df2525d465ae",
+          "path": "episodes/ep01/versions/v52/qa_sources/cut_delta_36_76.json",
+          "size_bytes": 1279,
+          "sha256": "14f9beaaec56e41fc559b99793ff6726f86ea78151ffc15514e4df2525d465ae",
+          "git_blob_sha": "3e6ecb32c19132266dc65e66833aae8c690813b3"
+        },
+        {
+          "member_name": "1557e27c8eee8247a3750085f6ca8ae1c2ec151e17dc8a76d6ab016a117a902f",
+          "path": "episodes/ep01/versions/v52/p03_sync_bbox.json",
+          "size_bytes": 11669,
+          "sha256": "1557e27c8eee8247a3750085f6ca8ae1c2ec151e17dc8a76d6ab016a117a902f",
+          "git_blob_sha": "e0ce8afd56e2f102f096f4c0205d30261cea9736"
+        },
+        {
+          "member_name": "19fc9c0f7330454b88dde3d938ef05406b639327abc63028c0c5d9bc052a2979",
+          "path": "episodes/ep01/versions/v52/qa_comparison/COMPARAISON_PROBE.json",
+          "size_bytes": 3617,
+          "sha256": "19fc9c0f7330454b88dde3d938ef05406b639327abc63028c0c5d9bc052a2979",
+          "git_blob_sha": "2b4e5c752fb17d324a08e98646a4e0d0d82526fb"
+        },
+        {
+          "member_name": "1b1815ae4c8e1879768675fcec6f423e9fa783269c57638e63f52070959a24c9",
+          "path": "production/manifests/v52/repository_mapping.json",
+          "size_bytes": 257648,
+          "sha256": "1b1815ae4c8e1879768675fcec6f423e9fa783269c57638e63f52070959a24c9",
+          "git_blob_sha": "47040aac0d250915ca02e4b0abada815a29bca58"
+        },
+        {
+          "member_name": "1d7b39c56e8e8be7e0c3aa36e34e991f5e7636ccc4f076e692abe32dc8ce9033",
+          "path": "episodes/ep01/versions/v52/generation_register_v52.json",
+          "size_bytes": 9388,
+          "sha256": "1d7b39c56e8e8be7e0c3aa36e34e991f5e7636ccc4f076e692abe32dc8ce9033",
+          "git_blob_sha": "6fc4600cdf804e35aa9673764cacf20959781178"
+        },
+        {
+          "member_name": "246f0d9ce388d7218ce720f28689afc4bfb43abc88000d46dda420fadcf92f9c",
+          "path": "episodes/ep01/versions/v52/car_production.json",
+          "size_bytes": 6430,
+          "sha256": "246f0d9ce388d7218ce720f28689afc4bfb43abc88000d46dda420fadcf92f9c",
+          "git_blob_sha": "80e90a68d4b9de3c24fdcaf2d05933f17003529a"
+        },
+        {
+          "member_name": "25014c769ed81c216176ccdf3ceed48e26431b1aa5df7aad33af294b055251fb",
+          "path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/build_p06_grillz.py",
+          "size_bytes": 6648,
+          "sha256": "25014c769ed81c216176ccdf3ceed48e26431b1aa5df7aad33af294b055251fb",
+          "git_blob_sha": "f7903b3048585ed02a932d00583223aaac5753d3"
+        },
+        {
+          "member_name": "255575a17d45506e97f1505ea842bd8795b9fe17b06af4c673aec1d628b28d9a",
+          "path": "episodes/ep01/versions/v52/p01_hd_selected_remap.json",
+          "size_bytes": 612,
+          "sha256": "255575a17d45506e97f1505ea842bd8795b9fe17b06af4c673aec1d628b28d9a",
+          "git_blob_sha": "c90483f2496bb260046728d0c5c344d7fb429613"
+        },
+        {
+          "member_name": "25c9333783f45180bc2dc8cd80467aa996846932f94946e1e66d761495d55eb5",
+          "path": "episodes/ep01/versions/v52/qa_aligned/QA_P06_HD_MASTER_RAW_V52.json",
+          "size_bytes": 3112,
+          "sha256": "25c9333783f45180bc2dc8cd80467aa996846932f94946e1e66d761495d55eb5",
+          "git_blob_sha": "279b7337bb8ca1efcef3e127674add717d096203"
+        },
+        {
+          "member_name": "2d83819ca0a48b1512480cb3126ce3d0a6a7652f125ab49abbc0e897a712c267",
+          "path": "episodes/ep01/versions/v52/qa_independent/QA_CAR_REMAP.json",
+          "size_bytes": 2891,
+          "sha256": "2d83819ca0a48b1512480cb3126ce3d0a6a7652f125ab49abbc0e897a712c267",
+          "git_blob_sha": "c76a74b22b225ab852d95a8a71fbc627512d4921"
+        },
+        {
+          "member_name": "308f22d219ffbe84381fdc0dd908bdfc5243118215ad4857c89e77ba0c6062f9",
+          "path": "episodes/ep01/versions/v52/episode_v52_edl.json",
+          "size_bytes": 10573,
+          "sha256": "308f22d219ffbe84381fdc0dd908bdfc5243118215ad4857c89e77ba0c6062f9",
+          "git_blob_sha": "40adf16e9b45a553249ed595dfd1bbd994b56a94"
+        },
+        {
+          "member_name": "31bba200522d3dce41d9a9d4d3c928e0af6353390eff4caf7967ed10b460ca88",
+          "path": "episodes/ep01/versions/v52/qa_aligned/QA_ALIGNED_SYNC_V52.md",
+          "size_bytes": 3748,
+          "sha256": "31bba200522d3dce41d9a9d4d3c928e0af6353390eff4caf7967ed10b460ca88",
+          "git_blob_sha": "ec6a4171c6316c7280a7e6b71716ad985259570a"
+        },
+        {
+          "member_name": "36071433cc370257c83492a8ec8fbd9f4fd612811b999e11239d27185d7ac590",
+          "path": "episodes/ep01/versions/v52/assembly_selection_v52.json",
+          "size_bytes": 3573,
+          "sha256": "36071433cc370257c83492a8ec8fbd9f4fd612811b999e11239d27185d7ac590",
+          "git_blob_sha": "a76df775b065e13aac3df96f496803d60d3cab6b"
+        },
+        {
+          "member_name": "37f8e6c46550b30862b8f341a78f98e6a53ce55c6f406820d5dc83d485a9629e",
+          "path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/README_P06_GRILLZ_V52.md",
+          "size_bytes": 2869,
+          "sha256": "37f8e6c46550b30862b8f341a78f98e6a53ce55c6f406820d5dc83d485a9629e",
+          "git_blob_sha": "0a250bd2656c6928c659f0a4106f5942b490ff52"
+        },
+        {
+          "member_name": "3979d8f2f06c24188109ab0ecc1060fd140ac3f12981bead40f96b0be05e596e",
+          "path": "episodes/ep01/versions/v52/qa_comparison/COMPARAISON_QA.md",
+          "size_bytes": 2790,
+          "sha256": "3979d8f2f06c24188109ab0ecc1060fd140ac3f12981bead40f96b0be05e596e",
+          "git_blob_sha": "3b023412d568c93f57f9bdd3bbd278e9f52525e5"
+        },
+        {
+          "member_name": "3db1f12902c59c4b857bed7e2175f5ccce87a04692af6c886dafa077080d3aad",
+          "path": "episodes/ep01/versions/v52/qa_aligned/make_contacts.py",
+          "size_bytes": 2687,
+          "sha256": "3db1f12902c59c4b857bed7e2175f5ccce87a04692af6c886dafa077080d3aad",
+          "git_blob_sha": "8d6377fccad0ab353fc7002c902464da994e7a14"
+        },
+        {
+          "member_name": "418663e4aad6e34cfed4f9863808a63ee10ced99f662e2c132c8a3c49d7ab811",
+          "path": "episodes/ep01/versions/v52/car_aligned_sync_status.json",
+          "size_bytes": 606,
+          "sha256": "418663e4aad6e34cfed4f9863808a63ee10ced99f662e2c132c8a3c49d7ab811",
+          "git_blob_sha": "a15ebef9af87556b6e42cffd181c3aaba8655b63"
+        },
+        {
+          "member_name": "42f53f011e56bea3f85b9970b27e609ead4527900f58d5c2c37e0df9d5711ca7",
+          "path": "episodes/ep01/versions/v52/qa_sources/grillz_p06/P06_GRILLZ_QA.json",
+          "size_bytes": 2199,
+          "sha256": "42f53f011e56bea3f85b9970b27e609ead4527900f58d5c2c37e0df9d5711ca7",
+          "git_blob_sha": "97eb6bbdcac8691e4d168749e47a7debdd74a9eb"
+        },
+        {
+          "member_name": "45bab6ff767e50a458245f0247123e2f21391c3601dd1dc1eec8466bb8cfb516",
+          "path": "episodes/ep01/versions/v52/qa_sources/S06_FRAME_INDEX_CHECK.json",
+          "size_bytes": 531,
+          "sha256": "45bab6ff767e50a458245f0247123e2f21391c3601dd1dc1eec8466bb8cfb516",
+          "git_blob_sha": "410ff37693093108bf7b0eb04fad99c3b910aa1f"
+        },
+        {
+          "member_name": "45c49a0943c55330e7ff8629992d24bc24088e263678d22649952a2e8dddf162",
+          "path": "episodes/ep01/versions/v52/qa_independent/QA_CAR_ALIGNED_SYNC_FINAL.json",
+          "size_bytes": 3217,
+          "sha256": "45c49a0943c55330e7ff8629992d24bc24088e263678d22649952a2e8dddf162",
+          "git_blob_sha": "5fcc16ef290ed0e18bf0f745283a0be579ea888a"
+        },
+        {
+          "member_name": "4603108e82628003659f9d964c23d733a179c5ec30f0946bbb2ed6a2c00f2347",
+          "path": "episodes/ep01/versions/v52/scripts/build_marvin_comparison_v52.py",
+          "size_bytes": 10839,
+          "sha256": "4603108e82628003659f9d964c23d733a179c5ec30f0946bbb2ed6a2c00f2347",
+          "git_blob_sha": "52fd8a4351c7f57b79921cfc0d14a7fba2afb89e"
+        },
+        {
+          "member_name": "46d23fe21914322d58b9613f64ff372a8c5d3470467c1958cae03151d4e4ae82",
+          "path": "episodes/ep01/versions/v52/qa_independent/QA_EDL_WATCH_CROP.json",
+          "size_bytes": 2879,
+          "sha256": "46d23fe21914322d58b9613f64ff372a8c5d3470467c1958cae03151d4e4ae82",
+          "git_blob_sha": "79cad4d0bc597ac560bce110bb915b7d936520b4"
+        },
+        {
+          "member_name": "4c551294fa5ad998a6d4530a76036d52ba403043c142ca912450c2e8013d75e5",
+          "path": "episodes/ep01/versions/v52/qa_sources/audio_peak_check.json",
+          "size_bytes": 661,
+          "sha256": "4c551294fa5ad998a6d4530a76036d52ba403043c142ca912450c2e8013d75e5",
+          "git_blob_sha": "ba2a0e4039f540152221702f3595f56f3f7cfb5c"
+        },
+        {
+          "member_name": "4d5ff6c285fa3474ce4b23506cbf081f4439a8003da1c7b8a59589e0f7463945",
+          "path": "episodes/ep01/versions/v52/qa_sources/FINAL_S06_CONSOLE_V52_README.md",
+          "size_bytes": 3705,
+          "sha256": "4d5ff6c285fa3474ce4b23506cbf081f4439a8003da1c7b8a59589e0f7463945",
+          "git_blob_sha": "1c84bcbc1da61ac8dd5f6d2c67508d03e1bb7840"
+        },
+        {
+          "member_name": "4e25e63a78555483bb779d3d0e6bb79a790e3c19e515c7cee93637b885ca4f29",
+          "path": "episodes/ep01/versions/v52/qa_aligned/QA_P01_P06_HD_ALIGNED_FINAL_V52.json",
+          "size_bytes": 5663,
+          "sha256": "4e25e63a78555483bb779d3d0e6bb79a790e3c19e515c7cee93637b885ca4f29",
+          "git_blob_sha": "b1c33e1c00fb908b985ca9e522d877d47ceeb96e"
+        },
+        {
+          "member_name": "4f01835b678ffd500841967188d3deeef1a6f7d9d627b2c1c81ff81df35cdf5e",
+          "path": "episodes/ep01/versions/v52/qa_exports/contact_sources_tiktok.json",
+          "size_bytes": 734,
+          "sha256": "4f01835b678ffd500841967188d3deeef1a6f7d9d627b2c1c81ff81df35cdf5e",
+          "git_blob_sha": "99e06bf48b3dbc17ac7b8b932cfbd7d4de763250"
+        },
+        {
+          "member_name": "55fd5b21d2cb7c02e4cb33195d54c71159d9afdf4bc8b8126a4ba5e2dd283bb8",
+          "path": "episodes/ep01/versions/v52/outputs/ANGLE_MORT_CONTROLE_BOUCHE_CAMERAS_V52.xlsx",
+          "size_bytes": 33255,
+          "sha256": "55fd5b21d2cb7c02e4cb33195d54c71159d9afdf4bc8b8126a4ba5e2dd283bb8",
+          "git_blob_sha": "1a75599b7aa230bb3ec916d2c7f20d473123eddd"
+        },
+        {
+          "member_name": "570a69b4bd1f832b7c46c87d074f5a9f4dc6da7321dc7d291d11d5c36bb33b96",
+          "path": "episodes/ep01/versions/v52/delivery_v49.json",
+          "size_bytes": 8718,
+          "sha256": "570a69b4bd1f832b7c46c87d074f5a9f4dc6da7321dc7d291d11d5c36bb33b96",
+          "git_blob_sha": "3a48c88da9dcdbf16bc05dc4e06afae1b724fb9a"
+        },
+        {
+          "member_name": "57e12c7f6fef7129af6def049d0009836d3e4c114c3b74dcf186cebdcf0bdce9",
+          "path": "episodes/ep01/versions/v52/qa/P03_audio_diagnostic.json",
+          "size_bytes": 505,
+          "sha256": "57e12c7f6fef7129af6def049d0009836d3e4c114c3b74dcf186cebdcf0bdce9",
+          "git_blob_sha": "eaa03af9db5b3599457a4af5718d812e7d49942a"
+        },
+        {
+          "member_name": "5829edf2bf2cdda8102ac5439ae41652d521771e914beac39a170f98abf4515f",
+          "path": "episodes/ep01/versions/v52/m6_hd_selected_remap.json",
+          "size_bytes": 506,
+          "sha256": "5829edf2bf2cdda8102ac5439ae41652d521771e914beac39a170f98abf4515f",
+          "git_blob_sha": "9bcc0e7cbb209c3a7cf663e0a7105e6c08b1af74"
+        },
+        {
+          "member_name": "5b5a0e879ad3da5a25e235d0ce14f93ca7f633e53a120f3d94d7f2a3e825f3ee",
+          "path": "episodes/ep01/versions/v52/qa_sources/S06_SCREEN_TRACKING.json",
+          "size_bytes": 139380,
+          "sha256": "5b5a0e879ad3da5a25e235d0ce14f93ca7f633e53a120f3d94d7f2a3e825f3ee",
+          "git_blob_sha": "b2f36a91503c2aee5fa861680214d11cdcb1ad47"
+        },
+        {
+          "member_name": "5caff20f2daa6fda761041e4cdd63d5073fca93d4ebb63276cf6bdcb55525d01",
+          "path": "episodes/ep01/versions/v52/qa_aligned/QA_ALIGNED_SYNC_V52.json",
+          "size_bytes": 7814,
+          "sha256": "5caff20f2daa6fda761041e4cdd63d5073fca93d4ebb63276cf6bdcb55525d01",
+          "git_blob_sha": "59dedc9056917d6af0af226553ef2e0cacc16169"
+        },
+        {
+          "member_name": "5d3073eaf435455978f1a53b20453cd3304e129d6c36a42ae4325653681f265c",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_EXTRACTION.json",
+          "size_bytes": 412,
+          "sha256": "5d3073eaf435455978f1a53b20453cd3304e129d6c36a42ae4325653681f265c",
+          "git_blob_sha": "106ff96c6b9daee6c44bdf84ec2019672b47f68f"
+        },
+        {
+          "member_name": "5ef5af0f43baa0bfc6875dfffe1950bc1ae27e48b5e9cbe2577d59c783175c33",
+          "path": "episodes/ep01/versions/v52/p01_hd_material_trial.json",
+          "size_bytes": 4827,
+          "sha256": "5ef5af0f43baa0bfc6875dfffe1950bc1ae27e48b5e9cbe2577d59c783175c33",
+          "git_blob_sha": "c33cbb596222f6351d3ac55c8ae7f31a1d82a9fb"
+        },
+        {
+          "member_name": "5f5fd6604401ad661321e7b8c8f9f2a5609dc8080b8a87a79def9d0bca0bde7c",
+          "path": "docs/ARCHIVE_V52.md",
+          "size_bytes": 2198,
+          "sha256": "5f5fd6604401ad661321e7b8c8f9f2a5609dc8080b8a87a79def9d0bca0bde7c",
+          "git_blob_sha": "11c2029e084afa17bdaa352480afb2702067b654"
+        },
+        {
+          "member_name": "6324844b4f5fd10cec24aa990c1e664193e3bb4f99b6937d621ac26448aa5aa7",
+          "path": "episodes/ep01/versions/v52/qa_sources/DYLAN_JI_REPRISE_BORNES_V52.json",
+          "size_bytes": 2009,
+          "sha256": "6324844b4f5fd10cec24aa990c1e664193e3bb4f99b6937d621ac26448aa5aa7",
+          "git_blob_sha": "c799238782af8bbfa67fa97d97f4550da0cfd4b4"
+        },
+        {
+          "member_name": "6a12a3d6784c045a83e9fc80e516046c6c18fb7acd0ebe5c84adc9a97a353a2e",
+          "path": "episodes/ep01/versions/v52/status.json",
+          "size_bytes": 2402,
+          "sha256": "6a12a3d6784c045a83e9fc80e516046c6c18fb7acd0ebe5c84adc9a97a353a2e",
+          "git_blob_sha": "a1cb15d00cf1840c5848ae661d082cbd108fa2e8"
+        },
+        {
+          "member_name": "6a2a2b52c598041de6993880020b040b6866880498e3dd49dcb370d82a9b92a1",
+          "path": "episodes/ep01/versions/v52/qa_sources/AUDIT_S01_S07_V49.md",
+          "size_bytes": 4709,
+          "sha256": "6a2a2b52c598041de6993880020b040b6866880498e3dd49dcb370d82a9b92a1",
+          "git_blob_sha": "9bd99dc180406ee72bbe4688c23378c184282bd8"
+        },
+        {
+          "member_name": "701e48c33008dd822a67b1eb28bdd7317e6d1bde354ac2a615d2ffb63a2a5f70",
+          "path": "episodes/ep01/versions/v52/episode_v52_github_edl.json",
+          "size_bytes": 11461,
+          "sha256": "701e48c33008dd822a67b1eb28bdd7317e6d1bde354ac2a615d2ffb63a2a5f70",
+          "git_blob_sha": "cf6a46b3f75492ac50bda3a56895c5d76c529304"
+        },
+        {
+          "member_name": "706e123ab53ef878ba1cc3893f5078ed649a2b6a2b1c0b93087dcb4ea1c8fd04",
+          "path": "episodes/ep01/versions/v52/qa_sources/build_s06_composite.py",
+          "size_bytes": 11474,
+          "sha256": "706e123ab53ef878ba1cc3893f5078ed649a2b6a2b1c0b93087dcb4ea1c8fd04",
+          "git_blob_sha": "29ffede5fb7194dc613e25665e70e0f1b120dd73"
+        },
+        {
+          "member_name": "7110fa50011f1154acbd9d67a417a61fb9397ce5d64ea1b41dba2cf5b5ad502d",
+          "path": "episodes/ep01/versions/v52/qa_sources/FINAL_S06_CONSOLE_V52_PROBE.json",
+          "size_bytes": 2206,
+          "sha256": "7110fa50011f1154acbd9d67a417a61fb9397ce5d64ea1b41dba2cf5b5ad502d",
+          "git_blob_sha": "614e0f271b4ff0e9324aa279d59172ee74e247d6"
+        },
+        {
+          "member_name": "74e226ded22c84c1e440e6e5588b9977d3f0e1f6193b2a257b36c71f92b4ca6f",
+          "path": "episodes/ep01/versions/v52/outputs/ANGLE_MORT_MARVIN_AVANT_APRES_V52.mp4",
+          "size_bytes": 3290233,
+          "sha256": "74e226ded22c84c1e440e6e5588b9977d3f0e1f6193b2a257b36c71f92b4ca6f",
+          "git_blob_sha": "f7fec0b68de14171fe72af167b9eee8daa7dae80"
+        },
+        {
+          "member_name": "7845fc2451b07cd36469041e2153d6105dade44108133fb9ae5928002ca81bbd",
+          "path": "episodes/ep01/versions/v52/qa_sources/S06_NOTIFICATION_CONTRAST_CHECK.json",
+          "size_bytes": 12922,
+          "sha256": "7845fc2451b07cd36469041e2153d6105dade44108133fb9ae5928002ca81bbd",
+          "git_blob_sha": "aa28e2febe5aaae06941b06dfe1042cf02a65ee4"
+        },
+        {
+          "member_name": "784e728cfa05f124237be031be8eb13e5ad845af29829eee5cab33c292352569",
+          "path": "episodes/ep01/versions/v52/qa_sources/phone_screen_luminance.json",
+          "size_bytes": 8500,
+          "sha256": "784e728cfa05f124237be031be8eb13e5ad845af29829eee5cab33c292352569",
+          "git_blob_sha": "3191d2646b51be3df68bb2402f3ca6f24b0090a8"
+        },
+        {
+          "member_name": "7ffddc90b51a19af4ed6553d494775dd5aea94bbd51cb8807bed408ffb5553d9",
+          "path": "episodes/ep01/versions/v52/scripts/build_episode_v52.py",
+          "size_bytes": 27956,
+          "sha256": "7ffddc90b51a19af4ed6553d494775dd5aea94bbd51cb8807bed408ffb5553d9",
+          "git_blob_sha": "32ad3c686c7fc00bc802aa627013619c5593bb04"
+        },
+        {
+          "member_name": "8877005efcb311f0528e18e03673f9b9c88d7ed7ddf0c448d71eb460fac4481a",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P05_EXTRACTION.json",
+          "size_bytes": 326,
+          "sha256": "8877005efcb311f0528e18e03673f9b9c88d7ed7ddf0c448d71eb460fac4481a",
+          "git_blob_sha": "f9092198a99e868d5f2b1074f3c01be7b4131d98"
+        },
+        {
+          "member_name": "8997ab44b9cf8117a2416eee0bac111289e9e209c18ba8fed784f3f8cf4bcb4e",
+          "path": "episodes/ep01/versions/v52/scripts/review_contacts.py",
+          "size_bytes": 1229,
+          "sha256": "8997ab44b9cf8117a2416eee0bac111289e9e209c18ba8fed784f3f8cf4bcb4e",
+          "git_blob_sha": "c6d652f80399554d481a83ea50d12081b941a7ea"
+        },
+        {
+          "member_name": "89ab990772cba075be0de5bdb41e2eb9b6d73777a9fc5776871e92b06e984f5d",
+          "path": "episodes/ep01/versions/v52/car_remap_sync_inputs.json",
+          "size_bytes": 137392,
+          "sha256": "89ab990772cba075be0de5bdb41e2eb9b6d73777a9fc5776871e92b06e984f5d",
+          "git_blob_sha": "fac1a8fd71c67ee6962af3bbfa77c7d8d82caeb5"
+        },
+        {
+          "member_name": "89b9c5a7edd96b2064f9f6790520d139ae2df9a0be4e5a40fe0590efd5646b0a",
+          "path": "episodes/ep01/versions/v52/selection_v52.json",
+          "size_bytes": 5357,
+          "sha256": "89b9c5a7edd96b2064f9f6790520d139ae2df9a0be4e5a40fe0590efd5646b0a",
+          "git_blob_sha": "bce18f04d240613a24fafd8a24b3b0c0c4000817"
+        },
+        {
+          "member_name": "8bce6ae4879c7c9a0bd7b7a92c552dd91f54458c0d3a6e19a09a1176ad369cfe",
+          "path": "episodes/ep01/versions/v52/submissions.json",
+          "size_bytes": 4265,
+          "sha256": "8bce6ae4879c7c9a0bd7b7a92c552dd91f54458c0d3a6e19a09a1176ad369cfe",
+          "git_blob_sha": "2134d6a5ebb218bd63acb1689d8f8b29d13b7de9"
+        },
+        {
+          "member_name": "90a7497343f329def7b9f7a5b7e343c55d6b80e6cf748be98fab666f6ae33ac6",
+          "path": "episodes/ep01/versions/v52/qa_exports/ROOT_VISUAL_REVIEW_V52.json",
+          "size_bytes": 1900,
+          "sha256": "90a7497343f329def7b9f7a5b7e343c55d6b80e6cf748be98fab666f6ae33ac6",
+          "git_blob_sha": "f5e490857c8d88ec201095a3313e890e37a6d700"
+        },
+        {
+          "member_name": "9709f6e14d9739fde622109061df4adc5fe6eef3be166d14113d07a8081f8a66",
+          "path": "episodes/ep01/versions/v52/production_plan.json",
+          "size_bytes": 25482,
+          "sha256": "9709f6e14d9739fde622109061df4adc5fe6eef3be166d14113d07a8081f8a66",
+          "git_blob_sha": "766ac46e53afacfce576a787b1a42088ccfe431f"
+        },
+        {
+          "member_name": "98957c5efc40046ff1c289f2d5814cbddfa9253c4ef807ccc2d183e21983c1ab",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P07_EXTRACTION.json",
+          "size_bytes": 326,
+          "sha256": "98957c5efc40046ff1c289f2d5814cbddfa9253c4ef807ccc2d183e21983c1ab",
+          "git_blob_sha": "f1d7448b586e77ee0c105d296799c91d94c111ae"
+        },
+        {
+          "member_name": "9ab33fd4750e272e0dd9269c4d2b77e765ddd55481cd25f48979ecc1cbd95aff",
+          "path": "episodes/ep01/versions/v52/qa_sources/KEYFRAMES_HABITACLE_V52_PROMPTS.json",
+          "size_bytes": 3021,
+          "sha256": "9ab33fd4750e272e0dd9269c4d2b77e765ddd55481cd25f48979ecc1cbd95aff",
+          "git_blob_sha": "e10ae99157c753a2ab400b5289ce29a1af43ec08"
+        },
+        {
+          "member_name": "9cf014f2ffbd3acbca5f88f6ee904738a08dd9e679f8c4abd0195a6019ea769d",
+          "path": "production/manifests/v52/security_review.json",
+          "size_bytes": 26991,
+          "sha256": "9cf014f2ffbd3acbca5f88f6ee904738a08dd9e679f8c4abd0195a6019ea769d",
+          "git_blob_sha": "7555845fbd42ce2ea178891e679295c66f4f2451"
+        },
+        {
+          "member_name": "a38ae1afdb9e08386e88abc0f30da95aa8608ca81c4936db9232b17b2787187a",
+          "path": "episodes/ep01/versions/v52/qa_comparison/COMPARAISON_MOUTH_QA_PAGE_1.jpg",
+          "size_bytes": 213328,
+          "sha256": "a38ae1afdb9e08386e88abc0f30da95aa8608ca81c4936db9232b17b2787187a",
+          "git_blob_sha": "3a0d3c4e420f6ed285153d3e4c70c9fb28d38fbe"
+        },
+        {
+          "member_name": "a39e350b3837866f08ab6dcf6ed7f7da0b086e8a5e797390f961fbded6f5e194",
+          "path": "episodes/ep01/versions/v52/qa_independent/QA_V49_KEPT_PARTS.json",
+          "size_bytes": 2018,
+          "sha256": "a39e350b3837866f08ab6dcf6ed7f7da0b086e8a5e797390f961fbded6f5e194",
+          "git_blob_sha": "c6f09b92ee81b22a5d5060aaea80ab0c78190a32"
+        },
+        {
+          "member_name": "a41127d175cd85bc202413ea290792215b3eb5311db92f3729d4010051afd6d9",
+          "path": "episodes/ep01/versions/v52/reference_vertical_crops.json",
+          "size_bytes": 603,
+          "sha256": "a41127d175cd85bc202413ea290792215b3eb5311db92f3729d4010051afd6d9",
+          "git_blob_sha": "6ab0ee74d8401ea3bc5540be6deea6aa9a9a122a"
+        },
+        {
+          "member_name": "a6111cf6a23226d984754e0a1fe32588532853f79b89efd9b3b194c5e32a4be8",
+          "path": "episodes/ep01/versions/v52/p01_hd_selected_remap_result.json",
+          "size_bytes": 3264,
+          "sha256": "a6111cf6a23226d984754e0a1fe32588532853f79b89efd9b3b194c5e32a4be8",
+          "git_blob_sha": "9b33767cfe8ee22735567cf256efbcb4b29e673a"
+        },
+        {
+          "member_name": "a7bb236f9a77d89e9bc9cab7a466b110471dc30741edcac9aabf83af382eae94",
+          "path": "episodes/ep01/versions/v52/m6_hd_material_trial.json",
+          "size_bytes": 3491,
+          "sha256": "a7bb236f9a77d89e9bc9cab7a466b110471dc30741edcac9aabf83af382eae94",
+          "git_blob_sha": "5b773e52df27ce0a4fae4ab8261664acd36fae07"
+        },
+        {
+          "member_name": "a97bef0210070fd200cbb8d0e3e61918e23bb5b6a1d95852b7b947ff5c789710",
+          "path": "episodes/ep01/versions/v52/qa_comparison/COMPARAISON_FINAL_CONTACT.jpg",
+          "size_bytes": 369674,
+          "sha256": "a97bef0210070fd200cbb8d0e3e61918e23bb5b6a1d95852b7b947ff5c789710",
+          "git_blob_sha": "74b70e5d69c0302a2ea004ff22c5e6e613d7d46b"
+        },
+        {
+          "member_name": "a9b85016eb84d827b638396e90325bf37853c53ee7694a74be9010661f2e2a6a",
+          "path": "episodes/ep01/versions/v52/scripts/review_exports_v52.py",
+          "size_bytes": 2535,
+          "sha256": "a9b85016eb84d827b638396e90325bf37853c53ee7694a74be9010661f2e2a6a",
+          "git_blob_sha": "c32cb7d3de779a42d9a0a6d248e6164256190247"
+        },
+        {
+          "member_name": "a9c098b984d17db0fe67d8bc8b16a376c04975502c68272748144dc19852e483",
+          "path": "episodes/ep01/versions/v52/qa_independent/QA_SYNC_P04_AND_P06_GOLD_PROTOTYPE.json",
+          "size_bytes": 1387,
+          "sha256": "a9c098b984d17db0fe67d8bc8b16a376c04975502c68272748144dc19852e483",
+          "git_blob_sha": "65e66695543f12061fbdbb942c4611d78d23b328"
+        },
+        {
+          "member_name": "ab99b70c344970f4de2f5ecf8036e715de4bc16709d366d8df6c2d3bde83086d",
+          "path": "episodes/ep01/versions/v52/qa_workbook/WORKBOOK_VERIFICATION_V52.json",
+          "size_bytes": 2549,
+          "sha256": "ab99b70c344970f4de2f5ecf8036e715de4bc16709d366d8df6c2d3bde83086d",
+          "git_blob_sha": "db5479e00e0c02133556c9094c6b7b3908a3ae34"
+        },
+        {
+          "member_name": "ac57299ae78e2af6cc86fef5ebc19305fa7d0b589be33bbf70be6c6955152941",
+          "path": "episodes/ep01/versions/v52/qa_aligned/QA_P06_HD_MASTER_RAW_V52.md",
+          "size_bytes": 2315,
+          "sha256": "ac57299ae78e2af6cc86fef5ebc19305fa7d0b589be33bbf70be6c6955152941",
+          "git_blob_sha": "5e2c63d97d1bbce55de7731dd4621fa7bd02a8ac"
+        },
+        {
+          "member_name": "ac6194ad8a95c5293cc363663a19b53c09e5cb000778a092a14539a93e0e4054",
+          "path": "episodes/ep01/versions/v52/qa_sources/FINAL_S06_VISUAL_QA.json",
+          "size_bytes": 1377,
+          "sha256": "ac6194ad8a95c5293cc363663a19b53c09e5cb000778a092a14539a93e0e4054",
+          "git_blob_sha": "68fb62f3c6d8247dd2ff60dc45ac123b267f53f1"
+        },
+        {
+          "member_name": "b2bc3fed812ba0a90eb79581a313dead83f11fd4d407cc8677aac2b87ed96b26",
+          "path": "episodes/ep01/versions/v52/qa_sources/WATCH_CROP_PROBE.json",
+          "size_bytes": 3741,
+          "sha256": "b2bc3fed812ba0a90eb79581a313dead83f11fd4d407cc8677aac2b87ed96b26",
+          "git_blob_sha": "8ef4f44de82d9469f8228d4e0649b8626afa7429"
+        },
+        {
+          "member_name": "b3572c3bc4e9011178e70ad0457310697a0a90f3b950293d3c90bdacb9c6a4dd",
+          "path": "episodes/ep01/versions/v52/qa_sources/source_audio_levels.json",
+          "size_bytes": 20378,
+          "sha256": "b3572c3bc4e9011178e70ad0457310697a0a90f3b950293d3c90bdacb9c6a4dd",
+          "git_blob_sha": "4a1e4f2b0bf1593a0f3e5286668ecc4caa89875e"
+        },
+        {
+          "member_name": "b3941d5f690759fa2d04d15a6e80534fb2e438fc8d785452008d17e66ad7892c",
+          "path": "episodes/ep01/versions/v52/scripts/build_control_workbook_v52.mjs",
+          "size_bytes": 25434,
+          "sha256": "b3941d5f690759fa2d04d15a6e80534fb2e438fc8d785452008d17e66ad7892c",
+          "git_blob_sha": "dc9ffdc34ef3f88c5f7880302f1d136a34720f32"
+        },
+        {
+          "member_name": "b60a38f87266f0e6ae262a30ebd01877d6fc6e4018ccc22935cadae5a161bc22",
+          "path": "episodes/ep01/versions/v52/qa_sources/S06_PLATE_PROMPT.txt",
+          "size_bytes": 1658,
+          "sha256": "b60a38f87266f0e6ae262a30ebd01877d6fc6e4018ccc22935cadae5a161bc22",
+          "git_blob_sha": "da6a6d6c082d03dc95969bf8cdc38261da2e8a94"
+        },
+        {
+          "member_name": "bdd3e424e79b40411f61e724ee6f430a9274d5007bfc732262dee1ff1322e373",
+          "path": "episodes/ep01/versions/v52/car_status.json",
+          "size_bytes": 614,
+          "sha256": "bdd3e424e79b40411f61e724ee6f430a9274d5007bfc732262dee1ff1322e373",
+          "git_blob_sha": "97bc055cc9317522b24169c6ee379393a30d7d59"
+        },
+        {
+          "member_name": "be33fcb6690317c47be32789d710dd92544db3e3934c8053816edd9594ae5f14",
+          "path": "episodes/ep01/versions/v52/qa_sources/FINAL_S06_CONSOLE_V52_PROVENANCE.json",
+          "size_bytes": 1504,
+          "sha256": "be33fcb6690317c47be32789d710dd92544db3e3934c8053816edd9594ae5f14",
+          "git_blob_sha": "4ff2c6a98b0adf7b8797e3f705b8ba42e9935ca8"
+        },
+        {
+          "member_name": "bebef56cf995acdefae2ab953b033d7db993f4e11fd76000ed78746600ca2abc",
+          "path": "episodes/ep01/versions/v52/qa_sources/WATCH_CROP_VERIFICATION.json",
+          "size_bytes": 496,
+          "sha256": "bebef56cf995acdefae2ab953b033d7db993f4e11fd76000ed78746600ca2abc",
+          "git_blob_sha": "a961af19cf12711589dce5bbf3c7f1fd77b51202"
+        },
+        {
+          "member_name": "bfe36cc8309a02f20b30d10fcaf93b10889d95e3946f39559913e7cd800a379f",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P08_EXTRACTION.json",
+          "size_bytes": 412,
+          "sha256": "bfe36cc8309a02f20b30d10fcaf93b10889d95e3946f39559913e7cd800a379f",
+          "git_blob_sha": "b42fecdc2d23e93436e2df63dee41be025afbb3b"
+        },
+        {
+          "member_name": "d0934d5349cb90d7f7b0956acb89cd93e47edc3f691c1a90e7e5deea049ac896",
+          "path": "episodes/ep01/versions/v52/outputs/ANGLE_MORT_MARVIN_AVANT_APRES_V52_PROVENANCE.json",
+          "size_bytes": 30246,
+          "sha256": "d0934d5349cb90d7f7b0956acb89cd93e47edc3f691c1a90e7e5deea049ac896",
+          "git_blob_sha": "80075544b28af40f852cd34da7bc015fd12fedf9"
+        },
+        {
+          "member_name": "d0947c78fb641cd0d0390f3bb00ef16718ccf982a1130059a093bb6ad0c84a30",
+          "path": "episodes/ep01/versions/v52/car_aligned_sync_batch.json",
+          "size_bytes": 26629,
+          "sha256": "d0947c78fb641cd0d0390f3bb00ef16718ccf982a1130059a093bb6ad0c84a30",
+          "git_blob_sha": "f34e0d32de50572c0cac96fed4c57b38292b1d1d"
+        },
+        {
+          "member_name": "d5b04735a193d07e2871dcc38652feaae1c2b51dae356b86a5b321943c4c54e2",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P03_EXTRACTION.json",
+          "size_bytes": 326,
+          "sha256": "d5b04735a193d07e2871dcc38652feaae1c2b51dae356b86a5b321943c4c54e2",
+          "git_blob_sha": "0516fe98afaf52788ec911c23751f5e580244e41"
+        },
+        {
+          "member_name": "d6169f9e791cfde5a0c227727694cdf616fa23012bbb7cee1a3362367ae84cd0",
+          "path": "episodes/ep01/versions/v52/qa_aligned/P01_HD_PROBE.json",
+          "size_bytes": 3613,
+          "sha256": "d6169f9e791cfde5a0c227727694cdf616fa23012bbb7cee1a3362367ae84cd0",
+          "git_blob_sha": "563e204288da118a5e2bf7b9251ca06325feead1"
+        },
+        {
+          "member_name": "d694eefebc4dece9082ab205019e392aa2f683d7f491ffc7a2caa5696cc60652",
+          "path": "episodes/ep01/versions/v52/README.md",
+          "size_bytes": 7778,
+          "sha256": "d694eefebc4dece9082ab205019e392aa2f683d7f491ffc7a2caa5696cc60652",
+          "git_blob_sha": "928cd5c144ddb96624ee956b1f07cf5676f362ff"
+        },
+        {
+          "member_name": "d69fd8ca4b987ad151f99110298e34a26ce1da1d722ee3ac85ea3b1b8a4842f8",
+          "path": "episodes/ep01/versions/v52/sync_tests.json",
+          "size_bytes": 3797,
+          "sha256": "d69fd8ca4b987ad151f99110298e34a26ce1da1d722ee3ac85ea3b1b8a4842f8",
+          "git_blob_sha": "6b1bb9443b4c67cbd5de7471b1220e67d6e669fd"
+        },
+        {
+          "member_name": "da9e44c02cc20e62557c95a3ef07207c8389234aaefb8b7b2a38e7e853b82995",
+          "path": "episodes/ep01/versions/v52/outputs/ANGLE_MORT_EP01_NOTES_V52.md",
+          "size_bytes": 4951,
+          "sha256": "da9e44c02cc20e62557c95a3ef07207c8389234aaefb8b7b2a38e7e853b82995",
+          "git_blob_sha": "57597c9c8cce04081c8a4453f42fb87b31a6302a"
+        },
+        {
+          "member_name": "de22ea6fca07c27cd0dd3bc93d4436c7c2fbe070e7835c7fc0b18ba2542eefe8",
+          "path": "episodes/ep01/versions/v52/qa_sources/keyframes_cabin_imagegen_manifest.json",
+          "size_bytes": 526,
+          "sha256": "de22ea6fca07c27cd0dd3bc93d4436c7c2fbe070e7835c7fc0b18ba2542eefe8",
+          "git_blob_sha": "568299ccb8f1abeaee4809cae75386837ed8edc7"
+        },
+        {
+          "member_name": "dec0eccbe305209a217b03a2f8099a4799158a8623bd0a318cf76a4eb2b068ff",
+          "path": "episodes/ep01/versions/v52/m6_hd_selected_remap_result.json",
+          "size_bytes": 2508,
+          "sha256": "dec0eccbe305209a217b03a2f8099a4799158a8623bd0a318cf76a4eb2b068ff",
+          "git_blob_sha": "1c480ca90a8aa6aac0d441f48d06fecba71bafb3"
+        },
+        {
+          "member_name": "e0c60c0499ccb217d8ca152ec5aba457d2cd0fed0d1aaaef8f8b06f8a3d5d9bf",
+          "path": "episodes/ep01/versions/v52/sync_batch2.json",
+          "size_bytes": 5717,
+          "sha256": "e0c60c0499ccb217d8ca152ec5aba457d2cd0fed0d1aaaef8f8b06f8a3d5d9bf",
+          "git_blob_sha": "61cbf75c677d65d8f64e51d33a080d1bc58602ca"
+        },
+        {
+          "member_name": "e27ecbe557df9a769dea5d44b41fdee04f642bb67ad77b70ff466d76d571be0c",
+          "path": "episodes/ep01/versions/v52/scripts/remap_selected_v52.py",
+          "size_bytes": 2657,
+          "sha256": "e27ecbe557df9a769dea5d44b41fdee04f642bb67ad77b70ff466d76d571be0c",
+          "git_blob_sha": "117ee2a53a3a7e7c07e14e71e588c9d2201ba7df"
+        },
+        {
+          "member_name": "e314ec5f88f539172bf37f46de8c4681ed2a9aa655758720b6c42f0417f1fef2",
+          "path": "episodes/ep01/versions/v52/qa_independent/QA_V52_INDEPENDANTE.json",
+          "size_bytes": 10175,
+          "sha256": "e314ec5f88f539172bf37f46de8c4681ed2a9aa655758720b6c42f0417f1fef2",
+          "git_blob_sha": "ec195d4350f017533e323b01b55345911d2cd704"
+        },
+        {
+          "member_name": "e3a535261720967d98ec369725f12412391ab5e731cc6eb4f2215bfa247b4d51",
+          "path": "episodes/ep01/versions/v52/qa_sources/RACCORD_HABITACLE_V52.md",
+          "size_bytes": 4691,
+          "sha256": "e3a535261720967d98ec369725f12412391ab5e731cc6eb4f2215bfa247b4d51",
+          "git_blob_sha": "6f0f7a9bc71d557a646781f3c3fd466dcca593f0"
+        },
+        {
+          "member_name": "e6e716f484f9f0f918c65382dfd1d6cba7235d8744288f008bdfc576546ad9f7",
+          "path": "episodes/ep01/versions/v52/qa_sources/S06_PROPOSITION_CONSOLE_V52.md",
+          "size_bytes": 2554,
+          "sha256": "e6e716f484f9f0f918c65382dfd1d6cba7235d8744288f008bdfc576546ad9f7",
+          "git_blob_sha": "cb21d02a1b4c929b989bc3856a9b8c6aba2e4185"
+        },
+        {
+          "member_name": "e9de643a991f748bb0e9695f1dd69d9dfbf27ce68e7e023bc4dbb2a4f94f0805",
+          "path": "episodes/ep01/versions/v52/.gitignore",
+          "size_bytes": 40,
+          "sha256": "e9de643a991f748bb0e9695f1dd69d9dfbf27ce68e7e023bc4dbb2a4f94f0805",
+          "git_blob_sha": "37ef95e5706cfaefcd49bccdbd6611f763e68f4f"
+        },
+        {
+          "member_name": "ead5edb267b42c640e49b92a881a96183076e66eee6fa88c2f3787a431db503f",
+          "path": "episodes/ep01/versions/v52/qa_independent/QA_SYNC_BBOX_DYLAN_JI.json",
+          "size_bytes": 2208,
+          "sha256": "ead5edb267b42c640e49b92a881a96183076e66eee6fa88c2f3787a431db503f",
+          "git_blob_sha": "c63ed3cef1599734a63eea0bd7ff4c213c58f891"
+        },
+        {
+          "member_name": "ec2680a03522fe354eba8c292010e0050bb26ad89081b36ddd486be30c6ffa1c",
+          "path": "episodes/ep01/versions/v52/qa_comparison/MIX_V49_COMPARAISON_226F.wav",
+          "size_bytes": 3616058,
+          "sha256": "ec2680a03522fe354eba8c292010e0050bb26ad89081b36ddd486be30c6ffa1c",
+          "git_blob_sha": "2c28e338fc1dce04f7ab57d31fae7b887e87739c"
+        },
+        {
+          "member_name": "ecfa3beebf7cb78cb34702d7f23038e329498df4ce1c7243d62b9aa85e56f3a6",
+          "path": "production/manifests/v52/portable_edl_check.json",
+          "size_bytes": 3666,
+          "sha256": "ecfa3beebf7cb78cb34702d7f23038e329498df4ce1c7243d62b9aa85e56f3a6",
+          "git_blob_sha": "bb88e781205a9604c5062854ea9412e2ccd3d219"
+        },
+        {
+          "member_name": "ed9006c679af572e5c6cb311289f9e69e4c7b3a10222c46ed2a2f59a8ef4426c",
+          "path": "episodes/ep01/versions/v52/sync_aligned_status.json",
+          "size_bytes": 1738,
+          "sha256": "ed9006c679af572e5c6cb311289f9e69e4c7b3a10222c46ed2a2f59a8ef4426c",
+          "git_blob_sha": "aaebeb06ab100a27fdc320cdf8e5f2cf6bd6aa58"
+        },
+        {
+          "member_name": "ee6b6d72995eba2bb03d00e6bccbab9d9e5793875d430577ed5908ef9c0d0df7",
+          "path": "episodes/ep01/versions/v52/qa_comparison/verify_comparison.py",
+          "size_bytes": 4724,
+          "sha256": "ee6b6d72995eba2bb03d00e6bccbab9d9e5793875d430577ed5908ef9c0d0df7",
+          "git_blob_sha": "dd91c2701ba7ba03a285f09af9757d5d7e438127"
+        },
+        {
+          "member_name": "f0b2cc4ec3976b3b41cc0f134c526410ef74a11a652ea67b1dcee1134bf4da1a",
+          "path": "episodes/ep01/versions/v52/control_workbook_updates.json",
+          "size_bytes": 6183,
+          "sha256": "f0b2cc4ec3976b3b41cc0f134c526410ef74a11a652ea67b1dcee1134bf4da1a",
+          "git_blob_sha": "4f76a4bbd6a072b2886d4867b0f2ffd96fcb73c9"
+        },
+        {
+          "member_name": "f147971a479d6bab8b88fd938c58705c8123a71cd0615f03af39ca78492865c8",
+          "path": "episodes/ep01/versions/v52/qa_comparison/COMPARAISON_QA.json",
+          "size_bytes": 3428,
+          "sha256": "f147971a479d6bab8b88fd938c58705c8123a71cd0615f03af39ca78492865c8",
+          "git_blob_sha": "2ebdecbe2f75f700e461c21d2be124e0ebe7ed8e"
+        },
+        {
+          "member_name": "f2216132cc10a1313cf813c4d46118d582a876c1bbafa15805e00a65711cf913",
+          "path": "episodes/ep01/versions/v52/qa_exports/contact_sources.json",
+          "size_bytes": 1257,
+          "sha256": "f2216132cc10a1313cf813c4d46118d582a876c1bbafa15805e00a65711cf913",
+          "git_blob_sha": "24ce4929dd98d88cb5e850d517419be7bbc32e95"
+        },
+        {
+          "member_name": "f5a9244dc46e71022e74ef715d6f582b0f88c4e3b5d7d17718a5126baa5b523a",
+          "path": "episodes/ep01/versions/v52/sync_aligned_batch.json",
+          "size_bytes": 26756,
+          "sha256": "f5a9244dc46e71022e74ef715d6f582b0f88c4e3b5d7d17718a5126baa5b523a",
+          "git_blob_sha": "8865356232cc9dfa052872c7f68263a97a116634"
+        },
+        {
+          "member_name": "f7bb64eb156e2f3a90c7acec3d12369a2979bb6784e9caec55447433fc53e80d",
+          "path": "episodes/ep01/versions/v52/outputs/ANGLE_MORT_EP01_QA_V52.json",
+          "size_bytes": 60552,
+          "sha256": "f7bb64eb156e2f3a90c7acec3d12369a2979bb6784e9caec55447433fc53e80d",
+          "git_blob_sha": "b08dc75e52dd3c4a0a99bb630acc443ee8375cf7"
+        },
+        {
+          "member_name": "fa8eb86b4857efe00a50a0b2474855f93f9e5438bcd35d7cae4415f1004ebec8",
+          "path": "episodes/ep01/versions/v52/qa_independent/QA_SYNC_P03_P06.json",
+          "size_bytes": 2351,
+          "sha256": "fa8eb86b4857efe00a50a0b2474855f93f9e5438bcd35d7cae4415f1004ebec8",
+          "git_blob_sha": "b395e6737f75ad87fe16572f2ea841ecf836bd0f"
+        }
+      ]
+    }
+  ]
+}
