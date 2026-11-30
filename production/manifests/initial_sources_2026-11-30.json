@@ -1,0 +1,362 @@
+{
+  "scope": "First backup batch, V49-V51 and current local source workbooks. Additional historical sources are being recovered.",
+  "files": [
+    {
+      "path": "episodes/ep01/versions/v51/ANGLE_MORT_COMPARAISON_SEEDANCE_MAGI2_V51.mp4",
+      "size_bytes": 2796638,
+      "sha256": "5d779699b5efc93bc036d1605b067952fa73cb16426a90f9391032dc9175e364",
+      "git_blob_sha": "df8b1705389bed5f3f00fc12e86774cddcd61554",
+      "source": "outputs/ANGLE_MORT_COMPARAISON_SEEDANCE_MAGI2_V51.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/ANGLE_MORT_CONTROLE_BOUCHE_CAMERAS_V51.xlsx",
+      "size_bytes": 18107,
+      "sha256": "315b9332aa5293bc9dd6ec50e604ed4dc8c3a9005a5e2d2d8405ad9d651c02c6",
+      "git_blob_sha": "71cace522dff4cd8a168708412a8a13ea49b622a",
+      "source": "outputs/ANGLE_MORT_CONTROLE_BOUCHE_CAMERAS_V51.xlsx"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/ANGLE_MORT_MARVIN_AVANT_APRES_V51.mp4",
+      "size_bytes": 3248259,
+      "sha256": "19a79128198a43b1a8a416ef90d092b92cc9d3cec623619c07f98b3a32510e1f",
+      "git_blob_sha": "aa9d2302d00315177c4df7ac96147b2e40ed171c",
+      "source": "outputs/ANGLE_MORT_MARVIN_AVANT_APRES_V51.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/ANGLE_MORT_MARVIN_MAGI2_NON_RETENU_V51.mp4",
+      "size_bytes": 1835015,
+      "sha256": "22e3821cc8055e06e0632a4b61aee33fc6368d672da041d7f1b84896cd20a083",
+      "git_blob_sha": "ba33d2aa9daebaed427a34a40d74ef09bca08918",
+      "source": "outputs/ANGLE_MORT_MARVIN_MAGI2_NON_RETENU_V51.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/ANGLE_MORT_MARVIN_S08_M2_ESSAI_V51.mp4",
+      "size_bytes": 658984,
+      "sha256": "42468cb5f2e2e9404d062ecb274ab4a675b110d0a74262bfc06adeea1ea29c9a",
+      "git_blob_sha": "7a7488f78e925d022732d1cbb9e1f9cdaaa3f6da",
+      "source": "outputs/ANGLE_MORT_MARVIN_S08_M2_ESSAI_V51.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip",
+      "size_bytes": 15334870,
+      "sha256": "8390c1b522e327cff2d53b13b864d612c77cd7e30c8cfc973b4046a2a0e6e257",
+      "git_blob_sha": "0f9de1de199db37a7d8d3a86ca163a5f375f8505",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip"
+    },
+    {
+      "path": "episodes/ep01/bibles/ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx",
+      "size_bytes": 15645151,
+      "sha256": "d9f289510e71fb31885a876d53235f26b9f30b6694973f03372d2704190eefe1",
+      "git_blob_sha": "216c654a5d7f45e25b863a2b47607839aac0796d",
+      "source": "sources/ANGLE_MORT_BIBLE_COMPLETE_V47_MULTIPISTE.xlsx"
+    },
+    {
+      "path": "episodes/ep01/bibles/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+      "size_bytes": 15648515,
+      "sha256": "aa821ccb150212090796840a67e730feb6e22de01b62e8854c9f0dafb5dffa20",
+      "git_blob_sha": "241613711cb63df1fe868dd70d230788cde6bc20",
+      "source": "sources/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx"
+    },
+    {
+      "path": "episodes/ep01/versions/v50/ANGLE_MORT_CONTROLE_BOUCHE_CAMERAS_V50.xlsx",
+      "size_bytes": 12191,
+      "sha256": "2d3831f787e022e34805a8fc6e9a15cf2050c4930f62e79fa4e64ed64e2531db",
+      "git_blob_sha": "7ccf3f851a6d5a1638ec4590175dc5424781e66b",
+      "source": "sources/ANGLE_MORT_CONTROLE_BOUCHE_CAMERAS_V50.xlsx"
+    },
+    {
+      "path": "episodes/ep01/versions/v49/ANGLE_MORT_EP01_DOSSIER_LIVRAISON_V49.zip",
+      "size_bytes": 31159,
+      "sha256": "4c2b98a0e9fcd33ea1d47ec9b07b43736733b7d9b24e067099d578bb98760817",
+      "git_blob_sha": "69a7dc8105831c36c82bf3b19d56a08fb241e6c5",
+      "source": "sources/ANGLE_MORT_EP01_DOSSIER_LIVRAISON_V49.zip"
+    },
+    {
+      "path": "episodes/ep01/versions/v49/ANGLE_MORT_EP01_FR_V49.srt",
+      "size_bytes": 765,
+      "sha256": "155828325c628f1643f15f76257acacaa425d6aeccbb83bc3c074f4cfa2e0182",
+      "git_blob_sha": "eedc7c56f4578b5742e83683a570591721e7da5e",
+      "source": "sources/ANGLE_MORT_EP01_FR_V49.srt"
+    },
+    {
+      "path": "episodes/ep01/versions/v49/ANGLE_MORT_EP01_LIVRAISONS_V49.xlsx",
+      "size_bytes": 10034,
+      "sha256": "65c53a5d21f40ef0d99c40f67882e542de81ec450830a6c936408759191679f5",
+      "git_blob_sha": "14128a8b70e5568160d62e879218e597c7586de1",
+      "source": "sources/ANGLE_MORT_EP01_LIVRAISONS_V49.xlsx"
+    },
+    {
+      "path": "episodes/ep01/versions/v49/ANGLE_MORT_EP01_YOUTUBE_16x9_V49.mp4",
+      "size_bytes": 29400967,
+      "sha256": "558169c346047a6cead6f547b1326255dd966db4b01a054ceb8f239001d22dfd",
+      "git_blob_sha": "cd07b022d164d979f6a3b7dd9e22cbba26b4271e",
+      "source": "sources/ANGLE_MORT_EP01_YOUTUBE_16x9_V49.mp4"
+    },
+    {
+      "path": "assets/characters/marvin/references/MARVIN_LE_M_VOIX_REFERENCES_3_EXTRAITS.wav",
+      "size_bytes": 3351404,
+      "sha256": "4c37b4b7d3fd6b641d69bae1cb67937731da19d5f67a994dd39b7b2073a02c4a",
+      "git_blob_sha": "ac218e0142352aaff8f1be8bc32e1cce11f92a64",
+      "source": "sources/MARVIN_LE_M_VOIX_REFERENCES_3_EXTRAITS.wav"
+    },
+    {
+      "path": "episodes/ep01/versions/v50/PLAN_CAMERAS_V50.png",
+      "size_bytes": 440262,
+      "sha256": "d93dc17d0b38d71cef13cc59254baea6e475e1db01347b6098dcf12ae3b9d5c3",
+      "git_blob_sha": "0954d0b6d313e32edb2b377dc34c44d2d442c0d1",
+      "source": "sources/PLAN_CAMERAS_V50.png"
+    },
+    {
+      "path": "assets/characters/marvin/references/Planche_de_référence_labiale_de_Marvin__Le_M_.png",
+      "size_bytes": 2557240,
+      "sha256": "cd0b0df317a36bd9cebc2001c43e71750705f20bb27227e0b3a308c51a94a339",
+      "git_blob_sha": "ab8c98fa2bb40331e96f74863c836bfdd814e1c4",
+      "source": "sources/Planche de référence labiale de Marvin « Le M ».png"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/controle/final_pilot_qa.json",
+      "size_bytes": 2157,
+      "sha256": "71d9c8e0b9acc82fd94c8014c4f52d9e44df0a58db529d1b932222719ba3fff5",
+      "git_blob_sha": "014a78775fe7bb9065bfd13ec16d252e45230895",
+      "source": "analysis/final_pilot_qa.json"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/controle/verdict_v51.json",
+      "size_bytes": 3294,
+      "sha256": "09be0aed74ac0a413d4211d11e42c44ed62f3ede12ffe0a09e1979ae679f292f",
+      "git_blob_sha": "32f5a383b402aac53a4716b0addca6165dc46a66",
+      "source": "analysis/verdict_v51.json"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/controle/README_V51.md",
+      "size_bytes": 4198,
+      "sha256": "ffc325aaf1f84f759d574d22a39d021a18f6ee7f38e929329e091b2c18ac7c35",
+      "git_blob_sha": "6f3f7c6e663b0dc313354778763e3ade4dd8eff4",
+      "source": "analysis/README_V51.md"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/README_V51.md",
+      "size_bytes": 4198,
+      "sha256": "ffc325aaf1f84f759d574d22a39d021a18f6ee7f38e929329e091b2c18ac7c35",
+      "git_blob_sha": "6f3f7c6e663b0dc313354778763e3ade4dd8eff4",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/README_V51.md"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/sources/AVANT_P02_V49.mp4",
+      "size_bytes": 821331,
+      "sha256": "eb4e5b0c2997500a5854297430fa9083c41d55cad85eb33d3462e707f7079453",
+      "git_blob_sha": "44f80a78807c439db01fa1fa9dae68db8b1dfb96",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/sources/AVANT_P02_V49.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/sources/REFERENCE_CAMERA_110p875.png",
+      "size_bytes": 864216,
+      "sha256": "3482d3ead1a49a0f38b80a43e532e1df33659abba3d2bab21c03cb9cd2e6ba25",
+      "git_blob_sha": "09cdc8865d39825d1222543ae2a625f6925aeafe",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/sources/REFERENCE_CAMERA_110p875.png"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/sources/MIX_ORIGINAL_P02.wav",
+      "size_bytes": 960208,
+      "sha256": "c7e8dadaf9a32fbcf9e18a5baa6d3dcda5ce84d633cfa01196af1eac9ff22570",
+      "git_blob_sha": "e55cc063f85ef0ffbb7012d893604c5066b641a8",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/sources/MIX_ORIGINAL_P02.wav"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/generations/SEEDANCE_4s_BRUT.mp4",
+      "size_bytes": 635760,
+      "sha256": "920c633a8bf5d1b78d593d18fdf83e6ff429856b023d4e0d7e051ae0d515d4d4",
+      "git_blob_sha": "21610758756e56520db285c4ebd1fb70f4f4c1ea",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/generations/SEEDANCE_4s_BRUT.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/generations/MAGI2_4s_BRUT.mp4",
+      "size_bytes": 2250400,
+      "sha256": "f265f14e750126b84fdb874d9e9baf1d965b2c286d8d763360b239f2a0accb7d",
+      "git_blob_sha": "b6e7afb4e44e35284787515fe7f1925369992a8f",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/generations/MAGI2_4s_BRUT.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/production/seedance_v51.json",
+      "size_bytes": 3547,
+      "sha256": "92c9cdf7845ce04e486f41b575e04d1419f108e93d3edf5c09b260916a619133",
+      "git_blob_sha": "d6f989291134a767a8f2b505be8a86cc9f46e87d",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/production/seedance_v51.json"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/production/magi_v51.json",
+      "size_bytes": 3155,
+      "sha256": "534056b9bb36584f0442440fe1eed207b9e2a7996f2420fd2bfffd97f5bcd9c4",
+      "git_blob_sha": "ef9938d71ac6c7a93cdb4c9a52eb63db1636174c",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/production/magi_v51.json"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/production/build_comparisons.py",
+      "size_bytes": 5390,
+      "sha256": "1c1b4e9c0f71ab6cd16a1acb0d83660bf442c5edc586cfaf7b6b6485c951a0a4",
+      "git_blob_sha": "f9cee689624e3c0c938d775832ac52307a6f549c",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/production/build_comparisons.py"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/controle/clips_technique.json",
+      "size_bytes": 2157,
+      "sha256": "71d9c8e0b9acc82fd94c8014c4f52d9e44df0a58db529d1b932222719ba3fff5",
+      "git_blob_sha": "014a78775fe7bb9065bfd13ec16d252e45230895",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/controle/clips_technique.json"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/controle/comparaisons_technique.json",
+      "size_bytes": 1746,
+      "sha256": "f493cbb97cb0e2c2595f0249fea393f09b46d7246b68069d92eb53a4f14447e9",
+      "git_blob_sha": "ada98ced40adc9e738bf73c01f751126265b4f45",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/controle/comparaisons_technique.json"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/controle/AVANT_bouche.jpg",
+      "size_bytes": 385275,
+      "sha256": "d80fd1d4e098df27d7fece4c6a1c56785dad6ddde5d6cbce3d20a09163ba6c9a",
+      "git_blob_sha": "5904c2639c055df7ba07eb906b3702cc361e93dd",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/controle/AVANT_bouche.jpg"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/controle/SEEDANCE_bouche.jpg",
+      "size_bytes": 449013,
+      "sha256": "547562e885c9ae0731d9baabcf40ed16bbbe61a16468c49541a92890b7630198",
+      "git_blob_sha": "351cff4e0ee72ef83fa2885117657b221e633880",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/controle/SEEDANCE_bouche.jpg"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/controle/MAGI2_bouche.jpg",
+      "size_bytes": 532370,
+      "sha256": "12721abf121c70e273a82bd4c4aaf81d04f4a14d5c4077412112d6efe3813de1",
+      "git_blob_sha": "c4e95be2803d6bae63e687e927fdf778c87bf11a",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/controle/MAGI2_bouche.jpg"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/livrables/ANGLE_MORT_MARVIN_S08_M2_ESSAI_V51.mp4",
+      "size_bytes": 658984,
+      "sha256": "42468cb5f2e2e9404d062ecb274ab4a675b110d0a74262bfc06adeea1ea29c9a",
+      "git_blob_sha": "7a7488f78e925d022732d1cbb9e1f9cdaaa3f6da",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/livrables/ANGLE_MORT_MARVIN_S08_M2_ESSAI_V51.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/livrables/ANGLE_MORT_MARVIN_AVANT_APRES_V51.mp4",
+      "size_bytes": 3248259,
+      "sha256": "19a79128198a43b1a8a416ef90d092b92cc9d3cec623619c07f98b3a32510e1f",
+      "git_blob_sha": "aa9d2302d00315177c4df7ac96147b2e40ed171c",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/livrables/ANGLE_MORT_MARVIN_AVANT_APRES_V51.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/livrables/ANGLE_MORT_COMPARAISON_SEEDANCE_MAGI2_V51.mp4",
+      "size_bytes": 2796638,
+      "sha256": "5d779699b5efc93bc036d1605b067952fa73cb16426a90f9391032dc9175e364",
+      "git_blob_sha": "df8b1705389bed5f3f00fc12e86774cddcd61554",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/livrables/ANGLE_MORT_COMPARAISON_SEEDANCE_MAGI2_V51.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/livrables/ANGLE_MORT_MARVIN_MAGI2_NON_RETENU_V51.mp4",
+      "size_bytes": 1835015,
+      "sha256": "22e3821cc8055e06e0632a4b61aee33fc6368d672da041d7f1b84896cd20a083",
+      "git_blob_sha": "ba33d2aa9daebaed427a34a40d74ef09bca08918",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/livrables/ANGLE_MORT_MARVIN_MAGI2_NON_RETENU_V51.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/livrables/ANGLE_MORT_CONTROLE_BOUCHE_CAMERAS_V51.xlsx",
+      "size_bytes": 18107,
+      "sha256": "315b9332aa5293bc9dd6ec50e604ed4dc8c3a9005a5e2d2d8405ad9d651c02c6",
+      "git_blob_sha": "71cace522dff4cd8a168708412a8a13ea49b622a",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/livrables/ANGLE_MORT_CONTROLE_BOUCHE_CAMERAS_V51.xlsx"
+    },
+    {
+      "path": "episodes/ep01/versions/v51/package/MANIFEST_SHA256.json",
+      "size_bytes": 3050,
+      "sha256": "bf09ae5235a1fe72832600550dab04b6716627f806130a5639603a50bb705dfc",
+      "git_blob_sha": "108cb73dc40073a0f3e60aa7d9414b515e712ed3",
+      "source": "outputs/ANGLE_MORT_MARVIN_V51_SOURCES_ET_CONTROLE.zip!/MANIFEST_SHA256.json"
+    },
+    {
+      "path": "episodes/ep01/versions/v49/package/LIRE_MOI_LIVRAISON_V49.md",
+      "size_bytes": 3810,
+      "sha256": "cf69775b81eecd5506bd1bb585ee80c28f68e65a0714e546c22327241773f1ff",
+      "git_blob_sha": "f44a6211a9b114fcf1fa595553e796487ca2bcd3",
+      "source": "sources/ANGLE_MORT_EP01_DOSSIER_LIVRAISON_V49.zip!/LIRE_MOI_LIVRAISON_V49.md"
+    },
+    {
+      "path": "episodes/ep01/versions/v49/package/ANGLE_MORT_EP01_LIVRAISONS_V49.xlsx",
+      "size_bytes": 10034,
+      "sha256": "65c53a5d21f40ef0d99c40f67882e542de81ec450830a6c936408759191679f5",
+      "git_blob_sha": "14128a8b70e5568160d62e879218e597c7586de1",
+      "source": "sources/ANGLE_MORT_EP01_DOSSIER_LIVRAISON_V49.zip!/ANGLE_MORT_EP01_LIVRAISONS_V49.xlsx"
+    },
+    {
+      "path": "episodes/ep01/versions/v49/package/ANGLE_MORT_EP01_FR_V49.srt",
+      "size_bytes": 765,
+      "sha256": "155828325c628f1643f15f76257acacaa425d6aeccbb83bc3c074f4cfa2e0182",
+      "git_blob_sha": "eedc7c56f4578b5742e83683a570591721e7da5e",
+      "source": "sources/ANGLE_MORT_EP01_DOSSIER_LIVRAISON_V49.zip!/ANGLE_MORT_EP01_FR_V49.srt"
+    },
+    {
+      "path": "episodes/ep01/versions/v49/package/delivery/v49_delivery_data.json",
+      "size_bytes": 8719,
+      "sha256": "4069a139f9cf58e190f70f3a7678a23ddecaaea30e69c19b944c4b976fc6e0cf",
+      "git_blob_sha": "29180821553681fcbed8ba9969d23badcec6a298",
+      "source": "sources/ANGLE_MORT_EP01_DOSSIER_LIVRAISON_V49.zip!/delivery/v49_delivery_data.json"
+    },
+    {
+      "path": "episodes/ep01/versions/v49/package/delivery/build_delivery_v49.mjs",
+      "size_bytes": 13110,
+      "sha256": "28bf00c6bd7478721e792cee14e81ae18453dd1463ffec951f99094d80d6357e",
+      "git_blob_sha": "e173b3444950c49c10e1321cf5aae96b9288b851",
+      "source": "sources/ANGLE_MORT_EP01_DOSSIER_LIVRAISON_V49.zip!/delivery/build_delivery_v49.mjs"
+    },
+    {
+      "path": "episodes/ep01/versions/v49/package/work/render_episode.py",
+      "size_bytes": 6142,
+      "sha256": "632aa499cfc4d9dbe7628d05e8515c5c1c5de4cadc8767d231c9b4200ede1f25",
+      "git_blob_sha": "a9cbd90eaf1704295b2e91b82b8fee48d32e6a99",
+      "source": "sources/ANGLE_MORT_EP01_DOSSIER_LIVRAISON_V49.zip!/work/render_episode.py"
+    },
+    {
+      "path": "episodes/ep01/versions/v49/package/work/vertical_edl.json",
+      "size_bytes": 2712,
+      "sha256": "357c60bbde0be9f671cae589f9d1de046f5b48eb960b15116fe118a698f483f5",
+      "git_blob_sha": "3c4072ed36bf646bcecc1828441448e46c2fc055",
+      "source": "sources/ANGLE_MORT_EP01_DOSSIER_LIVRAISON_V49.zip!/work/vertical_edl.json"
+    },
+    {
+      "path": "episodes/ep01/versions/v49/package/work/captions_vertical.ass",
+      "size_bytes": 1656,
+      "sha256": "85ede09927817717e6e0fcc64389573c8fdef65b4275935b61b17387d7981fb0",
+      "git_blob_sha": "77f0dc56e7a8ff55a37b723318bcbce0a25f2994",
+      "source": "sources/ANGLE_MORT_EP01_DOSSIER_LIVRAISON_V49.zip!/work/captions_vertical.ass"
+    },
+    {
+      "path": "episodes/ep01/versions/v49/package/qa/exports_probe.json",
+      "size_bytes": 9367,
+      "sha256": "af53c304d8c921e14f629076f4267c20f61aab196254d48ba541fd3775f6fd2f",
+      "git_blob_sha": "566479cf2466515f1ffd63149e0e4ce7bfded5b4",
+      "source": "sources/ANGLE_MORT_EP01_DOSSIER_LIVRAISON_V49.zip!/qa/exports_probe.json"
+    },
+    {
+      "path": "episodes/ep01/versions/v49/package/qa/audio_master_qa.json",
+      "size_bytes": 6089,
+      "sha256": "43516db13637434e262b0fe1460f079a8ad550534d8d38b337fb7df43ec02534",
+      "git_blob_sha": "ea03cb443d007fb79098069807c684e8c48a634d",
+      "source": "sources/ANGLE_MORT_EP01_DOSSIER_LIVRAISON_V49.zip!/qa/audio_master_qa.json"
+    },
+    {
+      "path": "episodes/ep01/versions/v49/package/qa/vertical_final_qa.json",
+      "size_bytes": 12042,
+      "sha256": "75079ac57d979c2493ca93251320b239350491d27fc94960cbcc71a766f7fade",
+      "git_blob_sha": "df427f4e3ec266988e3ffe5f6c13122a741298ab",
+      "source": "sources/ANGLE_MORT_EP01_DOSSIER_LIVRAISON_V49.zip!/qa/vertical_final_qa.json"
+    },
+    {
+      "path": "episodes/ep01/versions/v49/package/qa/remux_qa.json",
+      "size_bytes": 910,
+      "sha256": "6a2ae7f460000ca8bdc1dfe29b5c631c0762b50bd8246d800cd5b340a78ac5ea",
+      "git_blob_sha": "418d0ff87bb00dd7a6051f0538e698cb266e3fdf",
+      "source": "sources/ANGLE_MORT_EP01_DOSSIER_LIVRAISON_V49.zip!/qa/remux_qa.json"
+    }
+  ]
+}
