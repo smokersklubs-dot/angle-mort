@@ -18,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 MAX_GIT_FILE = 100 * 1024 * 1024
 ALLOWED_TARGET_ROOTS = {"assets", "episodes", "projects", "archives", "production", "docs", "web"}
-ALLOWED_SOURCE_HOSTS = {"d2ol7oe51mr4n9.cloudfront.net"}
+ALLOWED_SOURCE_HOSTS = {"d2ol7oe51mr4n9.cloudfront.net", "d8j0ntlcm91z4.cloudfront.net"}
 
 
 def safe_path(value: str, *, part: bool = False) -> Path:

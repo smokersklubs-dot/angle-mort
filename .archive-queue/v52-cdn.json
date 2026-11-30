@@ -1,0 +1,223 @@
+{
+  "schema_version": 2,
+  "batch_id": "v52-cdn-2026-11-30",
+  "files": [
+    {
+      "path": "episodes/ep01/versions/v52/raw/DYLAN_SEEDANCE_V52_RAW.mp4",
+      "size_bytes": 985075,
+      "sha256": "41be1402fa037894592a76b3bcf75feffb365b1697b3d5444b62325e8c12e9d7",
+      "git_blob_sha": "a70465ca463b4fb977448fd3bd4cc61e9d3180d8",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_004553_67004fba-8b31-4aff-bd20-e05139a5f0dc.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/raw/JI_SEEDANCE_V52_RAW.mp4",
+      "size_bytes": 2082722,
+      "sha256": "2e77450198a4b20960e767cf5afe2af596bc08844f956bf42741ec2de76b3c04",
+      "git_blob_sha": "2a51d93b35ab7c0f41a469604e72a6234073457b",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_004631_c6d0f007-fdc1-4753-a0d2-2dfa72f35c1a.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/raw/P01_HD_MASTER_V52_RAW.mp4",
+      "size_bytes": 2370490,
+      "sha256": "809e62d9708ebb06da0d603e2bbab00045b76631af3ad91ad355113410c01e81",
+      "git_blob_sha": "6b761bba2682070fcb7e32512a535acfe758644f",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_012743_6e2cef37-0b9d-40e8-a43e-5779f39e9f4a.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/raw/P01_SEEDANCE_V52_RAW.mp4",
+      "size_bytes": 1977230,
+      "sha256": "6d6f2440fb6fcdea827aba7d20590b4d22e0e39682d3d5d204f756a10602525e",
+      "git_blob_sha": "1b176ddefd3ca066cda9306d225d08db618bcb69",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_001512_7c2104fe-d685-47b3-9111-7018a409e48d.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/raw/P03_SEEDANCE_V52_RAW.mp4",
+      "size_bytes": 619767,
+      "sha256": "036317e95d3f0f8301946d463ddd8a038015b08db8ec8ddf0e5c70e03bb5bb44",
+      "git_blob_sha": "3671177197cf41e57859a8795d1a38186a9c8a2d",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_001513_21a2a492-93f6-4c3e-9154-27b4c2401c39.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/raw/P04_SEEDANCE_V52_RAW.mp4",
+      "size_bytes": 662255,
+      "sha256": "5b742eb0ffad78beaaedc0d5740c786cc9e4555c5c273ff2dc1e72cff5e43cfa",
+      "git_blob_sha": "98d036cbcbf224f49d632e4b2b15badd6aeea908",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_001512_49c7af4a-af7f-47e0-9b8a-28c28ebec617.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/raw/P05_SEEDANCE_V52_RAW.mp4",
+      "size_bytes": 777399,
+      "sha256": "ee5335da7b1427e4bd6e760382b93438b1596135b3e4b307abffb8af7c660ae8",
+      "git_blob_sha": "16e9b2e1e28810d2c88da6441ba48d1f4ca824b2",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_001514_3ec16b03-04ee-485c-ba57-105a7822bdf7.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/raw/P06_HD_MASTER_V52_RAW.mp4",
+      "size_bytes": 731910,
+      "sha256": "ffb39e9fad07064d5a163fcbf5c4701895c9450fd638009fc34f5f654dbebdbb",
+      "git_blob_sha": "8519c2e55c8332987df541ea5d71c15586c4bd67",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_011857_d985300c-7ada-425f-b620-6779f95c2bb4.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/raw/P06_SEEDANCE_V52_RAW.mp4",
+      "size_bytes": 513065,
+      "sha256": "89ec712aa8214155288af4d1361e0304b2d092d1dd995641f89b8ba6d16a2923",
+      "git_blob_sha": "786d44ba1915a677f0eadf0150b841a9a1a4c78a",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_001513_c76781b7-e2cc-4a45-8a77-a60c3315be5d.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/raw/P07_SEEDANCE_V52_RAW.mp4",
+      "size_bytes": 890976,
+      "sha256": "d900925190ee124a524c2a8f2220e90bd43867d4bf3af7dccc9d8eb1ad2fa9b9",
+      "git_blob_sha": "2fd8e145bc9cb6c6cc67e52a0ea66987d1d76004",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_001512_6ad5b056-6309-4031-9b32-ce11e84cbac8.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/raw/P08_SEEDANCE_V52_RAW.mp4",
+      "size_bytes": 2080889,
+      "sha256": "f214aa8352c667d2c5a0929f8ae5982048dbd287f968597ac25ee63f99f6a08b",
+      "git_blob_sha": "8c253abc9b9edaf4ed5100a8a0388d8593b47e66",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_001517_63cd277c-bde0-43b9-ad79-a52383687b09.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/remapped/DYLAN_REMAP_V52.mp4",
+      "size_bytes": 1767660,
+      "sha256": "14fd4f3cbc27d68890ec99c1f90ddf343954bd1e484ca8dcc55212a4a509b5f2",
+      "git_blob_sha": "aa86afd85ac8c1c68bb52d6a2db26f6f9dbe5d5e",
+      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/5b73324c-3adb-49d6-9488-aa4d0513724b.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/remapped/JI_REMAP_V52.mp4",
+      "size_bytes": 3329987,
+      "sha256": "c4c6a854e88c4fa733b521d1674ffac410e7c2e2481c338a6623b3643e3eab3c",
+      "git_blob_sha": "b558c554bdab4f9b743c497cfc708ff6e78526b9",
+      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/3980d918-7d53-49ef-b5d1-9366bf618785.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/remapped/P01_REMAP_V52.mp4",
+      "size_bytes": 2898435,
+      "sha256": "87a7c33c42550a6e5f0a7580da906aac3e900fbabf51e863758884459645369b",
+      "git_blob_sha": "2f055964e71b4a4e0795b31a3e3242d4012fa4db",
+      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/46ffd64e-aec6-4d8b-a870-0662fb3ae19d.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/remapped/P03_REMAP_V52.mp4",
+      "size_bytes": 900228,
+      "sha256": "fe6750f49e15a9b70e510699a5e05483f331c59252e060eeaa59e3d7ca307d65",
+      "git_blob_sha": "ed0c283b24d030556c1ca59449c1da14f4ee0ce7",
+      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/e8b73122-afc7-45ea-a9d6-c1139a096843.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/remapped/P05_REMAP_V52.mp4",
+      "size_bytes": 1177996,
+      "sha256": "21bb38d0f61b1641f78326fb266c62e8a51c4ce10b53df2aa240f6ebe42ddce9",
+      "git_blob_sha": "c6d6b82d571a30a1cb96c1f81323eb5549fecd9c",
+      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/ef714c63-fdfb-4afc-8217-c3913b08349c.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/remapped/P07_REMAP_V52.mp4",
+      "size_bytes": 1451761,
+      "sha256": "4ed42d990748b3900bdb1c66b19c9168bed2c5c9dbf7f612caae426d662be122",
+      "git_blob_sha": "ed2baf8e302eaae21983891d5bc574bcd26fc155",
+      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/0a2c5f57-3fc0-493e-beaf-73a3e3a76edd.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/remapped/P08_REMAP_V52.mp4",
+      "size_bytes": 3202644,
+      "sha256": "c5d5607fd3035d1a4dd955de30683273da912457983d868b57ccab721e3cd614",
+      "git_blob_sha": "1fa457abf4dbd0c18aa2a3a69558d376b7d6938c",
+      "source_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/11dfc57c-d3be-42dc-a908-a2e4e982ee8a.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/synced/DYLAN_ALIGNED_SYNC_V52.mp4",
+      "size_bytes": 8436826,
+      "sha256": "846c1a23eafff536be6f8cac8c7810be6079fc549cf06abc9fa63ffc159a052b",
+      "git_blob_sha": "9ac6cc38057ffd63f545e41eac41f13accf03534",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_012515_7ff8e3bf-6e86-4cbd-8c76-bb567bba2421.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/synced/DYLAN_SYNC_V52.mp4",
+      "size_bytes": 7320158,
+      "sha256": "669c29c5ee9fe8cb6c28654582e9fae4501a9dea723ad30438560c7a123c63f7",
+      "git_blob_sha": "ad6c76de1452dbf6b163dcfcddb8247a41c9a65f",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_005620_b70ccea9-6dc4-4f88-9ad9-d2cc8b6acc9d.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/synced/JI_ALIGNED_SYNC_V52.mp4",
+      "size_bytes": 11515555,
+      "sha256": "ed7d503b9cf6800e2ce2238f23bb02437f77a634cec78f69e2c97f54c1e15643",
+      "git_blob_sha": "5ec65c94beae1a46a32521e6082d349e2076a4a4",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_012515_c3dde622-8f2e-4eb6-9bd9-b4dad8e7157d.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/synced/JI_SYNC_V52.mp4",
+      "size_bytes": 10968773,
+      "sha256": "e960cca63e5e25aa4cfba1d1ea2660feaca676ca7c9c7d5abc4b07b1bbf89c1c",
+      "git_blob_sha": "a4ae79f811b479a67538284c3f4ff4cbd7064e55",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_005620_7027b811-3771-4486-b708-8b791e0021ad.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/synced/P01_ALIGNED_SYNC_V52.mp4",
+      "size_bytes": 9740140,
+      "sha256": "4399ca03c3fe1b950b38f97cd9ef09faabc5a127cd99a8a1fd85d70f81f3ec9c",
+      "git_blob_sha": "680c3cbb773b4c52bdb59fe32bf1b7ce6704bcd0",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_010721_5e68934a-0c74-429a-a996-74915210209f.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/synced/P03_ALIGNED_SYNC_V52.mp4",
+      "size_bytes": 3691809,
+      "sha256": "564129de15e1c0a05832711655604099c3d54bab54b8dd5ef51977d45d3eb13a",
+      "git_blob_sha": "0b20828c7d0c9db996120f1f79674303ff0f314a",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_010721_d0a3cb07-40c0-49e4-9e73-bfaaf412b7ba.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/synced/P03_SYNC_BBOX_V52.mp4",
+      "size_bytes": 3446553,
+      "sha256": "f7ee5f0491afcf03251b105a690208e75506877394d23e64068442caaa70afd0",
+      "git_blob_sha": "ac05ee2ebfef8221276fbda41d0cbc11220ab135",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_005414_fb9ccd39-c27c-4cc5-8407-22633d187fb4.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/synced/P03_SYNC_V52.mp4",
+      "size_bytes": 3316973,
+      "sha256": "7c34b58aa44ed40b5556c9f37cf3fbbfc90d7c554236c3aefccf9b9015dc3717",
+      "git_blob_sha": "2482a9e4ab547eb74708209e3d7ac3bbf73a5586",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_004444_14a45630-f0f8-4c8b-9486-5d7cab9501a2.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/synced/P04_SYNC_V52.mp4",
+      "size_bytes": 3247123,
+      "sha256": "25fa2aa125ea2c0ed44f7b960ddf323acfdd4aaae9772af52f08bb8648544171",
+      "git_blob_sha": "ff6e5aff8b165945e67bdf45af7de1954dc9ea38",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_005619_ef2960eb-1d27-4527-a533-1ab3b544d00c.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/synced/P05_ALIGNED_SYNC_V52.mp4",
+      "size_bytes": 4816851,
+      "sha256": "323428695c596002585f97aa99eab06f339cd5ec0cd46cfc17483bc31a075607",
+      "git_blob_sha": "8348e4a074471fce22b3304e09d3b5023898b741",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_010722_e02daf24-e88f-4744-b55f-19a4a15a016c.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/synced/P06_SYNC_V52.mp4",
+      "size_bytes": 2915683,
+      "sha256": "aca69cd05cc4931c15b9aff3881d33a6eaeff289860653b457f69afe754fc496",
+      "git_blob_sha": "a71b5ff66e69afa7549d3cefea31471a7952e85d",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_004444_6d085d5b-b416-4939-8b06-89daf615dbdb.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/synced/P07_ALIGNED_SYNC_V52.mp4",
+      "size_bytes": 5931800,
+      "sha256": "5c0508199fbf52d35d2c9fdd8101a61fcf64d40613a010a74c7ad7eed5762cd3",
+      "git_blob_sha": "6a345f1819fcf975db4e923c78c04e9aad94fffb",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_010721_891ca3a0-a18d-48b7-8622-6a17c9e7b3de.mp4"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/synced/P08_ALIGNED_SYNC_V52.mp4",
+      "size_bytes": 10431775,
+      "sha256": "44e8a506c9e2cd0cd2c6562dfe08599dba9b3a0ca071bf840f392c7e31f98097",
+      "git_blob_sha": "cdda604eaa1781a2718cb717f1990ed9fc35125a",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261130_010720_e69533b8-bb34-4dce-a73d-6647a73793db.mp4"
+    }
+  ]
+}
