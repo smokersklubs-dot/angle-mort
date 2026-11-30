@@ -4,6 +4,8 @@ Les fichiers conservés dans le dépôt sont les médias originaux, avec leur ta
 
 Le schéma 2 accepte les blocs bruts ou compressés en gzip sans perte, ainsi que les URL publiques du CDN Higgsfield déjà présentes dans les dossiers du film. Le téléchargeur refuse les URL avec paramètres, identifiants ou domaines inconnus. Chaque média est contrôlé contre son empreinte locale avant d’être ajouté au dépôt.
 
+Pour le lot historique, un bundle `tar.xz` dédoublonné transporte un exemplaire de chaque contenu restant. Le script vérifie le bundle, chaque membre et chaque alias avant de créer les fichiers Git ordinaires. Les médias déjà présents dans un ZIP source sont extraits de ce ZIP avec comparaison exacte de taille et de SHA256 ; aucun média final n’est réencodé.
+
 Les fichiers de moins de 100 MiB deviennent des fichiers Git ordinaires. Les chemins historiques identiques partagent le même objet Git. Les chemins d’alias restent présents pour préserver les liens relatifs des projets.
 
 L’archive multipiste V47 originale dépasse 100 MiB : sa destination est une pièce native de la release `archive-sources-2026-11-30`, avec vérification du SHA256 de la pièce téléversée. Ses membres ont leur emplacement dans le dépôt sous `episodes/ep01/source_v47/`. Aucun pointeur LFS ne remplace un média. Le rapport de restauration confirme les transferts effectivement terminés.
