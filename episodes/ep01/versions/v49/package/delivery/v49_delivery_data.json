@@ -1,0 +1,264 @@
+{
+  "date": "2026-11-29",
+  "version": "V49",
+  "source": {
+    "name": "ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+    "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/fae40574-6bda-4fa7-9a1c-647d6d3e16b0.mp4",
+    "bible_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-058bd78d620c81919a05e1957fe2e377_66126816b5c081919fbe393f02f5c765&account_id=personal",
+    "timeline_reference": "Bible V48, V47_01_TIMELINE et V47_02_DIALOGUES",
+    "dialogues_reference": "Bible V48. Marvin S08 et S09 : transcription de la piste source contrôlée en V49."
+  },
+  "voices": {
+    "carla_delivered": "Voix existante de V48 conservée",
+    "carla_studio_status": "Non intégrée",
+    "carla_studio_reason": "Conversion speech-to-speech bloquée HTTP 402 : forfait HeyGen payant requis via OAuth",
+    "other_voices": "Dylan, Ji et Marvin : prises existantes conservées"
+  },
+  "exports": [
+    {
+      "platform": "YouTube",
+      "filename": "ANGLE_MORT_EP01_YOUTUBE_16x9_V49.mp4",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-55a8180639cc81919bc0d51a0f51b0da_66126816b5c081919fbe393f02f5c765&account_id=personal",
+      "status": "Export terminé — contrôles techniques validés",
+      "target_aspect": "16:9",
+      "target_duration_seconds": 150,
+      "width": 1280,
+      "height": 720,
+      "duration_seconds": 150.0,
+      "frame_count": 3600,
+      "fps": 24,
+      "video_codec": "H264",
+      "audio_codec": "AAC",
+      "audio_sample_rate_hz": 48000,
+      "audio_channels": 2,
+      "language": "Français",
+      "subtitles": "Piste optionnelle de 11 sous-titres. Fichier SRT fourni.",
+      "loudness_lufs_i": -15.98,
+      "true_peak_dbtp": -1.26,
+      "loudness_range_lu": 8.5,
+      "file_size_bytes": 29400967,
+      "decode_status": "Décodage complet sans erreur",
+      "audio_integrity": "11 répliques et fin alignées avec V48 : aucun décalage mesuré (résolution 0,125 ms). Aucun trou temporel.",
+      "framing": "16:9 d’origine conservé. Flux H.264 identique à V48, contrôlé par empreinte et horodatages.",
+      "qa": {
+        "frames_checked": 4,
+        "times_checked_seconds": [
+          0.5,
+          127.3,
+          127.7,
+          128.3
+        ],
+        "image_findings": "Quatre repères source examinés ; vidéo livrée identique à V48 par empreinte H.264. Aucun nouveau cadrage.",
+        "lipsync_status": "Validation artistique restante ; le contrôle technique ne certifie pas les lèvres.",
+        "grillz_status": "Validation de continuité artistique restante."
+      },
+      "library_file_id": "libfile_fde3_f-55a8180639cc81919bc0d51a0f51b0da_66126816b5c081919fbe393f02f5c765"
+    },
+    {
+      "platform": "TikTok",
+      "filename": "ANGLE_MORT_EP01_TIKTOK_9x16_V49.mp4",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-6cec58cf5c0c819194c222a388015434_66126816b5c081919fbe393f02f5c765&account_id=personal",
+      "status": "Export terminé — contrôles techniques validés",
+      "target_aspect": "9:16 plein écran",
+      "target_duration_seconds": 150,
+      "width": 1080,
+      "height": 1920,
+      "duration_seconds": 150.0,
+      "frame_count": 3600,
+      "fps": 24,
+      "video_codec": "H264",
+      "audio_codec": "AAC",
+      "audio_sample_rate_hz": 48000,
+      "audio_channels": 2,
+      "language": "Français",
+      "subtitles": "12 sous-titres incrustés pour 11 répliques (une réplique scindée).",
+      "loudness_lufs_i": -15.98,
+      "true_peak_dbtp": -1.26,
+      "loudness_range_lu": 8.5,
+      "file_size_bytes": 74244323,
+      "decode_status": "Décodage complet sans erreur",
+      "audio_integrity": "11 répliques et fin alignées avec V48 : aucun décalage mesuré (résolution 0,125 ms). Aucun trou temporel.",
+      "framing": "Plein écran 9:16. 38 segments de recadrage et suivi horizontal, source 720p agrandie en 1080×1920.",
+      "qa": {
+        "frames_checked": 18,
+        "times_checked_seconds": [
+          1,
+          28.5,
+          44.5,
+          62.5,
+          77,
+          87,
+          102.7,
+          104.1,
+          107.5,
+          111.3,
+          113.7,
+          119,
+          124,
+          127.7,
+          131,
+          140,
+          142.4,
+          148
+        ],
+        "image_findings": "18 images de l’export examinées. 12 sous-titres lisibles ; yeux et bouches conservés sur cet échantillon. Pas de bandes ajoutées. EDL préparé sur 114 repères source.",
+        "lipsync_status": "Validation artistique restante ; le contrôle technique ne certifie pas les lèvres.",
+        "grillz_status": "Validation de continuité artistique restante."
+      },
+      "library_file_id": "libfile_fde3_f-6cec58cf5c0c819194c222a388015434_66126816b5c081919fbe393f02f5c765"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 12,
+      "action": "Station",
+      "framing_9_16": "Station centrée. Cadrage fixe."
+    },
+    {
+      "id": "S02",
+      "start": 12,
+      "end": 26,
+      "action": "Automobilistes",
+      "framing_9_16": "Suivi du mouvement des automobilistes."
+    },
+    {
+      "id": "S03",
+      "start": 26,
+      "end": 39,
+      "action": "Jauge de l’utilitaire",
+      "framing_9_16": "Jauge, puis Dylan à droite."
+    },
+    {
+      "id": "S04",
+      "start": 39,
+      "end": 56,
+      "action": "Dylan",
+      "framing_9_16": "Suivi de Dylan, puis insert de la main et de la montre."
+    },
+    {
+      "id": "S05",
+      "start": 56,
+      "end": 73,
+      "action": "Ji au volant",
+      "framing_9_16": "Ji à gauche. Le cadre suit le rapprochement."
+    },
+    {
+      "id": "S06",
+      "start": 73,
+      "end": 83,
+      "action": "Téléphone de Ji",
+      "framing_9_16": "Cadrage du téléphone avec un léger suivi horizontal."
+    },
+    {
+      "id": "S07",
+      "start": 83,
+      "end": 98,
+      "action": "Carla devant l’épicerie",
+      "framing_9_16": "Carla suivie pendant son entrée et ses déplacements."
+    },
+    {
+      "id": "S08",
+      "start": 98,
+      "end": 117,
+      "action": "Marvin et Carla",
+      "framing_9_16": "Champs et contrechamps dédiés à Marvin et Carla."
+    },
+    {
+      "id": "S09",
+      "start": 117,
+      "end": 134,
+      "action": "Le désaccord",
+      "framing_9_16": "Champs et contrechamps dédiés. Recentrage sur le personnage qui parle."
+    },
+    {
+      "id": "S10",
+      "start": 134,
+      "end": 150,
+      "action": "Il sait déjà",
+      "framing_9_16": "Carla pendant sa réplique, puis réaction de Marvin."
+    }
+  ],
+  "dialogues": [
+    {
+      "scene": "S04",
+      "speaker": "Dylan",
+      "start": 43.8,
+      "end": 45.56,
+      "text": "On va pas faire le port avec ça."
+    },
+    {
+      "scene": "S05",
+      "speaker": "Ji",
+      "start": 61.3,
+      "end": 64.1877,
+      "text": "Si on tourne pour rien, on finit à pied."
+    },
+    {
+      "scene": "S08",
+      "speaker": "Marvin",
+      "start": 101.35,
+      "end": 104.85,
+      "text": "Carla, dis-moi que t’as du nouveau. Ça passe ou pas ?"
+    },
+    {
+      "scene": "S08",
+      "speaker": "Carla",
+      "start": 105.9,
+      "end": 109.55,
+      "text": "Non. Derrière l’épicerie, c’est bloqué."
+    },
+    {
+      "scene": "S08",
+      "speaker": "Marvin",
+      "start": 110.55,
+      "end": 112.3,
+      "text": "Même par les petites rues ?"
+    },
+    {
+      "scene": "S08",
+      "speaker": "Carla",
+      "start": 113.1,
+      "end": 114.35,
+      "text": "Faut voir."
+    },
+    {
+      "scene": "S09",
+      "speaker": "Marvin",
+      "start": 117.8,
+      "end": 120.85,
+      "text": "On coupe par les petites rues. On peut pas rester là."
+    },
+    {
+      "scene": "S09",
+      "speaker": "Carla",
+      "start": 122.25,
+      "end": 125.35,
+      "text": "Tu vois le barrage ? Ils nous attendent au tournant."
+    },
+    {
+      "scene": "S09",
+      "speaker": "Marvin",
+      "start": 126.9,
+      "end": 128.85,
+      "text": "Alors tu proposes quoi ?"
+    },
+    {
+      "scene": "S09",
+      "speaker": "Carla",
+      "start": 129.7,
+      "end": 132.35,
+      "text": "De réfléchir avant de foncer."
+    },
+    {
+      "scene": "S10",
+      "speaker": "Carla",
+      "start": 139.321,
+      "end": 140.7316,
+      "text": "Il sait déjà."
+    }
+  ],
+  "export_notes": "S01 à S10, 150 secondes. Visages et images existants conservés. Aucun nouveau rig ni whitebox. Retouche Marvin D retrouvée mais non intégrée : sa cadence ne suit pas exactement les coupes.",
+  "subtitle_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-89e444e5d54c8191b29f719e0593b528_66126816b5c081919fbe393f02f5c765&account_id=personal"
+}

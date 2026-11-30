@@ -1,0 +1,339 @@
+{
+  "file": "/workspace/scratch/7cb5457c53e6/angle_mort/outputs/ANGLE_MORT_EP01_TIKTOK_9x16_V49.mp4",
+  "verdict": "PASS_FOR_EXPORT_GEOMETRY_AND_SAMPLED_VISUAL_FRAMING",
+  "blocking_issues": [],
+  "technical": {
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "width": 1080,
+    "height": 1920,
+    "sample_aspect_ratio": "1:1",
+    "display_aspect_ratio": "9:16",
+    "fps": 24,
+    "frames": 3600,
+    "video_duration_seconds": 150,
+    "audio_codec": "aac",
+    "audio_duration_seconds": 150,
+    "audio_sample_rate_hz": 48000,
+    "audio_channels": 2,
+    "file_size_bytes": 74241576
+  },
+  "scope": {
+    "final_export_inspected": true,
+    "sample_count": 18,
+    "captioned_samples": 12,
+    "method": "18 exact decoded frames extracted; all image dimensions checked; all 18 images viewed in three six-frame contact sheets. Container and streams inspected with ffprobe.",
+    "contact_sheets": [
+      "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/contact_1.jpg",
+      "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/contact_2.jpg",
+      "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/contact_3.jpg"
+    ]
+  },
+  "checks": {
+    "all_sample_images_1080x1920": true,
+    "all_sampled_captions_entirely_visible": true,
+    "all_sampled_captions_legible": true,
+    "no_accidental_eye_or_mouth_crop_on_sampled_portraits": true,
+    "no_added_bars_or_pillarboxing_observed_on_samples": true,
+    "full_150_second_episode_preserved_by_frame_count": true,
+    "video_audio_start_and_duration_match": true
+  },
+  "samples": [
+    {
+      "seconds": 1,
+      "frame": 24,
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/frame_01.jpg",
+      "actual_timestamp_seconds": 1.0,
+      "scene": "S01_station",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "visually_reviewed": true,
+      "crop_status": "pass_sample",
+      "caption": null,
+      "caption_status": "not_present_expected",
+      "notes": "Plan extérieur plein cadre ; station et silhouettes lisibles."
+    },
+    {
+      "seconds": 28.5,
+      "frame": 684,
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/frame_02.jpg",
+      "actual_timestamp_seconds": 28.5,
+      "scene": "S03_jauge",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "visually_reviewed": true,
+      "crop_status": "pass_sample",
+      "caption": null,
+      "caption_status": "not_present_expected",
+      "notes": "Insert jauge et témoin visibles ; exposition sombre issue du plan source."
+    },
+    {
+      "seconds": 44.5,
+      "frame": 1068,
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/frame_03.jpg",
+      "actual_timestamp_seconds": 44.5,
+      "scene": "S04_dylan",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "visually_reviewed": true,
+      "crop_status": "pass_sample",
+      "caption": "On va pas faire le port avec ça.",
+      "caption_status": "fully_visible_and_legible",
+      "notes": "Profil, œil, nez et bouche dans le cadre ; phrase entière visible."
+    },
+    {
+      "seconds": 62.5,
+      "frame": 1500,
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/frame_04.jpg",
+      "actual_timestamp_seconds": 62.5,
+      "scene": "S05_ji",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "visually_reviewed": true,
+      "crop_status": "pass_sample",
+      "caption": "Si on tourne pour rien,\non finit à pied.",
+      "caption_status": "fully_visible_and_legible",
+      "notes": "Très gros plan de profil ; œil derrière les lunettes et bouche conservés ; deux lignes lisibles."
+    },
+    {
+      "seconds": 77,
+      "frame": 1848,
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/frame_05.jpg",
+      "actual_timestamp_seconds": 77.0,
+      "scene": "S06_telephone",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "visually_reviewed": true,
+      "crop_status": "pass_sample",
+      "caption": null,
+      "caption_status": "not_present_expected",
+      "notes": "Téléphone cadré au centre, insert conservé."
+    },
+    {
+      "seconds": 87,
+      "frame": 2088,
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/frame_06.jpg",
+      "actual_timestamp_seconds": 87.0,
+      "scene": "S07_carla_epicerie",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "visually_reviewed": true,
+      "crop_status": "pass_sample",
+      "caption": null,
+      "caption_status": "not_present_expected",
+      "notes": "Carla visible devant le décor, corps et visage dans le cadre."
+    },
+    {
+      "seconds": 102.7,
+      "frame": 2465,
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/frame_07.jpg",
+      "actual_timestamp_seconds": 102.70833333333333,
+      "scene": "S08_marvin",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "visually_reviewed": true,
+      "crop_status": "pass_sample",
+      "caption": "Carla, dis-moi\nque t’as du nouveau.",
+      "caption_status": "fully_visible_and_legible",
+      "notes": "Marvin cadré ; deux lignes lisibles sans toucher les bords."
+    },
+    {
+      "seconds": 104.1,
+      "frame": 2498,
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/frame_08.jpg",
+      "actual_timestamp_seconds": 104.08333333333333,
+      "scene": "S08_marvin",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "visually_reviewed": true,
+      "crop_status": "pass_sample",
+      "caption": "Ça passe ou pas ?",
+      "caption_status": "fully_visible_and_legible",
+      "notes": "Marvin cadré ; phrase entièrement visible."
+    },
+    {
+      "seconds": 107.5,
+      "frame": 2580,
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/frame_09.jpg",
+      "actual_timestamp_seconds": 107.5,
+      "scene": "S08_carla",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "visually_reviewed": true,
+      "crop_status": "pass_sample",
+      "caption": "Non. Derrière l’épicerie,\nc’est bloqué.",
+      "caption_status": "fully_visible_and_legible",
+      "notes": "Carla cadrée, yeux et bouche visibles ; deux lignes lisibles."
+    },
+    {
+      "seconds": 111.3,
+      "frame": 2671,
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/frame_10.jpg",
+      "actual_timestamp_seconds": 111.29166666666667,
+      "scene": "S08_marvin",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "visually_reviewed": true,
+      "crop_status": "pass_sample",
+      "caption": "Même par les petites rues ?",
+      "caption_status": "fully_visible_and_legible",
+      "notes": "Yeux et bouche de Marvin visibles ; phrase entière, grillz visibles sans jugement de continuité."
+    },
+    {
+      "seconds": 113.7,
+      "frame": 2729,
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/frame_11.jpg",
+      "actual_timestamp_seconds": 113.70833333333333,
+      "scene": "S08_carla",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "visually_reviewed": true,
+      "crop_status": "pass_sample",
+      "caption": "Faut voir.",
+      "caption_status": "fully_visible_and_legible",
+      "notes": "Carla cadrée, yeux et bouche visibles ; phrase entière."
+    },
+    {
+      "seconds": 119,
+      "frame": 2856,
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/frame_12.jpg",
+      "actual_timestamp_seconds": 119.0,
+      "scene": "S09_marvin",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "visually_reviewed": true,
+      "crop_status": "pass_sample",
+      "caption": "On coupe par les petites rues.\nOn peut pas rester là.",
+      "caption_status": "fully_visible_and_legible",
+      "notes": "Profil de Marvin dans le cadre, deux lignes lisibles."
+    },
+    {
+      "seconds": 124,
+      "frame": 2976,
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/frame_13.jpg",
+      "actual_timestamp_seconds": 124.0,
+      "scene": "S09_carla",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "visually_reviewed": true,
+      "crop_status": "pass_sample",
+      "caption": "Tu vois le barrage ?\nIls nous attendent au tournant.",
+      "caption_status": "fully_visible_and_legible",
+      "notes": "Carla cadrée, deux lignes lisibles."
+    },
+    {
+      "seconds": 127.7,
+      "frame": 3065,
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/frame_14.jpg",
+      "actual_timestamp_seconds": 127.70833333333333,
+      "scene": "S09_marvin",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "visually_reviewed": true,
+      "crop_status": "pass_sample",
+      "caption": "Alors tu proposes quoi ?",
+      "caption_status": "fully_visible_and_legible",
+      "notes": "Visage et bouche de Marvin dans le cadre ; phrase entière."
+    },
+    {
+      "seconds": 131,
+      "frame": 3144,
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/frame_15.jpg",
+      "actual_timestamp_seconds": 131.0,
+      "scene": "S09_carla",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "visually_reviewed": true,
+      "crop_status": "pass_sample",
+      "caption": "De réfléchir avant de foncer.",
+      "caption_status": "fully_visible_and_legible",
+      "notes": "Très gros plan de Carla ; yeux et bouche conservés, haut du crâne hors cadre selon le cadrage source ; phrase entière lisible."
+    },
+    {
+      "seconds": 140,
+      "frame": 3360,
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/frame_16.jpg",
+      "actual_timestamp_seconds": 140.0,
+      "scene": "S10_carla",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "visually_reviewed": true,
+      "crop_status": "pass_sample",
+      "caption": "Il sait déjà.",
+      "caption_status": "fully_visible_and_legible",
+      "notes": "Carla en profil au moment de la révélation ; phrase entière lisible."
+    },
+    {
+      "seconds": 142.4,
+      "frame": 3418,
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/frame_17.jpg",
+      "actual_timestamp_seconds": 142.41666666666666,
+      "scene": "S10_marvin_reaction",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "visually_reviewed": true,
+      "crop_status": "pass_sample",
+      "caption": null,
+      "caption_status": "not_present_expected",
+      "notes": "Réaction de Marvin cadrée ; yeux et bouche visibles."
+    },
+    {
+      "seconds": 148,
+      "frame": 3552,
+      "path": "/workspace/scratch/7cb5457c53e6/angle_mort/work/vertical_final_frames/frame_18.jpg",
+      "actual_timestamp_seconds": 148.0,
+      "scene": "S10_marvin_fin",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "visually_reviewed": true,
+      "crop_status": "pass_sample",
+      "caption": null,
+      "caption_status": "not_present_expected",
+      "notes": "Gros plan final de Marvin ; profil et bouche conservés."
+    }
+  ],
+  "limits": [
+    "Visual verification is an 18-frame sample, not continuous playback or a guarantee for every frame.",
+    "Caption legibility and presence checked spatially; exact subtitle timing relative to spoken audio is outside this review.",
+    "Exact lipsync, voice identity, mouth anatomy and grillz continuity are not certified by this still-frame inspection.",
+    "The 1080×1920 export is upscaled from a 404×720 crop of the existing 1280×720 source; it does not contain native 1080-pixel-wide image detail.",
+    "Pre-existing tight close-ups and source darkness remain; sampled eyes and mouths remain inside the visible area.",
+    "Platform UI overlays were not simulated; burned subtitles were checked inside the exported image."
+  ]
+}

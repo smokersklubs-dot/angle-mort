@@ -1,0 +1,60 @@
+{
+  "generation_status": "DEUX GÉNÉRATIONS TERMINÉES",
+  "verdict": "SEEDANCE RETENU POUR L’ESSAI",
+  "summary": "Meilleur candidat sur les images contrôlées. Synchronisme phonétique à apprécier avec la voix originale. Essai non intégré au film.",
+  "seedance_status": "TERMINÉ — MEILLEUR CANDIDAT",
+  "magi_status": "TERMINÉ — NON RETENU",
+  "comparison_verdict": "SEEDANCE RETENU · MAGI-2 NON RETENU",
+  "comparison_note": "MAGI-2 coûte moins cher mais n’offre pas un rendu comparable sur cet essai : grillz jaune/blanc trop lumineux et contours appliqués. Un essai par modèle.",
+  "seedance_file": "ANGLE_MORT_MARVIN_S08_M2_ESSAI_V51.mp4",
+  "magi_file": "ANGLE_MORT_MARVIN_MAGI2_NON_RETENU_V51.mp4",
+  "seedance_note": "2,5 s utiles, 60 images, 1280×720 à 24 i/s. Mix original V49. Lèvres fermées au repos, plusieurs fermetures pendant la phrase, fermeture complète vers 2,083 s.",
+  "magi_note": "Grillz trop lumineux et contours appliqués vers 1,20–1,32 s et 1,52–2,08 s. Export 1920×1080, 24 i/s issu de 25 i/s, sans changement des 2,5 s. Non retenu.",
+  "checks": [
+    {
+      "status": "CONTRÔLÉ SUR IMAGES",
+      "note": "Seedance : lèvres fermées au repos avant la phrase.",
+      "source": "Contrôle V51 · images de l’essai"
+    },
+    {
+      "status": "MEILLEUR CANDIDAT",
+      "note": "Seedance : lèvres mobiles et plusieurs fermetures pendant la phrase. Synchronisme phonétique à apprécier avec le son.",
+      "source": "Contrôle V51 · images de l’essai"
+    },
+    {
+      "status": "AMÉLIORATION OBSERVÉE",
+      "note": "Les fermetures masquent les grillz. La liaison précise de la rangée inférieure à la mâchoire reste à apprécier en lecture.",
+      "source": "Contrôle V51 · images de l’essai"
+    },
+    {
+      "status": "CONTRÔLÉ SUR IMAGES",
+      "note": "Seedance : fermeture complète observée vers 2,083 s dans l’extrait.",
+      "source": "Contrôle V51 · image vers +2,083 s"
+    },
+    {
+      "status": "COHÉRENT AVEC LA PRISE",
+      "note": "Visage cohérent avec la prise source actuelle. Comparaison à un MASTER récent indépendant non attestée par les classeurs.",
+      "source": "V48 · image à 110,875 s / essai V51"
+    },
+    {
+      "status": "CADRE COHÉRENT",
+      "note": "Cadre stable et cohérent avec l’image source. Le raccord complet avec Carla reste à contrôler lors de la reprise du bloc final.",
+      "source": "Contrôle V51 · image source et essai"
+    },
+    {
+      "status": "À APPRÉCIER AVEC LE SON",
+      "note": "Mix original V49 conservé sur 110,125–112,625 s, sans synthèse vocale ni changement temporel. Synchronisme phonétique à apprécier en visionnage avec le son.",
+      "source": "Mix V49 · final_pilot_qa.json"
+    },
+    {
+      "status": "CONTRÔLES TECHNIQUES RÉUSSIS",
+      "note": "Deux clips : 2,500 s, 60 images à 24 i/s, H.264 yuv420p, AAC 48 kHz stéréo, lecture progressive. Décodage complet sans erreur. Validation artistique distincte.",
+      "source": "final_pilot_qa.json · 2 clips utiles"
+    },
+    {
+      "status": "NON INTÉGRÉ",
+      "note": "Le film V49 et ses deux exports restent inchangés. Seul l’essai P02 de 2,5 s est retenu comme candidat.",
+      "source": "Décision V51"
+    }
+  ]
+}

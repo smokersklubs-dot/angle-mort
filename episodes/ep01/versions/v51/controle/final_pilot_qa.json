@@ -1,0 +1,74 @@
+{
+  "scope": "Essai P02 de 2.5 secondes, épisode complet V49 non modifié",
+  "voice": "Mix original V49 à110.125–112.625 s; aucune synthèse vocale dans les livrables",
+  "files": [
+    {
+      "file": "ANGLE_MORT_MARVIN_S08_M2_ESSAI_V51.mp4",
+      "bytes": 658984,
+      "sha256": "42468cb5f2e2e9404d062ecb274ab4a675b110d0a74262bfc06adeea1ea29c9a",
+      "duration": 2.5,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "avg_frame_rate": "24/1",
+          "pix_fmt": "yuv420p",
+          "sample_rate": null,
+          "channels": null,
+          "nb_read_frames": "60",
+          "duration": "2.500000"
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "pix_fmt": null,
+          "sample_rate": "48000",
+          "channels": 2,
+          "nb_read_frames": "118",
+          "duration": "2.500000"
+        }
+      ],
+      "audio_correlation_with_source_mix": 0.9999076991539555,
+      "decoded_without_error": true
+    },
+    {
+      "file": "ANGLE_MORT_MARVIN_MAGI2_NON_RETENU_V51.mp4",
+      "bytes": 1835015,
+      "sha256": "22e3821cc8055e06e0632a4b61aee33fc6368d672da041d7f1b84896cd20a083",
+      "duration": 2.5,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "24/1",
+          "pix_fmt": "yuv420p",
+          "sample_rate": null,
+          "channels": null,
+          "nb_read_frames": "60",
+          "duration": "2.500000"
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "pix_fmt": null,
+          "sample_rate": "48000",
+          "channels": 2,
+          "nb_read_frames": "118",
+          "duration": "2.500000"
+        }
+      ],
+      "audio_correlation_with_source_mix": 0.9999076991539555,
+      "decoded_without_error": true
+    }
+  ]
+}

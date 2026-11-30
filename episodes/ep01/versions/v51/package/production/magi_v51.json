@@ -1,0 +1,37 @@
+{
+  "version": "V51",
+  "shot": "P02/S08_M2",
+  "job_id": "ba8c66ac-3541-4d0a-b1a7-01b110a71b17",
+  "credits_estimated": 10,
+  "working_duration_requested": 4,
+  "raw_duration_observed": 4.24,
+  "output_duration": 2.5,
+  "raw_fps": 25,
+  "output_fps": 24,
+  "raw_size": [
+    1920,
+    1080
+  ],
+  "params": {
+    "model": "magi_2",
+    "duration": 4,
+    "aspect_ratio": "16:9",
+    "resolution": "1080p",
+    "generate_audio": true,
+    "enhance_prompt": false,
+    "count": 1,
+    "prompt": "ANGLE MORT Episode 1, shot P02 / S08_M2. Create ONE continuous locked camera cinematic shot from the supplied original film frame. Same exact Marvin identity, age, face, beard, locks, skin, black polo, chain, tattoos, sunglasses resting on his head. Same exact Carla silhouette and hairstyle at the right foreground, same wardrobe, background, light, lens, perspective and color. Keep Marvin on the left looking toward Carla at screen right throughout. Camera does not move and there are no cuts.\nThe supplied audio is the approved original French performance. Animate Marvin's lips and lower jaw in precise synchrony with that audio, including its initial silence. He says exactly once: \"Même par les petites rues ?\" No added words and no change of speaker.\nTIMING FROM FIRST FRAME: 0.00 to about 0.70 seconds, his lips are naturally together, mouth resting, teeth hidden. Approximately 0.70 to 1.90 seconds, he speaks the short question in sync with the reference, lips visibly articulate, including complete lip contact for the M and P sounds. By 2.10 seconds his lips return gently together; from then until 4.00 seconds he listens quietly with a closed, relaxed mouth.\nHe wears fitted polished gold grillz on his upper and lower teeth. They are normal individual anatomical teeth inside the mouth, with subtle reflections. The upper row moves only with the upper skull; the lower row is attached to the lower jaw and follows it vertically. Lips naturally cover the teeth as the mouth narrows and closes. Show only the small portions of gold actually exposed by each phoneme. Closed lips completely occlude the gold. The gold must never form a persistent horizontal rectangle, rigid plate, glowing strip, open smile, or texture painted over the lips. Do not remove the grillz, do not turn them white. Natural modest mouth openings; no exaggerated grin, no teeth-baring pose.\nPreserve the original believable photographic face and head proportions. Very subtle questioning expression, natural blink and breathing only. Carla stays silent, listening, without entering or leaving the frame. No new gesture, subtitle, text, logo, camera move, extra voice, music or cut.",
+    "medias": [
+      {
+        "role": "image",
+        "value": "d88a9989-ff33-4b46-b8ba-d5d0dd30cec8"
+      },
+      {
+        "role": "audio",
+        "value": "26579c64-3212-4dc4-8d36-6e12cb35219b"
+      }
+    ]
+  },
+  "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261129_234539_ba8c66ac-3541-4d0a-b1a7-01b110a71b17.mp4",
+  "verdict": "NON RETENU : articulation et repos améliorés, grillz excessivement lumineux et artificiels"
+}

@@ -1,0 +1,240 @@
+{
+  "audio_master": "/workspace/scratch/7cb5457c53e6/angle_mort/work/AUDIO_MASTER.m4a",
+  "source": "/workspace/scratch/7cb5457c53e6/angle_mort/sources/EP01_V48.mp4",
+  "processing": "V48 > loudnorm with measured two-pass values > aresample48000 > asetpts=N/SR/TB > apad150 > atrim150 > AAC256k. Continuous source timing restored; no inserted84ms gap.",
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x1",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 7200000,
+        "duration": "150.000000",
+        "bit_rate": "257151",
+        "nb_frames": "7033",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      }
+    ],
+    "format": {
+      "filename": "/workspace/scratch/7cb5457c53e6/angle_mort/work/AUDIO_MASTER.m4a",
+      "nb_streams": 1,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "150.000000",
+      "size": "4851284",
+      "bit_rate": "258735",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "M4A ",
+        "minor_version": "512",
+        "compatible_brands": "M4A isomiso2",
+        "encoder": "Lavf61.7.103"
+      }
+    }
+  },
+  "frame_gaps": [],
+  "loudness": {
+    "input_i": "-15.98",
+    "input_tp": "-1.26",
+    "input_lra": "8.50",
+    "input_thresh": "-25.99",
+    "output_i": "-16.06",
+    "output_tp": "-1.50",
+    "output_lra": "8.30",
+    "output_thresh": "-26.07",
+    "normalization_type": "dynamic",
+    "target_offset": "0.06"
+  },
+  "astats_overall": {
+    "DC offset": "0.000197",
+    "Min level": "-0.864094",
+    "Max level": "0.858885",
+    "Min difference": "0.000000",
+    "Max difference": "0.854900",
+    "Mean difference": "0.007374",
+    "RMS difference": "0.017019",
+    "Peak level dB": "-1.268779",
+    "RMS level dB": "-18.017520",
+    "RMS peak dB": "-7.655765",
+    "RMS trough dB": "-39.929000",
+    "Flat factor": "0.000000",
+    "Peak count": "2.000000",
+    "Abs Peak count": "1.000000",
+    "Noise floor dB": "-38.782848",
+    "Noise floor count": "230.000000",
+    "Entropy": "0.841461",
+    "Bit depth": "31/32/32/32",
+    "Number of samples": "7200768",
+    "Number of NaNs": "0.000000",
+    "Number of Infs": "0.000000",
+    "Number of denormals": "0.000000"
+  },
+  "alignment": [
+    {
+      "name": "Dylan",
+      "window_seconds": [
+        43.8,
+        45.56
+      ],
+      "lag_ms": 0.0,
+      "correlation": 0.9637918661135289
+    },
+    {
+      "name": "Ji",
+      "window_seconds": [
+        61.3,
+        64.1877
+      ],
+      "lag_ms": 0.0,
+      "correlation": 0.9829372305651422
+    },
+    {
+      "name": "Marvin_S08_1",
+      "window_seconds": [
+        101.58244,
+        104.58521
+      ],
+      "lag_ms": 0.0,
+      "correlation": 0.9892343098187006
+    },
+    {
+      "name": "Carla_S08_1",
+      "window_seconds": [
+        106.16869,
+        109.1408
+      ],
+      "lag_ms": 0.0,
+      "correlation": 0.9959227755882069
+    },
+    {
+      "name": "Marvin_S08_2",
+      "window_seconds": [
+        110.8306,
+        112.022
+      ],
+      "lag_ms": 0.0,
+      "correlation": 0.9746030170708218
+    },
+    {
+      "name": "Carla_S08_2",
+      "window_seconds": [
+        113.3525,
+        114.0464
+      ],
+      "lag_ms": 0.0,
+      "correlation": 0.9988704793172375
+    },
+    {
+      "name": "Marvin_S09_1",
+      "window_seconds": [
+        118.06742,
+        120.56487
+      ],
+      "lag_ms": 0.0,
+      "correlation": 0.9878434519682688
+    },
+    {
+      "name": "Carla_S09_1",
+      "window_seconds": [
+        122.51108,
+        125.08083
+      ],
+      "lag_ms": 0.0,
+      "correlation": 0.9981254511208709
+    },
+    {
+      "name": "Marvin_S09_2",
+      "window_seconds": [
+        127.1616,
+        128.5716
+      ],
+      "lag_ms": 0.0,
+      "correlation": 0.9873563785633439
+    },
+    {
+      "name": "Carla_S09_2",
+      "window_seconds": [
+        129.9796,
+        132.0816
+      ],
+      "lag_ms": 0.0,
+      "correlation": 0.9999613613792502
+    },
+    {
+      "name": "Carla_S10",
+      "window_seconds": [
+        139.463,
+        140.706
+      ],
+      "lag_ms": 0.0,
+      "correlation": 0.9999214741074746
+    },
+    {
+      "name": "tail_after_gap_147_5",
+      "window_seconds": [
+        147.5,
+        148.3
+      ],
+      "lag_ms": 0.0,
+      "correlation": 0.999886165607907
+    },
+    {
+      "name": "tail_after_gap_149",
+      "window_seconds": [
+        149,
+        149.7
+      ],
+      "lag_ms": 0.0,
+      "correlation": 0.9998505573928765
+    }
+  ],
+  "decoded_duration_8k": 150.016,
+  "audio_payload_sha256": "SHA256=05404c99fda2b095d1633be03a03d2f559d25e59affd3d1379e7f22440d4a541",
+  "pass": true,
+  "verdict": "PASS: continuous timestamps,150.000s duration, all11 dialogue windows AND both post147.5s tail windows aligned at0ms toV48; no new silence. No native listening performed."
+}

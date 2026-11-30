@@ -1,0 +1,97 @@
+[
+  {
+    "path": "README_V51.md",
+    "bytes": 4198,
+    "sha256": "ffc325aaf1f84f759d574d22a39d021a18f6ee7f38e929329e091b2c18ac7c35"
+  },
+  {
+    "path": "sources/AVANT_P02_V49.mp4",
+    "bytes": 821331,
+    "sha256": "eb4e5b0c2997500a5854297430fa9083c41d55cad85eb33d3462e707f7079453"
+  },
+  {
+    "path": "sources/REFERENCE_CAMERA_110p875.png",
+    "bytes": 864216,
+    "sha256": "3482d3ead1a49a0f38b80a43e532e1df33659abba3d2bab21c03cb9cd2e6ba25"
+  },
+  {
+    "path": "sources/MIX_ORIGINAL_P02.wav",
+    "bytes": 960208,
+    "sha256": "c7e8dadaf9a32fbcf9e18a5baa6d3dcda5ce84d633cfa01196af1eac9ff22570"
+  },
+  {
+    "path": "generations/SEEDANCE_4s_BRUT.mp4",
+    "bytes": 635760,
+    "sha256": "920c633a8bf5d1b78d593d18fdf83e6ff429856b023d4e0d7e051ae0d515d4d4"
+  },
+  {
+    "path": "generations/MAGI2_4s_BRUT.mp4",
+    "bytes": 2250400,
+    "sha256": "f265f14e750126b84fdb874d9e9baf1d965b2c286d8d763360b239f2a0accb7d"
+  },
+  {
+    "path": "production/seedance_v51.json",
+    "bytes": 3547,
+    "sha256": "92c9cdf7845ce04e486f41b575e04d1419f108e93d3edf5c09b260916a619133"
+  },
+  {
+    "path": "production/magi_v51.json",
+    "bytes": 3155,
+    "sha256": "534056b9bb36584f0442440fe1eed207b9e2a7996f2420fd2bfffd97f5bcd9c4"
+  },
+  {
+    "path": "production/build_comparisons.py",
+    "bytes": 5390,
+    "sha256": "1c1b4e9c0f71ab6cd16a1acb0d83660bf442c5edc586cfaf7b6b6485c951a0a4"
+  },
+  {
+    "path": "controle/clips_technique.json",
+    "bytes": 2157,
+    "sha256": "71d9c8e0b9acc82fd94c8014c4f52d9e44df0a58db529d1b932222719ba3fff5"
+  },
+  {
+    "path": "controle/comparaisons_technique.json",
+    "bytes": 1746,
+    "sha256": "f493cbb97cb0e2c2595f0249fea393f09b46d7246b68069d92eb53a4f14447e9"
+  },
+  {
+    "path": "controle/AVANT_bouche.jpg",
+    "bytes": 385275,
+    "sha256": "d80fd1d4e098df27d7fece4c6a1c56785dad6ddde5d6cbce3d20a09163ba6c9a"
+  },
+  {
+    "path": "controle/SEEDANCE_bouche.jpg",
+    "bytes": 449013,
+    "sha256": "547562e885c9ae0731d9baabcf40ed16bbbe61a16468c49541a92890b7630198"
+  },
+  {
+    "path": "controle/MAGI2_bouche.jpg",
+    "bytes": 532370,
+    "sha256": "12721abf121c70e273a82bd4c4aaf81d04f4a14d5c4077412112d6efe3813de1"
+  },
+  {
+    "path": "livrables/ANGLE_MORT_MARVIN_S08_M2_ESSAI_V51.mp4",
+    "bytes": 658984,
+    "sha256": "42468cb5f2e2e9404d062ecb274ab4a675b110d0a74262bfc06adeea1ea29c9a"
+  },
+  {
+    "path": "livrables/ANGLE_MORT_MARVIN_AVANT_APRES_V51.mp4",
+    "bytes": 3248259,
+    "sha256": "19a79128198a43b1a8a416ef90d092b92cc9d3cec623619c07f98b3a32510e1f"
+  },
+  {
+    "path": "livrables/ANGLE_MORT_COMPARAISON_SEEDANCE_MAGI2_V51.mp4",
+    "bytes": 2796638,
+    "sha256": "5d779699b5efc93bc036d1605b067952fa73cb16426a90f9391032dc9175e364"
+  },
+  {
+    "path": "livrables/ANGLE_MORT_MARVIN_MAGI2_NON_RETENU_V51.mp4",
+    "bytes": 1835015,
+    "sha256": "22e3821cc8055e06e0632a4b61aee33fc6368d672da041d7f1b84896cd20a083"
+  },
+  {
+    "path": "livrables/ANGLE_MORT_CONTROLE_BOUCHE_CAMERAS_V51.xlsx",
+    "bytes": 18107,
+    "sha256": "315b9332aa5293bc9dd6ec50e604ed4dc8c3a9005a5e2d2d8405ad9d651c02c6"
+  }
+]

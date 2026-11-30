@@ -1,0 +1,18 @@
+{
+  "ANGLE_MORT_EP01_YOUTUBE_16x9_V49.mp4": {
+    "video_payload_sha256": "SHA256=1c3db6055c3ef3e02019eb2267f3f4587ecc5132171c756e241ecb669bee7281",
+    "audio_payload_sha256": "SHA256=05404c99fda2b095d1633be03a03d2f559d25e59affd3d1379e7f22440d4a541",
+    "video_unchanged_after_audio_fix": true,
+    "audio_master_identical": true,
+    "video_decode": "PASS complete previous check, payload unchanged",
+    "audio_decode": "PASS complete final file"
+  },
+  "ANGLE_MORT_EP01_TIKTOK_9x16_V49.mp4": {
+    "video_payload_sha256": "SHA256=706b203ffdb52b4c92ef20685b7c6bc443f1a32850fe62822907509e00191fb6",
+    "audio_payload_sha256": "SHA256=05404c99fda2b095d1633be03a03d2f559d25e59affd3d1379e7f22440d4a541",
+    "video_unchanged_after_audio_fix": true,
+    "audio_master_identical": true,
+    "video_decode": "PASS complete previous check, payload unchanged",
+    "audio_decode": "PASS complete final file"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "ANGLE_MORT_MARVIN_AVANT_APRES_V51.mp4": {
+    "duration": "10.000000",
+    "bytes": 3248259,
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "nb_frames": "240",
+        "sample_rate": null,
+        "channels": null,
+        "duration": "10.000000"
+      },
+      {
+        "codec_type": "audio",
+        "codec_name": "aac",
+        "width": null,
+        "height": null,
+        "pix_fmt": null,
+        "r_frame_rate": "0/0",
+        "nb_frames": "470",
+        "sample_rate": "48000",
+        "channels": 2,
+        "duration": "10.000000"
+      }
+    ],
+    "faststart": true,
+    "decode": "pass",
+    "decoded_audio_sha256": "SHA256=1de99f8c9303004060352ee5bddf8447e30f0610e845a88d177e6500f65240c5"
+  },
+  "ANGLE_MORT_COMPARAISON_SEEDANCE_MAGI2_V51.mp4": {
+    "duration": "10.000000",
+    "bytes": 2796638,
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "nb_frames": "240",
+        "sample_rate": null,
+        "channels": null,
+        "duration": "10.000000"
+      },
+      {
+        "codec_type": "audio",
+        "codec_name": "aac",
+        "width": null,
+        "height": null,
+        "pix_fmt": null,
+        "r_frame_rate": "0/0",
+        "nb_frames": "470",
+        "sample_rate": "48000",
+        "channels": 2,
+        "duration": "10.000000"
+      }
+    ],
+    "faststart": true,
+    "decode": "pass",
+    "decoded_audio_sha256": "SHA256=1de99f8c9303004060352ee5bddf8447e30f0610e845a88d177e6500f65240c5"
+  }
+}
