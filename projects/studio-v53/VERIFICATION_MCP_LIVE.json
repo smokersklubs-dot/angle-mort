@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-30",
+  "site": "https://angle-mort-controle-marvin-v50.guccimex.chatgpt.site/",
+  "mcpEndpoint": "https://angle-mort-controle-marvin-v50.guccimex.chatgpt.site/mcp",
+  "pluginId": "plugin_asdk_app_sites_dd96c56c0d9081918226db756fe746f1",
+  "pluginInstallation": "already_installed_confirmed_by_plugin_management",
+  "getProject": {
+    "status": "success",
+    "environment": "published_private_site_v2",
+    "revision": 0,
+    "shots": 60,
+    "totalFrames": 14400
+  },
+  "getShotPackage": {
+    "status": "success",
+    "shotId": "P02_S04",
+    "revision": 0,
+    "packageKeys": [
+      "schemaVersion",
+      "projectId",
+      "shotId",
+      "prompt",
+      "promptSource",
+      "constraints",
+      "camera",
+      "actors",
+      "dialogue",
+      "references",
+      "timing",
+      "files",
+      "handoff"
+    ]
+  },
+  "higgsfield": {
+    "connection": "get_profile_authenticated_success",
+    "paidGenerationStarted": false
+  },
+  "scope": "Authenticated MCP reads against the deployed D1 project are now verified. This supplements and supersedes the earlier get_project verification limitation in VERIFICATION_PUBLICATION.json. No paid generation, artistic approval or 10-minute cinema export was performed."
+}
