@@ -1,0 +1,164 @@
+{
+  "kind": "local-release-integration-test",
+  "externalGeneration": false,
+  "browserTested": false,
+  "checks": [
+    "Bundled frontend HTML, JavaScript and CSS served over local HTTP",
+    "Actual 150-second V52 film distinguished from 600-second plan",
+    "Marvin provider-neutral shot package returned by HTTP",
+    "Both 2.5-second exports encoded and completely decoded with audio",
+    "Real stdio MCP initialize, tools/list and audit call via HTTP"
+  ],
+  "initialRevision": 0,
+  "assets": 20,
+  "shots": 60,
+  "audit": {
+    "status": "needs_review",
+    "fps": 24,
+    "durations": {
+      "plannedSeconds": 600.0,
+      "videoCoveredSeconds": 150.0,
+      "audioCoveredSeconds": 150.0,
+      "lastVideoFrame": 3600
+    },
+    "counts": {
+      "assets": 20,
+      "shots": 60,
+      "clips": 2,
+      "errors": 0,
+      "warnings": 3
+    },
+    "checks": [
+      {
+        "level": "warning",
+        "code": "video_gaps",
+        "message": "Des plages planifiées ne contiennent pas encore de clip vidéo. Elles seraient noires dans un export de cette plage.",
+        "rangesFrames": [
+          [
+            3600,
+            14400
+          ]
+        ]
+      },
+      {
+        "level": "warning",
+        "code": "audio_gaps",
+        "message": "Des plages sont silencieuses dans le montage actuel.",
+        "rangesFrames": [
+          [
+            3600,
+            14400
+          ]
+        ]
+      },
+      {
+        "level": "warning",
+        "code": "shots_without_take",
+        "message": "Des plans du conducteur n’ont pas encore de prise cinéma sélectionnée.",
+        "shotIds": [
+          "P02_S01",
+          "P02_S02",
+          "P02_S03",
+          "P02_S04",
+          "P02_S05",
+          "P02_S06",
+          "P02_S07",
+          "P02_S08",
+          "P02_S09",
+          "P02_S10",
+          "P02_S11",
+          "P02_S12",
+          "P02_S13",
+          "P02_S14",
+          "P03_S01",
+          "P03_S02",
+          "P03_S03",
+          "P03_S04",
+          "P03_S05",
+          "P03_S06",
+          "P03_S07",
+          "P03_S08",
+          "P03_S09",
+          "P03_S10",
+          "P03_S11",
+          "P03_S12",
+          "P03_S13",
+          "P03_S14",
+          "P04_S01",
+          "P04_S02",
+          "P04_S03",
+          "P04_S04",
+          "P04_S05",
+          "P04_S06",
+          "P04_S07",
+          "P04_S08",
+          "P04_S09",
+          "P04_S10",
+          "P04_S11",
+          "P04_S12",
+          "P04_S13",
+          "P04_S14"
+        ]
+      },
+      {
+        "level": "info",
+        "code": "voice_not_approved",
+        "message": "Ce profil vocal reste à valider avant de remplacer la voix de référence.",
+        "voiceId": "voice_marvin_reference"
+      }
+    ],
+    "manualReview": [
+      "Identité et vêtements conformes aux références MASTER.",
+      "Marvin : lèvres mobiles, dents inférieures liées à la mâchoire, grillz articulés sans plaque dorée figée.",
+      "Bouche au repos avant la réplique, fermeture naturelle après, synchronisation vérifiée avec la voix approuvée.",
+      "Regards, positions, accessoires et raccords de caméras conservés.",
+      "Écouter le mix exporté et vérifier toute la lecture des versions 16:9 et 9:16."
+    ],
+    "note": "Ces contrôles de structure et de fichiers ne constituent pas une validation visuelle, labiale ou artistique.",
+    "revision": 0
+  },
+  "exports": [
+    {
+      "profile": "youtube",
+      "file": "qa-source-v52-youtube-2_5s.mp4",
+      "metadata": {
+        "duration": 2.5,
+        "hasAudio": true,
+        "hasVideo": true,
+        "format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "inspectionStatus": "inspected",
+        "width": 640,
+        "height": 360,
+        "fps": 24.0,
+        "videoCodec": "h264",
+        "sampleRate": 48000,
+        "channels": 2,
+        "audioCodec": "aac"
+      },
+      "sha256": "b2f6ef7bd1df3cb11b403c717ff1548dcfcff0158c8b8792ebc87770c076b51d",
+      "source": "existing V52, no new mouth correction"
+    },
+    {
+      "profile": "tiktok",
+      "file": "qa-source-v52-tiktok-2_5s.mp4",
+      "metadata": {
+        "duration": 2.5,
+        "hasAudio": true,
+        "hasVideo": true,
+        "format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "inspectionStatus": "inspected",
+        "width": 360,
+        "height": 640,
+        "fps": 24.0,
+        "videoCodec": "h264",
+        "sampleRate": 48000,
+        "channels": 2,
+        "audioCodec": "aac"
+      },
+      "sha256": "eb347339bfcfbac434ca3b6b57bdc787c23dbcccd4d80b0aff6591090f0eaaab",
+      "source": "existing V52, no new mouth correction"
+    }
+  ],
+  "mcpToolCount": 19,
+  "result": "passed"
+}

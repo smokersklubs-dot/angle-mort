@@ -2,6 +2,21 @@
 
 Projet de production de l’épisode 1 : sources cinéma, voix, références des personnages, classeurs de contrôle, découpage et projets de mise en scène.
 
+## Studio local de montage et de production — V54
+
+Le [studio local](apps/studio-local/README.md) réunit une timeline multipiste, les médias réels, la maquette Three.js/WebGL, les scènes Blender, les voix, les prises et l’historique. Claude Code et Codex peuvent le piloter par le même serveur MCP local. Les paquets de plans préparent les appels à Higgsfield depuis l’agent authentifié sur la machine de l’utilisateur.
+
+**Démarrage :** extraire le pack complet ou récupérer les dossiers nécessaires, puis ouvrir `DEMARRER_STUDIO_LOCAL.cmd` sous Windows. Sous Linux/macOS : `sh START_STUDIO_LOCAL.sh`. Python 3.10+ est requis ; FFmpeg/ffprobe servent au montage et Blender aux rendus. L’interface compilée est incluse, sans installation Node pour l’utilisateur.
+
+- [Guide de lancement et fonctions livrées](apps/studio-local/README.md)
+- [Conception du studio complet et progression](apps/studio-local/docs/STUDIO_COMPLET.md)
+- [Claude, Codex, MCP, Higgsfield et Blender](apps/studio-local/docs/INTEGRATIONS.md)
+- [Rapport des vérifications et limites](apps/studio-local/docs/VERIFICATION.md)
+- [Source du studio V53 et prévisualisations](web/studio-v53)
+- [Conducteur de 60 plans et scènes de la mini-saison](projects/studio-v53)
+
+Le conducteur propose **600 secondes**. Le montage local reprend **150 secondes de film V52** ; les 450 secondes supplémentaires restent à produire. Les mannequins et les rendus blancs servent à la mise en scène. Leur présence ne valide pas une correction des plans cinéma ni la bouche de Marvin.
+
 ## État au 30 novembre 2026
 
 L’épisode 1 V52 est produit dans les deux formats : **150 secondes, 3 600 images à 24 images/s**, avec le mix AAC approuvé de V49 copié sans réencodage. Les reprises de Dylan/Ji dans l’utilitaire, le raccord montre, le plan console S06 et le bloc final Marvin–Carla sont intégrés.
@@ -46,6 +61,9 @@ Cette sauvegarde historique couvre les sources jusqu’aux essais V51. Le lot V5
 | `archives/sources` | Archives originales, classeurs et références historiques |
 | `assets/references/cdn` | Médias et modèles référencés par les anciens dossiers |
 | `production/manifests` | Inventaires et empreintes des fichiers |
+| `apps/studio-local` | Application locale V54, serveur MCP, montage FFmpeg, pont Blender et documentation |
+| `web/studio-v53` | Studio de prévisualisation V53 et ressources Three.js réutilisées |
+| `projects/studio-v53` | Conducteur de 600 secondes, décors, personnages blancs et projet Blender natif |
 
 Les anciens essais gardent leur statut de production. Leur présence dans l’archive ne vaut pas validation artistique ni intégration dans l’épisode courant.
 
@@ -55,6 +73,6 @@ Les anciens essais gardent leur statut de production. Leur présence dans l’ar
 2. Conserver les visages et les voix approuvés. Le gabarit Three.js sert au contrôle de mise en scène ; il ne remplace pas les images cinéma.
 3. Comparer chaque reprise à ses sources, avec le son, avant intégration.
 4. Conserver les versions précédentes et enregistrer les timecodes, sources et décisions.
-5. Finaliser l’épisode 1 avant de commencer l’épisode 2.
+5. Prioriser la validation des corrections de l’épisode 1, tout en préparant la suite dans le conducteur et les plateaux du studio local. Garder distincts les statuts préparé, produit, retenu et intégré.
 
 Les fichiers de contrôle distinguent les vérifications techniques de la validation artistique. Un export lisible ne prouve pas à lui seul la cohérence des lèvres, des grillz, des regards ou des raccords.

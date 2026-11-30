@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "sourceBlendUnchanged": "da6a8717163b4f574e3f24879bcc2579a190ec64ebacc00dbd7bbbee418f301e",
+  "toolCount": 19,
+  "revision": 3,
+  "conflict409": true,
+  "sameProjectPacketRevision": 3,
+  "generatedFilm": false,
+  "images": [
+    {
+      "id": "asset_b6b480fb3f96004ff00bcc39",
+      "label": "Blender — E01_S01",
+      "kind": "image",
+      "path": "media/b6b480fb3f96004ff00bcc3954bd08d970b04b9121fb4471c69210ec4d051fdc.png",
+      "sha256": "b6b480fb3f96004ff00bcc3954bd08d970b04b9121fb4471c69210ec4d051fdc",
+      "sizeBytes": 208183,
+      "mime": "image/png",
+      "metadata": {
+        "duration": 0,
+        "hasAudio": false,
+        "hasVideo": true,
+        "format": "png_pipe",
+        "inspectionStatus": "inspected",
+        "width": 480,
+        "height": 270,
+        "fps": 25.0,
+        "videoCodec": "png"
+      },
+      "url": "/media/asset_b6b480fb3f96004ff00bcc39",
+      "jobId": "job_26610e475e4c4a75",
+      "role": "blender_render",
+      "createdAt": "2026-11-30T19:46:05.406+00:00"
+    },
+    {
+      "id": "asset_6d1d22bfb6f46036ee1c8f69",
+      "label": "Blender — E01_S01",
+      "kind": "image",
+      "path": "media/6d1d22bfb6f46036ee1c8f692aa914f04e8eba26ff32d29dda83d35be945978c.png",
+      "sha256": "6d1d22bfb6f46036ee1c8f692aa914f04e8eba26ff32d29dda83d35be945978c",
+      "sizeBytes": 201997,
+      "mime": "image/png",
+      "metadata": {
+        "duration": 0,
+        "hasAudio": false,
+        "hasVideo": true,
+        "format": "png_pipe",
+        "inspectionStatus": "inspected",
+        "width": 480,
+        "height": 270,
+        "fps": 25.0,
+        "videoCodec": "png"
+      },
+      "url": "/media/asset_6d1d22bfb6f46036ee1c8f69",
+      "jobId": "job_c57c45a7c92f421d",
+      "role": "blender_render",
+      "createdAt": "2026-11-30T19:46:31.140+00:00"
+    }
+  ],
+  "blend": {
+    "id": "asset_eda712d699be86f048bfb457",
+    "label": "Blender — projet complet",
+    "kind": "blend",
+    "path": "media/eda712d699be86f048bfb4575e83dd0294bb6a55c71c9f133d16f6493bcdd7c9.blend",
+    "sha256": "eda712d699be86f048bfb4575e83dd0294bb6a55c71c9f133d16f6493bcdd7c9",
+    "sizeBytes": 1742534,
+    "mime": "application/octet-stream",
+    "metadata": {},
+    "url": "/media/asset_eda712d699be86f048bfb457",
+    "jobId": "job_f327a89a52b44c23",
+    "role": "blender_project",
+    "createdAt": "2026-11-30T19:46:55.727+00:00"
+  },
+  "jobs": [
+    "job_26610e475e4c4a75",
+    "job_c57c45a7c92f421d",
+    "job_f327a89a52b44c23"
+  ],
+  "nativeInspection": {
+    "status": "passed",
+    "scenes": 9,
+    "cameras": 60,
+    "timelineMarkers": 60,
+    "nativeVehicleAndCameraMotion": [
+      {
+        "frame": 1,
+        "vehicleBlender": [
+          0.0,
+          -8.0,
+          0.0
+        ],
+        "cameraBlender": [
+          14.313708305358887,
+          -16.31370735168457,
+          12.0
+        ],
+        "focalMm": 35.0
+      },
+      {
+        "frame": 288,
+        "vehicleBlender": [
+          6.0,
+          -3.0,
+          0.0
+        ],
+        "cameraBlender": [
+          -8.313708305358887,
+          -16.31370735168457,
+          12.0
+        ],
+        "focalMm": 35.0
+      }
+    ],
+    "lowerGrillzParent": "Marvin_Jaw",
+    "upperGrillzParent": "Marvin_Head",
+    "cinemaStatus": "TECHNICAL_PREVIS_NOT_FINAL_CINEMA"
+  }
+}

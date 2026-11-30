@@ -2,7 +2,7 @@
 
 Avant de produire ou modifier un plan, lire la bible courante, les contraintes de continuité et les sources référencées pour ce plan.
 
-- L’objectif courant est la finalisation de l’épisode 1 de 150 secondes.
+- L’objectif courant est le studio local de montage et de production dans `apps/studio-local`, pilotable par Claude Code et Codex via MCP, pour finaliser les 150 secondes existantes puis produire la suite jusqu’au conducteur de 600 secondes. Lire ses instructions propres avant de le modifier.
 - Conserver les visages MASTER, les voix approuvées et les dialogues.
 - Ne pas remplacer les grillz de Marvin par des dents blanches. Le port permanent des grillz ne signifie pas une exposition permanente des dents.
 - Conserver les positions, vêtements, regards, accessoires et axes du découpage retenu.
