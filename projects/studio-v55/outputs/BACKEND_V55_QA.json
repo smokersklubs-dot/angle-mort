@@ -1,0 +1,7 @@
+{
+  "command": "python -m unittest discover -s tests -p test_backend.py -v",
+  "passed": 8,
+  "failed": 0,
+  "date": "2026-12-03",
+  "scope": "Store, API, immutable media, real exports; no artistic or phonetic approval"
+}

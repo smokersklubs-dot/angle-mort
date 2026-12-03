@@ -1,0 +1,315 @@
+{
+  "schema_version": 2,
+  "batch_id": "v55-media-2026-12-03",
+  "files": [],
+  "bundles": [
+    {
+      "size_bytes": 152183676,
+      "sha256": "3e9df0bddcf28c78aa6b3f10fd9c3934f6f73a25604745b1cf463c661143bf7c",
+      "parts": [
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0000.bin",
+          "size_bytes": 6291456,
+          "sha256": "344d56da3a659f84ce3518405461b7a5b260c805c0529850556c628cf2a9f7dc"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0001.bin",
+          "size_bytes": 6291456,
+          "sha256": "20d04e67efc832c1e2fd6f12c328085e83f44f254d6a54bb00fefbbecf9d5517"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0002.bin",
+          "size_bytes": 6291456,
+          "sha256": "7207f012ae508f843d94f87f3750da805dd4f6cd9a1d49b6107d2c35ead0642d"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0003.bin",
+          "size_bytes": 6291456,
+          "sha256": "912fe346b4b0869b639e10a015f5cfb9108849317725ce2f76f93377bc8d61ba"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0004.bin",
+          "size_bytes": 6291456,
+          "sha256": "75c7f684a7c0ebb5d1cc680bdacdf4a6ce8a221b0e7fd3c6e3e9e364726722ef"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0005.bin",
+          "size_bytes": 6291456,
+          "sha256": "ba096887e62519ad370daa1654582a638cd7506d981699cde222bb18fda88c35"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0006.bin",
+          "size_bytes": 6291456,
+          "sha256": "6da2c5e0b73eb2c89a8f190071fedd8411c61df83be5a010a53c23f8b5d3b543"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0007.bin",
+          "size_bytes": 6291456,
+          "sha256": "350ca08671b8e5d2eb20b2a7251d14ffea66fe55b01b710d51d4fcbaa48728aa"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0008.bin",
+          "size_bytes": 6291456,
+          "sha256": "106f71c52044cc7e11562d458a31af5a81a54c96898d573f605bb96594d751e4"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0009.bin",
+          "size_bytes": 6291456,
+          "sha256": "b42732077a65147ce60c2a3638136a4b8a06a02850bf4dd051781fcbb8b3d81e"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0010.bin",
+          "size_bytes": 6291456,
+          "sha256": "0350ba6bbb6d58b46172406cfa11b3c204e686d21f335a504bab2b9e34d17f45"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0011.bin",
+          "size_bytes": 6291456,
+          "sha256": "760f659522bf738c5f0fa5c8eb1271281ebc7e24ac157fb5ce3481872cfc31c0"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0012.bin",
+          "size_bytes": 6291456,
+          "sha256": "a689f28fed448a35530fe262b26f873f409c1810676bcd71a09d0afd78ac2061"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0013.bin",
+          "size_bytes": 6291456,
+          "sha256": "580fbd2fecf9cdcebfe658f3b6d47dc8d1b5c24bfb50c0065d1879ce61cd2b6a"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0014.bin",
+          "size_bytes": 6291456,
+          "sha256": "a021f88a8f79b6586d0828b7f72477a1719e01c06262cfcd5f0520e47f4bbdad"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0015.bin",
+          "size_bytes": 6291456,
+          "sha256": "2cf474386cd4ec2c86662bf9790b177ef7124acb8a8eac89c72de45e35463d8e"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0016.bin",
+          "size_bytes": 6291456,
+          "sha256": "5d9e7f54188ac7fdf40970af0afff3ff03e3d8c7263bcf217ee280b646cdb9ea"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0017.bin",
+          "size_bytes": 6291456,
+          "sha256": "ee44ef937468428e8c49fd16e377ea3f405fa191247a63bf7de9dbd9f8e9c790"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0018.bin",
+          "size_bytes": 6291456,
+          "sha256": "fefab5da7b1eab9457fc0f304b10a6bbe156ecc18cf88967c015e82263f8bd7e"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0019.bin",
+          "size_bytes": 6291456,
+          "sha256": "430b33c69235dfdc4b331f1157a773b5fcfdd761f493b3244a206019083dee5e"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0020.bin",
+          "size_bytes": 6291456,
+          "sha256": "e542b007a6ac4046717dc2f7f551ec3fb980b0d9fbdd3eeb66af232bf3cfba69"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0021.bin",
+          "size_bytes": 6291456,
+          "sha256": "b9145759d64a32732392380ed1fce7450de378112edd897984d3787547c18e59"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0022.bin",
+          "size_bytes": 6291456,
+          "sha256": "6d9009a77ed5523a33895d0fb0718c0d72cc68ea75ac00f37aab53dc6948cda0"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0023.bin",
+          "size_bytes": 6291456,
+          "sha256": "25b87c06cfb46b110dd48f3ff9706297b060c688dc614d1d0596cd64c6a13b7c"
+        },
+        {
+          "path": ".archive-parts/v55-media-2026-12-03/part-0024.bin",
+          "size_bytes": 1188732,
+          "sha256": "0d7140d815176d6507c47f4d6773eb915ec1485ad1e729e979bc5c433f47ab4b"
+        }
+      ],
+      "files": [
+        {
+          "member_name": "objects/81339e5e5e0b8edb48c05a7f02a4bef455a8ea3fd0a4148b4b34014be1e056bd",
+          "path": "episodes/ep01/versions/v55/CARLA_V55_MIX_NOTES.md",
+          "size_bytes": 5230,
+          "sha256": "81339e5e5e0b8edb48c05a7f02a4bef455a8ea3fd0a4148b4b34014be1e056bd",
+          "git_blob_sha": "61622fe2d002df6f8c0ab2637bcf4062fd562300"
+        },
+        {
+          "member_name": "objects/1577b85d90a7d4cb9bc4950502867b7c73724abfcc102e62c8aee2fcf13adf14",
+          "path": "episodes/ep01/versions/v55/carla_audio_provenance_v55.json",
+          "size_bytes": 4505,
+          "sha256": "1577b85d90a7d4cb9bc4950502867b7c73724abfcc102e62c8aee2fcf13adf14",
+          "git_blob_sha": "91f97b37672ea232bff020667eb18bc262985a46"
+        },
+        {
+          "member_name": "objects/b2785af38c61ca684e8e2277fd7608c2fac236b981104692ca5cb1e59426cfd1",
+          "path": "episodes/ep01/versions/v55/carla_audio_qa_v55.json",
+          "size_bytes": 19246,
+          "sha256": "b2785af38c61ca684e8e2277fd7608c2fac236b981104692ca5cb1e59426cfd1",
+          "git_blob_sha": "cd442114c76e057d4ee46f053cb12fe315ec0ed0"
+        },
+        {
+          "member_name": "objects/736aee288764842ae1135e8e92a15734de2182a3e7e665555008cd9eddd27c2a",
+          "path": "episodes/ep01/versions/v55/carla_audio_timeline_v55.json",
+          "size_bytes": 12955,
+          "sha256": "736aee288764842ae1135e8e92a15734de2182a3e7e665555008cd9eddd27c2a",
+          "git_blob_sha": "486acf453630c84583f6fa086fe7b45616a23807"
+        },
+        {
+          "member_name": "objects/3f56d68d1fe76676ed148a8f7497dd51857f787811fe9328d47cc1cbe1622ced",
+          "path": "episodes/ep01/versions/v55/carla_comparison_qa_v55.json",
+          "size_bytes": 791,
+          "sha256": "3f56d68d1fe76676ed148a8f7497dd51857f787811fe9328d47cc1cbe1622ced",
+          "git_blob_sha": "9a4066a2b05b536aee17004774f6b7f9bb1caba6"
+        },
+        {
+          "member_name": "objects/323a4b32081fda98df1391b405fc3ceb3fa490ae9623e6c87084d700486902a2",
+          "path": "episodes/ep01/versions/v55/carla_synthesis.json",
+          "size_bytes": 17619,
+          "sha256": "323a4b32081fda98df1391b405fc3ceb3fa490ae9623e6c87084d700486902a2",
+          "git_blob_sha": "98a559ac6d3b5c4da3d96fcf6ed1dd62dd7bbbc5"
+        },
+        {
+          "member_name": "objects/bacf299aaa59fccc4992f3f5fd839c1eac4e4418a52ea76af451ac6089c77eb8",
+          "path": "episodes/ep01/versions/v55/outputs/ANGLE_MORT_CARLA_AVANT_APRES_V55.mp4",
+          "size_bytes": 1793794,
+          "sha256": "bacf299aaa59fccc4992f3f5fd839c1eac4e4418a52ea76af451ac6089c77eb8",
+          "git_blob_sha": "7741ecb494b347f41c208604072fd2519f284f58"
+        },
+        {
+          "member_name": "objects/5907606fe205cb5e6c2ed5fd1e134f0480f40de7f1995207c5d1c35c357019f1",
+          "path": "episodes/ep01/versions/v55/outputs/ANGLE_MORT_EP01_MIX_V55_VOIX_TRAVAIL.wav",
+          "size_bytes": 43200102,
+          "sha256": "5907606fe205cb5e6c2ed5fd1e134f0480f40de7f1995207c5d1c35c357019f1",
+          "git_blob_sha": "a4162049f8f61ebc97964d9edf4bce765419a5b4"
+        },
+        {
+          "member_name": "objects/3f5917d96438aa7c8472ade3b7bdf0d1383047fce54f2b1a230abaef25966677",
+          "path": "episodes/ep01/versions/v55/outputs/ANGLE_MORT_EP01_TIKTOK_9x16_V55_VOIX_TRAVAIL.mp4",
+          "size_bytes": 70069406,
+          "sha256": "3f5917d96438aa7c8472ade3b7bdf0d1383047fce54f2b1a230abaef25966677",
+          "git_blob_sha": "02d168c1b5d7cfa36105b45991194b301e66b98b"
+        },
+        {
+          "member_name": "objects/ae10c7216bae0beb2890709b259c700dcf6bd9730870bc258c9adff2d2517cf0",
+          "path": "episodes/ep01/versions/v55/outputs/ANGLE_MORT_EP01_YOUTUBE_16x9_V55_VOIX_TRAVAIL.mp4",
+          "size_bytes": 36815492,
+          "sha256": "ae10c7216bae0beb2890709b259c700dcf6bd9730870bc258c9adff2d2517cf0",
+          "git_blob_sha": "7710f73cb788c6a75d9a91d986aba753faeaa16e"
+        },
+        {
+          "member_name": "objects/8817e81073601e64b5115022cbd19af59649eaf02d74068ce0f6c13dbad7e1b5",
+          "path": "episodes/ep01/versions/v55/outputs/CARLA_COMPARAISON_V55_APRES.jpg",
+          "size_bytes": 83734,
+          "sha256": "8817e81073601e64b5115022cbd19af59649eaf02d74068ce0f6c13dbad7e1b5",
+          "git_blob_sha": "56b608e5113a2753b724cc4b0978f8687ea06775"
+        },
+        {
+          "member_name": "objects/27e723d23f508ddcd39186103e4098c37329550c52b49b196ae689e079d90560",
+          "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L01.wav",
+          "size_bytes": 224012,
+          "sha256": "27e723d23f508ddcd39186103e4098c37329550c52b49b196ae689e079d90560",
+          "git_blob_sha": "3c5012811db53c13886f7e2b23d06df9b42417cb"
+        },
+        {
+          "member_name": "objects/808efa765ead4501bdf29fb833e873f3ca9b602aaea34b67464b4f765a823c65",
+          "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L02.wav",
+          "size_bytes": 56108,
+          "sha256": "808efa765ead4501bdf29fb833e873f3ca9b602aaea34b67464b4f765a823c65",
+          "git_blob_sha": "7a591838576d0c56398f61defdb67aa6cd12764e"
+        },
+        {
+          "member_name": "objects/8c4b248bf6c3d2785077744e49faa5ac1aaee09ac9b73636caeb7e040371c1db",
+          "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L03.wav",
+          "size_bytes": 203564,
+          "sha256": "8c4b248bf6c3d2785077744e49faa5ac1aaee09ac9b73636caeb7e040371c1db",
+          "git_blob_sha": "7ac4ca9ae511c16f5e2d121a3d743872512a816f"
+        },
+        {
+          "member_name": "objects/625d285bb3d6f775b9c8dc070437ca60d6afac6fccd15603264641171e5f162b",
+          "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L04.wav",
+          "size_bytes": 150380,
+          "sha256": "625d285bb3d6f775b9c8dc070437ca60d6afac6fccd15603264641171e5f162b",
+          "git_blob_sha": "1baaf9c8ece7465e3c36456120bb8a63b4de9a7f"
+        },
+        {
+          "member_name": "objects/808aad8c1472484b61054e1e5ada85014c3a082107d621786636e95cf5b33d01",
+          "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L05.wav",
+          "size_bytes": 84716,
+          "sha256": "808aad8c1472484b61054e1e5ada85014c3a082107d621786636e95cf5b33d01",
+          "git_blob_sha": "c82f3d0ff5885cae6287a77e537c1752759ec3dc"
+        },
+        {
+          "member_name": "objects/a4d30935a5dd38f363421aad7a2bfb590ec64db044d2320fe77b564c92c1366a",
+          "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_PISTE_ALIGNEE.wav",
+          "size_bytes": 43200102,
+          "sha256": "a4d30935a5dd38f363421aad7a2bfb590ec64db044d2320fe77b564c92c1366a",
+          "git_blob_sha": "575335af160859419acc53ff5717f8870ebc8b50"
+        },
+        {
+          "member_name": "objects/38b94dc414f4d59245d49763646c42690e8aff16bd6c4641049fd5c1825ec22f",
+          "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_PROVIDER_ORIGINAL.pcm",
+          "size_bytes": 846782,
+          "sha256": "38b94dc414f4d59245d49763646c42690e8aff16bd6c4641049fd5c1825ec22f",
+          "git_blob_sha": "75761fc1bd4cb69e0272a528eaa2061013495ace"
+        },
+        {
+          "member_name": "objects/1b612d6f0be005335ea9f16ace2d2e24af4cf5df6e878765f133bad095998d1e",
+          "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_TAKE01.wav",
+          "size_bytes": 846826,
+          "sha256": "1b612d6f0be005335ea9f16ace2d2e24af4cf5df6e878765f133bad095998d1e",
+          "git_blob_sha": "0136d8726b50106dce52cf69ffd2a15190e2c66f"
+        },
+        {
+          "member_name": "objects/d899626595688bf82b4f327b7e39668b670c7779c27bfbc8ca2ea669874b9bb6",
+          "path": "episodes/ep01/versions/v55/scripts/build_carla_comparison_v55.py",
+          "size_bytes": 3436,
+          "sha256": "d899626595688bf82b4f327b7e39668b670c7779c27bfbc8ca2ea669874b9bb6",
+          "git_blob_sha": "3202166540d36549966373e34e50d7b0c14382d7"
+        },
+        {
+          "member_name": "objects/7f7b580dc9785d9131e92c22bebec800c46fb43ccbbe17701df8951d7ff19c51",
+          "path": "episodes/ep01/versions/v55/scripts/build_carla_voice_v55.py",
+          "size_bytes": 21476,
+          "sha256": "7f7b580dc9785d9131e92c22bebec800c46fb43ccbbe17701df8951d7ff19c51",
+          "git_blob_sha": "881fa343a0bfaeab2c03e95ff2f6cfc2a2f89fb6"
+        },
+        {
+          "member_name": "objects/66122f0448fff3609dac31b680dc74fe2cd99a691b5e940d92e9459f9a28e63a",
+          "path": "episodes/ep01/versions/v55/scripts/comparison_labels/after_note.txt",
+          "size_bytes": 60,
+          "sha256": "66122f0448fff3609dac31b680dc74fe2cd99a691b5e940d92e9459f9a28e63a",
+          "git_blob_sha": "090d38fef36e8859648670adde7fb726364963d4"
+        },
+        {
+          "member_name": "objects/6d0fbdefa9521ed88aad810d6c17b980e649b0267d916c672d04ac651acea818",
+          "path": "episodes/ep01/versions/v55/scripts/comparison_labels/after_title.txt",
+          "size_bytes": 22,
+          "sha256": "6d0fbdefa9521ed88aad810d6c17b980e649b0267d916c672d04ac651acea818",
+          "git_blob_sha": "fc34e9b8486c4f7217058322e016892ea48426f7"
+        },
+        {
+          "member_name": "objects/05730a803302a5d23c5fbfe8e9e9a8d02be8b6ecd92f99aef0c2f5b7a32970b1",
+          "path": "episodes/ep01/versions/v55/scripts/comparison_labels/before_note.txt",
+          "size_bytes": 44,
+          "sha256": "05730a803302a5d23c5fbfe8e9e9a8d02be8b6ecd92f99aef0c2f5b7a32970b1",
+          "git_blob_sha": "28771cfb58ed12c4058b0470f3353d3858a594ff"
+        },
+        {
+          "member_name": "objects/b768b53507cea4b15ba5539bcf98b7b635c48f672cc8a98bf6a08c85c92c4831",
+          "path": "episodes/ep01/versions/v55/scripts/comparison_labels/before_title.txt",
+          "size_bytes": 31,
+          "sha256": "b768b53507cea4b15ba5539bcf98b7b635c48f672cc8a98bf6a08c85c92c4831",
+          "git_blob_sha": "8054688d660f55304f6dcbdce773306b7ee47a0c"
+        }
+      ]
+    }
+  ]
+}

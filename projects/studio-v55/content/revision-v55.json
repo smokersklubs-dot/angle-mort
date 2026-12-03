@@ -1,0 +1,4000 @@
+{
+  "version": "V55",
+  "date": "2026-12-03",
+  "fps": 24,
+  "status": "working_copy_for_review",
+  "summary": {
+    "plannedSeconds": 600,
+    "existingFilmSeconds": 150,
+    "futureFilmSeconds": 450,
+    "futureShots": 42,
+    "wordsBefore": 142,
+    "wordsAfter": 723,
+    "linesBefore": 18,
+    "linesAfter": 103,
+    "estimatedSpokenSeconds": 279.0416666666667,
+    "carlaLinesProduced": 5,
+    "carlaLinesIntegratedWorkprint": 5,
+    "cinemaLipsyncApproved": false,
+    "futureDialoguesRecorded": false
+  },
+  "countingRule": {
+    "pythonPattern": "[^\\W_]+(?:[’'‑-][^\\W_]+)*",
+    "scope": "dialogue.text, locuteurs exclus"
+  },
+  "chapters": [
+    {
+      "id": "P02",
+      "durationSeconds": 150,
+      "shotCount": 14,
+      "wordCount": 247,
+      "baselineV53WordCount": 68,
+      "estimatedSpokenSeconds": 95.75,
+      "estimatedSpeechShare": 0.6383,
+      "silentShotIds": [
+        "P02_S09",
+        "P02_S14"
+      ],
+      "title": "La route se ferme",
+      "wordCountBefore": 68,
+      "wordCountAfter": 247,
+      "lineCountBefore": 8,
+      "lineCountAfter": 35
+    },
+    {
+      "id": "P03",
+      "durationSeconds": 150,
+      "shotCount": 14,
+      "wordCount": 238,
+      "baselineV53WordCount": 42,
+      "estimatedSpokenSeconds": 91.417,
+      "estimatedSpeechShare": 0.6094,
+      "silentShotIds": [
+        "P03_S10",
+        "P03_S11",
+        "P03_S12"
+      ],
+      "title": "Le mauvais choix",
+      "wordCountBefore": 42,
+      "wordCountAfter": 238,
+      "lineCountBefore": 5,
+      "lineCountAfter": 36
+    },
+    {
+      "id": "P04",
+      "durationSeconds": 150,
+      "shotCount": 14,
+      "wordCount": 238,
+      "baselineV53WordCount": 32,
+      "estimatedSpokenSeconds": 91.875,
+      "estimatedSpeechShare": 0.6125,
+      "silentShotIds": [
+        "P04_S04",
+        "P04_S12",
+        "P04_S13",
+        "P04_S14"
+      ],
+      "title": "Le port",
+      "wordCountBefore": 32,
+      "wordCountAfter": 238,
+      "lineCountBefore": 5,
+      "lineCountAfter": 32
+    }
+  ],
+  "shots": [
+    {
+      "id": "P02_S01",
+      "chapterId": "P02",
+      "startFrame": 3600,
+      "endFrame": 3792,
+      "startSeconds": 150.0,
+      "endSeconds": 158.0,
+      "durationSeconds": 8.0,
+      "cameraId": "ti_marche_A",
+      "before": {
+        "action": "Raccord après « Il sait déjà. » : même devanture, Marvin à gauche et Carla à droite. L’utilitaire attend au bord de la rue ; bref regard vers Ji.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Marvin coupe son regard de Carla vers l’utilitaire. Carla se met en route et il suit ; aucune réplique de la première partie n’est rejouée.",
+        "dialogue": [
+          {
+            "id": "P02_S01_L01",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "On va pas régler ça sur le trottoir.",
+            "startFrame": 24,
+            "endFrame": 98,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 8,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S01_L02",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Alors viens. On parlera dans la voiture.",
+            "startFrame": 102,
+            "endFrame": 167,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 7,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          }
+        ],
+        "wordCount": 15
+      },
+      "estimatedSpokenSeconds": 5.791666666666667,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 24
+        },
+        {
+          "startFrame": 98,
+          "endFrame": 102
+        },
+        {
+          "startFrame": 167,
+          "endFrame": 192
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A15:M15"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P02_S02",
+      "chapterId": "P02",
+      "startFrame": 3792,
+      "endFrame": 3984,
+      "startSeconds": 158.0,
+      "endSeconds": 166.0,
+      "durationSeconds": 8.0,
+      "cameraId": "ti_marche_B",
+      "before": {
+        "action": "Dylan libère la place avant droite pour Carla et rejoint l’arrière droit. Marvin rejoint l’arrière gauche. Montrer l’échange de sièges avant l’ellipse.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Dylan suspend son geste à la portière avant, laisse passer Carla et rejoint l’arrière droit. Marvin prend l’arrière gauche. Les mains trouvent les poignées, sans accessoire nouveau.",
+        "dialogue": [
+          {
+            "id": "P02_S02_L01",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "Je passe derrière ? Je suis bien, là.",
+            "startFrame": 19,
+            "endFrame": 84,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 7,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S02_L02",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Oui. Laisse-moi devant, je vais lui montrer par où.",
+            "startFrame": 88,
+            "endFrame": 172,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 9,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          }
+        ],
+        "wordCount": 16
+      },
+      "estimatedSpokenSeconds": 6.208333333333333,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 19
+        },
+        {
+          "startFrame": 84,
+          "endFrame": 88
+        },
+        {
+          "startFrame": 172,
+          "endFrame": 192
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A15:M15"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P02_S03",
+      "chapterId": "P02",
+      "startFrame": 3984,
+      "endFrame": 4272,
+      "startSeconds": 166.0,
+      "endSeconds": 178.0,
+      "durationSeconds": 12.0,
+      "cameraId": "utilitaire_A",
+      "before": {
+        "action": "Quatre personnages à bord. Ji conduit lentement, Carla regarde les fumées devant eux ; Marvin et Dylan restent à l’arrière.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "La dernière portière se ferme. Dylan se penche pour voir entre les sièges ; Marvin reste assis. Carla désigne la fumée d’un mouvement bref du menton, Ji maintient une allure lente.",
+        "dialogue": [
+          {
+            "id": "P02_S03_L01",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "Vous avez vu la fumée ? Elle est juste devant nous.",
+            "startFrame": 24,
+            "endFrame": 117,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 10,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S03_L02",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "On la voit, Dylan.",
+            "startFrame": 121,
+            "endFrame": 158,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 4,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S03_L03",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Ji, doucement. On sait pas encore ce qu’il y a devant.",
+            "startFrame": 162,
+            "endFrame": 264,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 11,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          }
+        ],
+        "wordCount": 25
+      },
+      "estimatedSpokenSeconds": 9.666666666666666,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 24
+        },
+        {
+          "startFrame": 117,
+          "endFrame": 121
+        },
+        {
+          "startFrame": 158,
+          "endFrame": 162
+        },
+        {
+          "startFrame": 264,
+          "endFrame": 288
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A15:M15"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P02_S04",
+      "chapterId": "P02",
+      "startFrame": 4272,
+      "endFrame": 4536,
+      "startSeconds": 178.0,
+      "endSeconds": 189.0,
+      "durationSeconds": 11.0,
+      "cameraId": "utilitaire_M",
+      "before": {
+        "action": "Marvin demande le temps restant ; il s’adresse à Ji par le centre de l’habitacle. Bouche fermée avant puis retour au repos.",
+        "dialogue": [
+          {
+            "speaker": "marvin",
+            "text": "Il nous reste combien de temps ?",
+            "startFrame": 36,
+            "endFrame": 96,
+            "status": "proposed",
+            "audioUrl": null,
+            "timingStatus": "editorial_placeholder_not_recorded"
+          }
+        ],
+        "wordCount": 6
+      },
+      "after": {
+        "action": "Marvin s’adresse à Ji dans le rétroviseur, puis tourne les yeux vers Dylan lorsqu’il intervient. Sa question revient à Ji sans changement de place.",
+        "dialogue": [
+          {
+            "id": "P02_S04_L01",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Il nous reste combien de temps ?",
+            "startFrame": 49,
+            "endFrame": 105,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 6,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S04_L02",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "Pour trouver de l’essence ou pour arriver ?",
+            "startFrame": 109,
+            "endFrame": 174,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 7,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S04_L03",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Pour les deux. Ji ?",
+            "startFrame": 178,
+            "endFrame": 215,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 4,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          }
+        ],
+        "wordCount": 17
+      },
+      "estimatedSpokenSeconds": 6.583333333333333,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 49
+        },
+        {
+          "startFrame": 105,
+          "endFrame": 109
+        },
+        {
+          "startFrame": 174,
+          "endFrame": 178
+        },
+        {
+          "startFrame": 215,
+          "endFrame": 264
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A16:M16"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P02_S05",
+      "chapterId": "P02",
+      "startFrame": 4536,
+      "endFrame": 4752,
+      "startSeconds": 189.0,
+      "endSeconds": 198.0,
+      "durationSeconds": 9.0,
+      "cameraId": "utilitaire_J",
+      "before": {
+        "action": "Ji répond sans quitter la circulation des yeux. Interprétation proposée pour ce découpage : le délai concerne le rendez-vous au port.",
+        "dialogue": [
+          {
+            "speaker": "ji",
+            "text": "Moins d’une heure.",
+            "startFrame": 36,
+            "endFrame": 70,
+            "status": "proposed",
+            "audioUrl": null,
+            "timingStatus": "editorial_placeholder_not_recorded"
+          }
+        ],
+        "wordCount": 3
+      },
+      "after": {
+        "action": "Ji répond en gardant la route dans son axe. Il regarde la file, relâche légèrement les épaules et reprend le volant à deux mains ; aucun horaire précis nouveau à l’écran.",
+        "dialogue": [
+          {
+            "id": "P02_S05_L01",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "Moins d’une heure.",
+            "startFrame": 20,
+            "endFrame": 48,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 3,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S05_L02",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Et si cette file bouge pas, on fait quoi ?",
+            "startFrame": 52,
+            "endFrame": 136,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 9,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S05_L03",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "On va devoir trouver un passage.",
+            "startFrame": 140,
+            "endFrame": 196,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 6,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          }
+        ],
+        "wordCount": 18
+      },
+      "estimatedSpokenSeconds": 7.0,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 20
+        },
+        {
+          "startFrame": 48,
+          "endFrame": 52
+        },
+        {
+          "startFrame": 136,
+          "endFrame": 140
+        },
+        {
+          "startFrame": 196,
+          "endFrame": 216
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A17:M17"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P02_S06",
+      "chapterId": "P02",
+      "startFrame": 4752,
+      "endFrame": 5016,
+      "startSeconds": 198.0,
+      "endSeconds": 209.0,
+      "durationSeconds": 11.0,
+      "cameraId": "utilitaire_D",
+      "before": {
+        "action": "Dylan propose un contact carburant. Son empressement doit rester plus visible que la fiabilité de son idée.",
+        "dialogue": [
+          {
+            "speaker": "dylan",
+            "text": "J’ai un contact. Il peut nous trouver du carburant.",
+            "startFrame": 36,
+            "endFrame": 113,
+            "status": "proposed",
+            "audioUrl": null,
+            "timingStatus": "editorial_placeholder_not_recorded"
+          }
+        ],
+        "wordCount": 9
+      },
+      "after": {
+        "action": "Dylan relève son téléphone sans montrer l’écran lisible. Il cherche d’abord le regard de Marvin, puis celui de Carla pour faire entendre sa proposition.",
+        "dialogue": [
+          {
+            "id": "P02_S06_L01",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "J’ai un contact dans la zone. Il a du carburant.",
+            "startFrame": 16,
+            "endFrame": 109,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 10,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S06_L02",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "T’en es sûr ?",
+            "startFrame": 113,
+            "endFrame": 141,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 3,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S06_L03",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "Il peut nous dépanner, je te dis. Je cherche aussi, moi.",
+            "startFrame": 145,
+            "endFrame": 247,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 11,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          }
+        ],
+        "wordCount": 24
+      },
+      "estimatedSpokenSeconds": 9.291666666666666,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 16
+        },
+        {
+          "startFrame": 109,
+          "endFrame": 113
+        },
+        {
+          "startFrame": 141,
+          "endFrame": 145
+        },
+        {
+          "startFrame": 247,
+          "endFrame": 264
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A18:M18"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P02_S07",
+      "chapterId": "P02",
+      "startFrame": 5016,
+      "endFrame": 5280,
+      "startSeconds": 209.0,
+      "endSeconds": 220.0,
+      "durationSeconds": 11.0,
+      "cameraId": "utilitaire_C",
+      "before": {
+        "action": "Carla rejette la zone industrielle et garde l’attention sur la route.",
+        "dialogue": [
+          {
+            "speaker": "carla",
+            "text": "Pas dans la zone industrielle. Avec les barrages, on n’en ressortira pas.",
+            "startFrame": 36,
+            "endFrame": 139,
+            "status": "proposed",
+            "audioUrl": null,
+            "timingStatus": "editorial_placeholder_not_recorded"
+          }
+        ],
+        "wordCount": 12
+      },
+      "after": {
+        "action": "Carla pivote seulement le buste vers l’arrière. Dylan garde le téléphone en main ; elle finit sa phrase en regardant les obstacles devant le pare-brise.",
+        "dialogue": [
+          {
+            "id": "P02_S07_L01",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "La zone industrielle ? C’est bloqué.",
+            "startFrame": 25,
+            "endFrame": 72,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 5,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          },
+          {
+            "id": "P02_S07_L02",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "On peut au moins l’appeler.",
+            "startFrame": 76,
+            "endFrame": 123,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 5,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S07_L03",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Appelle. Mais nous envoie pas là-bas pour rien. Regarde ce qu’il reste.",
+            "startFrame": 127,
+            "endFrame": 238,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 12,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          }
+        ],
+        "wordCount": 22
+      },
+      "estimatedSpokenSeconds": 8.541666666666666,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 25
+        },
+        {
+          "startFrame": 72,
+          "endFrame": 76
+        },
+        {
+          "startFrame": 123,
+          "endFrame": 127
+        },
+        {
+          "startFrame": 238,
+          "endFrame": 264
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A19:M19"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P02_S08",
+      "chapterId": "P02",
+      "startFrame": 5280,
+      "endFrame": 5544,
+      "startSeconds": 220.0,
+      "endSeconds": 231.0,
+      "durationSeconds": 11.0,
+      "cameraId": "utilitaire_M",
+      "before": {
+        "action": "Marvin recadre Dylan. Ji reste conducteur, la confrontation appartient à Marvin.",
+        "dialogue": [
+          {
+            "speaker": "marvin",
+            "text": "Tu veux nous envoyer où, sans savoir qui nous attend ?",
+            "startFrame": 36,
+            "endFrame": 130,
+            "status": "proposed",
+            "audioUrl": null,
+            "timingStatus": "editorial_placeholder_not_recorded"
+          }
+        ],
+        "wordCount": 10
+      },
+      "after": {
+        "action": "Marvin se tourne vers Dylan, main ouverte et basse. Dylan résiste par le regard, puis baisse les yeux vers son téléphone ; personne ne paie ni ne quitte son siège.",
+        "dialogue": [
+          {
+            "id": "P02_S08_L01",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Tu veux nous envoyer où, sans savoir qui nous attend ?",
+            "startFrame": 25,
+            "endFrame": 118,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 10,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S08_L02",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "J’essaie de trouver quelque chose.",
+            "startFrame": 122,
+            "endFrame": 169,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 5,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S08_L03",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Alors vérifie avant de nous faire bouger.",
+            "startFrame": 173,
+            "endFrame": 238,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 7,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          }
+        ],
+        "wordCount": 22
+      },
+      "estimatedSpokenSeconds": 8.541666666666666,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 25
+        },
+        {
+          "startFrame": 118,
+          "endFrame": 122
+        },
+        {
+          "startFrame": 169,
+          "endFrame": 173
+        },
+        {
+          "startFrame": 238,
+          "endFrame": 264
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A20:M20"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P02_S09",
+      "chapterId": "P02",
+      "startFrame": 5544,
+      "endFrame": 5808,
+      "startSeconds": 231.0,
+      "endSeconds": 242.0,
+      "durationSeconds": 11.0,
+      "cameraId": "carrefour_bloque_A",
+      "before": {
+        "action": "Le carrefour est bloqué : barrages, voitures et deux fourgons. L’utilitaire s’arrête en retrait, avant le carrefour.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Plan descriptif muet du barrage : file immobile, obstacles et deux fourgons. L’utilitaire s’arrête en retrait. Laisser entendre l’extérieur et rendre la géographie lisible.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "estimatedSpokenSeconds": 0.0,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 264
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A21:M21"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P02_S10",
+      "chapterId": "P02",
+      "startFrame": 5808,
+      "endFrame": 6072,
+      "startSeconds": 242.0,
+      "endSeconds": 253.0,
+      "durationSeconds": 11.0,
+      "cameraId": "utilitaire_C",
+      "before": {
+        "action": "Carla propose une reconnaissance à pied ; elle indique une rue praticable sans promettre un passage certain.",
+        "dialogue": [
+          {
+            "speaker": "carla",
+            "text": "Je passe à pied. On peut encore rejoindre les ateliers par la ruelle.",
+            "startFrame": 36,
+            "endFrame": 147,
+            "status": "proposed",
+            "audioUrl": null,
+            "timingStatus": "editorial_placeholder_not_recorded"
+          }
+        ],
+        "wordCount": 13
+      },
+      "after": {
+        "action": "Carla montre l’entrée de la ruelle depuis son siège. Marvin suit la direction avant de la regarder à nouveau. Elle propose une vérification, pas un passage garanti.",
+        "dialogue": [
+          {
+            "id": "P02_S10_L01",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Je passe à pied par la ruelle. Ça ira plus vite.",
+            "startFrame": 16,
+            "endFrame": 118,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 11,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          },
+          {
+            "id": "P02_S10_L02",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Toute seule ?",
+            "startFrame": 122,
+            "endFrame": 141,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 2,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S10_L03",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Je regarde si ça passe. On va pas tous y aller.",
+            "startFrame": 145,
+            "endFrame": 247,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 11,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          }
+        ],
+        "wordCount": 24
+      },
+      "estimatedSpokenSeconds": 9.291666666666666,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 16
+        },
+        {
+          "startFrame": 118,
+          "endFrame": 122
+        },
+        {
+          "startFrame": 141,
+          "endFrame": 145
+        },
+        {
+          "startFrame": 247,
+          "endFrame": 264
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A22:M22"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P02_S11",
+      "chapterId": "P02",
+      "startFrame": 6072,
+      "endFrame": 6360,
+      "startSeconds": 253.0,
+      "endSeconds": 265.0,
+      "durationSeconds": 12.0,
+      "cameraId": "utilitaire_J",
+      "before": {
+        "action": "Ji répartit les rôles en voix basse, sans démonstration de pouvoir.",
+        "dialogue": [
+          {
+            "speaker": "ji",
+            "text": "Carla, je viens. Marvin, tu restes avec Dylan. Personne ne bouge l’utilitaire.",
+            "startFrame": 36,
+            "endFrame": 139,
+            "status": "proposed",
+            "audioUrl": null,
+            "timingStatus": "editorial_placeholder_not_recorded"
+          }
+        ],
+        "wordCount": 12
+      },
+      "after": {
+        "action": "Ji répartit les rôles sans hausser la voix. Dylan se redresse à son prénom. Marvin regarde la route, puis accuse réception par un signe de tête.",
+        "dialogue": [
+          {
+            "id": "P02_S11_L01",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "Carla, je viens. Marvin, tu restes avec Dylan.",
+            "startFrame": 33,
+            "endFrame": 107,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 8,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S11_L02",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "Pourquoi je reste, moi ?",
+            "startFrame": 111,
+            "endFrame": 148,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 4,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S11_L03",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "Parce qu’il faut quelqu’un à la voiture. On revient vous chercher.",
+            "startFrame": 152,
+            "endFrame": 254,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 11,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          }
+        ],
+        "wordCount": 23
+      },
+      "estimatedSpokenSeconds": 8.875,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 33
+        },
+        {
+          "startFrame": 107,
+          "endFrame": 111
+        },
+        {
+          "startFrame": 148,
+          "endFrame": 152
+        },
+        {
+          "startFrame": 254,
+          "endFrame": 288
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A23:M23"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P02_S12",
+      "chapterId": "P02",
+      "startFrame": 6360,
+      "endFrame": 6648,
+      "startSeconds": 265.0,
+      "endSeconds": 277.0,
+      "durationSeconds": 12.0,
+      "cameraId": "carrefour_bloque_B",
+      "before": {
+        "action": "Moteur coupé. Ji sort côté conducteur ; Carla côté passager. Marvin et Dylan descendent à l’arrière. Raccorder chaque porte à son siège.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Le moteur s’arrête, les portières s’ouvrent. Ji et Carla sortent par l’avant ; Marvin et Dylan par l’arrière. Marvin indique le côté du véhicule où rester ; la conversation accompagne la descente.",
+        "dialogue": [
+          {
+            "id": "P02_S12_L01",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "Je peux marcher aussi, tu sais.",
+            "startFrame": 42,
+            "endFrame": 98,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 6,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S12_L02",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Je sais. Reste de ce côté.",
+            "startFrame": 102,
+            "endFrame": 158,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 6,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S12_L03",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "On revient ici. Gardez un œil sur la rue.",
+            "startFrame": 162,
+            "endFrame": 246,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 9,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          }
+        ],
+        "wordCount": 21
+      },
+      "estimatedSpokenSeconds": 8.166666666666666,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 42
+        },
+        {
+          "startFrame": 98,
+          "endFrame": 102
+        },
+        {
+          "startFrame": 158,
+          "endFrame": 162
+        },
+        {
+          "startFrame": 246,
+          "endFrame": 288
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A24:M24"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P02_S13",
+      "chapterId": "P02",
+      "startFrame": 6648,
+      "endFrame": 6912,
+      "startSeconds": 277.0,
+      "endSeconds": 288.0,
+      "durationSeconds": 11.0,
+      "cameraId": "carrefour_bloque_A",
+      "before": {
+        "action": "Deux groupes se forment. Marvin se place près de l’utilitaire avec Dylan ; Ji et Carla prennent la ruelle.",
+        "dialogue": [
+          {
+            "speaker": "marvin",
+            "text": "Vous revenez ici.",
+            "startFrame": 36,
+            "endFrame": 70,
+            "status": "proposed",
+            "audioUrl": null,
+            "timingStatus": "editorial_placeholder_not_recorded"
+          }
+        ],
+        "wordCount": 3
+      },
+      "after": {
+        "action": "Ji et Carla prennent quelques mètres d’avance. Marvin les retient une dernière fois par la voix. Carla répond en se retournant brièvement, puis reprend la marche.",
+        "dialogue": [
+          {
+            "id": "P02_S13_L01",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Vous revenez ici.",
+            "startFrame": 32,
+            "endFrame": 60,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 3,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S13_L02",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "On vient de te le dire.",
+            "startFrame": 64,
+            "endFrame": 120,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 6,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S13_L03",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Je préfère l’entendre deux fois.",
+            "startFrame": 124,
+            "endFrame": 171,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 5,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P02_S13_L04",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Ça va, Marvin. On a compris.",
+            "startFrame": 175,
+            "endFrame": 231,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 6,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          }
+        ],
+        "wordCount": 20
+      },
+      "estimatedSpokenSeconds": 7.791666666666667,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 32
+        },
+        {
+          "startFrame": 60,
+          "endFrame": 64
+        },
+        {
+          "startFrame": 120,
+          "endFrame": 124
+        },
+        {
+          "startFrame": 171,
+          "endFrame": 175
+        },
+        {
+          "startFrame": 231,
+          "endFrame": 264
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A24:M24"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P02_S14",
+      "chapterId": "P02",
+      "startFrame": 6912,
+      "endFrame": 7200,
+      "startSeconds": 288.0,
+      "endSeconds": 300.0,
+      "durationSeconds": 12.0,
+      "cameraId": "petites_rues_A",
+      "before": {
+        "action": "Ji et Carla quittent le carrefour à pied. Le cadre garde leur trajectoire lisible ; la séparation clôt la partie.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Marche muette de Ji et Carla dans la ruelle, trajectoire lisible. Laisser retomber les voix ; les pas et les bruits du carrefour deviennent la transition.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "estimatedSpokenSeconds": 0.0,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 288
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A24:M24",
+        "bible_v48:AM_V22_EP01_SHOTLIST!A25:M25"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P03_S01",
+      "chapterId": "P03",
+      "startFrame": 7200,
+      "endFrame": 7464,
+      "startSeconds": 300.0,
+      "endSeconds": 311.0,
+      "durationSeconds": 11.0,
+      "cameraId": "petites_rues_A",
+      "before": {
+        "action": "Ji et Carla avancent d’un pas rapide, sans course. La ruelle continue le trajet établi à la fin de P02.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Carla marche un demi-pas devant Ji. Il adapte sa vitesse à la sienne ; elle indique le virage avec le regard, sans courir ni changer de tenue.",
+        "dialogue": [
+          {
+            "id": "P03_S01_L01",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "Tu passes souvent par là, ou tu essaies ?",
+            "startFrame": 26,
+            "endFrame": 100,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 8,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P03_S01_L02",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Assez pour savoir où ça ressort.",
+            "startFrame": 104,
+            "endFrame": 160,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 6,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          },
+          {
+            "id": "P03_S01_L03",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "D’accord. Tu me dis si on doit s’arrêter.",
+            "startFrame": 164,
+            "endFrame": 238,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 8,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          }
+        ],
+        "wordCount": 22
+      },
+      "estimatedSpokenSeconds": 8.5,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 26
+        },
+        {
+          "startFrame": 100,
+          "endFrame": 104
+        },
+        {
+          "startFrame": 160,
+          "endFrame": 164
+        },
+        {
+          "startFrame": 238,
+          "endFrame": 264
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A25:M25"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P03_S02",
+      "chapterId": "P03",
+      "startFrame": 7464,
+      "endFrame": 7752,
+      "startSeconds": 311.0,
+      "endSeconds": 323.0,
+      "durationSeconds": 12.0,
+      "cameraId": "petites_rues_C",
+      "before": {
+        "action": "Au coin de l’atelier, Carla décrit l’accès secondaire. Elle s’arrête pour parler, puis regarde l’issue.",
+        "dialogue": [
+          {
+            "speaker": "carla",
+            "text": "La ruelle ressort derrière les hangars. Le contrôle est sur l’axe principal.",
+            "startFrame": 36,
+            "endFrame": 139,
+            "status": "proposed",
+            "audioUrl": null,
+            "timingStatus": "editorial_placeholder_not_recorded"
+          }
+        ],
+        "wordCount": 12
+      },
+      "after": {
+        "action": "Les deux s’arrêtent au coin de l’atelier. Carla indique l’issue sans engager tout le corps ; Ji regarde dans la direction annoncée avant sa relance.",
+        "dialogue": [
+          {
+            "id": "P03_S02_L01",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "La ruelle ressort derrière les hangars. Le contrôle est sur l’axe principal.",
+            "startFrame": 14,
+            "endFrame": 122,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 12,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          },
+          {
+            "id": "P03_S02_L02",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "Et de notre côté ?",
+            "startFrame": 126,
+            "endFrame": 162,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 4,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P03_S02_L03",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "On regarde avant de s’engager. Je t’ai pas dit que c’était libre.",
+            "startFrame": 166,
+            "endFrame": 274,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 12,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          }
+        ],
+        "wordCount": 28
+      },
+      "estimatedSpokenSeconds": 10.5,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 14
+        },
+        {
+          "startFrame": 122,
+          "endFrame": 126
+        },
+        {
+          "startFrame": 162,
+          "endFrame": 166
+        },
+        {
+          "startFrame": 274,
+          "endFrame": 288
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A26:M26"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P03_S03",
+      "chapterId": "P03",
+      "startFrame": 7752,
+      "endFrame": 7992,
+      "startSeconds": 323.0,
+      "endSeconds": 333.0,
+      "durationSeconds": 10.0,
+      "cameraId": "petites_rues_J",
+      "before": {
+        "action": "Ji revient à la pénurie. Bref poignet visible, sans insert qui transforme la Rolex en indice artificiel.",
+        "dialogue": [
+          {
+            "speaker": "ji",
+            "text": "Et pour le carburant ?",
+            "startFrame": 36,
+            "endFrame": 79,
+            "status": "proposed",
+            "audioUrl": null,
+            "timingStatus": "editorial_placeholder_not_recorded"
+          }
+        ],
+        "wordCount": 4
+      },
+      "after": {
+        "action": "Ji désigne brièvement le téléphone de Carla, poignet visible sans emphase. Elle le garde bas et répond en surveillant l’issue de la ruelle.",
+        "dialogue": [
+          {
+            "id": "P03_S03_L01",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "Et pour le carburant ?",
+            "startFrame": 16,
+            "endFrame": 53,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 4,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P03_S03_L02",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "J’ai quelqu’un pas loin.",
+            "startFrame": 57,
+            "endFrame": 94,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 4,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          },
+          {
+            "id": "P03_S03_L03",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "T’as pu le joindre ?",
+            "startFrame": 98,
+            "endFrame": 135,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 4,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P03_S03_L04",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Oui. C’est le prix qui coince. Pas son téléphone.",
+            "startFrame": 139,
+            "endFrame": 223,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 9,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          }
+        ],
+        "wordCount": 21
+      },
+      "estimatedSpokenSeconds": 8.125,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 16
+        },
+        {
+          "startFrame": 53,
+          "endFrame": 57
+        },
+        {
+          "startFrame": 94,
+          "endFrame": 98
+        },
+        {
+          "startFrame": 135,
+          "endFrame": 139
+        },
+        {
+          "startFrame": 223,
+          "endFrame": 240
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A27:M27"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P03_S04",
+      "chapterId": "P03",
+      "startFrame": 7992,
+      "endFrame": 8280,
+      "startSeconds": 333.0,
+      "endSeconds": 345.0,
+      "durationSeconds": 12.0,
+      "cameraId": "petites_rues_C",
+      "before": {
+        "action": "Carla confirme une disponibilité à un prix élevé. Le contact garde son anonymat.",
+        "dialogue": [
+          {
+            "speaker": "carla",
+            "text": "Un contact peut nous dépanner. Mais il double le prix.",
+            "startFrame": 36,
+            "endFrame": 122,
+            "status": "proposed",
+            "audioUrl": null,
+            "timingStatus": "editorial_placeholder_not_recorded"
+          }
+        ],
+        "wordCount": 10
+      },
+      "after": {
+        "action": "Carla laisse un temps après le prix. Ji retient sa réaction, regarde la rue, puis revient à elle. Son agacement reste ordinaire, sans indice sur un passé inconnu.",
+        "dialogue": [
+          {
+            "id": "P03_S04_L01",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Il double le prix.",
+            "startFrame": 40,
+            "endFrame": 77,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 4,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          },
+          {
+            "id": "P03_S04_L02",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "Il se gêne pas.",
+            "startFrame": 81,
+            "endFrame": 118,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 4,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P03_S04_L03",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Tu vois une station ouverte, toi ?",
+            "startFrame": 122,
+            "endFrame": 178,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 6,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          },
+          {
+            "id": "P03_S04_L04",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "Ça m’empêche pas de trouver ça cher.",
+            "startFrame": 182,
+            "endFrame": 247,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 7,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          }
+        ],
+        "wordCount": 21
+      },
+      "estimatedSpokenSeconds": 8.125,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 40
+        },
+        {
+          "startFrame": 77,
+          "endFrame": 81
+        },
+        {
+          "startFrame": 118,
+          "endFrame": 122
+        },
+        {
+          "startFrame": 178,
+          "endFrame": 182
+        },
+        {
+          "startFrame": 247,
+          "endFrame": 288
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A28:M28"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P03_S05",
+      "chapterId": "P03",
+      "startFrame": 8280,
+      "endFrame": 8520,
+      "startSeconds": 345.0,
+      "endSeconds": 355.0,
+      "durationSeconds": 10.0,
+      "cameraId": "petites_rues_I",
+      "before": {
+        "action": "Carla consulte son téléphone hors axe de lecture. Aucun nom, message nouveau ou voix de contact n’est montré. Ji surveille la sortie.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Carla consulte son téléphone et répond à Ji sans montrer de nom ou de message lisible. Le contact ne parle pas à l’image. Aucun paiement ne se produit.",
+        "dialogue": [
+          {
+            "id": "P03_S05_L01",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "Il peut attendre ?",
+            "startFrame": 16,
+            "endFrame": 44,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 3,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P03_S05_L02",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Je vérifie.",
+            "startFrame": 48,
+            "endFrame": 67,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 2,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          },
+          {
+            "id": "P03_S05_L03",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "Sans rien payer d’avance.",
+            "startFrame": 71,
+            "endFrame": 108,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 4,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P03_S05_L04",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "J’ai compris, Ji. Laisse-moi répondre avant de me donner toutes les consignes.",
+            "startFrame": 112,
+            "endFrame": 223,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 12,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          }
+        ],
+        "wordCount": 21
+      },
+      "estimatedSpokenSeconds": 8.125,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 16
+        },
+        {
+          "startFrame": 44,
+          "endFrame": 48
+        },
+        {
+          "startFrame": 67,
+          "endFrame": 71
+        },
+        {
+          "startFrame": 108,
+          "endFrame": 112
+        },
+        {
+          "startFrame": 223,
+          "endFrame": 240
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A28:M28"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P03_S06",
+      "chapterId": "P03",
+      "startFrame": 8520,
+      "endFrame": 8760,
+      "startSeconds": 355.0,
+      "endSeconds": 365.0,
+      "durationSeconds": 10.0,
+      "cameraId": "carrefour_bloque_M",
+      "before": {
+        "action": "Marvin surveille la rue à côté de l’utilitaire arrêté. Il reste en position de protection, sans nouvelle action violente.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Marvin surveille la rue. Dylan fait un petit pas vers lui et cherche une réponse ; Marvin lui répond sans abandonner sa surveillance. L’utilitaire reste arrêté.",
+        "dialogue": [
+          {
+            "id": "P03_S06_L01",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "Ils vont en avoir pour longtemps ?",
+            "startFrame": 15,
+            "endFrame": 69,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 6,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P03_S06_L02",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "J’en sais rien.",
+            "startFrame": 73,
+            "endFrame": 100,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 3,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P03_S06_L03",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "On attend, alors ?",
+            "startFrame": 104,
+            "endFrame": 131,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 3,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P03_S06_L04",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "On va surtout les laisser revenir. Tu leur demanderas après.",
+            "startFrame": 135,
+            "endFrame": 225,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 10,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          }
+        ],
+        "wordCount": 22
+      },
+      "estimatedSpokenSeconds": 8.25,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 15
+        },
+        {
+          "startFrame": 69,
+          "endFrame": 73
+        },
+        {
+          "startFrame": 100,
+          "endFrame": 104
+        },
+        {
+          "startFrame": 131,
+          "endFrame": 135
+        },
+        {
+          "startFrame": 225,
+          "endFrame": 240
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A29:M29"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P03_S07",
+      "chapterId": "P03",
+      "startFrame": 8760,
+      "endFrame": 9000,
+      "startSeconds": 365.0,
+      "endSeconds": 375.0,
+      "durationSeconds": 10.0,
+      "cameraId": "carrefour_bloque_I",
+      "before": {
+        "action": "Dylan consulte son téléphone avec impatience. Insert mains et écran non lisible ; ses propres bijoux seulement.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Insert sur les mains de Dylan et le téléphone non lisible. Sa voix continue hors champ. Le pouce s’arrête au-dessus de l’écran ; aucun envoi d’argent n’est effectué.",
+        "dialogue": [
+          {
+            "id": "P03_S07_L01",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "Lui, au moins, il répond.",
+            "startFrame": 18,
+            "endFrame": 65,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 5,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P03_S07_L02",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Et il propose quoi ?",
+            "startFrame": 69,
+            "endFrame": 106,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 4,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P03_S07_L03",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "Le carburant. Ce qu’on cherche depuis tout à l’heure. Moi, j’essaie d’avancer.",
+            "startFrame": 110,
+            "endFrame": 221,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 12,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          }
+        ],
+        "wordCount": 21
+      },
+      "estimatedSpokenSeconds": 8.125,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 18
+        },
+        {
+          "startFrame": 65,
+          "endFrame": 69
+        },
+        {
+          "startFrame": 106,
+          "endFrame": 110
+        },
+        {
+          "startFrame": 221,
+          "endFrame": 240
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A30:M30"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P03_S08",
+      "chapterId": "P03",
+      "startFrame": 9000,
+      "endFrame": 9312,
+      "startSeconds": 375.0,
+      "endSeconds": 388.0,
+      "durationSeconds": 13.0,
+      "cameraId": "carrefour_bloque_D",
+      "before": {
+        "action": "Dylan propose de payer tout de suite pour reprendre l’initiative.",
+        "dialogue": [
+          {
+            "speaker": "dylan",
+            "text": "Je lui envoie l’argent maintenant. On gagne du temps.",
+            "startFrame": 36,
+            "endFrame": 113,
+            "status": "proposed",
+            "audioUrl": null,
+            "timingStatus": "editorial_placeholder_not_recorded"
+          }
+        ],
+        "wordCount": 9
+      },
+      "after": {
+        "action": "Dylan expose son idée en montrant le téléphone sans le tendre à Marvin. Marvin attend la fin de la proposition avant sa courte question. Le paiement reste une idée.",
+        "dialogue": [
+          {
+            "id": "P03_S08_L01",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "Je lui envoie l’argent maintenant. On gagne du temps. Je te montre avant.",
+            "startFrame": 27,
+            "endFrame": 147,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 13,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P03_S08_L02",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Et après ?",
+            "startFrame": 151,
+            "endFrame": 170,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 2,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P03_S08_L03",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "Après, il nous le garde. On va pas attendre que tout parte.",
+            "startFrame": 174,
+            "endFrame": 285,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 12,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          }
+        ],
+        "wordCount": 27
+      },
+      "estimatedSpokenSeconds": 10.416666666666666,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 27
+        },
+        {
+          "startFrame": 147,
+          "endFrame": 151
+        },
+        {
+          "startFrame": 170,
+          "endFrame": 174
+        },
+        {
+          "startFrame": 285,
+          "endFrame": 312
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A31:M31"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P03_S09",
+      "chapterId": "P03",
+      "startFrame": 9312,
+      "endFrame": 9624,
+      "startSeconds": 388.0,
+      "endSeconds": 401.0,
+      "durationSeconds": 13.0,
+      "cameraId": "carrefour_bloque_M",
+      "before": {
+        "action": "Marvin refuse et reprend la maîtrise de l’échange. Grillz haut et bas présents, naturellement masqués au repos.",
+        "dialogue": [
+          {
+            "speaker": "marvin",
+            "text": "Tu n’envoies rien. On attend leur retour.",
+            "startFrame": 36,
+            "endFrame": 96,
+            "status": "proposed",
+            "audioUrl": null,
+            "timingStatus": "editorial_placeholder_not_recorded"
+          }
+        ],
+        "wordCount": 7
+      },
+      "after": {
+        "action": "Marvin fixe Dylan. Il pose une main ouverte entre le téléphone et lui, sans le saisir. Dylan baisse le bras après le refus ; la tension vient de l’échange, sans violence ajoutée.",
+        "dialogue": [
+          {
+            "id": "P03_S09_L01",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Tu n’envoies rien. On attend leur retour.",
+            "startFrame": 36,
+            "endFrame": 101,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 7,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P03_S09_L02",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "Tu me fais jamais confiance.",
+            "startFrame": 105,
+            "endFrame": 152,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 5,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P03_S09_L03",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Les deux autres reviennent. On décide avec eux, pas chacun dans son coin.",
+            "startFrame": 156,
+            "endFrame": 276,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 13,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          }
+        ],
+        "wordCount": 25
+      },
+      "estimatedSpokenSeconds": 9.666666666666666,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 36
+        },
+        {
+          "startFrame": 101,
+          "endFrame": 105
+        },
+        {
+          "startFrame": 152,
+          "endFrame": 156
+        },
+        {
+          "startFrame": 276,
+          "endFrame": 312
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A32:M32"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P03_S10",
+      "chapterId": "P03",
+      "startFrame": 9624,
+      "endFrame": 9816,
+      "startSeconds": 401.0,
+      "endSeconds": 409.0,
+      "durationSeconds": 8.0,
+      "cameraId": "carrefour_bloque_D",
+      "before": {
+        "action": "Dylan encaisse le refus sans répondre. Sa réaction ne constitue ni aveu ni trahison.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Dylan reste vexé, muet. Il évite le regard de Marvin, referme sa main autour du téléphone puis la desserre. Ne pas suggérer un envoi secret ou une trahison.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "estimatedSpokenSeconds": 0.0,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 192
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A33:M33"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P03_S11",
+      "chapterId": "P03",
+      "startFrame": 9816,
+      "endFrame": 10104,
+      "startSeconds": 409.0,
+      "endSeconds": 421.0,
+      "durationSeconds": 12.0,
+      "cameraId": "carrefour_bloque_P",
+      "before": {
+        "action": "Une patrouille approche et traverse le champ au loin. Les deux personnages restent au même bord de rue.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "La patrouille traverse le champ. Marvin et Dylan restent près de l’utilitaire ; les regards suivent son déplacement. Silence de dialogue, passage du moteur au premier plan sonore.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "estimatedSpokenSeconds": 0.0,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 288
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A34:M34"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P03_S12",
+      "chapterId": "P03",
+      "startFrame": 10104,
+      "endFrame": 10344,
+      "startSeconds": 421.0,
+      "endSeconds": 431.0,
+      "durationSeconds": 10.0,
+      "cameraId": "carrefour_bloque_I",
+      "before": {
+        "action": "Dylan baisse son téléphone lorsque la patrouille passe. Marvin ne surjoue pas la menace.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Dylan baisse le téléphone. Marvin ne donne pas de nouvel ordre et ne surjoue pas la peur. Garder le petit geste et le silence, sans arrestation ni poursuite.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "estimatedSpokenSeconds": 0.0,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 240
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A34:M34"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P03_S13",
+      "chapterId": "P03",
+      "startFrame": 10344,
+      "endFrame": 10560,
+      "startSeconds": 431.0,
+      "endSeconds": 440.0,
+      "durationSeconds": 9.0,
+      "cameraId": "petites_rues_R",
+      "before": {
+        "action": "Ji et Carla reviennent par le trajet reconnu. Le retour est montré en plan à deux avant de retrouver le véhicule.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Ji et Carla reviennent par le même chemin. Ils échangent en marchant, puis regardent le carrefour avant de sortir de la ruelle.",
+        "dialogue": [
+          {
+            "id": "P03_S13_L01",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "On leur dit quoi ?",
+            "startFrame": 32,
+            "endFrame": 69,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 4,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P03_S13_L02",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Qu’on a trouvé du carburant. Pour le passage, je promets encore rien.",
+            "startFrame": 73,
+            "endFrame": 184,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 12,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          }
+        ],
+        "wordCount": 16
+      },
+      "estimatedSpokenSeconds": 6.166666666666667,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 32
+        },
+        {
+          "startFrame": 69,
+          "endFrame": 73
+        },
+        {
+          "startFrame": 184,
+          "endFrame": 216
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A28:M28",
+        "bible_v48:AM_V22_EP01_SHOTLIST!A34:M34"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P03_S14",
+      "chapterId": "P03",
+      "startFrame": 10560,
+      "endFrame": 10800,
+      "startSeconds": 440.0,
+      "endSeconds": 450.0,
+      "durationSeconds": 10.0,
+      "cameraId": "carrefour_bloque_A",
+      "before": {
+        "action": "Ji et Carla s’arrêtent à l’angle pendant que la patrouille finit de passer. Marvin les voit ; les quatre restent séparés par quelques mètres.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Marvin aperçoit Ji et Carla à l’angle. Dylan les repère à son tour. Ji et Carla attendent que la patrouille finisse de passer ; les deux groupes restent à distance.",
+        "dialogue": [
+          {
+            "id": "P03_S14_L01",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Ils sont là.",
+            "startFrame": 51,
+            "endFrame": 79,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 3,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P03_S14_L02",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "Je les ai vus.",
+            "startFrame": 83,
+            "endFrame": 120,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 4,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P03_S14_L03",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Attends. Laisse finir de passer la patrouille.",
+            "startFrame": 124,
+            "endFrame": 189,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 7,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          }
+        ],
+        "wordCount": 14
+      },
+      "estimatedSpokenSeconds": 5.416666666666667,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 51
+        },
+        {
+          "startFrame": 79,
+          "endFrame": 83
+        },
+        {
+          "startFrame": 120,
+          "endFrame": 124
+        },
+        {
+          "startFrame": 189,
+          "endFrame": 240
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A34:M34",
+        "bible_v48:AM_V22_EP01_SHOTLIST!A35:M35"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P04_S01",
+      "chapterId": "P04",
+      "startFrame": 10800,
+      "endFrame": 11040,
+      "startSeconds": 450.0,
+      "endSeconds": 460.0,
+      "durationSeconds": 10.0,
+      "cameraId": "carrefour_bloque_B",
+      "before": {
+        "action": "La patrouille passée, le groupe rejoint les mêmes places dans l’utilitaire. Carla confirme que le carburant est réservé ; aucun achat ni remplissage n’est inventé à l’image.",
+        "dialogue": [
+          {
+            "speaker": "carla",
+            "text": "Il peut garder le carburant. Pas longtemps.",
+            "startFrame": 36,
+            "endFrame": 96,
+            "status": "proposed",
+            "audioUrl": null,
+            "timingStatus": "editorial_placeholder_not_recorded"
+          }
+        ],
+        "wordCount": 7
+      },
+      "after": {
+        "action": "La patrouille passée, le groupe rejoint l’utilitaire. Carla répond à Marvin tout en ouvrant sa portière ; Ji les invite à finir l’échange une fois assis. Reprendre les mêmes sièges.",
+        "dialogue": [
+          {
+            "id": "P04_S01_L01",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Il peut garder le carburant. Pas longtemps. Faut pas le faire attendre pour rien.",
+            "startFrame": 14,
+            "endFrame": 143,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 14,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          },
+          {
+            "id": "P04_S01_L02",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Et le passage ?",
+            "startFrame": 147,
+            "endFrame": 175,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 3,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P04_S01_L03",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "On en parle dedans. Montez.",
+            "startFrame": 179,
+            "endFrame": 225,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 5,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          }
+        ],
+        "wordCount": 22
+      },
+      "estimatedSpokenSeconds": 8.458333333333334,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 14
+        },
+        {
+          "startFrame": 143,
+          "endFrame": 147
+        },
+        {
+          "startFrame": 175,
+          "endFrame": 179
+        },
+        {
+          "startFrame": 225,
+          "endFrame": 240
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A35:M35",
+        "bible_v48:AM_V22_EP01_SHOTLIST!A36:M36"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P04_S02",
+      "chapterId": "P04",
+      "startFrame": 11040,
+      "endFrame": 11328,
+      "startSeconds": 460.0,
+      "endSeconds": 472.0,
+      "durationSeconds": 12.0,
+      "cameraId": "route_port_A",
+      "before": {
+        "action": "Le même utilitaire noir reprend la route au ralenti. Transition géographique vers l’accès portuaire.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Le même utilitaire noir roule lentement vers le port. Le dialogue de l’habitacle se poursuit hors champ sur le plan de route ; conserver plusieurs secondes de moteur seul après.",
+        "dialogue": [
+          {
+            "id": "P04_S02_L01",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "On avait pas dit qu’on cherchait de l’essence ? J’ai raté un truc ?",
+            "startFrame": 40,
+            "endFrame": 151,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 12,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P04_S02_L02",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Écoute ce qu’il va te dire. Laisse-le conduire deux secondes.",
+            "startFrame": 155,
+            "endFrame": 248,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 10,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          }
+        ],
+        "wordCount": 22
+      },
+      "estimatedSpokenSeconds": 8.5,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 40
+        },
+        {
+          "startFrame": 151,
+          "endFrame": 155
+        },
+        {
+          "startFrame": 248,
+          "endFrame": 288
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A35:M35"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P04_S03",
+      "chapterId": "P04",
+      "startFrame": 11328,
+      "endFrame": 11592,
+      "startSeconds": 472.0,
+      "endSeconds": 483.0,
+      "durationSeconds": 11.0,
+      "cameraId": "utilitaire_A",
+      "before": {
+        "action": "Ji conduit, Carla observe. La décision relie la disponibilité du carburant au détour par le port.",
+        "dialogue": [
+          {
+            "speaker": "ji",
+            "text": "On va au port. Après, on récupère l’essence.",
+            "startFrame": 36,
+            "endFrame": 105,
+            "status": "proposed",
+            "audioUrl": null,
+            "timingStatus": "editorial_placeholder_not_recorded"
+          }
+        ],
+        "wordCount": 8
+      },
+      "after": {
+        "action": "Ji conduit, Carla observe l’approche. Il répond sans la regarder longtemps et garde les mains au volant. Sa décision reprend le raccord de carburant proposé en V53.",
+        "dialogue": [
+          {
+            "id": "P04_S03_L01",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "On va au port. Après, on récupère l’essence.",
+            "startFrame": 14,
+            "endFrame": 87,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 8,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P04_S03_L02",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Si on arrive jusque-là.",
+            "startFrame": 91,
+            "endFrame": 128,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 4,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          },
+          {
+            "id": "P04_S03_L03",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "Je sais. Je ménage ce qu’il reste. Ça sert à rien de pousser.",
+            "startFrame": 132,
+            "endFrame": 250,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 13,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          }
+        ],
+        "wordCount": 25
+      },
+      "estimatedSpokenSeconds": 9.5,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 14
+        },
+        {
+          "startFrame": 87,
+          "endFrame": 91
+        },
+        {
+          "startFrame": 128,
+          "endFrame": 132
+        },
+        {
+          "startFrame": 250,
+          "endFrame": 264
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A36:M36"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P04_S04",
+      "chapterId": "P04",
+      "startFrame": 11592,
+      "endFrame": 11832,
+      "startSeconds": 483.0,
+      "endSeconds": 493.0,
+      "durationSeconds": 10.0,
+      "cameraId": "utilitaire_R",
+      "before": {
+        "action": "Marvin fait signe à Dylan de ranger son téléphone. Raccord de sièges et regards ; aucun nouveau message.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Marvin demande à Dylan de ranger son téléphone d’un simple geste. Dylan le range. Aucun dialogue : le bruit de l’habitacle et les regards suffisent.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "estimatedSpokenSeconds": 0.0,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 240
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A37:M37"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P04_S05",
+      "chapterId": "P04",
+      "startFrame": 11832,
+      "endFrame": 12120,
+      "startSeconds": 493.0,
+      "endSeconds": 505.0,
+      "durationSeconds": 12.0,
+      "cameraId": "port_controle_A",
+      "before": {
+        "action": "L’utilitaire arrive dans la file. Grilles, grues et véhicules donnent une géographie claire du contrôle.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Découverte du contrôle au port depuis l’extérieur. Les voix de l’habitacle restent hors champ ; la caméra montre la file et le déplacement lent de l’utilitaire.",
+        "dialogue": [
+          {
+            "id": "P04_S05_L01",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Là, c’est la file du contrôle.",
+            "startFrame": 24,
+            "endFrame": 80,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 6,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          },
+          {
+            "id": "P04_S05_L02",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "Ils avancent au moins ?",
+            "startFrame": 84,
+            "endFrame": 121,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 4,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P04_S05_L03",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "Un par un. Laissez-moi voir où je peux me mettre. Pas tous en même temps.",
+            "startFrame": 125,
+            "endFrame": 264,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 15,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          }
+        ],
+        "wordCount": 25
+      },
+      "estimatedSpokenSeconds": 9.666666666666666,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 24
+        },
+        {
+          "startFrame": 80,
+          "endFrame": 84
+        },
+        {
+          "startFrame": 121,
+          "endFrame": 125
+        },
+        {
+          "startFrame": 264,
+          "endFrame": 288
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A38:M38"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P04_S06",
+      "chapterId": "P04",
+      "startFrame": 12120,
+      "endFrame": 12408,
+      "startSeconds": 505.0,
+      "endSeconds": 517.0,
+      "durationSeconds": 12.0,
+      "cameraId": "port_controle_B",
+      "before": {
+        "action": "Des policiers figurants vérifient papiers et coffres des véhicules devant eux. Pas de visage secondaire défini ni de dialogue attribué.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Les policiers figurants vérifient papiers et coffres devant l’utilitaire. Les quatre voix restent celles du groupe, hors champ. Aucun policier nouveau ne reçoit de nom ou de réplique.",
+        "dialogue": [
+          {
+            "id": "P04_S06_L01",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Ils ouvrent les coffres aussi.",
+            "startFrame": 14,
+            "endFrame": 60,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 5,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P04_S06_L02",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "Tout le monde ?",
+            "startFrame": 64,
+            "endFrame": 92,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 3,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P04_S06_L03",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Regarde la voiture devant nous.",
+            "startFrame": 96,
+            "endFrame": 142,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 5,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P04_S06_L04",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "On verra quand ce sera notre tour. Pour l’instant, on reste dans la file.",
+            "startFrame": 146,
+            "endFrame": 274,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 14,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          }
+        ],
+        "wordCount": 27
+      },
+      "estimatedSpokenSeconds": 10.333333333333334,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 14
+        },
+        {
+          "startFrame": 60,
+          "endFrame": 64
+        },
+        {
+          "startFrame": 92,
+          "endFrame": 96
+        },
+        {
+          "startFrame": 142,
+          "endFrame": 146
+        },
+        {
+          "startFrame": 274,
+          "endFrame": 288
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A39:M39"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P04_S07",
+      "chapterId": "P04",
+      "startFrame": 12408,
+      "endFrame": 12672,
+      "startSeconds": 517.0,
+      "endSeconds": 528.0,
+      "durationSeconds": 11.0,
+      "cameraId": "utilitaire_C",
+      "before": {
+        "action": "Carla reconnaît que le dispositif a changé ; son regard va du contrôle à Ji.",
+        "dialogue": [
+          {
+            "speaker": "carla",
+            "text": "Ça a changé depuis ce matin.",
+            "startFrame": 36,
+            "endFrame": 87,
+            "status": "proposed",
+            "audioUrl": null,
+            "timingStatus": "editorial_placeholder_not_recorded"
+          }
+        ],
+        "wordCount": 6
+      },
+      "after": {
+        "action": "Carla compare ce qu’elle voit avec son souvenir du matin. Ji l’écoute sans perdre l’accès de vue ; elle termine en regardant le dispositif présent, sans détail nouveau sur son installation.",
+        "dialogue": [
+          {
+            "id": "P04_S07_L01",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Ça a changé depuis ce matin.",
+            "startFrame": 16,
+            "endFrame": 72,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 6,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          },
+          {
+            "id": "P04_S07_L02",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "L’accès, c’est toujours celui-là ? T’es sûre qu’on s’est pas trompés ?",
+            "startFrame": 76,
+            "endFrame": 169,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 10,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P04_S07_L03",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Oui. Mais le contrôle, c’était pas comme ça.",
+            "startFrame": 173,
+            "endFrame": 247,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 8,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          }
+        ],
+        "wordCount": 24
+      },
+      "estimatedSpokenSeconds": 9.291666666666666,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 16
+        },
+        {
+          "startFrame": 72,
+          "endFrame": 76
+        },
+        {
+          "startFrame": 169,
+          "endFrame": 173
+        },
+        {
+          "startFrame": 247,
+          "endFrame": 264
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A40:M40"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P04_S08",
+      "chapterId": "P04",
+      "startFrame": 12672,
+      "endFrame": 12960,
+      "startSeconds": 528.0,
+      "endSeconds": 540.0,
+      "durationSeconds": 12.0,
+      "cameraId": "utilitaire_M",
+      "before": {
+        "action": "Marvin exprime son inquiétude, puis observe le contrôle. Garder son statut de centre apparent de la scène.",
+        "dialogue": [
+          {
+            "speaker": "marvin",
+            "text": "Ça sent mauvais.",
+            "startFrame": 36,
+            "endFrame": 70,
+            "status": "proposed",
+            "audioUrl": null,
+            "timingStatus": "editorial_placeholder_not_recorded"
+          }
+        ],
+        "wordCount": 3
+      },
+      "after": {
+        "action": "Marvin regarde le contrôle puis Dylan. Dylan se tourne un instant vers la vitre arrière. Carla les ramène à la situation présente ; l’utilitaire ne tente pas de demi-tour.",
+        "dialogue": [
+          {
+            "id": "P04_S08_L01",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Ça sent mauvais.",
+            "startFrame": 35,
+            "endFrame": 63,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 3,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P04_S08_L02",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "On fait demi-tour ?",
+            "startFrame": 67,
+            "endFrame": 95,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 3,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P04_S08_L03",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Avec la file derrière ? Tu veux reculer où, exactement ?",
+            "startFrame": 99,
+            "endFrame": 183,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 9,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P04_S08_L04",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Attends. On est pas encore devant eux.",
+            "startFrame": 187,
+            "endFrame": 252,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 7,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          }
+        ],
+        "wordCount": 22
+      },
+      "estimatedSpokenSeconds": 8.541666666666666,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 35
+        },
+        {
+          "startFrame": 63,
+          "endFrame": 67
+        },
+        {
+          "startFrame": 95,
+          "endFrame": 99
+        },
+        {
+          "startFrame": 183,
+          "endFrame": 187
+        },
+        {
+          "startFrame": 252,
+          "endFrame": 288
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A41:M41"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P04_S09",
+      "chapterId": "P04",
+      "startFrame": 12960,
+      "endFrame": 13200,
+      "startSeconds": 540.0,
+      "endSeconds": 550.0,
+      "durationSeconds": 10.0,
+      "cameraId": "port_controle_I",
+      "before": {
+        "action": "Détail de la barrière et de la file qui se resserre. L’utilitaire avance d’une seule longueur puis s’immobilise.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "La barrière et les véhicules devant eux occupent le cadre. Les voix viennent de l’habitacle. L’utilitaire avance d’une seule longueur, puis s’arrête de nouveau.",
+        "dialogue": [
+          {
+            "id": "P04_S09_L01",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "On avance ou on attend ?",
+            "startFrame": 23,
+            "endFrame": 70,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 5,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P04_S09_L02",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "On reste derrière lui. Je veux voir ce qu’ils lui demandent.",
+            "startFrame": 74,
+            "endFrame": 176,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 11,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P04_S09_L03",
+            "speaker": "carla",
+            "actor": "carla",
+            "text": "Là. Doucement, laisse-lui finir.",
+            "startFrame": 180,
+            "endFrame": 217,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 4,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+            "voiceId": "voice_carla_studio"
+          }
+        ],
+        "wordCount": 20
+      },
+      "estimatedSpokenSeconds": 7.75,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 23
+        },
+        {
+          "startFrame": 70,
+          "endFrame": 74
+        },
+        {
+          "startFrame": 176,
+          "endFrame": 180
+        },
+        {
+          "startFrame": 217,
+          "endFrame": 240
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A38:M38",
+        "bible_v48:AM_V22_EP01_SHOTLIST!A39:M39"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P04_S10",
+      "chapterId": "P04",
+      "startFrame": 13200,
+      "endFrame": 13488,
+      "startSeconds": 550.0,
+      "endSeconds": 562.0,
+      "durationSeconds": 12.0,
+      "cameraId": "utilitaire_J",
+      "before": {
+        "action": "Ji vérifie le rétroviseur et la route. Son anticipation reste discrète ; rien n’établit qu’il connaît l’issue.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Ji vérifie le rétroviseur. Marvin cherche à lire son expression depuis l’arrière. Ji lui répond brièvement, sans identifier une menace ni montrer une connaissance cachée.",
+        "dialogue": [
+          {
+            "id": "P04_S10_L01",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Qu’est-ce que tu regardes ?",
+            "startFrame": 30,
+            "endFrame": 67,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 4,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P04_S10_L02",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "Derrière.",
+            "startFrame": 71,
+            "endFrame": 83,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 1,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P04_S10_L03",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Il y a quelque chose ?",
+            "startFrame": 87,
+            "endFrame": 134,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 5,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P04_S10_L04",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "Je regarde la file. Attends d’abord de voir ce qu’ils demandent aux autres.",
+            "startFrame": 138,
+            "endFrame": 258,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 13,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          }
+        ],
+        "wordCount": 23
+      },
+      "estimatedSpokenSeconds": 9.0,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 30
+        },
+        {
+          "startFrame": 67,
+          "endFrame": 71
+        },
+        {
+          "startFrame": 83,
+          "endFrame": 87
+        },
+        {
+          "startFrame": 134,
+          "endFrame": 138
+        },
+        {
+          "startFrame": 258,
+          "endFrame": 288
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A42:M42"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P04_S11",
+      "chapterId": "P04",
+      "startFrame": 13488,
+      "endFrame": 13800,
+      "startSeconds": 562.0,
+      "endSeconds": 575.0,
+      "durationSeconds": 13.0,
+      "cameraId": "utilitaire_J",
+      "before": {
+        "action": "Ji donne l’ordre final calmement. Pas de zoom héroïque et pas de révélation sur son passé.",
+        "dialogue": [
+          {
+            "speaker": "ji",
+            "text": "Personne ne bouge un muscle sans mon signal.",
+            "startFrame": 36,
+            "endFrame": 105,
+            "status": "proposed",
+            "audioUrl": null,
+            "timingStatus": "editorial_placeholder_not_recorded"
+          }
+        ],
+        "wordCount": 8
+      },
+      "after": {
+        "action": "Dylan pose sa question depuis l’arrière. Marvin le recadre à voix basse. Ji donne l’ordre final sans mouvement spectaculaire ; sa réplique reste la dernière parole du cycle.",
+        "dialogue": [
+          {
+            "id": "P04_S11_L01",
+            "speaker": "dylan",
+            "actor": "dylan",
+            "text": "Et s’ils nous font tous descendre ?",
+            "startFrame": 22,
+            "endFrame": 78,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 6,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P04_S11_L02",
+            "speaker": "marvin",
+            "actor": "marvin",
+            "text": "Tu laisses Ji parler. Tu réponds quand on te demande, et tu restes calme.",
+            "startFrame": 82,
+            "endFrame": 212,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "offCamera",
+            "wordCount": 14,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          },
+          {
+            "id": "P04_S11_L03",
+            "speaker": "ji",
+            "actor": "ji",
+            "text": "Personne ne bouge un muscle sans mon signal.",
+            "startFrame": 216,
+            "endFrame": 290,
+            "status": "proposed",
+            "audioUrl": null,
+            "delivery": "onCamera",
+            "wordCount": 8,
+            "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+          }
+        ],
+        "wordCount": 28
+      },
+      "estimatedSpokenSeconds": 10.833333333333334,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 22
+        },
+        {
+          "startFrame": 78,
+          "endFrame": 82
+        },
+        {
+          "startFrame": 212,
+          "endFrame": 216
+        },
+        {
+          "startFrame": 290,
+          "endFrame": 312
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A42:M42"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P04_S12",
+      "chapterId": "P04",
+      "startFrame": 13800,
+      "endFrame": 14040,
+      "startSeconds": 575.0,
+      "endSeconds": 585.0,
+      "durationSeconds": 10.0,
+      "cameraId": "utilitaire_R",
+      "before": {
+        "action": "Marvin et Dylan attendent. Réactions muettes au signal ; bouches au repos.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Marvin et Dylan attendent, muets. Marvin cesse de bouger ; Dylan regarde devant. Conserver les bouches au repos et les raccords de sièges.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "estimatedSpokenSeconds": 0.0,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 240
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A43:M43"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P04_S13",
+      "chapterId": "P04",
+      "startFrame": 14040,
+      "endFrame": 14232,
+      "startSeconds": 585.0,
+      "endSeconds": 593.0,
+      "durationSeconds": 8.0,
+      "cameraId": "utilitaire_C",
+      "before": {
+        "action": "Carla garde les yeux sur le contrôle, puis vers Ji. Dernier regard sans commentaire.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "Carla regarde le contrôle puis Ji. Aucun mot supplémentaire après l’ordre. Le silence garde la tension sans annoncer une révélation.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "estimatedSpokenSeconds": 0.0,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 192
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A43:M43"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    },
+    {
+      "id": "P04_S14",
+      "chapterId": "P04",
+      "startFrame": 14232,
+      "endFrame": 14400,
+      "startSeconds": 593.0,
+      "endSeconds": 600.0,
+      "durationSeconds": 7.0,
+      "cameraId": "port_controle_A",
+      "before": {
+        "action": "L’utilitaire attend derrière la grille. Plan fixe, puis fondu au noir sur la dernière seconde. Le cycle « À sec » se ferme sur un cliffhanger.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "after": {
+        "action": "L’utilitaire attend dans la file. Plan fixe puis fondu au noir sur la dernière seconde. Aucune résolution et aucune apparition de caisse ou de contact.",
+        "dialogue": [],
+        "wordCount": 0
+      },
+      "estimatedSpokenSeconds": 0.0,
+      "restWindows": [
+        {
+          "startFrame": 0,
+          "endFrame": 168
+        }
+      ],
+      "sourceRefs": [
+        "bible_v48:AM_V22_EP01_SHOTLIST!A44:M44"
+      ],
+      "editorialStatus": "draft",
+      "audioStatus": "not_recorded",
+      "cinemaStatus": "not_produced"
+    }
+  ],
+  "carla": [
+    {
+      "id": "L01",
+      "shotId": "E01_FINAL_P01",
+      "speaker": "Carla",
+      "text": "Non. Derrière l’épicerie, c’est bloqué.",
+      "voiceId": "980776d39aa34c288620ff31e298a333",
+      "voiceChoiceStatus": "approved",
+      "takeStatus": "review",
+      "lipSyncStatus": "not_redone",
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L01.wav",
+      "sha256": "27e723d23f508ddcd39186103e4098c37329550c52b49b196ae689e079d90560",
+      "sampleRate": 48000,
+      "channels": 1,
+      "sampleFormat": "pcm_s16le",
+      "duration": 2.333,
+      "sourceTake": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_TAKE01.wav",
+      "sourceSampleStart": 8448,
+      "sourceSampleEnd": 120432,
+      "sourceWordStart": 0.256,
+      "sourceWordEnd": 2.389,
+      "globalClipStart": 106.0886875,
+      "globalClipEnd": 108.4216875,
+      "globalSpeechStart": 106.16869,
+      "globalSpeechEnd": 108.30169,
+      "oldSpeechStart": 106.16869,
+      "oldSpeechEnd": 109.1408,
+      "originalDialogueWindow": [
+        105.9,
+        109.55
+      ],
+      "replacementOuterWindow": [
+        105.82,
+        109.63
+      ],
+      "handleBeforeSeconds": 0.08000000000000002,
+      "handleAfterSeconds": 0.1200000000000001,
+      "mixGain": 0.5734902005328174,
+      "mixGainDb": -4.829479973419346,
+      "desiredRmsGain": 0.9815522693863976,
+      "headroomGainCapped": true,
+      "ambienceEdgeGains": [
+        2.84010164896202,
+        2.7335839003750184
+      ],
+      "originalMasterGain": 2.569559249695096,
+      "speed": 1,
+      "pitchShift": 0,
+      "words": [
+        {
+          "text": "Non",
+          "start": 106.16869,
+          "end": 106.33969
+        },
+        {
+          "text": "Derrière",
+          "start": 106.68069,
+          "end": 107.02169
+        },
+        {
+          "text": "l’épicerie",
+          "start": 107.06469,
+          "end": 107.49169
+        },
+        {
+          "text": "c’est",
+          "start": 107.70469,
+          "end": 107.87539
+        },
+        {
+          "text": "bloqué",
+          "start": 107.91769,
+          "end": 108.30169
+        }
+      ],
+      "listeningReview": "pending",
+      "pronunciationReview": "pending",
+      "dialogueIndex": 1,
+      "synthesisStatus": "produced",
+      "integrationStatus": "integrated_workprint"
+    },
+    {
+      "id": "L02",
+      "shotId": "E01_FINAL_P03",
+      "speaker": "Carla",
+      "text": "Faut voir.",
+      "voiceId": "980776d39aa34c288620ff31e298a333",
+      "voiceChoiceStatus": "approved",
+      "takeStatus": "review",
+      "lipSyncStatus": "not_redone",
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L02.wav",
+      "sha256": "808efa765ead4501bdf29fb833e873f3ca9b602aaea34b67464b4f765a823c65",
+      "sampleRate": 48000,
+      "channels": 1,
+      "sampleFormat": "pcm_s16le",
+      "duration": 0.584,
+      "sourceTake": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_TAKE01.wav",
+      "sourceSampleStart": 131328,
+      "sourceSampleEnd": 159360,
+      "sourceWordStart": 2.816,
+      "sourceWordEnd": 3.2,
+      "globalClipStart": 113.2725,
+      "globalClipEnd": 113.8565,
+      "globalSpeechStart": 113.3525,
+      "globalSpeechEnd": 113.7365,
+      "oldSpeechStart": 113.3525,
+      "oldSpeechEnd": 114.0464,
+      "originalDialogueWindow": [
+        113.1,
+        114.35
+      ],
+      "replacementOuterWindow": [
+        113.02,
+        114.43
+      ],
+      "handleBeforeSeconds": 0.07999999999999963,
+      "handleAfterSeconds": 0.11999999999999966,
+      "mixGain": 0.7978956863372825,
+      "mixGainDb": -1.9610776569285715,
+      "desiredRmsGain": 0.9829523782950879,
+      "headroomGainCapped": true,
+      "ambienceEdgeGains": [
+        2.6125471047350572,
+        2.6345560051336316
+      ],
+      "originalMasterGain": 2.5287721611929053,
+      "speed": 1,
+      "pitchShift": 0,
+      "words": [
+        {
+          "text": "Faut",
+          "start": 113.3525,
+          "end": 113.5232
+        },
+        {
+          "text": "voir",
+          "start": 113.5655,
+          "end": 113.7365
+        }
+      ],
+      "listeningReview": "pending",
+      "pronunciationReview": "pending",
+      "dialogueIndex": 0,
+      "synthesisStatus": "produced",
+      "integrationStatus": "integrated_workprint"
+    },
+    {
+      "id": "L03",
+      "shotId": "E01_FINAL_P05",
+      "speaker": "Carla",
+      "text": "Tu vois le barrage ? Ils nous attendent au tournant.",
+      "voiceId": "980776d39aa34c288620ff31e298a333",
+      "voiceChoiceStatus": "approved",
+      "takeStatus": "review",
+      "lipSyncStatus": "not_redone",
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L03.wav",
+      "sha256": "8c4b248bf6c3d2785077744e49faa5ac1aaee09ac9b73636caeb7e040371c1db",
+      "sampleRate": 48000,
+      "channels": 1,
+      "sampleFormat": "pcm_s16le",
+      "duration": 2.12,
+      "sourceTake": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_TAKE01.wav",
+      "sourceSampleStart": 188688,
+      "sourceSampleEnd": 290448,
+      "sourceWordStart": 4.011,
+      "sourceWordEnd": 5.931,
+      "globalClipStart": 122.43108333333333,
+      "globalClipEnd": 124.55108333333334,
+      "globalSpeechStart": 122.51108,
+      "globalSpeechEnd": 124.43108000000001,
+      "oldSpeechStart": 122.51108,
+      "oldSpeechEnd": 125.08083,
+      "originalDialogueWindow": [
+        122.25,
+        125.35
+      ],
+      "replacementOuterWindow": [
+        122.17,
+        125.43
+      ],
+      "handleBeforeSeconds": 0.08000000000000007,
+      "handleAfterSeconds": 0.1200000000000001,
+      "mixGain": 0.7078735057737107,
+      "mixGainDb": -3.0008868420401864,
+      "desiredRmsGain": 0.9117057465355738,
+      "headroomGainCapped": true,
+      "ambienceEdgeGains": [
+        2.5407100075266813,
+        2.4878192323379413
+      ],
+      "originalMasterGain": 2.440238787961837,
+      "speed": 1,
+      "pitchShift": 0,
+      "words": [
+        {
+          "text": "Tu",
+          "start": 122.51108,
+          "end": 122.63908
+        },
+        {
+          "text": "vois",
+          "start": 122.68108,
+          "end": 122.76708
+        },
+        {
+          "text": "le",
+          "start": 122.80908,
+          "end": 122.85208
+        },
+        {
+          "text": "barrage",
+          "start": 122.89508,
+          "end": 123.10808
+        },
+        {
+          "text": "Ils",
+          "start": 123.49208,
+          "end": 123.57708
+        },
+        {
+          "text": "nous",
+          "start": 123.62008,
+          "end": 123.70508
+        },
+        {
+          "text": "attendent",
+          "start": 123.74808,
+          "end": 124.04708
+        },
+        {
+          "text": "au",
+          "start": 124.08908,
+          "end": 124.13208
+        },
+        {
+          "text": "tournant",
+          "start": 124.17508,
+          "end": 124.43108
+        }
+      ],
+      "listeningReview": "pending",
+      "pronunciationReview": "pending",
+      "dialogueIndex": 0,
+      "synthesisStatus": "produced",
+      "integrationStatus": "integrated_workprint"
+    },
+    {
+      "id": "L04",
+      "shotId": "E01_FINAL_P07",
+      "speaker": "Carla",
+      "text": "De réfléchir avant de foncer.",
+      "voiceId": "980776d39aa34c288620ff31e298a333",
+      "voiceChoiceStatus": "approved",
+      "takeStatus": "review",
+      "lipSyncStatus": "not_redone",
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L04.wav",
+      "sha256": "625d285bb3d6f775b9c8dc070437ca60d6afac6fccd15603264641171e5f162b",
+      "sampleRate": 48000,
+      "channels": 1,
+      "sampleFormat": "pcm_s16le",
+      "duration": 1.566,
+      "sourceTake": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_TAKE01.wav",
+      "sourceSampleStart": 295152,
+      "sourceSampleEnd": 370320,
+      "sourceWordStart": 6.229,
+      "sourceWordEnd": 7.595,
+      "globalClipStart": 129.89960416666668,
+      "globalClipEnd": 131.46560416666668,
+      "globalSpeechStart": 129.9796,
+      "globalSpeechEnd": 131.3456,
+      "oldSpeechStart": 129.9796,
+      "oldSpeechEnd": 132.0816,
+      "originalDialogueWindow": [
+        129.7,
+        132.35
+      ],
+      "replacementOuterWindow": [
+        129.62,
+        132.43
+      ],
+      "handleBeforeSeconds": 0.08000000000000007,
+      "handleAfterSeconds": 0.1200000000000001,
+      "mixGain": 0.7727987980578596,
+      "mixGainDb": -2.238671241096735,
+      "desiredRmsGain": 0.9354705473399033,
+      "headroomGainCapped": true,
+      "ambienceEdgeGains": [
+        2.4378956299011483,
+        2.4081852877634273
+      ],
+      "originalMasterGain": 2.420637338521085,
+      "speed": 1,
+      "pitchShift": 0,
+      "words": [
+        {
+          "text": "De",
+          "start": 129.9796,
+          "end": 130.0653
+        },
+        {
+          "text": "réfléchir",
+          "start": 130.1076,
+          "end": 130.6626
+        },
+        {
+          "text": "avant",
+          "start": 130.7476,
+          "end": 130.8756
+        },
+        {
+          "text": "de",
+          "start": 130.9186,
+          "end": 130.9613
+        },
+        {
+          "text": "foncer",
+          "start": 131.0036,
+          "end": 131.3456
+        }
+      ],
+      "listeningReview": "pending",
+      "pronunciationReview": "pending",
+      "dialogueIndex": 0,
+      "synthesisStatus": "produced",
+      "integrationStatus": "integrated_workprint"
+    },
+    {
+      "id": "L05",
+      "shotId": "E01_FINAL_P08",
+      "speaker": "Carla",
+      "text": "Il sait déjà.",
+      "voiceId": "980776d39aa34c288620ff31e298a333",
+      "voiceChoiceStatus": "approved",
+      "takeStatus": "review",
+      "lipSyncStatus": "not_redone",
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L05.wav",
+      "sha256": "808aad8c1472484b61054e1e5ada85014c3a082107d621786636e95cf5b33d01",
+      "sampleRate": 48000,
+      "channels": 1,
+      "sampleFormat": "pcm_s16le",
+      "duration": 0.882,
+      "sourceTake": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_TAKE01.wav",
+      "sourceSampleStart": 373008,
+      "sourceSampleEnd": 415344,
+      "sourceWordStart": 7.851,
+      "sourceWordEnd": 8.533,
+      "globalClipStart": 139.383,
+      "globalClipEnd": 140.265,
+      "globalSpeechStart": 139.463,
+      "globalSpeechEnd": 140.14499999999998,
+      "oldSpeechStart": 139.463,
+      "oldSpeechEnd": 140.706,
+      "originalDialogueWindow": [
+        139.321,
+        140.7316
+      ],
+      "replacementOuterWindow": [
+        139.241,
+        140.81160416666665
+      ],
+      "handleBeforeSeconds": 0.08000000000000007,
+      "handleAfterSeconds": 0.120000000000001,
+      "mixGain": 0.6696519348170635,
+      "mixGainDb": -3.48301744050439,
+      "desiredRmsGain": 0.6696519348170635,
+      "headroomGainCapped": false,
+      "ambienceEdgeGains": [
+        4.545388274964828,
+        4.532391586686067
+      ],
+      "originalMasterGain": 2.4370092325663495,
+      "speed": 1,
+      "pitchShift": 0,
+      "words": [
+        {
+          "text": "Il",
+          "start": 139.463,
+          "end": 139.633
+        },
+        {
+          "text": "sait",
+          "start": 139.676,
+          "end": 139.8467
+        },
+        {
+          "text": "déjà",
+          "start": 139.889,
+          "end": 140.145
+        }
+      ],
+      "listeningReview": "pending",
+      "pronunciationReview": "pending",
+      "dialogueIndex": 0,
+      "synthesisStatus": "produced",
+      "integrationStatus": "integrated_workprint"
+    }
+  ],
+  "voiceProfile": {
+    "id": "voice_carla_studio",
+    "label": "CARLA STUDIO — ANGLE MORT",
+    "characterId": "carla",
+    "provider": "heygen",
+    "providerVoiceId": "980776d39aa34c288620ff31e298a333",
+    "status": "approved",
+    "notes": "Choix demandé et documenté V48. Clone instant ACTIVE vérifié le 3 décembre 2026. Cinq prises E1 produites ; interprétation et lèvres à contrôler."
+  },
+  "exports": {
+    "youtube": {
+      "path": "episodes/ep01/versions/v55/outputs/ANGLE_MORT_EP01_YOUTUBE_16x9_V55_VOIX_TRAVAIL.mp4",
+      "sha256": "ae10c7216bae0beb2890709b259c700dcf6bd9730870bc258c9adff2d2517cf0",
+      "duration": 150.0,
+      "width": 1280,
+      "height": 720,
+      "frameCount": 3600,
+      "fps": "24/1",
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "audioSampleRate": 48000,
+      "audioChannels": 2,
+      "videoBitstreamUnchanged": true,
+      "videoBitstreamHash": "SHA256=5bda0eb42fa0a4bbdbc3d4dffbf956226351c123c77bfe96a0b3b323cb4a7fca",
+      "fullDecode": "passed",
+      "lipSyncStatus": "not_redone"
+    },
+    "tiktok": {
+      "path": "episodes/ep01/versions/v55/outputs/ANGLE_MORT_EP01_TIKTOK_9x16_V55_VOIX_TRAVAIL.mp4",
+      "sha256": "3f5917d96438aa7c8472ade3b7bdf0d1383047fce54f2b1a230abaef25966677",
+      "duration": 150.0,
+      "width": 1080,
+      "height": 1920,
+      "frameCount": 3600,
+      "fps": "24/1",
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "audioSampleRate": 48000,
+      "audioChannels": 2,
+      "videoBitstreamUnchanged": true,
+      "videoBitstreamHash": "SHA256=2ff9c6eedd56c80fb5455e22301e8df46c4f1a76d9d3b1707e96a584a0456fc1",
+      "fullDecode": "passed",
+      "lipSyncStatus": "not_redone"
+    }
+  },
+  "pivots": [
+    {
+      "shotId": "P02_S05",
+      "speaker": "ji",
+      "text": "Moins d’une heure.",
+      "source": "bible_v22:AM_V22_EP01_SHOTLIST!H17"
+    },
+    {
+      "shotId": "P04_S07",
+      "speaker": "carla",
+      "text": "Ça a changé depuis ce matin.",
+      "source": "bible_v22:AM_V22_EP01_SHOTLIST!H40"
+    },
+    {
+      "shotId": "P04_S08",
+      "speaker": "marvin",
+      "text": "Ça sent mauvais.",
+      "source": "bible_v22:AM_V22_EP01_SHOTLIST!H41"
+    },
+    {
+      "shotId": "P04_S11",
+      "speaker": "ji",
+      "text": "Personne ne bouge un muscle sans mon signal.",
+      "source": "bible_v22:AM_V22_EP01_PARTIES!H8"
+    }
+  ],
+  "continuityRules": [
+    "Ji conduit l’utilitaire noir. Carla devant, Marvin et Dylan derrière après le raccord d’embarquement V53.",
+    "Marvin garde les confrontations. Ji reste mesuré, sans connaissance absolue ni révélation anticipée.",
+    "Aucun nouveau lieu, personnage nommé, contenu de caisse, identité de contact, arrestation ou résolution.",
+    "Dylan propose le paiement ; aucun paiement ni message secret n’est exécuté.",
+    "Les silences écrits après le refus de Marvin, pendant les gestes de téléphone et après l’ordre final sont conservés.",
+    "Le carburant réservé après le port et la lecture du délai comme rendez-vous sont des raccords proposés en V53, pas des faits supplémentaires tirés de V20."
+  ],
+  "sources": [
+    {
+      "path": "projects/studio-v53/content/project.json",
+      "label": "Conducteur de départ V53",
+      "status": "preserved",
+      "sha256": "2b18b289a8357f2e2ea3dd84bf3929c04f94802ebd00590b1248f7ef703d3b99"
+    },
+    {
+      "path": "projects/studio-v53/content/CANON_CONTINUITE.md",
+      "label": "Continuité et arbitrages V53",
+      "status": "preserved",
+      "sha256": "ed1810502c8b65958ae4c11ff8324d508733f704b9487753f58a2cfeb90c9e15"
+    },
+    {
+      "path": "archives/sources/ANGLE_MORT_BIBLE_COMPLETE_V22_EP01_GUIDELINES_STORYBOARD.xlsx",
+      "label": "Bible V22 — trame et pivots",
+      "status": "canonical_current_format",
+      "sha256": "6ce428026afeed4e5229e3aa32b285a96aec5386d4a91c4744dabc3f8000e9b6"
+    },
+    {
+      "path": "episodes/ep01/bibles/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+      "label": "Bible V48 — voix Carla et contrôle",
+      "status": "canonical_voice_and_media",
+      "sha256": "aa821ccb150212090796840a67e730feb6e22de01b62e8854c9f0dafb5dffa20"
+    },
+    {
+      "path": "archives/sources/ANGLE_MORT_Bible_V20_Saison1_Synopsis_Sequencier.xlsx",
+      "label": "Synopsis de saison V20",
+      "status": "historical_format_superseded",
+      "sha256": "ca8327a37e618bb6e7bf8b9cf3f3e18932e1ee630bb647b3d8aa285df96ac6e4"
+    },
+    {
+      "path": "archives/sources/ANGLE_MORT_Saison1_VERSION_COMPATIBLE.xlsx",
+      "label": "Version compatible",
+      "status": "proposal_not_approved",
+      "sha256": "716adbf64f1397014b4955cefd6fc61ff6bc5ab10a6ea5d479613f9c96389660"
+    },
+    {
+      "path": "episodes/ep01/versions/v55/carla_synthesis.json",
+      "label": "Requête et réponse HeyGen V55",
+      "status": "produced",
+      "sha256": "323a4b32081fda98df1391b405fc3ceb3fa490ae9623e6c87084d700486902a2"
+    },
+    {
+      "path": "episodes/ep01/versions/v55/carla_audio_timeline_v55.json",
+      "label": "Placement réel des cinq prises",
+      "status": "working_mix",
+      "sha256": "736aee288764842ae1135e8e92a15734de2182a3e7e665555008cd9eddd27c2a"
+    }
+  ],
+  "reviewLimitations": [
+    "Nouvelle voix choisie retrouvée et synthétisée ; interprétation à écouter.",
+    "Images cinéma V52 conservées : aucune nouvelle validation des lèvres Carla ou Marvin.",
+    "Bruits A5 reconstruits pendant les répliques Carla ; ambiances à écouter.",
+    "Les 450 s de suite sont un conducteur dialogué, pas encore des plans cinéma."
+  ]
+}

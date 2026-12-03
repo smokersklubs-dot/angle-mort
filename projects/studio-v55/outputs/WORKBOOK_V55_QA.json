@@ -1,0 +1,318 @@
+{
+  "version": "V55",
+  "reviewDate": "2026-12-03",
+  "status": "passed",
+  "scope": "Classeur de contrôle des dialogues P02–P04 et des cinq interventions Carla. Aucun nouveau contrôle artistique ou lipsync revendiqué.",
+  "workbook": {
+    "path": "projects/studio-v55/outputs/ANGLE_MORT_DIALOGUES_VOIX_V55.xlsx",
+    "bytes": 39816,
+    "sha256": "8d3029e860f87372cb047205884aef21002f7865fe14f6d3ffed5f447702d804",
+    "sheetNames": [
+      "Synthese",
+      "Plans",
+      "Repliques",
+      "Carla",
+      "Continuite"
+    ]
+  },
+  "sourceRevision": {
+    "path": "projects/studio-v55/content/revision-v55.json",
+    "sha256": "1c580511f86860d623831e96657b1fee6e81eed75162099c2bdb5db2a6f25f16"
+  },
+  "declaredSources": [
+    {
+      "path": "projects/studio-v53/content/project.json",
+      "label": "Conducteur de départ V53",
+      "status": "preserved",
+      "sha256": "2b18b289a8357f2e2ea3dd84bf3929c04f94802ebd00590b1248f7ef703d3b99"
+    },
+    {
+      "path": "projects/studio-v53/content/CANON_CONTINUITE.md",
+      "label": "Continuité et arbitrages V53",
+      "status": "preserved",
+      "sha256": "ed1810502c8b65958ae4c11ff8324d508733f704b9487753f58a2cfeb90c9e15"
+    },
+    {
+      "path": "archives/sources/ANGLE_MORT_BIBLE_COMPLETE_V22_EP01_GUIDELINES_STORYBOARD.xlsx",
+      "label": "Bible V22 — trame et pivots",
+      "status": "canonical_current_format",
+      "sha256": "6ce428026afeed4e5229e3aa32b285a96aec5386d4a91c4744dabc3f8000e9b6"
+    },
+    {
+      "path": "episodes/ep01/bibles/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx",
+      "label": "Bible V48 — voix Carla et contrôle",
+      "status": "canonical_voice_and_media",
+      "sha256": "aa821ccb150212090796840a67e730feb6e22de01b62e8854c9f0dafb5dffa20"
+    },
+    {
+      "path": "archives/sources/ANGLE_MORT_Bible_V20_Saison1_Synopsis_Sequencier.xlsx",
+      "label": "Synopsis de saison V20",
+      "status": "historical_format_superseded",
+      "sha256": "ca8327a37e618bb6e7bf8b9cf3f3e18932e1ee630bb647b3d8aa285df96ac6e4"
+    },
+    {
+      "path": "archives/sources/ANGLE_MORT_Saison1_VERSION_COMPATIBLE.xlsx",
+      "label": "Version compatible",
+      "status": "proposal_not_approved",
+      "sha256": "716adbf64f1397014b4955cefd6fc61ff6bc5ab10a6ea5d479613f9c96389660"
+    },
+    {
+      "path": "episodes/ep01/versions/v55/carla_synthesis.json",
+      "label": "Requête et réponse HeyGen V55",
+      "status": "produced",
+      "sha256": "323a4b32081fda98df1391b405fc3ceb3fa490ae9623e6c87084d700486902a2"
+    },
+    {
+      "path": "episodes/ep01/versions/v55/carla_audio_timeline_v55.json",
+      "label": "Placement réel des cinq prises",
+      "status": "working_mix",
+      "sha256": "736aee288764842ae1135e8e92a15734de2182a3e7e665555008cd9eddd27c2a"
+    }
+  ],
+  "sourceHashMeaning": "Les empreintes des sources sont reprises de la révision figée. Les empreintes du classeur, de la révision et du builder ont été calculées pour ce rapport. Les sept médias ont été vérifiés par le builder lors de la production du classeur.",
+  "verifiedMedia": [
+    {
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L01.wav",
+      "sha256": "27e723d23f508ddcd39186103e4098c37329550c52b49b196ae689e079d90560",
+      "sha256VerifiedDuringBuild": true
+    },
+    {
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L02.wav",
+      "sha256": "808efa765ead4501bdf29fb833e873f3ca9b602aaea34b67464b4f765a823c65",
+      "sha256VerifiedDuringBuild": true
+    },
+    {
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L03.wav",
+      "sha256": "8c4b248bf6c3d2785077744e49faa5ac1aaee09ac9b73636caeb7e040371c1db",
+      "sha256VerifiedDuringBuild": true
+    },
+    {
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L04.wav",
+      "sha256": "625d285bb3d6f775b9c8dc070437ca60d6afac6fccd15603264641171e5f162b",
+      "sha256VerifiedDuringBuild": true
+    },
+    {
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L05.wav",
+      "sha256": "808aad8c1472484b61054e1e5ada85014c3a082107d621786636e95cf5b33d01",
+      "sha256VerifiedDuringBuild": true
+    },
+    {
+      "path": "episodes/ep01/versions/v55/outputs/ANGLE_MORT_EP01_YOUTUBE_16x9_V55_VOIX_TRAVAIL.mp4",
+      "sha256": "ae10c7216bae0beb2890709b259c700dcf6bd9730870bc258c9adff2d2517cf0",
+      "sha256VerifiedDuringBuild": true
+    },
+    {
+      "path": "episodes/ep01/versions/v55/outputs/ANGLE_MORT_EP01_TIKTOK_9x16_V55_VOIX_TRAVAIL.mp4",
+      "sha256": "3f5917d96438aa7c8472ade3b7bdf0d1383047fce54f2b1a230abaef25966677",
+      "sha256VerifiedDuringBuild": true
+    }
+  ],
+  "builder": {
+    "path": "projects/studio-v55/scripts/build_workbook.mjs",
+    "sha256": "9fd2c5e3a1d50a4bb1c4928196d636aa20302c8eadc9eba6000231c505da08f5",
+    "source": "Même générateur utilisé pour le classeur, chemins rendus portables et bootstrap du runtime ajouté après gel du XLSX.",
+    "regeneratedAfterPackaging": false,
+    "packagingChecks": {
+      "nodeSyntaxCheck": "passed",
+      "helpWithoutAuthoringRun": "passed",
+      "hardcodedWorkspaceOrTemporaryPaths": "none",
+      "fullAuthoringRerunAfterPackaging": "not_run"
+    }
+  },
+  "counts": {
+    "futurePlans": 42,
+    "futureSeconds": 450,
+    "wordsBefore": 142,
+    "wordsAfter": 723,
+    "netAddedWords": 581,
+    "linesBefore": 18,
+    "linesAfter": 103,
+    "storedDialogueRows": 121,
+    "estimatedSpokenSeconds": 279.0416666666667,
+    "carlaInterventions": 5
+  },
+  "chapterCounts": [
+    {
+      "id": "P02",
+      "seconds": 150,
+      "plans": 14,
+      "wordsBefore": 68,
+      "wordsAfter": 247,
+      "linesBefore": 8,
+      "linesAfter": 35
+    },
+    {
+      "id": "P03",
+      "seconds": 150,
+      "plans": 14,
+      "wordsBefore": 42,
+      "wordsAfter": 238,
+      "linesBefore": 5,
+      "linesAfter": 36
+    },
+    {
+      "id": "P04",
+      "seconds": 150,
+      "plans": 14,
+      "wordsBefore": 32,
+      "wordsAfter": 238,
+      "linesBefore": 5,
+      "linesAfter": 32
+    }
+  ],
+  "checks": {
+    "artifactToolRecalculate": "passed",
+    "formulaErrorScan": {
+      "status": "passed",
+      "matches": 0
+    },
+    "savedStyle": {
+      "status": "passed",
+      "font": "Helvetica Neue",
+      "worksheets": 5,
+      "titleRanges": 5,
+      "cellsChecked": 2387,
+      "violations": 0
+    },
+    "savedFormulaStructure": {
+      "status": "passed",
+      "directLinkRanges": 3,
+      "ordinarySubtotals": "passed",
+      "carlaCoverageBusinessRule": "Five interventions; final status also requires listening, pronunciation and lipsync validation."
+    },
+    "worksheetSchemaOrderAndErrorCache": "passed",
+    "savedXlsxReimportAndTotals": "passed",
+    "savedTextIntegrity": {
+      "status": "passed",
+      "dialogueTexts": 121,
+      "carlaTexts": 5,
+      "method": "Read saved XLSX XML and compare exact strings to frozen revision JSON."
+    },
+    "timingMutation": {
+      "status": "passed",
+      "cell": "Repliques!I8",
+      "deltaSeconds": 0.25,
+      "output": "Synthese!H11",
+      "expectedOutputSeconds": 279.2916666666667,
+      "independentCheck": "Synthese!E11 stayed 142",
+      "restored": true,
+      "testLocation": "Disposable in-memory reimport, not the delivered file."
+    },
+    "partialCarlaStatus": {
+      "status": "passed",
+      "cell": "Carla!D22",
+      "temporaryValue": "À produire",
+      "output": "Synthese!C17",
+      "expectedCount": 4,
+      "remainingAction": "Synthese!J19 remained Contrôles à terminer",
+      "restored": true,
+      "testLocation": "Disposable in-memory reimport, not the delivered file."
+    },
+    "v22Pivots": {
+      "status": "passed",
+      "source": "archives/sources/ANGLE_MORT_BIBLE_COMPLETE_V22_EP01_GUIDELINES_STORYBOARD.xlsx",
+      "cells": [
+        "AM_V22_EP01_SHOTLIST!H17",
+        "AM_V22_EP01_SHOTLIST!H40",
+        "AM_V22_EP01_SHOTLIST!H41",
+        "AM_V22_EP01_PARTIES!H8"
+      ],
+      "method": "Read source XML cells and check the matching V55 dialogue text. Historical Jo/Karla names map to Marvin/Carla."
+    }
+  },
+  "calculationSettings": {
+    "calcMode": "autoNoTable",
+    "iterate": "1",
+    "iterateCount": "100",
+    "iterateDelta": "0.001"
+  },
+  "freezePanes": {
+    "Synthese": null,
+    "Plans": {
+      "xSplit": "3",
+      "ySplit": "7",
+      "topLeftCell": "D8",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    },
+    "Repliques": {
+      "xSplit": "2",
+      "ySplit": "7",
+      "topLeftCell": "C8",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    },
+    "Carla": {
+      "xSplit": "2",
+      "ySplit": "11",
+      "topLeftCell": "C12",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    },
+    "Continuite": {
+      "xSplit": "2",
+      "ySplit": "9",
+      "topLeftCell": "C10",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    }
+  },
+  "visualReview": {
+    "status": "passed",
+    "method": "Artifact Tool render, then visual inspection of all eight PNGs.",
+    "worksheets": 5,
+    "renders": [
+      {
+        "sheet": "Synthese",
+        "range": "A1:J29"
+      },
+      {
+        "sheet": "Plans",
+        "range": "K1:O15"
+      },
+      {
+        "sheet": "Plans",
+        "range": "A51:O57"
+      },
+      {
+        "sheet": "Repliques",
+        "range": "A1:L18"
+      },
+      {
+        "sheet": "Carla",
+        "range": "A1:K17"
+      },
+      {
+        "sheet": "Carla",
+        "range": "A19:K45"
+      },
+      {
+        "sheet": "Continuite",
+        "range": "A1:F28"
+      },
+      {
+        "sheet": "Continuite",
+        "range": "A31:F42"
+      }
+    ],
+    "intermediateRendersCommitted": false
+  },
+  "carlaState": {
+    "produced": 5,
+    "integratedWorkprint": 5,
+    "integratedFinalMaster": 0,
+    "lipsyncValidated": 0,
+    "listeningReview": "pending",
+    "pronunciationReview": "pending",
+    "images": "V52 video bitstreams retained"
+  },
+  "limitations": [
+    "Excel natif n’a pas été ouvert.",
+    "Les comptes de mots décrivent le texte de la révision JSON. Après réécriture, régénérer le relevé.",
+    "La validation du classeur ne valide ni le jeu, ni les lèvres, ni la finition cinéma."
+  ],
+  "frozenArtifactsUnchanged": {
+    "xlsx": true,
+    "revisionJson": true
+  }
+}

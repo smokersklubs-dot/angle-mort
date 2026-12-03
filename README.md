@@ -2,6 +2,19 @@
 
 Projet de production de l’épisode 1 : sources cinéma, voix, références des personnages, classeurs de contrôle, découpage et projets de mise en scène.
 
+## Révision V55 — 3 décembre 2026
+
+La [copie V55](projects/studio-v55/README.md) intègre les cinq répliques de Carla avec la voix demandée **CARLA STUDIO — ANGLE MORT** dans deux exports de travail de l’épisode 1. Elle enrichit aussi les 42 plans suivants : **103 répliques et 723 mots**, sur les mêmes 450 secondes, avec la trame V22 conservée.
+
+- [Comparatif Carla avant/après](episodes/ep01/versions/v55/outputs/ANGLE_MORT_CARLA_AVANT_APRES_V55.mp4)
+- [Scénario enrichi des parties 2 à 4](projects/studio-v55/content/ANGLE_MORT_EPISODES_2_A_4_V55.md)
+- [Classeur voix et dialogues](projects/studio-v55/outputs/ANGLE_MORT_DIALOGUES_VOIX_V55.xlsx)
+- [Ouvrir V55 dans le studio local](projects/studio-v55/README.md#ouvrir-cette-copie-dans-le-studio-local)
+
+**Démarrage V55 :** `DEMARRER_STUDIO_V55.cmd` sous Windows ou `sh START_STUDIO_V55.sh` sous Linux/macOS. Cette version utilise un nouveau dossier de travail et conserve les montages précédents.
+
+Les images de l’épisode 1 restent celles de V52 : la synchronisation des lèvres Carla et la correction de Marvin restent à reprendre. Les voix et plans cinéma de la suite restent à produire. Les exports V55 sont des versions de travail, pas une validation finale de l’épisode.
+
 ## Studio local de montage et de production — V54
 
 Le [studio local](apps/studio-local/README.md) réunit une timeline multipiste, les médias réels, la maquette Three.js/WebGL, les scènes Blender, les voix, les prises et l’historique. Claude Code et Codex peuvent le piloter par le même serveur MCP local. Les paquets de plans préparent les appels à Higgsfield depuis l’agent authentifié sur la machine de l’utilisateur.
@@ -19,7 +32,7 @@ Le conducteur propose **600 secondes**. Le montage local reprend **150 secondes 
 
 ## État au 30 novembre 2026
 
-L’épisode 1 V52 est produit dans les deux formats : **150 secondes, 3 600 images à 24 images/s**, avec le mix AAC approuvé de V49 copié sans réencodage. Les reprises de Dylan/Ji dans l’utilitaire, le raccord montre, le plan console S06 et le bloc final Marvin–Carla sont intégrés.
+L’épisode 1 V52 est produit dans les deux formats : **150 secondes, 3 600 images à 24 images/s**, avec le mix AAC existant de V49 copié sans réencodage. Ce mix historique contient encore l’ancienne Carla, corrigée dans la copie de travail V55 ci-dessus. Les reprises de Dylan/Ji dans l’utilitaire, le raccord montre, le plan console S06 et le bloc final Marvin–Carla sont intégrés.
 
 - [Film YouTube 16:9](episodes/ep01/versions/v52/outputs/ANGLE_MORT_EP01_YOUTUBE_16x9_V52.mp4)
 - [Film TikTok 9:16 plein cadre](episodes/ep01/versions/v52/outputs/ANGLE_MORT_EP01_TIKTOK_9x16_V52.mp4)
@@ -54,6 +67,7 @@ Cette sauvegarde historique couvre les sources jusqu’aux essais V51. Le lot V5
 | `episodes/ep01/versions/v50` | Contrôle bouche et caméras |
 | `episodes/ep01/versions/v51` | Essai Marvin, comparaison des modèles et sources de travail |
 | `episodes/ep01/versions/v52` | Épisode repris, exports, comparaison Marvin, sources, essais et contrôles |
+| `episodes/ep01/versions/v55` | Nouvelle voix Carla réellement intégrée, comparatif et deux exports de travail |
 | `episodes/ep01/source_v47` | Dossier multipiste : scènes, WAV, montage et données caméra |
 | `episodes/ep01/history` | Montages cinéma historiques V39 à V48 |
 | `web/controle-v50` | Source suivie du contrôle Three.js bouche et caméras |
@@ -64,6 +78,7 @@ Cette sauvegarde historique couvre les sources jusqu’aux essais V51. Le lot V5
 | `apps/studio-local` | Application locale V54, serveur MCP, montage FFmpeg, pont Blender et documentation |
 | `web/studio-v53` | Studio de prévisualisation V53 et ressources Three.js réutilisées |
 | `projects/studio-v53` | Conducteur de 600 secondes, décors, personnages blancs et projet Blender natif |
+| `projects/studio-v55` | Conducteur dialogué enrichi, sources, registre avant/après et classeur voix |
 
 Les anciens essais gardent leur statut de production. Leur présence dans l’archive ne vaut pas validation artistique ni intégration dans l’épisode courant.
 

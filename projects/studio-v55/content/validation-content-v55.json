@@ -1,0 +1,25 @@
+{
+  "version": "V55",
+  "passed": true,
+  "checks": {
+    "futureShotCount": 42,
+    "futureDurationSeconds": 450,
+    "totalDurationSeconds": 600,
+    "originalShotDurationsPreserved": true,
+    "camerasPreserved": true,
+    "futureDialogueWindowsWithinShots": true,
+    "futureDialogueWindowsDoNotOverlap": true,
+    "fourPivotsPreservedVerbatim": true,
+    "fiveE1CarlaTextsUnchanged": true,
+    "requestedCarlaVoiceIdExact": true,
+    "wordCountsIndependentlyRecomputed": true,
+    "allEpisode1DialogueTextsPreserved": true,
+    "allActorPositionsPosesAndGazesPreserved": true
+  },
+  "limits": [
+    "Nouvelle voix choisie retrouvée et synthétisée ; interprétation à écouter.",
+    "Images cinéma V52 conservées : aucune nouvelle validation des lèvres Carla ou Marvin.",
+    "Bruits A5 reconstruits pendant les répliques Carla ; ambiances à écouter.",
+    "Les 450 s de suite sont un conducteur dialogué, pas encore des plans cinéma."
+  ]
+}

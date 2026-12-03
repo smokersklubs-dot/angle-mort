@@ -1,0 +1,49 @@
+{
+  "version": "V55",
+  "projectId": "angle-mort-studio-s1-v55",
+  "voiceProfile": {
+    "id": "voice_carla_studio",
+    "label": "CARLA STUDIO — ANGLE MORT",
+    "characterId": "carla",
+    "provider": "heygen",
+    "providerVoiceId": "980776d39aa34c288620ff31e298a333",
+    "status": "approved",
+    "notes": "Choix demandé et documenté V48. Clone instant ACTIVE vérifié le 3 décembre 2026. Cinq prises E1 produites ; interprétation et lèvres à contrôler."
+  },
+  "episodeYoutube": "episodes/ep01/versions/v55/outputs/ANGLE_MORT_EP01_YOUTUBE_16x9_V55_VOIX_TRAVAIL.mp4",
+  "episodeTiktok": "episodes/ep01/versions/v55/outputs/ANGLE_MORT_EP01_TIKTOK_9x16_V55_VOIX_TRAVAIL.mp4",
+  "voiceReference": "archives/sources/CARLA_VOICE_SOURCE.wav",
+  "voiceTake": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_TAKE01.wav",
+  "dialogueClips": [
+    {
+      "shotId": "E01_FINAL_P01",
+      "dialogueIndex": 1,
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L01.wav",
+      "text": "Non. Derrière l’épicerie, c’est bloqué."
+    },
+    {
+      "shotId": "E01_FINAL_P03",
+      "dialogueIndex": 0,
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L02.wav",
+      "text": "Faut voir."
+    },
+    {
+      "shotId": "E01_FINAL_P05",
+      "dialogueIndex": 0,
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L03.wav",
+      "text": "Tu vois le barrage ? Ils nous attendent au tournant."
+    },
+    {
+      "shotId": "E01_FINAL_P07",
+      "dialogueIndex": 0,
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L04.wav",
+      "text": "De réfléchir avant de foncer."
+    },
+    {
+      "shotId": "E01_FINAL_P08",
+      "dialogueIndex": 0,
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L05.wav",
+      "text": "Il sait déjà."
+    }
+  ]
+}

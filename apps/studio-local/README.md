@@ -4,6 +4,10 @@ Montage local, bibliothèque de médias, plateau Three.js, scènes Blender, hist
 
 Cette livraison reprend le conducteur de **60 plans / 600 secondes**, les **7 décors**, les quatre personnages de la maquette et le montage V52 de **150 secondes** avec son audio. Les 450 secondes de suite restent des plans proposés, sans prises cinéma produites. Le studio ne déclare pas les défauts de bouche corrigés par le seul fait qu’un rig fonctionne.
 
+## Projet V55 — nouvelle Carla et échanges enrichis
+
+La [révision de contenu V55](../../projects/studio-v55/README.md) utilise ce même logiciel avec les cinq prises Carla Studio réellement intégrées dans un film de travail et les 103 répliques de la suite. À la racine du dépôt, ouvrir **`DEMARRER_STUDIO_V55.cmd`** ou lancer **`sh START_STUDIO_V55.sh`**. Ce lancement prépare une copie séparée, `workspace-v55`, et conserve les montages précédents. Les instructions ci-dessous restent celles du studio de base V54.
+
 ## Démarrer
 
 ### Windows

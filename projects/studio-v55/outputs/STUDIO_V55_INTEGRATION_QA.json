@@ -1,0 +1,346 @@
+{
+  "version": "V55",
+  "date": "2026-12-03",
+  "status": "technical_integration_passed_artistic_review_pending",
+  "workspaceRelativePath": "apps/studio-local/workspace-v55",
+  "projectId": "angle-mort-studio-s1-v55",
+  "revision": 23,
+  "assetCount": 29,
+  "initialization": {
+    "firstPreparation": "prepared_for_review",
+    "secondPreparation": "existing_v55_preserved",
+    "revisionUnchanged": true,
+    "assetCountUnchanged": true,
+    "historyCountUnchanged": true,
+    "sourceSeedAndManifestUnmodified": true
+  },
+  "carla": {
+    "voiceId": "voice_carla_studio",
+    "providerVoiceId": "980776d39aa34c288620ff31e298a333",
+    "voiceChoiceStatus": "approved",
+    "listeningReview": "pending",
+    "pronunciationReview": "pending",
+    "lipSyncStatus": "not_redone",
+    "lines": [
+      {
+        "shotId": "E01_FINAL_P01",
+        "dialogueIndex": 1,
+        "voiceId": "voice_carla_studio",
+        "providerVoiceId": "980776d39aa34c288620ff31e298a333",
+        "audioAssetId": "asset_27e723d23f508ddcd3918610",
+        "sha256": "27e723d23f508ddcd39186103e4098c37329550c52b49b196ae689e079d90560",
+        "duration": 2.333,
+        "selectedTakeId": "take_v55_carla_e01_final_p01",
+        "lipsyncApproved": false
+      },
+      {
+        "shotId": "E01_FINAL_P03",
+        "dialogueIndex": 0,
+        "voiceId": "voice_carla_studio",
+        "providerVoiceId": "980776d39aa34c288620ff31e298a333",
+        "audioAssetId": "asset_808efa765ead4501bdf29fb8",
+        "sha256": "808efa765ead4501bdf29fb833e873f3ca9b602aaea34b67464b4f765a823c65",
+        "duration": 0.584,
+        "selectedTakeId": "take_v55_carla_e01_final_p03",
+        "lipsyncApproved": false
+      },
+      {
+        "shotId": "E01_FINAL_P05",
+        "dialogueIndex": 0,
+        "voiceId": "voice_carla_studio",
+        "providerVoiceId": "980776d39aa34c288620ff31e298a333",
+        "audioAssetId": "asset_8c4b248bf6c3d2785077744e",
+        "sha256": "8c4b248bf6c3d2785077744e49faa5ac1aaee09ac9b73636caeb7e040371c1db",
+        "duration": 2.12,
+        "selectedTakeId": "take_v55_carla_e01_final_p05",
+        "lipsyncApproved": false
+      },
+      {
+        "shotId": "E01_FINAL_P07",
+        "dialogueIndex": 0,
+        "voiceId": "voice_carla_studio",
+        "providerVoiceId": "980776d39aa34c288620ff31e298a333",
+        "audioAssetId": "asset_625d285bb3d6f775b9c8dc07",
+        "sha256": "625d285bb3d6f775b9c8dc070437ca60d6afac6fccd15603264641171e5f162b",
+        "duration": 1.566,
+        "selectedTakeId": "take_v55_carla_e01_final_p07",
+        "lipsyncApproved": false
+      },
+      {
+        "shotId": "E01_FINAL_P08",
+        "dialogueIndex": 0,
+        "voiceId": "voice_carla_studio",
+        "providerVoiceId": "980776d39aa34c288620ff31e298a333",
+        "audioAssetId": "asset_808aad8c1472484b61054e1e",
+        "sha256": "808aad8c1472484b61054e1e5ada85014c3a082107d621786636e95cf5b33d01",
+        "duration": 0.882,
+        "selectedTakeId": "take_v55_carla_e01_final_p08",
+        "lipsyncApproved": false
+      }
+    ]
+  },
+  "timeline": {
+    "tracks": [
+      "V1",
+      "A1"
+    ],
+    "filmAssetId": "asset_ae10c7216bae0beb2890709b",
+    "verticalAssetId": "asset_3f5917d96438aa7c8472ade3",
+    "sourceVersion": "V55_VOIX_TRAVAIL",
+    "framesCovered": 3600,
+    "secondsCovered": 150,
+    "framesPlanned": 14400,
+    "secondsPlanned": 600
+  },
+  "future": {
+    "shots": 42,
+    "dialogueLines": 103,
+    "words": 723,
+    "recordedDialogueAssets": 0,
+    "cinemaTakes": 0,
+    "status": "not_produced",
+    "chapters": [
+      {
+        "id": "P02",
+        "words": 247
+      },
+      {
+        "id": "P03",
+        "words": 238
+      },
+      {
+        "id": "P04",
+        "words": 238
+      }
+    ]
+  },
+  "archive": {
+    "v52AssetId": "asset_94f6d9d725087964b348db72",
+    "v52MediaHashVerified": true,
+    "v52TimelineReadableAtRevision": 0,
+    "v52OldTakesPreservedOnFiveCarlaShots": true,
+    "revisionCount": 24
+  },
+  "userEditAndConflictTest": {
+    "testScope": "disposable workspace copy only",
+    "userEditRevision": 24,
+    "reopenedRevision": 24,
+    "userEditPreserved": true,
+    "staleRevisionStatus": 409,
+    "staleWriteRejectedWithoutRevisionIncrement": true,
+    "historyRevision0Retained": true
+  },
+  "http": {
+    "state": 200,
+    "uiShell": 200,
+    "builtAssets": [
+      {
+        "path": "/assets/index-CvplEdXt.js",
+        "status": 200
+      },
+      {
+        "path": "/assets/index-Ch7WVYU3.css",
+        "status": 200
+      }
+    ],
+    "byteRangeMedia": [
+      {
+        "assetId": "asset_ae10c7216bae0beb2890709b",
+        "status": 206,
+        "contentRange": "bytes 0-1023/36815492",
+        "bytesVerified": 1024,
+        "mime": "video/mp4"
+      },
+      {
+        "assetId": "asset_3f5917d96438aa7c8472ade3",
+        "status": 206,
+        "contentRange": "bytes 0-1023/70069406",
+        "bytesVerified": 1024,
+        "mime": "video/mp4"
+      },
+      {
+        "assetId": "asset_94f6d9d725087964b348db72",
+        "status": 206,
+        "contentRange": "bytes 0-1023/35969165",
+        "bytesVerified": 1024,
+        "mime": "video/mp4"
+      },
+      {
+        "assetId": "asset_605b6a6a52e4a50ba3530e8f",
+        "status": 206,
+        "contentRange": "bytes 0-1023/5257166",
+        "bytesVerified": 1024,
+        "mime": "audio/x-wav"
+      },
+      {
+        "assetId": "asset_27e723d23f508ddcd3918610",
+        "status": 206,
+        "contentRange": "bytes 0-1023/224012",
+        "bytesVerified": 1024,
+        "mime": "audio/x-wav"
+      },
+      {
+        "assetId": "asset_808efa765ead4501bdf29fb8",
+        "status": 206,
+        "contentRange": "bytes 0-1023/56108",
+        "bytesVerified": 1024,
+        "mime": "audio/x-wav"
+      },
+      {
+        "assetId": "asset_8c4b248bf6c3d2785077744e",
+        "status": 206,
+        "contentRange": "bytes 0-1023/203564",
+        "bytesVerified": 1024,
+        "mime": "audio/x-wav"
+      },
+      {
+        "assetId": "asset_625d285bb3d6f775b9c8dc07",
+        "status": 206,
+        "contentRange": "bytes 0-1023/150380",
+        "bytesVerified": 1024,
+        "mime": "audio/x-wav"
+      },
+      {
+        "assetId": "asset_808aad8c1472484b61054e1e",
+        "status": 206,
+        "contentRange": "bytes 0-1023/84716",
+        "bytesVerified": 1024,
+        "mime": "audio/x-wav"
+      }
+    ],
+    "suffixRange": 206,
+    "shotPackageContainsExactCarlaVoiceAndClip": true,
+    "serverStoppedAfterChecks": true,
+    "userAccessibilityNotClaimed": true
+  },
+  "mcp": {
+    "transport": "stdio JSON-RPC to loopback HTTP",
+    "initialize": true,
+    "getProject": true,
+    "getShot": true,
+    "studioAudit": true,
+    "revision": 23,
+    "providerVoiceIdVerified": "980776d39aa34c288620ff31e298a333",
+    "mutationsSubmitted": 0
+  },
+  "audit": {
+    "status": "needs_review",
+    "fps": 24,
+    "durations": {
+      "plannedSeconds": 600.0,
+      "videoCoveredSeconds": 150.0,
+      "audioCoveredSeconds": 150.0,
+      "lastVideoFrame": 3600
+    },
+    "counts": {
+      "assets": 29,
+      "shots": 60,
+      "clips": 2,
+      "errors": 0,
+      "warnings": 3
+    },
+    "checks": [
+      {
+        "level": "warning",
+        "code": "video_gaps",
+        "message": "Des plages planifiées ne contiennent pas encore de clip vidéo. Elles seraient noires dans un export de cette plage.",
+        "rangesFrames": [
+          [
+            3600,
+            14400
+          ]
+        ]
+      },
+      {
+        "level": "warning",
+        "code": "audio_gaps",
+        "message": "Des plages sont silencieuses dans le montage actuel.",
+        "rangesFrames": [
+          [
+            3600,
+            14400
+          ]
+        ]
+      },
+      {
+        "level": "warning",
+        "code": "shots_without_take",
+        "message": "Des plans du conducteur n’ont pas encore de prise cinéma sélectionnée.",
+        "shotIds": [
+          "P02_S01",
+          "P02_S02",
+          "P02_S03",
+          "P02_S04",
+          "P02_S05",
+          "P02_S06",
+          "P02_S07",
+          "P02_S08",
+          "P02_S09",
+          "P02_S10",
+          "P02_S11",
+          "P02_S12",
+          "P02_S13",
+          "P02_S14",
+          "P03_S01",
+          "P03_S02",
+          "P03_S03",
+          "P03_S04",
+          "P03_S05",
+          "P03_S06",
+          "P03_S07",
+          "P03_S08",
+          "P03_S09",
+          "P03_S10",
+          "P03_S11",
+          "P03_S12",
+          "P03_S13",
+          "P03_S14",
+          "P04_S01",
+          "P04_S02",
+          "P04_S03",
+          "P04_S04",
+          "P04_S05",
+          "P04_S06",
+          "P04_S07",
+          "P04_S08",
+          "P04_S09",
+          "P04_S10",
+          "P04_S11",
+          "P04_S12",
+          "P04_S13",
+          "P04_S14"
+        ]
+      },
+      {
+        "level": "info",
+        "code": "voice_not_approved",
+        "message": "Ce profil vocal reste à valider avant de remplacer la voix de référence.",
+        "voiceId": "voice_marvin_reference"
+      }
+    ],
+    "manualReview": [
+      "Identité et vêtements conformes aux références MASTER.",
+      "Marvin : lèvres mobiles, dents inférieures liées à la mâchoire, grillz articulés sans plaque dorée figée.",
+      "Bouche au repos avant la réplique, fermeture naturelle après, synchronisation vérifiée avec la voix approuvée.",
+      "Regards, positions, accessoires et raccords de caméras conservés.",
+      "Écouter le mix exporté et vérifier toute la lecture des versions 16:9 et 9:16."
+    ],
+    "note": "Ces contrôles de structure et de fichiers ne constituent pas une validation visuelle, labiale ou artistique.",
+    "revision": 23
+  },
+  "missions": [
+    {
+      "id": "mission_v55_carla_review",
+      "status": "review",
+      "shotCount": 5
+    }
+  ],
+  "artisticValidation": false,
+  "codeChangesNeeded": false,
+  "notes": [
+    "No media or seed changed.",
+    "No paid provider call or generation performed.",
+    "Playback transport, file metadata and ranges tested; no human listening or browser playback claimed.",
+    "Server and clients were tested in one command because separate execution sessions use isolated process/network contexts. No server remains running."
+  ]
+}

@@ -61,7 +61,7 @@ class Store:
             exists = db.execute('SELECT 1 FROM current_project').fetchone()
         if not exists:
             seed = Path(seed_path) if seed_path else self.repo_root / 'projects/studio-v53/content/project.json'
-            if not seed.is_file(): raise StudioError('Conducteur V53 manquant. Restaurer projects/studio-v53/content/project.json.', 500, 'seed_missing')
+            if not seed.is_file(): raise StudioError('Conducteur de départ manquant : '+str(seed), 500, 'seed_missing')
             project = json.loads(seed.read_text(encoding='utf-8'))
             project.update(schemaVersion='2.0', localStudioVersion='0.54.0')
             project['timeline'] = {'tracks': [
@@ -71,7 +71,9 @@ class Store:
                 {'id':'A2','name':'Ambiances','kind':'audio','muted':False,'gainDb':0},
                 {'id':'A3','name':'Musique','kind':'audio','muted':False,'gainDb':0},
                 {'id':'A4','name':'Effets sonores','kind':'audio','muted':False,'gainDb':0}], 'clips': []}
-            project['voices'] = []; project['missions'] = []
+            # A versioned seed can already contain the selected character voices.
+            # Preserve them; only a new project without profiles starts empty.
+            project.setdefault('voices', []); project.setdefault('missions', [])
             project['settings'] = {'previewResolution':'640x360','exportFps':24,'videoEncoder':'libx264',
                                    'originalsImmutable':True,'generationBudgetCredits':None}
             for shot in project['shots']:
@@ -115,7 +117,7 @@ class Store:
             for track in ('V1','A1'):
                 if track == 'A1' and not asset['metadata'].get('hasAudio'): continue
                 project['timeline']['clips'].append({'id':uid('clip'),'trackId':track,'assetId':asset['id'],
-                    'label':'Épisode 01 V52' + (' — son approuvé' if track == 'A1' else ''),
+                    'label':'Épisode 01 V52' + (' — mix historique, ancienne Carla' if track == 'A1' else ''),
                     'startFrame':0,'inFrame':0,'durationFrames':frames,'gainDb':0,'speed':1,'muted':False,
                     'fadeInFrames':0,'fadeOutFrames':0,'crop':{'mode':'fit','x':0.5,'y':0.5},'sourceVersion':'V52'})
             for shot in project['shots']:
