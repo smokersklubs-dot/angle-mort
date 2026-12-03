@@ -1,0 +1,17 @@
+{
+  "profile": "youtube",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "startFrame": 3600,
+  "endFrame": 3792,
+  "revision": 2,
+  "clipIds": [
+    "clip_v56_review_v1",
+    "clip_v56_review_a1"
+  ],
+  "videoAudioPolicy": "Audio mixed exclusively from audio tracks",
+  "outputAssetId": "asset_bcfcfad739a9acdf7c4ef33d",
+  "sourceProject": "project.json",
+  "createdAt": "2026-12-03T19:48:57.864+00:00"
+}

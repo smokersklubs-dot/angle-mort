@@ -1,0 +1,52 @@
+{
+  "version": "V56",
+  "shotId": "P02_S01",
+  "status": "completed",
+  "jobId": "job_1a9eff90c9024c82",
+  "frozenRevision": 2,
+  "isolatedReviewWorkspace": true,
+  "seasonTimelineModified": false,
+  "takeSelected": false,
+  "output": "episodes/ep02/versions/v56/outputs/ANGLE_MORT_EP02_P02_S01_V56_REVIEW_16x9.mp4",
+  "outputSha256": "bcfcfad739a9acdf7c4ef33d23c6e548448777912d855324730d88346e72a299",
+  "inputs": [
+    {
+      "path": "episodes/ep02/versions/v56/raw/P02_S01_MAGI2_RAW.mp4",
+      "sha256": "205e52b01c3721c4486546da52c5a45696f552537e1861c137a0edfc3a8705e5",
+      "assetId": "asset_205e52b01c3721c4486546da"
+    },
+    {
+      "path": "episodes/ep02/versions/v56/audio/review_mix.wav",
+      "sha256": "8b011fa4cd880cfd1836193bff6144da3d8e50a2e2890875c04b98c85608d933",
+      "assetId": "asset_8b011fa4cd880cfd1836193b"
+    }
+  ],
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "frames": 192,
+    "durationSeconds": 8,
+    "sourceTrimSeconds": [
+      0,
+      8
+    ],
+    "speed": 1
+  },
+  "audio": {
+    "sampleRate": 48000,
+    "channels": 2,
+    "codec": "aac",
+    "speed": 1,
+    "note": "Studio audio-track mix, stereo conversion, safety limiter and AAC encoding. No time stretch or pitch change requested."
+  },
+  "technicalChecks": {
+    "fullDecode": "passed",
+    "dimensions": "passed",
+    "frameCount": "passed",
+    "duration": "passed",
+    "audioStream": "passed"
+  },
+  "artisticApproval": false,
+  "listeningReview": "pending"
+}

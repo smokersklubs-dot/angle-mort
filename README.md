@@ -1,6 +1,19 @@
 # ANGLE MORT
 
-Projet de production de l’épisode 1 : sources cinéma, voix, références des personnages, classeurs de contrôle, découpage et projets de mise en scène.
+Projet de production d’ANGLE MORT : sources cinéma, voix, références des personnages, classeurs de contrôle, découpage, épisodes et projets de mise en scène.
+
+## Premier plan de l’épisode 2 — V56, 3 décembre 2026
+
+La première prise cinéma de **P02_S01** est produite : **8 secondes, 1920 × 1080, 24 images/s**, avec les deux répliques V55, la voix Marvin conservée et **CARLA STUDIO — ANGLE MORT**. MAGI-2 a été utilisé après vérification du catalogue et un devis de **20 crédits** pour cette génération.
+
+- [Voir le premier plan avec son](episodes/ep02/versions/v56/outputs/ANGLE_MORT_EP02_P02_S01_V56_REVIEW_16x9.mp4)
+- [Dossier de production, sources et observations](episodes/ep02/versions/v56/README.md)
+- [Ouvrir cette prise dans le studio V56](projects/studio-v56/README.md)
+- [Contrôle visuel détaillé](episodes/ep02/versions/v56/qa/visual_review_agent.md)
+
+**Statut : prise reçue, à reprendre artistiquement.** Les lèvres se ferment au repos et les deux rangées de dents sont distinctes, mais les grillz sont trop lumineux et exposés autour de 1,48–1,72 s ; l’expression et le regard de Marvin sont trop appuyés. La prise reste non sélectionnée et n’est pas ajoutée au montage de la saison. Les contrôles techniques du fichier ne valent pas validation artistique.
+
+**Démarrage V56 :** `DEMARRER_STUDIO_V56.cmd` sous Windows ou `sh START_STUDIO_V56.sh` sous Linux/macOS. Le nouveau dossier de travail conserve V55 et les montages précédents.
 
 ## Révision V55 — 3 décembre 2026
 
@@ -68,6 +81,7 @@ Cette sauvegarde historique couvre les sources jusqu’aux essais V51. Le lot V5
 | `episodes/ep01/versions/v51` | Essai Marvin, comparaison des modèles et sources de travail |
 | `episodes/ep01/versions/v52` | Épisode repris, exports, comparaison Marvin, sources, essais et contrôles |
 | `episodes/ep01/versions/v55` | Nouvelle voix Carla réellement intégrée, comparatif et deux exports de travail |
+| `episodes/ep02/versions/v56` | Premier plan cinéma E2, prise MAGI-2, voix exactes, mix et contrôle artistique |
 | `episodes/ep01/source_v47` | Dossier multipiste : scènes, WAV, montage et données caméra |
 | `episodes/ep01/history` | Montages cinéma historiques V39 à V48 |
 | `web/controle-v50` | Source suivie du contrôle Three.js bouche et caméras |
@@ -79,6 +93,7 @@ Cette sauvegarde historique couvre les sources jusqu’aux essais V51. Le lot V5
 | `web/studio-v53` | Studio de prévisualisation V53 et ressources Three.js réutilisées |
 | `projects/studio-v53` | Conducteur de 600 secondes, décors, personnages blancs et projet Blender natif |
 | `projects/studio-v55` | Conducteur dialogué enrichi, sources, registre avant/après et classeur voix |
+| `projects/studio-v56` | Import de la première prise E2 reçue, mission de revue et espace séparé |
 
 Les anciens essais gardent leur statut de production. Leur présence dans l’archive ne vaut pas validation artistique ni intégration dans l’épisode courant.
 

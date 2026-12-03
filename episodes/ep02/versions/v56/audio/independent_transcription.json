@@ -1,0 +1,116 @@
+{
+  "model": "faster-whisper/small",
+  "language": "fr",
+  "language_probability": 1,
+  "segments": [
+    {
+      "start": 0.7199999999999995,
+      "end": 2.48,
+      "text": " On va pas régler ça sur le trottoir.",
+      "words": [
+        {
+          "word": " On",
+          "start": 0.7199999999999995,
+          "end": 1.16,
+          "probability": 0.6581737399101257
+        },
+        {
+          "word": " va",
+          "start": 1.16,
+          "end": 1.26,
+          "probability": 0.7424591183662415
+        },
+        {
+          "word": " pas",
+          "start": 1.26,
+          "end": 1.42,
+          "probability": 0.9929307699203491
+        },
+        {
+          "word": " régler",
+          "start": 1.42,
+          "end": 1.62,
+          "probability": 0.9831439256668091
+        },
+        {
+          "word": " ça",
+          "start": 1.62,
+          "end": 1.8,
+          "probability": 0.9822530746459961
+        },
+        {
+          "word": " sur",
+          "start": 1.8,
+          "end": 1.94,
+          "probability": 0.9944310784339905
+        },
+        {
+          "word": " le",
+          "start": 1.94,
+          "end": 2.06,
+          "probability": 0.9043434858322144
+        },
+        {
+          "word": " trottoir.",
+          "start": 2.06,
+          "end": 2.48,
+          "probability": 0.9842143853505453
+        }
+      ]
+    },
+    {
+      "start": 3.98,
+      "end": 6.18,
+      "text": " Alors viens, on parlera dans la voiture.",
+      "words": [
+        {
+          "word": " Alors",
+          "start": 3.98,
+          "end": 4.42,
+          "probability": 0.8336278796195984
+        },
+        {
+          "word": " viens,",
+          "start": 4.42,
+          "end": 4.6,
+          "probability": 0.8536557555198669
+        },
+        {
+          "word": " on",
+          "start": 5.14,
+          "end": 5.38,
+          "probability": 0.9956576824188232
+        },
+        {
+          "word": " parlera",
+          "start": 5.38,
+          "end": 5.72,
+          "probability": 0.9877721667289734
+        },
+        {
+          "word": " dans",
+          "start": 5.72,
+          "end": 5.82,
+          "probability": 0.9962664246559143
+        },
+        {
+          "word": " la",
+          "start": 5.82,
+          "end": 5.92,
+          "probability": 0.9913815855979919
+        },
+        {
+          "word": " voiture.",
+          "start": 5.92,
+          "end": 6.18,
+          "probability": 0.9982258677482605
+        }
+      ]
+    }
+  ],
+  "elapsed_seconds": 10.12,
+  "review_type": "independent_automatic_transcription_not_listening_review",
+  "expectedText": "On va pas régler ça sur le trottoir. Alors viens. On parlera dans la voiture.",
+  "normalizedTextMatch": true,
+  "timingNote": "Les horodatages ASR sont approximatifs et ne valident pas la synchronisation phonétique. Les positions des fichiers sont exactes à l'échantillon."
+}

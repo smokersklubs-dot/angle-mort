@@ -1,0 +1,104 @@
+{
+  "version": "V56",
+  "shot_id": "P02_S01",
+  "date": "2026-12-03",
+  "status": "technical_review_mix_not_artistically_approved",
+  "duration_seconds": 8,
+  "sample_rate": 48000,
+  "channels": 2,
+  "samples_per_channel": 384000,
+  "output_codec": "pcm_s24le",
+  "dialogue": {
+    "source": "guide.wav",
+    "sha256": "8bf3c2b23358ad394b8707fe45b7f831f263c2f564d9be34ff0a5d09bbf2bce6",
+    "gain_db": -2.0,
+    "gain_linear": 0.7943282347242815,
+    "pan": "identical centre signal in left and right channels",
+    "timing_speed_pitch": "unchanged",
+    "source_peak_note": "Carla original PCM contains 10 isolated positive full-scale samples; lowering the mix gain adds headroom but does not restore any previously limited waveform."
+  },
+  "ambience": {
+    "source_repository_path": "episodes/ep01/source_v47/MONTAGE/AUDIO/05_AMBIANCE_RECONSTITUEE.wav",
+    "source_commit": "9cdcfb56656d6d5d37755f73f0c0d10284620575",
+    "source_url": "https://raw.githubusercontent.com/smokersklubs-dot/angle-mort/9cdcfb56656d6d5d37755f73f0c0d10284620575/episodes/ep01/source_v47/MONTAGE/AUDIO/05_AMBIANCE_RECONSTITUEE.wav",
+    "source_sha256": "d1dcde34169ee593e82e88b4588575ec9523913222d6d6fb21b2e55d491a1a32",
+    "excerpt": "ambience_A5_142_150.wav",
+    "excerpt_sha256": "c0e1ea793c6004d567db363726a043fc3fbd252d020a64ab9ef057a29d2d2f12",
+    "source_start_seconds": 142,
+    "source_end_seconds": 150,
+    "source_start_sample": 6816000,
+    "source_end_sample_exclusive": 7200000,
+    "source_format": "pcm_f32le, 48000 Hz, stereo, 150 seconds",
+    "excerpt_method": "FFmpeg atrim by exact sample indices; floating-point PCM preserved",
+    "historical_evidence": [
+      "source_v47/MONTAGE/LIRE_MOI.txt identifies A4 as old Carla and A6 as possibly voice-contaminated residual; neither is used.",
+      "source_v47/MONTAGE/DIALOGUES.csv ends the last historical Carla line at 140.7316 seconds, before this excerpt.",
+      "versions/v55/carla_audio_provenance_v55.json records this exact A5 source SHA-256.",
+      "versions/v55/CARLA_V55_MIX_NOTES.md uses A5 as the reconstructed ambience excluding A4/A6 in voice replacement windows."
+    ],
+    "asr_report": "ambience_independent_transcription.json",
+    "rms_target_dbfs_before_boundary_fades": -38.0,
+    "gain_db": -4.3880090030689445,
+    "gain_linear": 0.6033920027931436,
+    "boundary_fades_seconds": {
+      "in": 0.03,
+      "out": 0.05
+    },
+    "original_excerpt_levels": {
+      "sample_peak_dbfs": -19.906108225270632,
+      "rms_dbfs": -33.611990996931056,
+      "absolute_peak": 0.10108683258295059,
+      "samples_at_or_above_full_scale": 0
+    },
+    "mixed_bed_levels": {
+      "sample_peak_dbfs": -24.294117228339577,
+      "rms_dbfs": -38.01249488442585,
+      "absolute_peak": 0.060994986368241765,
+      "samples_at_or_above_full_scale": 0
+    },
+    "limitation": "Historical partial reconstructed ambience, not a complete isolated effects master. Automatic checks support absence of intelligible dialogue; listening review remains pending.",
+    "excerpt_sample_identity": "Byte-identical PCM verified against original source samples at extraction; current excerpt SHA matches that verified artifact."
+  },
+  "mix_processing": "Fixed -2 dB dialogue gain, measured attenuation and short boundary fades on ambience, addition in float, PCM24 output. No time stretch, pitch change, compression, limiting or loudness normalization.",
+  "mix_levels_before_pcm24": {
+    "sample_peak_dbfs": -1.7479820718102188,
+    "rms_dbfs": -19.091509618084114,
+    "absolute_peak": 0.8177129890596838,
+    "samples_at_or_above_full_scale": 0
+  },
+  "mix_levels_after_pcm24": {
+    "sample_peak_dbfs": -1.7479829857093758,
+    "rms_dbfs": -19.091509638330216,
+    "absolute_peak": 0.8177129030227661,
+    "samples_at_or_above_full_scale": 0
+  },
+  "loudness": {
+    "integrated_lufs": -13.1,
+    "true_peak_dbtp": -1.75,
+    "loudness_range_lu": 3.6,
+    "measurement_only": "FFmpeg loudnorm first-pass input values; no loudness normalization was written to review_mix.wav."
+  },
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "pcm_s24le",
+        "sample_fmt": "s32",
+        "sample_rate": "48000",
+        "channels": 2,
+        "duration": "8.000000"
+      }
+    ],
+    "format": {
+      "duration": "8.000000",
+      "size": "2304102"
+    }
+  },
+  "max_float_to_pcm24_error": 1.189748653571826e-07,
+  "guide_sha256_after_mix": "8bf3c2b23358ad394b8707fe45b7f831f263c2f564d9be34ff0a5d09bbf2bce6",
+  "output_sha256": "8b011fa4cd880cfd1836193bff6144da3d8e50a2e2890875c04b98c85608d933",
+  "output_bytes": 2304102,
+  "listening_review": "pending",
+  "lip_sync_review": "separate picture review"
+}

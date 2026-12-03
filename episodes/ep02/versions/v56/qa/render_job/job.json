@@ -1,0 +1,56 @@
+{
+  "id": "job_1a9eff90c9024c82",
+  "type": "export",
+  "status": "completed",
+  "progress": 1,
+  "createdAt": "2026-12-03T19:48:55.247+00:00",
+  "startedAt": "2026-12-03T19:48:55.248+00:00",
+  "finishedAt": "2026-12-03T19:48:57.864+00:00",
+  "error": null,
+  "logTail": "out_time_ms=4625000\nout_time=00:00:04.625000\ndup_frames=0\ndrop_frames=0\nspeed=3.08x\nprogress=continue\nframe=  162 fps= 81 q=25.0 size=    1536KiB time=00:00:06.66 bitrate=1887.5kbits/s speed=3.33x\nframe=162\nfps=80.98\nstream_0_0_q=25.0\nbitrate=1887.5kbits/s\ntotal_size=1572912\nout_time_us=6666667\nout_time_ms=6666667\nout_time=00:00:06.666667\ndup_frames=0\ndrop_frames=0\nspeed=3.33x\nprogress=continue\n[mp4 @ 0x557a12348540] Starting second pass: moving the moov atom to the beginning of the file\n[out#0/mp4 @ 0x557a12233b80] video:2095KiB audio:192KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.297914%\nframe=  192 fps= 81 q=-1.0 Lsize=    2294KiB time=00:00:07.91 bitrate=2373.7kbits/s speed=3.32x\nframe=192\nfps=80.62\nstream_0_0_q=-1.0\nbitrate=2373.7kbits/s\ntotal_size=2348926\nout_time_us=7916667\nout_time_ms=7916667\nout_time=00:00:07.916667\ndup_frames=0\ndrop_frames=0\nspeed=3.32x\nprogress=end\n[libx264 @ 0x557a12231800] frame I:1     Avg QP:18.56  size: 83002\n[libx264 @ 0x557a12231800] frame P:52    Avg QP:18.36  size: 29476\n[libx264 @ 0x557a12231800] frame B:139   Avg QP:20.71  size:  3804\n[libx264 @ 0x557a12231800] consecutive B-frames:  1.0%  6.2%  3.1% 89.6%\n[libx264 @ 0x557a12231800] mb I  I16..4:  6.9% 75.8% 17.3%\n[libx264 @ 0x557a12231800] mb P  I16..4:  2.0% 11.1%  0.6%  P16..4: 38.5% 15.6%  8.0%  0.0%  0.0%    skip:24.2%\n[libx264 @ 0x557a12231800] mb B  I16..4:  0.2%  0.6%  0.0%  B16..8:  9.7%  2.0%  0.1%  direct: 5.9%  skip:81.4%  L0:39.4% L1:50.8% BI: 9.8%\n[libx264 @ 0x557a12231800] 8x8 transform intra:79.3% inter:43.8%\n[libx264 @ 0x557a12231800] coded y,uvDC,uvAC intra: 65.4% 68.6% 16.3% inter: 4.7% 11.6% 0.0%\n[libx264 @ 0x557a12231800] i16 v,h,dc,p: 38% 26% 25% 11%\n[libx264 @ 0x557a12231800] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 24% 18%  3%  5%  7%  5%  5%  5%\n[libx264 @ 0x557a12231800] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 24% 12%  6%  7%  8%  6%  6%  5%\n[libx264 @ 0x557a12231800] i8c dc,h,v,p: 47% 25% 23%  5%\n[libx264 @ 0x557a12231800] Weighted P-Frames: Y:0.0% UV:0.0%\n[libx264 @ 0x557a12231800] kb/s:2144.59\n[aac @ 0x557a1224e640] Qavg: 532.376",
+  "outputAssets": [
+    {
+      "id": "asset_bcfcfad739a9acdf7c4ef33d",
+      "label": "ANGLE MORT — youtube — r2 — 3600-3792",
+      "kind": "video",
+      "path": "media/bcfcfad739a9acdf7c4ef33d23c6e548448777912d855324730d88346e72a299.mp4",
+      "sha256": "bcfcfad739a9acdf7c4ef33d23c6e548448777912d855324730d88346e72a299",
+      "sizeBytes": 2348926,
+      "mime": "video/mp4",
+      "metadata": {
+        "duration": 8.0,
+        "hasAudio": true,
+        "hasVideo": true,
+        "format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "inspectionStatus": "inspected",
+        "width": 1920,
+        "height": 1080,
+        "fps": 24.0,
+        "videoCodec": "h264",
+        "sampleRate": 48000,
+        "channels": 2,
+        "audioCodec": "aac"
+      },
+      "url": "/media/asset_bcfcfad739a9acdf7c4ef33d",
+      "jobId": "job_1a9eff90c9024c82",
+      "role": "export",
+      "projectRevision": 2,
+      "exportProfile": "youtube",
+      "rangeFrames": [
+        3600,
+        3792
+      ],
+      "createdAt": "2026-12-03T19:48:57.864+00:00"
+    }
+  ],
+  "params": {
+    "type": "export",
+    "profile": "youtube",
+    "startFrame": 3600,
+    "endFrame": 3792,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "revision": 2
+}

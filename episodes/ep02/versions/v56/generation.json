@@ -1,0 +1,136 @@
+{
+  "version": "V56",
+  "episode": "E02",
+  "shotId": "P02_S01",
+  "date": "2026-12-03",
+  "status": "completed",
+  "provider": "Higgsfield",
+  "model": "magi_2",
+  "jobId": "37c3aedf-83b2-4aea-a375-c980f38ef195",
+  "creditsQuoted": {
+    "credits": 20,
+    "credits_exact": 20
+  },
+  "request": {
+    "model": "magi_2",
+    "prompt": "Create a photorealistic 8.000-second cinematic continuation shot for the French drama ANGLE MORT, Episode 2 opening. One continuous locked-off 35mm medium two-shot at eye level, 16:9.\n\nREFERENCE PRIORITY:\nImage 1 is the last actual frame of episode 1 and is the authoritative continuity reference: copy its framing, character positions, camera side, wardrobe, wet street, smoky blue-white-yellow grocery facade marked EPICERIE, tropical palms and muted morning light. Marvin is the man on screen LEFT, Carla the woman on screen RIGHT, facing each other. Maintain these identities and this environment throughout.\nImage 2 is ONLY Marvin's facial identity, dreadlocks and individual gold upper AND lower dental grillz reference. Do NOT copy that image's cafe, sunlight, sitting pose, smile or background.\nImage 3 is ONLY Carla's approved facial identity, high gathered dreadlock ponytail with gold rings and gold hoop earrings. Match her beige overshirt and costume from Image 1.\nMarvin retains his black polo, thick gold chain, gold watch, tattoos, locks with lighter tips and sunglasses on his head from Image 1. Carla retains the same beige clothing and accessories. No redesign, no age change, no extra character.\n\nPERFORMANCE AND PRECISE AUDIO:\nUse the supplied 8-second audio reference as the exact mouth-performance timing guide, with the first voice belonging ONLY to Marvin, the second voice ONLY to Carla. Reproduce the existing French words in lip movement; invent no additional speech. The requested video output has no generated sound; the original supplied voice recording will be retained in the edit.\n0.000-1.000: both mouths naturally closed at rest, subtle breathing and blinking, mutual eye contact.\n1.000-2.451: Marvin says exactly \"On va pas régler ça sur le trottoir.\" Natural restrained, firm delivery. Only his mouth articulates; Carla listens with her mouth closed.\nAfter his last syllable, Marvin's lips close naturally. He briefly glances toward the offscreen utility vehicle then returns attention to Carla. His jaw rests without a permanent grin.\n4.250-4.719: Carla says \"Alors viens.\"\n4.719-5.231: brief natural closed-mouth pause.\n5.231-6.298: Carla says \"On parlera dans la voiture.\"\nMarvin listens with his lips closed. Carla finishes and closes her lips by 6.65 seconds.\n6.70-8.00: Carla begins to turn and take a first step toward their offscreen vehicle; Marvin starts to follow, keeping the established axis and left/right relationship. Keep both faces readable through their lines. Only begin departure; do not show boarding or invent a vehicle in the shot.\n\nMARVIN MOUTH AND GRILLZ — CRITICAL:\nLips move independently and form full closures, particularly for French bilabials in \"pas\". A functional hinged jaw with the LOWER individual gold teeth firmly attached to the LOWER jaw; upper teeth fixed to the maxilla. Natural separation of upper and lower teeth while speaking, subtle individual gold glints only when articulation exposes the teeth. Grillz remain present but are hidden behind closed lips at rest. No floating teeth, rigid gold rectangle, fused gold slab, fixed open mouth, permanent smile, white teeth replacement or enlarged mouth. Preserve human facial anatomy and identity frame to frame.\n\nCamera is perfectly stable with no zoom, pan, cut, angle change or reframing. Natural restrained acting, cinematic skin texture, consistent jewelry, hands and hair. No subtitles, text overlays, logos added to frame, title, fade, montage, music performance or repetition of episode 1's dialogue.",
+    "duration": 8,
+    "aspect_ratio": "16:9",
+    "resolution": "1080p",
+    "generate_audio": false,
+    "enhance_prompt": false,
+    "seed": 560201,
+    "count": 1,
+    "medias": [
+      {
+        "role": "image",
+        "value": "5ddc396f-2694-4a02-9203-b3b05e57f6de"
+      },
+      {
+        "role": "image",
+        "value": "https://raw.githubusercontent.com/smokersklubs-dot/angle-mort/9cdcfb56656d6d5d37755f73f0c0d10284620575/archives/sources/Portrait%20de%20Jo%20aux%20grillz%20dor%C3%A9s%20au%20caf%C3%A9%20carib%C3%A9en.png"
+      },
+      {
+        "role": "image",
+        "value": "https://raw.githubusercontent.com/smokersklubs-dot/angle-mort/9cdcfb56656d6d5d37755f73f0c0d10284620575/web/studio-v53/public/legacy/assets/CARLA_REFERENCE_APPROUVEE.png"
+      },
+      {
+        "role": "audio",
+        "value": "8899d424-22c2-4056-b5e4-b5ca12616187"
+      }
+    ]
+  },
+  "normalizedParams": {
+    "prompt": "Create a photorealistic 8.000-second cinematic continuation shot for the French drama ANGLE MORT, Episode 2 opening. One continuous locked-off 35mm medium two-shot at eye level, 16:9.\n\nREFERENCE PRIORITY:\nImage 1 is the last actual frame of episode 1 and is the authoritative continuity reference: copy its framing, character positions, camera side, wardrobe, wet street, smoky blue-white-yellow grocery facade marked EPICERIE, tropical palms and muted morning light. Marvin is the man on screen LEFT, Carla the woman on screen RIGHT, facing each other. Maintain these identities and this environment throughout.\nImage 2 is ONLY Marvin's facial identity, dreadlocks and individual gold upper AND lower dental grillz reference. Do NOT copy that image's cafe, sunlight, sitting pose, smile or background.\nImage 3 is ONLY Carla's approved facial identity, high gathered dreadlock ponytail with gold rings and gold hoop earrings. Match her beige overshirt and costume from Image 1.\nMarvin retains his black polo, thick gold chain, gold watch, tattoos, locks with lighter tips and sunglasses on his head from Image 1. Carla retains the same beige clothing and accessories. No redesign, no age change, no extra character.\n\nPERFORMANCE AND PRECISE AUDIO:\nUse the supplied 8-second audio reference as the exact mouth-performance timing guide, with the first voice belonging ONLY to Marvin, the second voice ONLY to Carla. Reproduce the existing French words in lip movement; invent no additional speech. The requested video output has no generated sound; the original supplied voice recording will be retained in the edit.\n0.000-1.000: both mouths naturally closed at rest, subtle breathing and blinking, mutual eye contact.\n1.000-2.451: Marvin says exactly \"On va pas régler ça sur le trottoir.\" Natural restrained, firm delivery. Only his mouth articulates; Carla listens with her mouth closed.\nAfter his last syllable, Marvin's lips close naturally. He briefly glances toward the offscreen utility vehicle then returns attention to Carla. His jaw rests without a permanent grin.\n4.250-4.719: Carla says \"Alors viens.\"\n4.719-5.231: brief natural closed-mouth pause.\n5.231-6.298: Carla says \"On parlera dans la voiture.\"\nMarvin listens with his lips closed. Carla finishes and closes her lips by 6.65 seconds.\n6.70-8.00: Carla begins to turn and take a first step toward their offscreen vehicle; Marvin starts to follow, keeping the established axis and left/right relationship. Keep both faces readable through their lines. Only begin departure; do not show boarding or invent a vehicle in the shot.\n\nMARVIN MOUTH AND GRILLZ — CRITICAL:\nLips move independently and form full closures, particularly for French bilabials in \"pas\". A functional hinged jaw with the LOWER individual gold teeth firmly attached to the LOWER jaw; upper teeth fixed to the maxilla. Natural separation of upper and lower teeth while speaking, subtle individual gold glints only when articulation exposes the teeth. Grillz remain present but are hidden behind closed lips at rest. No floating teeth, rigid gold rectangle, fused gold slab, fixed open mouth, permanent smile, white teeth replacement or enlarged mouth. Preserve human facial anatomy and identity frame to frame.\n\nCamera is perfectly stable with no zoom, pan, cut, angle change or reframing. Natural restrained acting, cinematic skin texture, consistent jewelry, hands and hair. No subtitles, text overlays, logos added to frame, title, fade, montage, music performance or repetition of episode 1's dialogue.",
+    "aspect_ratio": "16:9",
+    "duration": 8,
+    "reference_images": [
+      "5ddc396f-2694-4a02-9203-b3b05e57f6de",
+      "dd9a6561-7628-4243-a104-be78be6208d7",
+      "461e1ba0-905f-4861-b00e-91cd7224e2b3",
+      "8899d424-22c2-4056-b5e4-b5ca12616187"
+    ],
+    "resolution": "1080p",
+    "generate_audio": false,
+    "enhance_prompt": false,
+    "seed": 560201
+  },
+  "adjustments": {
+    "medias[0].role": {
+      "requested": "image",
+      "used": "image_references",
+      "reason": "MAGI-2 backend expects schema-key media roles"
+    },
+    "medias[1].role": {
+      "requested": "image",
+      "used": "image_references",
+      "reason": "MAGI-2 backend expects schema-key media roles"
+    },
+    "medias[2].role": {
+      "requested": "image",
+      "used": "image_references",
+      "reason": "MAGI-2 backend expects schema-key media roles"
+    },
+    "medias[3].role": {
+      "requested": "audio",
+      "used": "audio_references",
+      "reason": "MAGI-2 backend expects schema-key media roles"
+    }
+  },
+  "referencePreparation": {
+    "guide_wav_sha256": "8bf3c2b23358ad394b8707fe45b7f831f263c2f564d9be34ff0a5d09bbf2bce6",
+    "uploads": [
+      {
+        "media_id": "5ddc396f-2694-4a02-9203-b3b05e57f6de",
+        "file": "continuity_e01_149917.jpg",
+        "http_status": "200",
+        "sha256": "f452e1c9e758ac6834db3726979c48ddc03931f61862d14753ba703b98bbe366",
+        "bytes": 76961
+      },
+      {
+        "media_id": "8899d424-22c2-4056-b5e4-b5ca12616187",
+        "file": "dialogue_guide_reference.mp3",
+        "http_status": "200",
+        "sha256": "c4f632ffe5e797377a46204c58a18f4b19552d4def0f9f08c386f5f688976524",
+        "bytes": 322605
+      }
+    ]
+  },
+  "sourceProject": "projects/studio-v55/content/project.json",
+  "sourceCommit": "9cdcfb56656d6d5d37755f73f0c0d10284620575",
+  "voiceGuide": {
+    "path": "audio/guide.wav",
+    "sha256": "8bf3c2b23358ad394b8707fe45b7f831f263c2f564d9be34ff0a5d09bbf2bce6",
+    "wavUsedForFinalEdit": true,
+    "providerReference": "audio/dialogue_guide_reference.mp3",
+    "note": "Higgsfield upload returned audio/mpeg; reference encoded as MP3 320k from the unchanged guide. The original PCM/WAV remains authoritative."
+  },
+  "review": {
+    "technical": "review_export_passed_decode_duration_dimensions_frame_count_audio_presence",
+    "artistic": "needs_revision_marvin_teeth_exposure_and_expression",
+    "selected": false,
+    "episodeIntegration": false,
+    "listeningReview": "pending",
+    "voiceTextIndependentAsr": "matches_expected_text",
+    "visualReport": "qa/visual_review_agent.md",
+    "renderReport": "qa/render_provenance.json",
+    "finding": "Lips move and close; two separate gold dental rows show a varying gap, but excessive brightness/exposure and exaggerated expression at 1.48-1.72 seconds prevent artistic approval. No anatomical rig validation is claimed."
+  },
+  "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261203_193925_37c3aedf-83b2-4aea-a375-c980f38ef195.mp4",
+  "rawPath": "raw/P02_S01_MAGI2_RAW.mp4",
+  "rawSha256": "205e52b01c3721c4486546da52c5a45696f552537e1861c137a0edfc3a8705e5",
+  "actualOutput": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 8.08,
+    "frameRate": 25,
+    "frames": 202,
+    "audioStreams": 0
+  },
+  "editConform": {
+    "targetDuration": 8,
+    "targetFrames": 192,
+    "targetFrameRate": 24,
+    "method": "Preserve elapsed time; fps conversion 25 to 24 and tail trim to 8.000 s. No speed or pitch alteration of dialogue."
+  }
+}

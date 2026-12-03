@@ -1,0 +1,28 @@
+{
+  "version": "V56",
+  "shotId": "P02_S01",
+  "date": "2026-12-03",
+  "durationSeconds": 8,
+  "resolution": "1080p",
+  "aspect": "16:9",
+  "comparisonOnly": true,
+  "referencesAttached": false,
+  "magi2": {
+    "cost": {
+      "credits": 20,
+      "credits_exact": 20
+    },
+    "quote_ref": "quote:SQI0bRecdZ0M-Ds9JBm5hg"
+  },
+  "seedance25": {
+    "cost": {
+      "credits": 128,
+      "credits_exact": 128
+    },
+    "quote_ref": "quote:1SGbpmHO7K0pGtd9zu8WGg"
+  },
+  "selectedModel": "magi_2",
+  "selectionReason": "Previously requested lower-cost option; one first-shot test. Equivalent visual quality is not assumed.",
+  "requestedGenerations": 1,
+  "plannedCredits": 20
+}

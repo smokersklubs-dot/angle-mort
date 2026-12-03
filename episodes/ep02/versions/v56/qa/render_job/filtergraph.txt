@@ -1,0 +1,7 @@
+[0:v]setpts=PTS-STARTPTS[base0];
+[1:v]trim=duration=8.0000000000,setpts=(PTS-STARTPTS)/1+0.0000000000/TB,fps=24,scale=1920:1080:force_original_aspect_ratio=decrease:force_divisible_by=2,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=black,setsar=1,format=yuv420p,setpts=PTS-STARTPTS+0.0000000000/TB[v1];
+[base0][v1]overlay=eof_action=pass:repeatlast=0:enable='gte(t,0.0000000000)*lt(t,8.0000000000)'[base1];
+[2:a]atrim=duration=8.0000000000,asetpts=PTS-STARTPTS,atempo=1,aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,atrim=duration=8.0000000000,asetpts=N/SR/TB,volume='1.0000000000':eval=frame,adelay=0S:all=1[a2];
+[base1]trim=duration=8.0000000000,setpts=PTS-STARTPTS[outv];
+anullsrc=r=48000:cl=stereo,atrim=duration=8.0000000000[silence];
+[silence][a2]amix=inputs=2:normalize=0:dropout_transition=0,alimiter=limit=0.95:level=0:latency=1,atrim=duration=8.0000000000[outa]

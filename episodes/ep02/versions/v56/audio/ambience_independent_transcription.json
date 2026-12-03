@@ -1,0 +1,53 @@
+{
+  "version": "V56",
+  "shot_id": "P02_S01",
+  "date": "2026-12-03",
+  "source": "episodes/ep01/source_v47/MONTAGE/AUDIO/05_AMBIANCE_RECONSTITUEE.wav",
+  "range_seconds": [
+    142,
+    150
+  ],
+  "passes": [
+    {
+      "model": "faster-whisper/small",
+      "source_sha256": "d1dcde34169ee593e82e88b4588575ec9523913222d6d6fb21b2e55d491a1a32",
+      "source_range_seconds": [
+        142,
+        150
+      ],
+      "language": "fr",
+      "vad_filter": false,
+      "segments": [
+        {
+          "start": 0,
+          "end": 3,
+          "text": " Sous-titres réalisés par la communauté d'Amara.org",
+          "no_speech_prob": 0.7179514169692993,
+          "avg_logprob": -0.42219613100353043
+        }
+      ],
+      "elapsed_seconds": 4.12,
+      "review_type": "independent_automatic_transcription_not_listening_review",
+      "limitation": "No detected speech is supporting evidence, not proof of complete vocal isolation."
+    },
+    {
+      "model": "faster-whisper/small + Silero VAD",
+      "language": "fr",
+      "source_range_seconds": [
+        142,
+        150
+      ],
+      "vad_filter": true,
+      "vad_parameters": {
+        "threshold": 0.35,
+        "min_speech_duration_ms": 200,
+        "min_silence_duration_ms": 100
+      },
+      "duration_after_vad": 0,
+      "segments": [],
+      "elapsed_seconds": 1.69
+    }
+  ],
+  "interpretation": "The ungated decoder returned a generic subtitle-credit formula with high no-speech probability; this is treated as an unreliable ASR result, not as confirmed audible speech. A follow-up Silero VAD pass detected 0.0 seconds of speech and yielded no segments. The dedicated A5 track provenance and its position outside documented dialogue windows support using the bed; automatic checks do not prove complete vocal isolation or replace listening.",
+  "listening_review": "pending"
+}

@@ -1,0 +1,252 @@
+{
+  "version": "V56",
+  "shotId": "P02_S01",
+  "date": "2026-12-03",
+  "speaker": "marvin",
+  "provider": "HeyGen",
+  "voiceName": "ANGLE MORT — Marvin Le M (Voix)",
+  "request": {
+    "text": "On va pas régler ça sur le trottoir.",
+    "voiceId": "8f9fffa8f8a540efa3709e1a610f4eb8",
+    "language": "fr",
+    "withTimestamps": true,
+    "outputFormat": {
+      "encoding": "pcm",
+      "sample_rate_hertz": 48000,
+      "num_channels": 1
+    }
+  },
+  "result": {
+    "audio_url": "https://resource2.heygen.ai/text_to_speech/d9149e36accc4df490176d9ea672b430/8f9fffa8f8a540efa3709e1a610f4eb8/id=1a0a8841b98a44dfb6cf35e4f4f4f0bb.pcm",
+    "duration": 2.052018140589569,
+    "original_characters": [
+      {
+        "text": "O",
+        "start_time": 0.256,
+        "end_time": 0.363
+      },
+      {
+        "text": "n",
+        "start_time": 0.363,
+        "end_time": 0.469
+      },
+      {
+        "text": " ",
+        "start_time": 0.469,
+        "end_time": 0.512
+      },
+      {
+        "text": "v",
+        "start_time": 0.512,
+        "end_time": 0.533
+      },
+      {
+        "text": "a",
+        "start_time": 0.533,
+        "end_time": 0.5547
+      },
+      {
+        "text": " ",
+        "start_time": 0.555,
+        "end_time": 0.597
+      },
+      {
+        "text": "p",
+        "start_time": 0.597,
+        "end_time": 0.64
+      },
+      {
+        "text": "a",
+        "start_time": 0.64,
+        "end_time": 0.683
+      },
+      {
+        "text": "s",
+        "start_time": 0.683,
+        "end_time": 0.725
+      },
+      {
+        "text": " ",
+        "start_time": 0.725,
+        "end_time": 0.768
+      },
+      {
+        "text": "r",
+        "start_time": 0.768,
+        "end_time": 0.811
+      },
+      {
+        "text": "é",
+        "start_time": 0.811,
+        "end_time": 0.853
+      },
+      {
+        "text": "g",
+        "start_time": 0.853,
+        "end_time": 0.875
+      },
+      {
+        "text": "l",
+        "start_time": 0.875,
+        "end_time": 0.896
+      },
+      {
+        "text": "e",
+        "start_time": 0.896,
+        "end_time": 0.939
+      },
+      {
+        "text": "r",
+        "start_time": 0.939,
+        "end_time": 0.981
+      },
+      {
+        "text": " ",
+        "start_time": 0.981,
+        "end_time": 1.024
+      },
+      {
+        "text": "ç",
+        "start_time": 1.024,
+        "end_time": 1.067
+      },
+      {
+        "text": "a",
+        "start_time": 1.067,
+        "end_time": 1.109
+      },
+      {
+        "text": " ",
+        "start_time": 1.109,
+        "end_time": 1.152
+      },
+      {
+        "text": "s",
+        "start_time": 1.152,
+        "end_time": 1.195
+      },
+      {
+        "text": "u",
+        "start_time": 1.195,
+        "end_time": 1.237
+      },
+      {
+        "text": "r",
+        "start_time": 1.237,
+        "end_time": 1.28
+      },
+      {
+        "text": " ",
+        "start_time": 1.28,
+        "end_time": 1.323
+      },
+      {
+        "text": "l",
+        "start_time": 1.323,
+        "end_time": 1.344
+      },
+      {
+        "text": "e",
+        "start_time": 1.344,
+        "end_time": 1.365
+      },
+      {
+        "text": " ",
+        "start_time": 1.365,
+        "end_time": 1.365
+      },
+      {
+        "text": "t",
+        "start_time": 1.365,
+        "end_time": 1.387
+      },
+      {
+        "text": "r",
+        "start_time": 1.387,
+        "end_time": 1.408
+      },
+      {
+        "text": "o",
+        "start_time": 1.408,
+        "end_time": 1.451
+      },
+      {
+        "text": "t",
+        "start_time": 1.451,
+        "end_time": 1.493
+      },
+      {
+        "text": "t",
+        "start_time": 1.493,
+        "end_time": 1.515
+      },
+      {
+        "text": "o",
+        "start_time": 1.515,
+        "end_time": 1.536
+      },
+      {
+        "text": "i",
+        "start_time": 1.536,
+        "end_time": 1.621
+      },
+      {
+        "text": "r",
+        "start_time": 1.621,
+        "end_time": 1.707
+      },
+      {
+        "text": ".",
+        "start_time": 1.707,
+        "end_time": 1.852
+      }
+    ],
+    "original_words": [
+      {
+        "text": "On",
+        "start_time": 0.256,
+        "end_time": 0.469
+      },
+      {
+        "text": "va",
+        "start_time": 0.512,
+        "end_time": 0.5547
+      },
+      {
+        "text": "pas",
+        "start_time": 0.597,
+        "end_time": 0.725
+      },
+      {
+        "text": "régler",
+        "start_time": 0.768,
+        "end_time": 0.981
+      },
+      {
+        "text": "ça",
+        "start_time": 1.024,
+        "end_time": 1.109
+      },
+      {
+        "text": "sur",
+        "start_time": 1.152,
+        "end_time": 1.28
+      },
+      {
+        "text": "le",
+        "start_time": 1.323,
+        "end_time": 1.365
+      },
+      {
+        "text": "trottoir",
+        "start_time": 1.365,
+        "end_time": 1.707
+      }
+    ]
+  },
+  "modelReturned": null,
+  "modelNote": "Automatic model selection; provider did not return model ID.",
+  "voiceSelectionStatus": "existing_approved_clone",
+  "takeStatus": "generated_pending_review",
+  "listeningReview": "pending"
+}

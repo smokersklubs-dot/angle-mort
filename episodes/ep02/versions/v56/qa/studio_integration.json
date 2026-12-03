@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-03",
+  "version": "V56",
+  "shotId": "P02_S01",
+  "testedThrough": "real HTTP server and MCP stdio bridge",
+  "workspace": "isolated temporary verification copy",
+  "initialRevision": 29,
+  "baseV55Revision": 23,
+  "afterIntentionalTestEditRevision": 30,
+  "manifestSha256": "7d99b08a754ac9ffa5529a022dca7c74ebe6f49d8c0b871569032ba6ce8afe86",
+  "checks": {
+    "actualMediaImported": true,
+    "takeReceivedAndNotSelected": true,
+    "missionReviewWithRetakeReason": true,
+    "noArtisticApprovalSet": true,
+    "seasonTimelinePreserved": true,
+    "V55DialogueProfilesTimingsAndAudioLinksPreserved": true,
+    "cameraActorsActionAndShotDurationPreserved": true,
+    "reopenPreservesLaterUserEdit": true,
+    "staleRevisionRejected409": true,
+    "differentManifestRejectedWithoutMutation": true,
+    "mediaHttpRangeDelivery": true
+  },
+  "counts": {
+    "newMedia": 6,
+    "allAssetsInThisCheckout": 21,
+    "cinemaTakesForP02_S01": 1,
+    "seasonTimelineClips": 2
+  },
+  "audit": {
+    "status": "needs_review",
+    "fps": 24,
+    "durations": {
+      "plannedSeconds": 600.0,
+      "videoCoveredSeconds": 150.0,
+      "audioCoveredSeconds": 150.0,
+      "lastVideoFrame": 3600
+    },
+    "counts": {
+      "assets": 21,
+      "shots": 60,
+      "clips": 2,
+      "errors": 0,
+      "warnings": 3
+    },
+    "checks": [
+      {
+        "level": "warning",
+        "code": "video_gaps",
+        "message": "Des plages planifiées ne contiennent pas encore de clip vidéo. Elles seraient noires dans un export de cette plage.",
+        "rangesFrames": [
+          [
+            3600,
+            14400
+          ]
+        ]
+      },
+      {
+        "level": "warning",
+        "code": "audio_gaps",
+        "message": "Des plages sont silencieuses dans le montage actuel.",
+        "rangesFrames": [
+          [
+            3600,
+            14400
+          ]
+        ]
+      },
+      {
+        "level": "warning",
+        "code": "shots_without_take",
+        "message": "Des plans du conducteur n’ont pas encore de prise cinéma sélectionnée.",
+        "shotIds": [
+          "P02_S01",
+          "P02_S02",
+          "P02_S03",
+          "P02_S04",
+          "P02_S05",
+          "P02_S06",
+          "P02_S07",
+          "P02_S08",
+          "P02_S09",
+          "P02_S10",
+          "P02_S11",
+          "P02_S12",
+          "P02_S13",
+          "P02_S14",
+          "P03_S01",
+          "P03_S02",
+          "P03_S03",
+          "P03_S04",
+          "P03_S05",
+          "P03_S06",
+          "P03_S07",
+          "P03_S08",
+          "P03_S09",
+          "P03_S10",
+          "P03_S11",
+          "P03_S12",
+          "P03_S13",
+          "P03_S14",
+          "P04_S01",
+          "P04_S02",
+          "P04_S03",
+          "P04_S04",
+          "P04_S05",
+          "P04_S06",
+          "P04_S07",
+          "P04_S08",
+          "P04_S09",
+          "P04_S10",
+          "P04_S11",
+          "P04_S12",
+          "P04_S13",
+          "P04_S14"
+        ]
+      },
+      {
+        "level": "info",
+        "code": "voice_not_approved",
+        "message": "Ce profil vocal reste à valider avant de remplacer la voix de référence.",
+        "voiceId": "voice_marvin_reference"
+      }
+    ],
+    "manualReview": [
+      "Identité et vêtements conformes aux références MASTER.",
+      "Marvin : lèvres mobiles, dents inférieures liées à la mâchoire, grillz articulés sans plaque dorée figée.",
+      "Bouche au repos avant la réplique, fermeture naturelle après, synchronisation vérifiée avec la voix approuvée.",
+      "Regards, positions, accessoires et raccords de caméras conservés.",
+      "Écouter le mix exporté et vérifier toute la lecture des versions 16:9 et 9:16."
+    ],
+    "note": "Ces contrôles de structure et de fichiers ne constituent pas une validation visuelle, labiale ou artistique."
+  },
+  "note": "The eight-second review take exists in the vault, outside the season timeline. This test does not approve performance, identity, lip sync, voices or final episode completion.",
+  "browserPlaybackReview": "not_performed"
+}

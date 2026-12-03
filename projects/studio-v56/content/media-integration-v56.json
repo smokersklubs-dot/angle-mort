@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "version": "V56",
+  "date": "2026-12-03",
+  "baseProjectId": "angle-mort-studio-s1-v55",
+  "shotId": "P02_S01",
+  "fps": 24,
+  "durationFrames": 192,
+  "files": [
+    {
+      "key": "marvin",
+      "path": "episodes/ep02/versions/v56/audio/marvin_original.wav",
+      "sha256": "ad4eb04ef80ec634e37becc23b8addda46a903bf547f713c16ed1beeb7fa681a",
+      "label": "Marvin Le M — audition P02_S01 V56 (WAV entier)",
+      "role": "dialogue_audition",
+      "characterId": "marvin"
+    },
+    {
+      "key": "carla",
+      "path": "episodes/ep02/versions/v56/audio/carla_original.wav",
+      "sha256": "e4d68ce962a5578ecbcee7315c835b58da3af1d75d80ac4009dd7573256dc3e4",
+      "label": "Carla STUDIO — audition P02_S01 V56 (WAV entier)",
+      "role": "dialogue_audition",
+      "characterId": "carla"
+    },
+    {
+      "key": "guide",
+      "path": "episodes/ep02/versions/v56/audio/guide.wav",
+      "sha256": "8bf3c2b23358ad394b8707fe45b7f831f263c2f564d9be34ff0a5d09bbf2bce6",
+      "label": "P02_S01 V56 — guide dialogue exact8s",
+      "role": "dialogue_guide"
+    },
+    {
+      "key": "reviewMix",
+      "path": "episodes/ep02/versions/v56/audio/review_mix.wav",
+      "sha256": "8b011fa4cd880cfd1836193bff6144da3d8e50a2e2890875c04b98c85608d933",
+      "label": "P02_S01 V56 — mix de revue8s avec ambiance",
+      "role": "review_mix"
+    },
+    {
+      "key": "raw",
+      "path": "episodes/ep02/versions/v56/raw/P02_S01_MAGI2_RAW.mp4",
+      "sha256": "205e52b01c3721c4486546da52c5a45696f552537e1861c137a0edfc3a8705e5",
+      "label": "P02_S01 V56 — MAGI-2 brut8,08s",
+      "role": "cinema_take_raw"
+    },
+    {
+      "key": "take",
+      "path": "episodes/ep02/versions/v56/outputs/ANGLE_MORT_EP02_P02_S01_V56_REVIEW_16x9.mp4",
+      "sha256": "bcfcfad739a9acdf7c4ef33d23c6e548448777912d855324730d88346e72a299",
+      "label": "P02_S01 V56 — revue16:9, grillz et expression à reprendre",
+      "role": "cinema_take"
+    }
+  ],
+  "audioAssembly": "episodes/ep02/versions/v56/audio/audio_assembly.json",
+  "take": {
+    "id": "take_v56_p02_s01_magi2_01",
+    "provider": "Higgsfield",
+    "model": "magi_2",
+    "providerJobId": "37c3aedf-83b2-4aea-a375-c980f38ef195",
+    "generationPath": "episodes/ep02/versions/v56/generation.json",
+    "notes": "Première prise cinéma MAGI-2, reçue et non sélectionnée. À reprendre artistiquement — exposition des grillz et expression Marvin. Repos lèvres fermé et rangées haut/bas distinctes observés ; dents trop lumineuses/régulières et sourire/yeux plissés exagérés vers1,48–1,72s. Revue16:9 issue du vrai job studio, mix8s avec les deux voix demandées ; aucune validation automatique du lipsync ou de l’écoute."
+  },
+  "reviewSummary": "À reprendre artistiquement — exposition des grillz et expression Marvin. Revoir notamment1,48–1,72s ; aucun contrôle artistique approuvé.",
+  "selectionPolicy": {
+    "initialTakeStatus": "received",
+    "selectAutomatically": false,
+    "placeInSeasonTimeline": false
+  },
+  "dialoguePolicy": "Textes, profils, fenêtres et liens audio V55 conservés. Les WAV entiers sont importés pour audition ; le guide complet contient les offsets exacts."
+}

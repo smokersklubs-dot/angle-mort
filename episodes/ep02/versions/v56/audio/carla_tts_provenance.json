@@ -1,0 +1,267 @@
+{
+  "version": "V56",
+  "shotId": "P02_S01",
+  "date": "2026-12-03",
+  "speaker": "carla",
+  "provider": "HeyGen",
+  "voiceName": "CARLA STUDIO — ANGLE MORT",
+  "request": {
+    "text": "Alors viens. On parlera dans la voiture.",
+    "voiceId": "980776d39aa34c288620ff31e298a333",
+    "language": "fr",
+    "withTimestamps": true,
+    "outputFormat": {
+      "encoding": "pcm",
+      "sample_rate_hertz": 48000,
+      "num_channels": 1
+    }
+  },
+  "result": {
+    "audio_url": "https://resource2.heygen.ai/text_to_speech/d9149e36accc4df490176d9ea672b430/980776d39aa34c288620ff31e298a333/id=5c16a54da8774c6c8c6d6828a151ebc7.pcm",
+    "duration": 2.7370068027210888,
+    "original_characters": [
+      {
+        "text": "A",
+        "start_time": 0.299,
+        "end_time": 0.363
+      },
+      {
+        "text": "l",
+        "start_time": 0.363,
+        "end_time": 0.427
+      },
+      {
+        "text": "o",
+        "start_time": 0.427,
+        "end_time": 0.455
+      },
+      {
+        "text": "r",
+        "start_time": 0.455,
+        "end_time": 0.484
+      },
+      {
+        "text": "s",
+        "start_time": 0.484,
+        "end_time": 0.512
+      },
+      {
+        "text": " ",
+        "start_time": 0.512,
+        "end_time": 0.555
+      },
+      {
+        "text": "v",
+        "start_time": 0.555,
+        "end_time": 0.597
+      },
+      {
+        "text": "i",
+        "start_time": 0.597,
+        "end_time": 0.64
+      },
+      {
+        "text": "e",
+        "start_time": 0.64,
+        "end_time": 0.683
+      },
+      {
+        "text": "n",
+        "start_time": 0.683,
+        "end_time": 0.725
+      },
+      {
+        "text": "s",
+        "start_time": 0.725,
+        "end_time": 0.768
+      },
+      {
+        "text": ".",
+        "start_time": 0.768,
+        "end_time": 1.024
+      },
+      {
+        "text": " ",
+        "start_time": 1.024,
+        "end_time": 1.28
+      },
+      {
+        "text": "O",
+        "start_time": 1.28,
+        "end_time": 1.365
+      },
+      {
+        "text": "n",
+        "start_time": 1.365,
+        "end_time": 1.4507
+      },
+      {
+        "text": " ",
+        "start_time": 1.451,
+        "end_time": 1.493
+      },
+      {
+        "text": "p",
+        "start_time": 1.493,
+        "end_time": 1.536
+      },
+      {
+        "text": "a",
+        "start_time": 1.536,
+        "end_time": 1.579
+      },
+      {
+        "text": "r",
+        "start_time": 1.579,
+        "end_time": 1.621
+      },
+      {
+        "text": "l",
+        "start_time": 1.621,
+        "end_time": 1.664
+      },
+      {
+        "text": "e",
+        "start_time": 1.664,
+        "end_time": 1.692
+      },
+      {
+        "text": "r",
+        "start_time": 1.692,
+        "end_time": 1.721
+      },
+      {
+        "text": "a",
+        "start_time": 1.721,
+        "end_time": 1.749
+      },
+      {
+        "text": " ",
+        "start_time": 1.749,
+        "end_time": 1.835
+      },
+      {
+        "text": "d",
+        "start_time": 1.835,
+        "end_time": 1.877
+      },
+      {
+        "text": "a",
+        "start_time": 1.877,
+        "end_time": 1.892
+      },
+      {
+        "text": "n",
+        "start_time": 1.892,
+        "end_time": 1.906
+      },
+      {
+        "text": "s",
+        "start_time": 1.906,
+        "end_time": 1.92
+      },
+      {
+        "text": " ",
+        "start_time": 1.92,
+        "end_time": 1.963
+      },
+      {
+        "text": "l",
+        "start_time": 1.963,
+        "end_time": 1.984
+      },
+      {
+        "text": "a",
+        "start_time": 1.984,
+        "end_time": 2.005
+      },
+      {
+        "text": " ",
+        "start_time": 2.005,
+        "end_time": 2.048
+      },
+      {
+        "text": "v",
+        "start_time": 2.048,
+        "end_time": 2.069
+      },
+      {
+        "text": "o",
+        "start_time": 2.069,
+        "end_time": 2.091
+      },
+      {
+        "text": "i",
+        "start_time": 2.091,
+        "end_time": 2.133
+      },
+      {
+        "text": "t",
+        "start_time": 2.133,
+        "end_time": 2.176
+      },
+      {
+        "text": "u",
+        "start_time": 2.176,
+        "end_time": 2.233
+      },
+      {
+        "text": "r",
+        "start_time": 2.233,
+        "end_time": 2.29
+      },
+      {
+        "text": "e",
+        "start_time": 2.29,
+        "end_time": 2.347
+      },
+      {
+        "text": ".",
+        "start_time": 2.347,
+        "end_time": 2.537
+      }
+    ],
+    "original_words": [
+      {
+        "text": "Alors",
+        "start_time": 0.299,
+        "end_time": 0.512
+      },
+      {
+        "text": "viens",
+        "start_time": 0.555,
+        "end_time": 0.768
+      },
+      {
+        "text": "On",
+        "start_time": 1.28,
+        "end_time": 1.4507
+      },
+      {
+        "text": "parlera",
+        "start_time": 1.493,
+        "end_time": 1.749
+      },
+      {
+        "text": "dans",
+        "start_time": 1.835,
+        "end_time": 1.92
+      },
+      {
+        "text": "la",
+        "start_time": 1.963,
+        "end_time": 2.005
+      },
+      {
+        "text": "voiture",
+        "start_time": 2.048,
+        "end_time": 2.347
+      }
+    ]
+  },
+  "modelReturned": null,
+  "modelNote": "Automatic model selection; provider did not return model ID.",
+  "voiceSelectionStatus": "existing_approved_clone",
+  "takeStatus": "generated_pending_review",
+  "listeningReview": "pending"
+}
