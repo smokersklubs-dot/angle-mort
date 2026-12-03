@@ -1,0 +1,903 @@
+{
+  "version": "V55",
+  "date": "2026-12-03",
+  "provider": "HeyGen",
+  "voiceName": "CARLA STUDIO — ANGLE MORT",
+  "voiceId": "980776d39aa34c288620ff31e298a333",
+  "requestedModel": null,
+  "returnedModel": null,
+  "modelNote": "Modèle choisi automatiquement par le fournisseur ; non exposé dans la réponse.",
+  "language": "fr",
+  "text": "Non. Derrière l’épicerie, c’est bloqué.\n\nFaut voir.\n\nTu vois le barrage ? Ils nous attendent au tournant.\n\nDe réfléchir avant de foncer.\n\nIl sait déjà.",
+  "speed": 1,
+  "outputFormat": {
+    "encoding": "pcm",
+    "sample_rate_hertz": 48000,
+    "num_channels": 1
+  },
+  "result": {
+    "audio_url": "https://resource2.heygen.ai/text_to_speech/d9149e36accc4df490176d9ea672b430/980776d39aa34c288620ff31e298a333/id=fe01bff2d2284070aa05f57a9b989413.pcm",
+    "duration": 8.820634920634921,
+    "original_characters": [
+      {
+        "text": "N",
+        "start_time": 0.256,
+        "end_time": 0.299
+      },
+      {
+        "text": "o",
+        "start_time": 0.299,
+        "end_time": 0.363
+      },
+      {
+        "text": "n",
+        "start_time": 0.363,
+        "end_time": 0.427
+      },
+      {
+        "text": ".",
+        "start_time": 0.427,
+        "end_time": 0.597
+      },
+      {
+        "text": " ",
+        "start_time": 0.597,
+        "end_time": 0.768
+      },
+      {
+        "text": "D",
+        "start_time": 0.768,
+        "end_time": 0.811
+      },
+      {
+        "text": "e",
+        "start_time": 0.811,
+        "end_time": 0.875
+      },
+      {
+        "text": "r",
+        "start_time": 0.875,
+        "end_time": 0.939
+      },
+      {
+        "text": "r",
+        "start_time": 0.939,
+        "end_time": 0.96
+      },
+      {
+        "text": "i",
+        "start_time": 0.96,
+        "end_time": 0.981
+      },
+      {
+        "text": "è",
+        "start_time": 0.981,
+        "end_time": 1.067
+      },
+      {
+        "text": "r",
+        "start_time": 1.067,
+        "end_time": 1.088
+      },
+      {
+        "text": "e",
+        "start_time": 1.088,
+        "end_time": 1.109
+      },
+      {
+        "text": " ",
+        "start_time": 1.109,
+        "end_time": 1.152
+      },
+      {
+        "text": "l",
+        "start_time": 1.152,
+        "end_time": 1.195
+      },
+      {
+        "text": "’",
+        "start_time": 1.195,
+        "end_time": 1.237
+      },
+      {
+        "text": "é",
+        "start_time": 1.237,
+        "end_time": 1.28
+      },
+      {
+        "text": "p",
+        "start_time": 1.28,
+        "end_time": 1.323
+      },
+      {
+        "text": "i",
+        "start_time": 1.323,
+        "end_time": 1.344
+      },
+      {
+        "text": "c",
+        "start_time": 1.344,
+        "end_time": 1.365
+      },
+      {
+        "text": "e",
+        "start_time": 1.365,
+        "end_time": 1.408
+      },
+      {
+        "text": "r",
+        "start_time": 1.408,
+        "end_time": 1.451
+      },
+      {
+        "text": "i",
+        "start_time": 1.451,
+        "end_time": 1.515
+      },
+      {
+        "text": "e",
+        "start_time": 1.515,
+        "end_time": 1.579
+      },
+      {
+        "text": ",",
+        "start_time": 1.579,
+        "end_time": 1.685
+      },
+      {
+        "text": " ",
+        "start_time": 1.685,
+        "end_time": 1.792
+      },
+      {
+        "text": "c",
+        "start_time": 1.792,
+        "end_time": 1.835
+      },
+      {
+        "text": "’",
+        "start_time": 1.835,
+        "end_time": 1.877
+      },
+      {
+        "text": "e",
+        "start_time": 1.877,
+        "end_time": 1.906
+      },
+      {
+        "text": "s",
+        "start_time": 1.906,
+        "end_time": 1.934
+      },
+      {
+        "text": "t",
+        "start_time": 1.934,
+        "end_time": 1.9627
+      },
+      {
+        "text": " ",
+        "start_time": 1.963,
+        "end_time": 2.005
+      },
+      {
+        "text": "b",
+        "start_time": 2.005,
+        "end_time": 2.062
+      },
+      {
+        "text": "l",
+        "start_time": 2.062,
+        "end_time": 2.119
+      },
+      {
+        "text": "o",
+        "start_time": 2.119,
+        "end_time": 2.176
+      },
+      {
+        "text": "q",
+        "start_time": 2.176,
+        "end_time": 2.197
+      },
+      {
+        "text": "u",
+        "start_time": 2.197,
+        "end_time": 2.219
+      },
+      {
+        "text": "é",
+        "start_time": 2.219,
+        "end_time": 2.389
+      },
+      {
+        "text": ".",
+        "start_time": 2.389,
+        "end_time": 2.532
+      },
+      {
+        "text": "\n",
+        "start_time": 2.532,
+        "end_time": 2.674
+      },
+      {
+        "text": "\n",
+        "start_time": 2.674,
+        "end_time": 2.816
+      },
+      {
+        "text": "F",
+        "start_time": 2.816,
+        "end_time": 2.859
+      },
+      {
+        "text": "a",
+        "start_time": 2.859,
+        "end_time": 2.901
+      },
+      {
+        "text": "u",
+        "start_time": 2.901,
+        "end_time": 2.944
+      },
+      {
+        "text": "t",
+        "start_time": 2.944,
+        "end_time": 2.9867
+      },
+      {
+        "text": " ",
+        "start_time": 2.987,
+        "end_time": 3.029
+      },
+      {
+        "text": "v",
+        "start_time": 3.029,
+        "end_time": 3.051
+      },
+      {
+        "text": "o",
+        "start_time": 3.051,
+        "end_time": 3.072
+      },
+      {
+        "text": "i",
+        "start_time": 3.072,
+        "end_time": 3.136
+      },
+      {
+        "text": "r",
+        "start_time": 3.136,
+        "end_time": 3.2
+      },
+      {
+        "text": ".",
+        "start_time": 3.2,
+        "end_time": 3.47
+      },
+      {
+        "text": "\n",
+        "start_time": 3.47,
+        "end_time": 3.74
+      },
+      {
+        "text": "\n",
+        "start_time": 3.74,
+        "end_time": 4.011
+      },
+      {
+        "text": "T",
+        "start_time": 4.011,
+        "end_time": 4.075
+      },
+      {
+        "text": "u",
+        "start_time": 4.075,
+        "end_time": 4.139
+      },
+      {
+        "text": " ",
+        "start_time": 4.139,
+        "end_time": 4.181
+      },
+      {
+        "text": "v",
+        "start_time": 4.181,
+        "end_time": 4.203
+      },
+      {
+        "text": "o",
+        "start_time": 4.203,
+        "end_time": 4.224
+      },
+      {
+        "text": "i",
+        "start_time": 4.224,
+        "end_time": 4.245
+      },
+      {
+        "text": "s",
+        "start_time": 4.245,
+        "end_time": 4.267
+      },
+      {
+        "text": " ",
+        "start_time": 4.267,
+        "end_time": 4.309
+      },
+      {
+        "text": "l",
+        "start_time": 4.309,
+        "end_time": 4.331
+      },
+      {
+        "text": "e",
+        "start_time": 4.331,
+        "end_time": 4.352
+      },
+      {
+        "text": " ",
+        "start_time": 4.352,
+        "end_time": 4.395
+      },
+      {
+        "text": "b",
+        "start_time": 4.395,
+        "end_time": 4.409
+      },
+      {
+        "text": "a",
+        "start_time": 4.409,
+        "end_time": 4.423
+      },
+      {
+        "text": "r",
+        "start_time": 4.423,
+        "end_time": 4.437
+      },
+      {
+        "text": "r",
+        "start_time": 4.437,
+        "end_time": 4.48
+      },
+      {
+        "text": "a",
+        "start_time": 4.48,
+        "end_time": 4.523
+      },
+      {
+        "text": "g",
+        "start_time": 4.523,
+        "end_time": 4.565
+      },
+      {
+        "text": "e",
+        "start_time": 4.565,
+        "end_time": 4.608
+      },
+      {
+        "text": " ",
+        "start_time": 4.608,
+        "end_time": 4.736
+      },
+      {
+        "text": "?",
+        "start_time": 4.736,
+        "end_time": 4.779
+      },
+      {
+        "text": " ",
+        "start_time": 4.779,
+        "end_time": 4.992
+      },
+      {
+        "text": "I",
+        "start_time": 4.992,
+        "end_time": 5.035
+      },
+      {
+        "text": "l",
+        "start_time": 5.035,
+        "end_time": 5.056
+      },
+      {
+        "text": "s",
+        "start_time": 5.056,
+        "end_time": 5.077
+      },
+      {
+        "text": " ",
+        "start_time": 5.077,
+        "end_time": 5.12
+      },
+      {
+        "text": "n",
+        "start_time": 5.12,
+        "end_time": 5.163
+      },
+      {
+        "text": "o",
+        "start_time": 5.163,
+        "end_time": 5.177
+      },
+      {
+        "text": "u",
+        "start_time": 5.177,
+        "end_time": 5.191
+      },
+      {
+        "text": "s",
+        "start_time": 5.191,
+        "end_time": 5.205
+      },
+      {
+        "text": " ",
+        "start_time": 5.205,
+        "end_time": 5.248
+      },
+      {
+        "text": "a",
+        "start_time": 5.248,
+        "end_time": 5.276
+      },
+      {
+        "text": "t",
+        "start_time": 5.276,
+        "end_time": 5.305
+      },
+      {
+        "text": "t",
+        "start_time": 5.305,
+        "end_time": 5.333
+      },
+      {
+        "text": "e",
+        "start_time": 5.333,
+        "end_time": 5.39
+      },
+      {
+        "text": "n",
+        "start_time": 5.39,
+        "end_time": 5.447
+      },
+      {
+        "text": "d",
+        "start_time": 5.447,
+        "end_time": 5.504
+      },
+      {
+        "text": "e",
+        "start_time": 5.504,
+        "end_time": 5.518
+      },
+      {
+        "text": "n",
+        "start_time": 5.518,
+        "end_time": 5.532
+      },
+      {
+        "text": "t",
+        "start_time": 5.532,
+        "end_time": 5.547
+      },
+      {
+        "text": " ",
+        "start_time": 5.547,
+        "end_time": 5.589
+      },
+      {
+        "text": "a",
+        "start_time": 5.589,
+        "end_time": 5.611
+      },
+      {
+        "text": "u",
+        "start_time": 5.611,
+        "end_time": 5.632
+      },
+      {
+        "text": " ",
+        "start_time": 5.632,
+        "end_time": 5.675
+      },
+      {
+        "text": "t",
+        "start_time": 5.675,
+        "end_time": 5.696
+      },
+      {
+        "text": "o",
+        "start_time": 5.696,
+        "end_time": 5.717
+      },
+      {
+        "text": "u",
+        "start_time": 5.717,
+        "end_time": 5.739
+      },
+      {
+        "text": "r",
+        "start_time": 5.739,
+        "end_time": 5.76
+      },
+      {
+        "text": "n",
+        "start_time": 5.76,
+        "end_time": 5.845
+      },
+      {
+        "text": "a",
+        "start_time": 5.845,
+        "end_time": 5.874
+      },
+      {
+        "text": "n",
+        "start_time": 5.874,
+        "end_time": 5.902
+      },
+      {
+        "text": "t",
+        "start_time": 5.902,
+        "end_time": 5.931
+      },
+      {
+        "text": ".",
+        "start_time": 5.931,
+        "end_time": 6.03
+      },
+      {
+        "text": "\n",
+        "start_time": 6.03,
+        "end_time": 6.13
+      },
+      {
+        "text": "\n",
+        "start_time": 6.13,
+        "end_time": 6.229
+      },
+      {
+        "text": "D",
+        "start_time": 6.229,
+        "end_time": 6.272
+      },
+      {
+        "text": "e",
+        "start_time": 6.272,
+        "end_time": 6.3147
+      },
+      {
+        "text": " ",
+        "start_time": 6.315,
+        "end_time": 6.357
+      },
+      {
+        "text": "r",
+        "start_time": 6.357,
+        "end_time": 6.4
+      },
+      {
+        "text": "é",
+        "start_time": 6.4,
+        "end_time": 6.528
+      },
+      {
+        "text": "f",
+        "start_time": 6.528,
+        "end_time": 6.549
+      },
+      {
+        "text": "l",
+        "start_time": 6.549,
+        "end_time": 6.571
+      },
+      {
+        "text": "é",
+        "start_time": 6.571,
+        "end_time": 6.699
+      },
+      {
+        "text": "c",
+        "start_time": 6.699,
+        "end_time": 6.72
+      },
+      {
+        "text": "h",
+        "start_time": 6.72,
+        "end_time": 6.741
+      },
+      {
+        "text": "i",
+        "start_time": 6.741,
+        "end_time": 6.827
+      },
+      {
+        "text": "r",
+        "start_time": 6.827,
+        "end_time": 6.912
+      },
+      {
+        "text": " ",
+        "start_time": 6.912,
+        "end_time": 6.997
+      },
+      {
+        "text": "a",
+        "start_time": 6.997,
+        "end_time": 7.019
+      },
+      {
+        "text": "v",
+        "start_time": 7.019,
+        "end_time": 7.04
+      },
+      {
+        "text": "a",
+        "start_time": 7.04,
+        "end_time": 7.068
+      },
+      {
+        "text": "n",
+        "start_time": 7.068,
+        "end_time": 7.097
+      },
+      {
+        "text": "t",
+        "start_time": 7.097,
+        "end_time": 7.125
+      },
+      {
+        "text": " ",
+        "start_time": 7.125,
+        "end_time": 7.168
+      },
+      {
+        "text": "d",
+        "start_time": 7.168,
+        "end_time": 7.189
+      },
+      {
+        "text": "e",
+        "start_time": 7.189,
+        "end_time": 7.2107
+      },
+      {
+        "text": " ",
+        "start_time": 7.211,
+        "end_time": 7.253
+      },
+      {
+        "text": "f",
+        "start_time": 7.253,
+        "end_time": 7.296
+      },
+      {
+        "text": "o",
+        "start_time": 7.296,
+        "end_time": 7.339
+      },
+      {
+        "text": "n",
+        "start_time": 7.339,
+        "end_time": 7.381
+      },
+      {
+        "text": "c",
+        "start_time": 7.381,
+        "end_time": 7.452
+      },
+      {
+        "text": "e",
+        "start_time": 7.452,
+        "end_time": 7.524
+      },
+      {
+        "text": "r",
+        "start_time": 7.524,
+        "end_time": 7.595
+      },
+      {
+        "text": ".",
+        "start_time": 7.595,
+        "end_time": 7.68
+      },
+      {
+        "text": "\n",
+        "start_time": 7.68,
+        "end_time": 7.765
+      },
+      {
+        "text": "\n",
+        "start_time": 7.765,
+        "end_time": 7.851
+      },
+      {
+        "text": "I",
+        "start_time": 7.851,
+        "end_time": 7.893
+      },
+      {
+        "text": "l",
+        "start_time": 7.893,
+        "end_time": 8.021
+      },
+      {
+        "text": " ",
+        "start_time": 8.021,
+        "end_time": 8.064
+      },
+      {
+        "text": "s",
+        "start_time": 8.064,
+        "end_time": 8.128
+      },
+      {
+        "text": "a",
+        "start_time": 8.128,
+        "end_time": 8.192
+      },
+      {
+        "text": "i",
+        "start_time": 8.192,
+        "end_time": 8.213
+      },
+      {
+        "text": "t",
+        "start_time": 8.213,
+        "end_time": 8.2347
+      },
+      {
+        "text": " ",
+        "start_time": 8.235,
+        "end_time": 8.277
+      },
+      {
+        "text": "d",
+        "start_time": 8.277,
+        "end_time": 8.32
+      },
+      {
+        "text": "é",
+        "start_time": 8.32,
+        "end_time": 8.405
+      },
+      {
+        "text": "j",
+        "start_time": 8.405,
+        "end_time": 8.448
+      },
+      {
+        "text": "à",
+        "start_time": 8.448,
+        "end_time": 8.533
+      },
+      {
+        "text": ".",
+        "start_time": 8.533,
+        "end_time": 8.62063492063492
+      }
+    ],
+    "original_words": [
+      {
+        "text": "Non",
+        "start_time": 0.256,
+        "end_time": 0.427
+      },
+      {
+        "text": "Derrière",
+        "start_time": 0.768,
+        "end_time": 1.109
+      },
+      {
+        "text": "l’épicerie",
+        "start_time": 1.152,
+        "end_time": 1.579
+      },
+      {
+        "text": "c’est",
+        "start_time": 1.792,
+        "end_time": 1.9627
+      },
+      {
+        "text": "bloqué",
+        "start_time": 2.005,
+        "end_time": 2.389
+      },
+      {
+        "text": "Faut",
+        "start_time": 2.816,
+        "end_time": 2.9867
+      },
+      {
+        "text": "voir",
+        "start_time": 3.029,
+        "end_time": 3.2
+      },
+      {
+        "text": "Tu",
+        "start_time": 4.011,
+        "end_time": 4.139
+      },
+      {
+        "text": "vois",
+        "start_time": 4.181,
+        "end_time": 4.267
+      },
+      {
+        "text": "le",
+        "start_time": 4.309,
+        "end_time": 4.352
+      },
+      {
+        "text": "barrage",
+        "start_time": 4.395,
+        "end_time": 4.608
+      },
+      {
+        "text": "Ils",
+        "start_time": 4.992,
+        "end_time": 5.077
+      },
+      {
+        "text": "nous",
+        "start_time": 5.12,
+        "end_time": 5.205
+      },
+      {
+        "text": "attendent",
+        "start_time": 5.248,
+        "end_time": 5.547
+      },
+      {
+        "text": "au",
+        "start_time": 5.589,
+        "end_time": 5.632
+      },
+      {
+        "text": "tournant",
+        "start_time": 5.675,
+        "end_time": 5.931
+      },
+      {
+        "text": "De",
+        "start_time": 6.229,
+        "end_time": 6.3147
+      },
+      {
+        "text": "réfléchir",
+        "start_time": 6.357,
+        "end_time": 6.912
+      },
+      {
+        "text": "avant",
+        "start_time": 6.997,
+        "end_time": 7.125
+      },
+      {
+        "text": "de",
+        "start_time": 7.168,
+        "end_time": 7.2107
+      },
+      {
+        "text": "foncer",
+        "start_time": 7.253,
+        "end_time": 7.595
+      },
+      {
+        "text": "Il",
+        "start_time": 7.851,
+        "end_time": 8.021
+      },
+      {
+        "text": "sait",
+        "start_time": 8.064,
+        "end_time": 8.2347
+      },
+      {
+        "text": "déjà",
+        "start_time": 8.277,
+        "end_time": 8.533
+      }
+    ],
+    "next_step": "If this voiceover is the user's final deliverable rather than narration for a larger video, offer once to have an avatar present it in a video. If they accept, have them pick an avatar, then call create_video_from_avatar with this audio_url."
+  },
+  "status": "generated_pending_audio_and_sync_review"
+}

@@ -1,0 +1,95 @@
+{
+  "version": "V55",
+  "date": "2026-12-03",
+  "provider": "HeyGen",
+  "voiceId": "980776d39aa34c288620ff31e298a333",
+  "voiceName": "CARLA STUDIO — ANGLE MORT",
+  "voiceChoiceStatus": "approved",
+  "takeStatus": "review",
+  "providerModel": null,
+  "synthesisCalls": 1,
+  "noAdditionalGenerationInBuild": true,
+  "requestPath": "episodes/ep01/versions/v55/carla_synthesis.json",
+  "rawPcmPath": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_PROVIDER_ORIGINAL.pcm",
+  "sourceHashes": {
+    "episodes/ep01/versions/v55/carla_synthesis.json": "323a4b32081fda98df1391b405fc3ceb3fa490ae9623e6c87084d700486902a2",
+    "episodes/ep01/versions/v52/outputs/ANGLE_MORT_EP01_YOUTUBE_16x9_V52.mp4": "94f6d9d725087964b348db726333c77cb5bee20af0ecc268d77242acc6d1c73a",
+    "episodes/ep01/versions/v52/outputs/ANGLE_MORT_EP01_TIKTOK_9x16_V52.mp4": "8a5698745f388fe64c2cc7288e40bdfe5e0b7843664cc1f2f0ac1f8309978e2a",
+    "episodes/ep01/source_v47/MONTAGE/AUDIO/04_CARLA_ANCIENNE.wav": "965c84f1d5fc626ce81aab8a91675746632c2f9eda7fa77f0db55855b22a4862",
+    "episodes/ep01/source_v47/MONTAGE/AUDIO/05_AMBIANCE_RECONSTITUEE.wav": "d1dcde34169ee593e82e88b4588575ec9523913222d6d6fb21b2e55d491a1a32",
+    "episodes/ep01/source_v47/MONTAGE/AUDIO/06_SON_SOURCE_RESIDUEL.wav": "33ef8fd0303dc25ecb11da8b330c5d6c9438b4d81a13898d67886df8e2e8838e",
+    "episodes/ep01/source_v47/MONTAGE/AUDIO/03_MARVIN.wav": "aab3f16f046d3373b2936f3251b7bca790af1badddec8c1297f0755bf5371320"
+  },
+  "products": [
+    {
+      "path": "episodes/ep01/versions/v55/outputs/ANGLE_MORT_CARLA_AVANT_APRES_V55.mp4",
+      "bytes": 1793794,
+      "sha256": "bacf299aaa59fccc4992f3f5fd839c1eac4e4418a52ea76af451ac6089c77eb8"
+    },
+    {
+      "path": "episodes/ep01/versions/v55/outputs/ANGLE_MORT_EP01_MIX_V55_VOIX_TRAVAIL.wav",
+      "bytes": 43200102,
+      "sha256": "5907606fe205cb5e6c2ed5fd1e134f0480f40de7f1995207c5d1c35c357019f1"
+    },
+    {
+      "path": "episodes/ep01/versions/v55/outputs/ANGLE_MORT_EP01_TIKTOK_9x16_V55_VOIX_TRAVAIL.mp4",
+      "bytes": 70069406,
+      "sha256": "3f5917d96438aa7c8472ade3b7bdf0d1383047fce54f2b1a230abaef25966677"
+    },
+    {
+      "path": "episodes/ep01/versions/v55/outputs/ANGLE_MORT_EP01_YOUTUBE_16x9_V55_VOIX_TRAVAIL.mp4",
+      "bytes": 36815492,
+      "sha256": "ae10c7216bae0beb2890709b259c700dcf6bd9730870bc258c9adff2d2517cf0"
+    },
+    {
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_COMPARAISON_V55_APRES.jpg",
+      "bytes": 83734,
+      "sha256": "8817e81073601e64b5115022cbd19af59649eaf02d74068ce0f6c13dbad7e1b5"
+    },
+    {
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L01.wav",
+      "bytes": 224012,
+      "sha256": "27e723d23f508ddcd39186103e4098c37329550c52b49b196ae689e079d90560"
+    },
+    {
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L02.wav",
+      "bytes": 56108,
+      "sha256": "808efa765ead4501bdf29fb833e873f3ca9b602aaea34b67464b4f765a823c65"
+    },
+    {
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L03.wav",
+      "bytes": 203564,
+      "sha256": "8c4b248bf6c3d2785077744e49faa5ac1aaee09ac9b73636caeb7e040371c1db"
+    },
+    {
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L04.wav",
+      "bytes": 150380,
+      "sha256": "625d285bb3d6f775b9c8dc070437ca60d6afac6fccd15603264641171e5f162b"
+    },
+    {
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L05.wav",
+      "bytes": 84716,
+      "sha256": "808aad8c1472484b61054e1e5ada85014c3a082107d621786636e95cf5b33d01"
+    },
+    {
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_PISTE_ALIGNEE.wav",
+      "bytes": 43200102,
+      "sha256": "a4d30935a5dd38f363421aad7a2bfb590ec64db044d2320fe77b564c92c1366a"
+    },
+    {
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_PROVIDER_ORIGINAL.pcm",
+      "bytes": 846782,
+      "sha256": "38b94dc414f4d59245d49763646c42690e8aff16bd6c4641049fd5c1825ec22f"
+    },
+    {
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_TAKE01.wav",
+      "bytes": 846826,
+      "sha256": "1b612d6f0be005335ea9f16ace2d2e24af4cf5df6e878765f133bad095998d1e"
+    }
+  ],
+  "construction": "Provider PCM wrapped losslessly, five timestamp cuts, gain and placement only; V52 video streams copied. A4 and A6 excluded in five voice windows; A5 ambience used with speech-free level calibration.",
+  "lipSyncStatus": "not_redone",
+  "artisticApproval": "pending",
+  "listeningReview": "pending",
+  "pronunciationReview": "pending"
+}

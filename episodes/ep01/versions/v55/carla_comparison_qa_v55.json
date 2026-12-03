@@ -1,0 +1,31 @@
+{
+  "path": "episodes/ep01/versions/v55/outputs/ANGLE_MORT_CARLA_AVANT_APRES_V55.mp4",
+  "sha256": "bacf299aaa59fccc4992f3f5fd839c1eac4e4418a52ea76af451ac6089c77eb8",
+  "duration": 9.75,
+  "sourceEpisodeWindow": [
+    105.25,
+    110.125
+  ],
+  "beforeWindow": [
+    0,
+    4.875
+  ],
+  "afterWindow": [
+    4.875,
+    9.75
+  ],
+  "voiceId": "980776d39aa34c288620ff31e298a333",
+  "imageSource": "V52",
+  "lipSyncStatus": "not_redone",
+  "fullDecode": "passed",
+  "posterPath": "episodes/ep01/versions/v55/outputs/CARLA_COMPARAISON_V55_APRES.jpg",
+  "loudness": {
+    "integratedLufs": -13.95,
+    "truePeakDbtp": -1.42,
+    "loudnessRangeLu": 4.0,
+    "measurementOnly": true,
+    "globalNormalizationApplied": false
+  },
+  "listeningReview": "pending",
+  "pronunciationReview": "pending"
+}

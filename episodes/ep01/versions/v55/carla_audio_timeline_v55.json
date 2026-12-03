@@ -1,0 +1,438 @@
+{
+  "version": "V55",
+  "episode": "ANGLE MORT E01",
+  "duration": 150,
+  "fps": 24,
+  "provider": "HeyGen",
+  "voiceId": "980776d39aa34c288620ff31e298a333",
+  "voiceName": "CARLA STUDIO — ANGLE MORT",
+  "providerModel": null,
+  "providerModelNote": "Not returned by the provider; not inferred.",
+  "voiceChoiceStatus": "approved",
+  "takeStatus": "review",
+  "lipSyncStatus": "not_redone",
+  "takePath": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_TAKE01.wav",
+  "mixPath": "episodes/ep01/versions/v55/outputs/ANGLE_MORT_EP01_MIX_V55_VOIX_TRAVAIL.wav",
+  "voiceTrackPath": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_PISTE_ALIGNEE.wav",
+  "sampleRate": 48000,
+  "lines": [
+    {
+      "id": "L01",
+      "shotId": "P01",
+      "speaker": "Carla",
+      "text": "Non. Derrière l’épicerie, c’est bloqué.",
+      "voiceId": "980776d39aa34c288620ff31e298a333",
+      "voiceChoiceStatus": "approved",
+      "takeStatus": "review",
+      "lipSyncStatus": "not_redone",
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L01.wav",
+      "sha256": "27e723d23f508ddcd39186103e4098c37329550c52b49b196ae689e079d90560",
+      "sampleRate": 48000,
+      "channels": 1,
+      "sampleFormat": "pcm_s16le",
+      "duration": 2.333,
+      "sourceTake": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_TAKE01.wav",
+      "sourceSampleStart": 8448,
+      "sourceSampleEnd": 120432,
+      "sourceWordStart": 0.256,
+      "sourceWordEnd": 2.389,
+      "globalClipStart": 106.0886875,
+      "globalClipEnd": 108.4216875,
+      "globalSpeechStart": 106.16869,
+      "globalSpeechEnd": 108.30169,
+      "oldSpeechStart": 106.16869,
+      "oldSpeechEnd": 109.1408,
+      "originalDialogueWindow": [
+        105.9,
+        109.55
+      ],
+      "replacementOuterWindow": [
+        105.82,
+        109.63
+      ],
+      "handleBeforeSeconds": 0.08000000000000002,
+      "handleAfterSeconds": 0.1200000000000001,
+      "mixGain": 0.5734902005328174,
+      "mixGainDb": -4.829479973419346,
+      "desiredRmsGain": 0.9815522693863976,
+      "headroomGainCapped": true,
+      "ambienceEdgeGains": [
+        2.84010164896202,
+        2.7335839003750184
+      ],
+      "originalMasterGain": 2.569559249695096,
+      "speed": 1,
+      "pitchShift": 0,
+      "words": [
+        {
+          "text": "Non",
+          "start": 106.16869,
+          "end": 106.33969
+        },
+        {
+          "text": "Derrière",
+          "start": 106.68069,
+          "end": 107.02169
+        },
+        {
+          "text": "l’épicerie",
+          "start": 107.06469,
+          "end": 107.49169
+        },
+        {
+          "text": "c’est",
+          "start": 107.70469,
+          "end": 107.87539
+        },
+        {
+          "text": "bloqué",
+          "start": 107.91769,
+          "end": 108.30169
+        }
+      ],
+      "listeningReview": "pending",
+      "pronunciationReview": "pending"
+    },
+    {
+      "id": "L02",
+      "shotId": "P03",
+      "speaker": "Carla",
+      "text": "Faut voir.",
+      "voiceId": "980776d39aa34c288620ff31e298a333",
+      "voiceChoiceStatus": "approved",
+      "takeStatus": "review",
+      "lipSyncStatus": "not_redone",
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L02.wav",
+      "sha256": "808efa765ead4501bdf29fb833e873f3ca9b602aaea34b67464b4f765a823c65",
+      "sampleRate": 48000,
+      "channels": 1,
+      "sampleFormat": "pcm_s16le",
+      "duration": 0.584,
+      "sourceTake": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_TAKE01.wav",
+      "sourceSampleStart": 131328,
+      "sourceSampleEnd": 159360,
+      "sourceWordStart": 2.816,
+      "sourceWordEnd": 3.2,
+      "globalClipStart": 113.2725,
+      "globalClipEnd": 113.8565,
+      "globalSpeechStart": 113.3525,
+      "globalSpeechEnd": 113.7365,
+      "oldSpeechStart": 113.3525,
+      "oldSpeechEnd": 114.0464,
+      "originalDialogueWindow": [
+        113.1,
+        114.35
+      ],
+      "replacementOuterWindow": [
+        113.02,
+        114.43
+      ],
+      "handleBeforeSeconds": 0.07999999999999963,
+      "handleAfterSeconds": 0.11999999999999966,
+      "mixGain": 0.7978956863372825,
+      "mixGainDb": -1.9610776569285715,
+      "desiredRmsGain": 0.9829523782950879,
+      "headroomGainCapped": true,
+      "ambienceEdgeGains": [
+        2.6125471047350572,
+        2.6345560051336316
+      ],
+      "originalMasterGain": 2.5287721611929053,
+      "speed": 1,
+      "pitchShift": 0,
+      "words": [
+        {
+          "text": "Faut",
+          "start": 113.3525,
+          "end": 113.5232
+        },
+        {
+          "text": "voir",
+          "start": 113.5655,
+          "end": 113.7365
+        }
+      ],
+      "listeningReview": "pending",
+      "pronunciationReview": "pending"
+    },
+    {
+      "id": "L03",
+      "shotId": "P05",
+      "speaker": "Carla",
+      "text": "Tu vois le barrage ? Ils nous attendent au tournant.",
+      "voiceId": "980776d39aa34c288620ff31e298a333",
+      "voiceChoiceStatus": "approved",
+      "takeStatus": "review",
+      "lipSyncStatus": "not_redone",
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L03.wav",
+      "sha256": "8c4b248bf6c3d2785077744e49faa5ac1aaee09ac9b73636caeb7e040371c1db",
+      "sampleRate": 48000,
+      "channels": 1,
+      "sampleFormat": "pcm_s16le",
+      "duration": 2.12,
+      "sourceTake": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_TAKE01.wav",
+      "sourceSampleStart": 188688,
+      "sourceSampleEnd": 290448,
+      "sourceWordStart": 4.011,
+      "sourceWordEnd": 5.931,
+      "globalClipStart": 122.43108333333333,
+      "globalClipEnd": 124.55108333333334,
+      "globalSpeechStart": 122.51108,
+      "globalSpeechEnd": 124.43108000000001,
+      "oldSpeechStart": 122.51108,
+      "oldSpeechEnd": 125.08083,
+      "originalDialogueWindow": [
+        122.25,
+        125.35
+      ],
+      "replacementOuterWindow": [
+        122.17,
+        125.43
+      ],
+      "handleBeforeSeconds": 0.08000000000000007,
+      "handleAfterSeconds": 0.1200000000000001,
+      "mixGain": 0.7078735057737107,
+      "mixGainDb": -3.0008868420401864,
+      "desiredRmsGain": 0.9117057465355738,
+      "headroomGainCapped": true,
+      "ambienceEdgeGains": [
+        2.5407100075266813,
+        2.4878192323379413
+      ],
+      "originalMasterGain": 2.440238787961837,
+      "speed": 1,
+      "pitchShift": 0,
+      "words": [
+        {
+          "text": "Tu",
+          "start": 122.51108,
+          "end": 122.63908
+        },
+        {
+          "text": "vois",
+          "start": 122.68108,
+          "end": 122.76708
+        },
+        {
+          "text": "le",
+          "start": 122.80908,
+          "end": 122.85208
+        },
+        {
+          "text": "barrage",
+          "start": 122.89508,
+          "end": 123.10808
+        },
+        {
+          "text": "Ils",
+          "start": 123.49208,
+          "end": 123.57708
+        },
+        {
+          "text": "nous",
+          "start": 123.62008,
+          "end": 123.70508
+        },
+        {
+          "text": "attendent",
+          "start": 123.74808,
+          "end": 124.04708
+        },
+        {
+          "text": "au",
+          "start": 124.08908,
+          "end": 124.13208
+        },
+        {
+          "text": "tournant",
+          "start": 124.17508,
+          "end": 124.43108
+        }
+      ],
+      "listeningReview": "pending",
+      "pronunciationReview": "pending"
+    },
+    {
+      "id": "L04",
+      "shotId": "P07",
+      "speaker": "Carla",
+      "text": "De réfléchir avant de foncer.",
+      "voiceId": "980776d39aa34c288620ff31e298a333",
+      "voiceChoiceStatus": "approved",
+      "takeStatus": "review",
+      "lipSyncStatus": "not_redone",
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L04.wav",
+      "sha256": "625d285bb3d6f775b9c8dc070437ca60d6afac6fccd15603264641171e5f162b",
+      "sampleRate": 48000,
+      "channels": 1,
+      "sampleFormat": "pcm_s16le",
+      "duration": 1.566,
+      "sourceTake": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_TAKE01.wav",
+      "sourceSampleStart": 295152,
+      "sourceSampleEnd": 370320,
+      "sourceWordStart": 6.229,
+      "sourceWordEnd": 7.595,
+      "globalClipStart": 129.89960416666668,
+      "globalClipEnd": 131.46560416666668,
+      "globalSpeechStart": 129.9796,
+      "globalSpeechEnd": 131.3456,
+      "oldSpeechStart": 129.9796,
+      "oldSpeechEnd": 132.0816,
+      "originalDialogueWindow": [
+        129.7,
+        132.35
+      ],
+      "replacementOuterWindow": [
+        129.62,
+        132.43
+      ],
+      "handleBeforeSeconds": 0.08000000000000007,
+      "handleAfterSeconds": 0.1200000000000001,
+      "mixGain": 0.7727987980578596,
+      "mixGainDb": -2.238671241096735,
+      "desiredRmsGain": 0.9354705473399033,
+      "headroomGainCapped": true,
+      "ambienceEdgeGains": [
+        2.4378956299011483,
+        2.4081852877634273
+      ],
+      "originalMasterGain": 2.420637338521085,
+      "speed": 1,
+      "pitchShift": 0,
+      "words": [
+        {
+          "text": "De",
+          "start": 129.9796,
+          "end": 130.0653
+        },
+        {
+          "text": "réfléchir",
+          "start": 130.1076,
+          "end": 130.6626
+        },
+        {
+          "text": "avant",
+          "start": 130.7476,
+          "end": 130.8756
+        },
+        {
+          "text": "de",
+          "start": 130.9186,
+          "end": 130.9613
+        },
+        {
+          "text": "foncer",
+          "start": 131.0036,
+          "end": 131.3456
+        }
+      ],
+      "listeningReview": "pending",
+      "pronunciationReview": "pending"
+    },
+    {
+      "id": "L05",
+      "shotId": "P08",
+      "speaker": "Carla",
+      "text": "Il sait déjà.",
+      "voiceId": "980776d39aa34c288620ff31e298a333",
+      "voiceChoiceStatus": "approved",
+      "takeStatus": "review",
+      "lipSyncStatus": "not_redone",
+      "path": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_L05.wav",
+      "sha256": "808aad8c1472484b61054e1e5ada85014c3a082107d621786636e95cf5b33d01",
+      "sampleRate": 48000,
+      "channels": 1,
+      "sampleFormat": "pcm_s16le",
+      "duration": 0.882,
+      "sourceTake": "episodes/ep01/versions/v55/outputs/CARLA_STUDIO_V55_TAKE01.wav",
+      "sourceSampleStart": 373008,
+      "sourceSampleEnd": 415344,
+      "sourceWordStart": 7.851,
+      "sourceWordEnd": 8.533,
+      "globalClipStart": 139.383,
+      "globalClipEnd": 140.265,
+      "globalSpeechStart": 139.463,
+      "globalSpeechEnd": 140.14499999999998,
+      "oldSpeechStart": 139.463,
+      "oldSpeechEnd": 140.706,
+      "originalDialogueWindow": [
+        139.321,
+        140.7316
+      ],
+      "replacementOuterWindow": [
+        139.241,
+        140.81160416666665
+      ],
+      "handleBeforeSeconds": 0.08000000000000007,
+      "handleAfterSeconds": 0.120000000000001,
+      "mixGain": 0.6696519348170635,
+      "mixGainDb": -3.48301744050439,
+      "desiredRmsGain": 0.6696519348170635,
+      "headroomGainCapped": false,
+      "ambienceEdgeGains": [
+        4.545388274964828,
+        4.532391586686067
+      ],
+      "originalMasterGain": 2.4370092325663495,
+      "speed": 1,
+      "pitchShift": 0,
+      "words": [
+        {
+          "text": "Il",
+          "start": 139.463,
+          "end": 139.633
+        },
+        {
+          "text": "sait",
+          "start": 139.676,
+          "end": 139.8467
+        },
+        {
+          "text": "déjà",
+          "start": 139.889,
+          "end": 140.145
+        }
+      ],
+      "listeningReview": "pending",
+      "pronunciationReview": "pending"
+    }
+  ],
+  "exports": {
+    "youtube": {
+      "path": "episodes/ep01/versions/v55/outputs/ANGLE_MORT_EP01_YOUTUBE_16x9_V55_VOIX_TRAVAIL.mp4",
+      "sha256": "ae10c7216bae0beb2890709b259c700dcf6bd9730870bc258c9adff2d2517cf0",
+      "duration": 150.0,
+      "width": 1280,
+      "height": 720,
+      "frameCount": 3600,
+      "fps": "24/1",
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "audioSampleRate": 48000,
+      "audioChannels": 2,
+      "videoBitstreamUnchanged": true,
+      "videoBitstreamHash": "SHA256=5bda0eb42fa0a4bbdbc3d4dffbf956226351c123c77bfe96a0b3b323cb4a7fca",
+      "fullDecode": "passed",
+      "lipSyncStatus": "not_redone"
+    },
+    "tiktok": {
+      "path": "episodes/ep01/versions/v55/outputs/ANGLE_MORT_EP01_TIKTOK_9x16_V55_VOIX_TRAVAIL.mp4",
+      "sha256": "3f5917d96438aa7c8472ade3b7bdf0d1383047fce54f2b1a230abaef25966677",
+      "duration": 150.0,
+      "width": 1080,
+      "height": 1920,
+      "frameCount": 3600,
+      "fps": "24/1",
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "audioSampleRate": 48000,
+      "audioChannels": 2,
+      "videoBitstreamUnchanged": true,
+      "videoBitstreamHash": "SHA256=2ff9c6eedd56c80fb5455e22301e8df46c4f1a76d9d3b1707e96a584a0456fc1",
+      "fullDecode": "passed",
+      "lipSyncStatus": "not_redone"
+    }
+  },
+  "listeningReview": "pending",
+  "pronunciationReview": "pending"
+}
