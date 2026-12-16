@@ -1,0 +1,12 @@
+{
+  "episode": "EP02", "shot": "P02_S04", "version": "V61", "status": "preparation_pending_credit_approval",
+  "durationSeconds": 11, "fps": 24, "frameCount": 264, "timelineStartFrame": 4272, "timelineEndFrameExclusive": 4536,
+  "camera": {"name":"utilitaire_M", "lensMm":50, "position":[0.5,1.6,0.35], "target":[-0.48,1.38,-0.68], "movement":"locked"},
+  "dialogue": [
+    {"speaker":"Marvin", "onCamera":true, "startFrame":49, "endFrame":105, "line":"Il nous reste combien de temps ?"},
+    {"speaker":"Dylan", "onCamera":false, "startFrame":109, "endFrame":174, "line":"Pour trouver de l’essence ou pour arriver ?"},
+    {"speaker":"Marvin", "onCamera":true, "startFrame":178, "endFrame":215, "line":"Pour les deux. Ji ?"}
+  ],
+  "silentCharacters":["Ji","Carla"], "soundEffects":["continuous engine","wet tyres","muffled street ambience","subtle seat and clothing movement"],
+  "credits":{"video":27.5,"marvin":1.1,"dylan":0.15,"total":28.75,"approved":false}
+}
