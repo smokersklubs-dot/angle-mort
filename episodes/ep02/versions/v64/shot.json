@@ -1,0 +1,101 @@
+{
+  "project": "ANGLE MORT",
+  "episode": "EP02",
+  "scene": "P02_S07",
+  "version": "V64",
+  "status": "prepared_pending_credit_and_reference_transfer_approval",
+  "duration_seconds": 11,
+  "fps": 24,
+  "frame_count": 264,
+  "episode_frame_start": 5016,
+  "episode_frame_end_exclusive": 5280,
+  "camera": {
+    "id": "utilitaire_C",
+    "position": [
+      -0.65,
+      1.6,
+      1.55
+    ],
+    "target": [
+      0.48,
+      1.38,
+      0.65
+    ],
+    "focalMm": 50,
+    "sensorHeightMm": 20.25,
+    "movement": "locked",
+    "geometryStatus": "proposed_previsualization"
+  },
+  "action": "Carla pivote seulement le buste vers l’arrière. Dylan garde le téléphone en main ; elle finit sa phrase en regardant les obstacles devant le pare-brise.",
+  "seatMap": {
+    "driver": "ji",
+    "frontPassenger": "carla",
+    "rearLeft": "marvin",
+    "rearRight": "dylan"
+  },
+  "dialogues": [
+    {
+      "id": "P02_S07_L01",
+      "speaker": "carla",
+      "actor": "carla",
+      "text": "La zone industrielle ? C’est bloqué.",
+      "startFrame": 25,
+      "endFrame": 72,
+      "status": "proposed",
+      "audioUrl": null,
+      "delivery": "onCamera",
+      "wordCount": 5,
+      "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+      "voiceId": "voice_carla_studio"
+    },
+    {
+      "id": "P02_S07_L02",
+      "speaker": "dylan",
+      "actor": "dylan",
+      "text": "On peut au moins l’appeler.",
+      "startFrame": 76,
+      "endFrame": 123,
+      "status": "proposed",
+      "audioUrl": null,
+      "delivery": "offCamera",
+      "wordCount": 5,
+      "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment"
+    },
+    {
+      "id": "P02_S07_L03",
+      "speaker": "carla",
+      "actor": "carla",
+      "text": "Appelle. Mais nous envoie pas là-bas pour rien. Regarde ce qu’il reste.",
+      "startFrame": 127,
+      "endFrame": 238,
+      "status": "proposed",
+      "audioUrl": null,
+      "delivery": "onCamera",
+      "wordCount": 12,
+      "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+      "voiceId": "voice_carla_studio"
+    }
+  ],
+  "silent_characters": [
+    "Ji",
+    "Marvin"
+  ],
+  "references": [
+    "web/studio-v53/public/legacy/assets/CARLA_REFERENCE_APPROUVEE.png",
+    "episodes/ep02/versions/v60/references/ANGLE_MORT_EP02_P02_S03_V60_KEYFRAME.png",
+    "episodes/ep02/versions/v62/refs/ANGLE_MORT_EP02_P02_S05_V62_KEYFRAME.jpg",
+    "refs/ANGLE_MORT_EP02_P02_S07_V64_KEYFRAME.jpg"
+  ],
+  "foley": [
+    "continuous engine",
+    "wet road tires",
+    "diffuse street",
+    "seat and clothing movement"
+  ],
+  "estimate_credits": {
+    "video": 27.5,
+    "Carla": 1.5,
+    "Dylan": 0.15,
+    "total": 29.15
+  }
+}

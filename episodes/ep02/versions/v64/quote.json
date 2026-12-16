@@ -1,0 +1,52 @@
+{
+  "status": "estimate_only_not_submitted",
+  "voices": [
+    {
+      "params": {
+        "model": "seed_audio",
+        "format": "wav",
+        "sample_rate": 48000,
+        "medias": [
+          {
+            "role": "audio",
+            "value": "43c68fc7-55a0-42ca-95fa-7e49caf7033e"
+          }
+        ],
+        "prompt": "Même voix @Audio 1, en français. Dis seulement : « La zone industrielle ? C’est bloqué. »"
+      },
+      "credits": 0.6
+    },
+    {
+      "params": {
+        "model": "text2speech_v2",
+        "variant": "elevenlabs",
+        "voice_type": "preset",
+        "voice_id": "b847bc29-f184-583a-8ad9-d1f1e16d1a60",
+        "prompt": "On peut au moins l’appeler."
+      },
+      "credits": 0.15
+    },
+    {
+      "params": {
+        "model": "seed_audio",
+        "format": "wav",
+        "sample_rate": 48000,
+        "medias": [
+          {
+            "role": "audio",
+            "value": "43c68fc7-55a0-42ca-95fa-7e49caf7033e"
+          }
+        ],
+        "prompt": "Même voix @Audio 1, en français. Dis seulement : « Appelle. Mais nous envoie pas là-bas pour rien. Regarde ce qu’il reste. »"
+      },
+      "credits": 0.9
+    }
+  ],
+  "video": {
+    "model": "magi_2",
+    "duration": 11,
+    "resolution": "1080p",
+    "credits": 27.5
+  },
+  "total": 29.15
+}
