@@ -1,0 +1,66 @@
+{
+  "version": "v58",
+  "shot": "P02_S02",
+  "status": "PREPRODUCTION_REFERENCE_ONLY",
+  "base_commit": "da031f6805c008e3b7c04cc379e1ad96b3c18cc8",
+  "scenario": "projects/studio-v55/content/project.json",
+  "shot_frames": "3792–3984 (end exclusive)",
+  "duration_seconds": 8,
+  "reference_generation": "ImageGen",
+  "reference_image": {
+    "path": "references/ANGLE_MORT_EP02_P02_S02_V58_KEYFRAME.png",
+    "sha256": "782c89ea31d126e49b2a216d6fa5bf75671a559c44f2b3d5e2d7b8f9210680ca",
+    "dimensions": [
+      1672,
+      941
+    ]
+  },
+  "initial_reference": {
+    "path": "references/P02_S02_V58_KEYFRAME_PROPOSAL.png",
+    "sha256": "e13a3122210d8763b1215b174f0d771970297b8c1052a8f0def597747c9184df",
+    "status": "REJECTED_FOOTWEAR"
+  },
+  "continuity_reference": {
+    "path": "references/V57_departure.jpg",
+    "sha256": "5938999f10466cfa6bdb137fb8fd5cb7dad47bb81c13070da623de68a8c65b15",
+    "source": "../v57/outputs/ANGLE_MORT_EP02_P02_S01_V57_REVIEW_16x9.mp4",
+    "source_time_seconds": 7.875,
+    "source_status": "NON_SELECTED"
+  },
+  "source_references": [
+    {
+      "path": "episodes/ep01/versions/v52/references/DYLAN_UTILITAIRE_V52_720.jpg",
+      "blob": "219ba3762de9899e82b2bc109abf39d37c5425cb"
+    },
+    {
+      "path": "web/studio-v53/public/legacy/assets/CARLA_REFERENCE_APPROUVEE.png",
+      "blob": "e6331405ce7d18014230bdb9177ca9a4ff80b6a3"
+    },
+    {
+      "path": "web/studio-v53/public/legacy/assets/MARVIN_MASTER_APPROUVE.png",
+      "blob": "1ea3d7da1afce949256a959905ce39acd6c6192a"
+    },
+    {
+      "path": "episodes/ep01/versions/v52/qa_sources/UTILITAIRE_REF_S03_33p500_F0804.png",
+      "blob": "91c28cbaa2d92686a189162c6275d0a01da9d629"
+    }
+  ],
+  "quote": {
+    "provider": "Higgsfield",
+    "model": "magi_2",
+    "credits": 20,
+    "submitted": false,
+    "charged": 0,
+    "guide_audio_present": false
+  },
+  "voice": {
+    "carla": "existing active approved clone",
+    "dylan": "existing source samples verified; clone not located and no new clone made"
+  },
+  "visual_limits": [
+    "Exterior van proposed; not canonical model",
+    "Artist review required",
+    "No actual video produced",
+    "No studio import"
+  ]
+}
