@@ -1,0 +1,40 @@
+{
+  "version": "v57",
+  "episode": "ep02",
+  "plan": "P02_S01",
+  "status": "REVIEW_REJECTED_ARTISTIC_QA_NOT_SELECTED",
+  "base_commit": "3fc1a4c8269b8b9eac2942f1e1ee55cde57760c8",
+  "provider": "higgsfield",
+  "model": "magi_2",
+  "job_id": "eb6dc565-ddcd-4f18-b1e1-70b4b4a92a3e",
+  "credits_charged": 20,
+  "credits_after": 929.19,
+  "source": {
+    "path": "raw/P02_S01_MAGI2_RAW_V57.mp4",
+    "sha256": "f3f110871b437ca9c26619be4b3d3b88c389ee4606ec35febd0c0f26592d43c7",
+    "frames": 202,
+    "fps": 25,
+    "duration_seconds": 8.08,
+    "audio": false
+  },
+  "review": {
+    "path": "outputs/ANGLE_MORT_EP02_P02_S01_V57_REVIEW_16x9.mp4",
+    "sha256": "35b8b0645d4146d26da1cfbe2450ac9cc4c7471fd94a6ca846ee3212a57dc845",
+    "frames": 192,
+    "fps": 24,
+    "duration_seconds": 8,
+    "audio": "AAC stereo 48 kHz",
+    "render": "FFmpeg local; full decode verified"
+  },
+  "source_audio": {
+    "path": "../v56/audio/review_mix.wav",
+    "sha256": "8b011fa4cd880cfd1836193bff6144da3d8e50a2e2890875c04b98c85608d933"
+  },
+  "controls": {
+    "studio_import": false,
+    "timeline_modified": false,
+    "artistic_approval": false,
+    "phoneme_sync_certified": false
+  },
+  "remaining_defect": "Grillz highly visible/yellow and facial expression too smiling near 1.50–1.60 seconds."
+}
