@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Dylan",
+    "file": "DYLAN_P02_S03_PROVIDER_ORIGINAL.mp3",
+    "trim_s": [
+      0.0,
+      2.72
+    ],
+    "offset_s": 0.96,
+    "duration_s": 2.72,
+    "peak_dBFS": -3.0000002493010487,
+    "gain_dB": -2.096636058693216,
+    "text": "Vous avez vu la fumée ? Elle est juste devant nous."
+  },
+  {
+    "name": "Marvin",
+    "file": "MARVIN_P02_S03_REFERENCE_GUIDED.wav",
+    "trim_s": [
+      0.25,
+      1.42
+    ],
+    "offset_s": 4.93,
+    "duration_s": 1.17,
+    "peak_dBFS": -3.0000002493010487,
+    "gain_dB": -1.4146976488568201,
+    "text": "On la voit, Dylan."
+  },
+  {
+    "name": "Carla",
+    "file": "CARLA_P02_S03_REFERENCE_GUIDED.wav",
+    "trim_s": [
+      0.3,
+      4.92
+    ],
+    "offset_s": 6.57,
+    "duration_s": 4.62,
+    "peak_dBFS": -3.0000002493010487,
+    "gain_dB": -2.9409552802358183,
+    "text": "Ji, doucement. On sait pas encore ce qu’il y a devant."
+  }
+]
