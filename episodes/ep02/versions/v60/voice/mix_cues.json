@@ -1,0 +1,104 @@
+{
+  "duration_s": 12,
+  "sample_rate": 48000,
+  "channels": 2,
+  "metrics": {
+    "dialogue": {
+      "peak_dBFS": -1.96,
+      "rms_dBFS": -19.95
+    },
+    "bed": {
+      "peak_dBFS": -14.65,
+      "rms_dBFS": -27.77
+    },
+    "foley": {
+      "peak_dBFS": -9.43,
+      "rms_dBFS": -34.64
+    },
+    "mix": {
+      "peak_dBFS": -1.36,
+      "rms_dBFS": -19.29
+    }
+  },
+  "mix_gain_dB": 0.0,
+  "cues": [
+    {
+      "sound": "engine",
+      "time_s": 0,
+      "source_s": 12.0,
+      "body_rms_dBFS": -29.5,
+      "duration_s": 12.0,
+      "filters_Hz": [
+        45,
+        3000
+      ]
+    },
+    {
+      "sound": "wet_road",
+      "time_s": 0,
+      "source_s": 12.0,
+      "body_rms_dBFS": -33.5,
+      "duration_s": 12.0,
+      "filters_Hz": [
+        90,
+        4600
+      ]
+    },
+    {
+      "sound": "distant_street",
+      "time_s": 0,
+      "source_s": 6.0,
+      "body_rms_dBFS": -39.8,
+      "duration_s": 12.0,
+      "filters_Hz": [
+        120,
+        1000
+      ]
+    },
+    {
+      "sound": "door_close",
+      "time_s": 0.16,
+      "source_s": 0,
+      "duration_s": 0.73,
+      "actual_rms_dBFS": -23.87004324168306,
+      "actual_peak_dBFS": -9.429684400708512,
+      "pan": 0.2
+    },
+    {
+      "sound": "seat",
+      "time_s": 0.7,
+      "source_s": 0.55,
+      "duration_s": 0.72,
+      "actual_rms_dBFS": -32.302674435490474,
+      "actual_peak_dBFS": -17.865434913632456,
+      "pan": 0.24
+    },
+    {
+      "sound": "seat",
+      "time_s": 1.45,
+      "source_s": 3.98,
+      "duration_s": 0.67,
+      "actual_rms_dBFS": -33.669685887498346,
+      "actual_peak_dBFS": -19.627564529170908,
+      "pan": 0.23
+    },
+    {
+      "sound": "seat",
+      "time_s": 4.72,
+      "source_s": 6.2,
+      "duration_s": 0.49,
+      "actual_rms_dBFS": -35.05502097584733,
+      "actual_peak_dBFS": -21.78854236098553,
+      "pan": -0.23
+    },
+    {
+      "sound": "seat",
+      "time_s": 6.74,
+      "source_s": 9.52,
+      "duration_s": 0.62,
+      "actual_rms_dBFS": -33.7087319144864,
+      "actual_peak_dBFS": -20.182904952794587,
+      "pan": 0.25
+    }
+  ]
+}
