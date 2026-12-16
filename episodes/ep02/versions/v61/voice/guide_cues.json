@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Marvin",
+    "file": "L01.wav",
+    "trim_s": [
+      [
+        0.13,
+        1.4429
+      ]
+    ],
+    "pause_s": 0,
+    "offset_s": 2.0416666666666665,
+    "duration_s": 1.3128958333333334,
+    "peak_dBFS": -3.0000002493010487,
+    "gain_dB": -1.1251182779270672,
+    "text": "Il nous reste combien de temps ?"
+  },
+  {
+    "name": "Dylan",
+    "file": "L02.mp3",
+    "trim_s": [
+      [
+        0.07,
+        2.24
+      ]
+    ],
+    "pause_s": 0,
+    "offset_s": 4.541666666666667,
+    "duration_s": 2.17,
+    "peak_dBFS": -3.0000002493010487,
+    "gain_dB": -1.7763098202743914,
+    "text": "Pour trouver de l’essence ou pour arriver ?"
+  },
+  {
+    "name": "Marvin",
+    "file": "L03.wav",
+    "trim_s": [
+      [
+        0.35,
+        1.04
+      ],
+      [
+        2.12,
+        2.5
+      ]
+    ],
+    "pause_s": 0.15,
+    "offset_s": 7.416666666666667,
+    "duration_s": 1.22,
+    "peak_dBFS": -3.0000002493010487,
+    "gain_dB": -0.6411156483077891,
+    "text": "Pour les deux. Ji ?"
+  }
+]

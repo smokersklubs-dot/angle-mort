@@ -1,0 +1,100 @@
+{
+  "project": "ANGLE MORT",
+  "episode": "EP02",
+  "shot": "P02_S04",
+  "version": "V61",
+  "approvedCredits": 28.75,
+  "voices": [
+    {
+      "speaker": "marvin",
+      "id": "P02_S04_L01",
+      "model": "seed_audio",
+      "source": [
+        {
+          "role": "audio",
+          "value": "1acdd359-8a99-49c0-b15b-fbd40843d9b2"
+        }
+      ],
+      "cost": 0.6,
+      "job_id": "42ac746c-47df-4209-ab15-841f57d1e25e",
+      "status": "completed"
+    },
+    {
+      "speaker": "dylan",
+      "id": "P02_S04_L02",
+      "model": "text2speech_v2",
+      "voice_id": "b847bc29-f184-583a-8ad9-d1f1e16d1a60",
+      "cost": 0.15,
+      "job_id": "a7e6f9c5-eb9d-4be1-a66b-9fe8c0a88b6b",
+      "status": "completed"
+    },
+    {
+      "speaker": "marvin",
+      "id": "P02_S04_L03",
+      "model": "seed_audio",
+      "source": [
+        {
+          "role": "audio",
+          "value": "1acdd359-8a99-49c0-b15b-fbd40843d9b2"
+        }
+      ],
+      "cost": 0.5,
+      "job_id": "570b640c-7fb3-49c5-b8e5-0a306de461a8",
+      "status": "completed"
+    }
+  ],
+  "video": {
+    "job_id": "d152f46b-d5ef-4d2a-9233-df54bd1bc88d",
+    "request": {
+      "model": "magi_2",
+      "duration": 11,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "generate_audio": false,
+      "enhance_prompt": false,
+      "medias": [
+        {
+          "role": "image",
+          "value": "b78bd4a9-eff6-4098-b5e5-07335b2c0ddf"
+        },
+        {
+          "role": "audio",
+          "value": "2ff971f1-5813-4c17-a761-b1049ce423e2"
+        }
+      ],
+      "prompt": "ANGLE MORT EP02 P02_S04. One continuous static 50mm medium-tight cinematic shot exactly 11 seconds, widescreen. @Image 1 is the composition and precise identity, clothing and cabin reference: match throughout, no camera cuts or zoom. Marvin in rear-left behind driver Ji. Dylan is rear-right behind Carla OFF CAMERA throughout; Ji in front-left drives, Carla front-right, both silent, only blurry front seat edge as in image. Natural gentle travelling vibration of van and landscape passing outside, no seat changes. At 0-2.04s Marvin is quiet, serious, mouth closed, looks toward front driver. Use @Audio 1 as EXACT French dialogue performance guide without generating any additional words or audio. At 2.04-3.36s ONLY Marvin's lips articulate \"Il nous reste combien de temps ?\" in physically realistic natural French visemes, then he rests his lips and listens. From 4.54-6.71s Dylan speaks entirely off-screen, Marvin keeps his lips completely closed and glances slightly toward Dylan, reacting only with his eyes. At 7.42-8.64s Marvin turns attention back to Ji and articulates \"Pour les deux. Ji ?\" then mouth naturally closes and he waits. Preserve Marvin's original serious face, exact long dark locs with a few brown-gold tips, black polo, gold chain and tattoos, natural motion and subtle jaw. His small realistic gold upper and lower grillz should only be briefly glimpsed during speech, no exaggerated yellow brightness, no grin, no artificial teeth. No additional mouth movement during silent intervals. Same dark grey worn fabric seats and subdued overcast rainy tropical urban location from reference, natural skin and subdued cinematic grade, no text, subtitles or watermarks."
+    },
+    "quotedCredits": 27.5,
+    "status": "completed"
+  },
+  "sfx": [
+    {
+      "key": "engine",
+      "id": "epidemic_sound:7daf8a23-33d6-49f4-9dd2-03cf622301a8",
+      "provider": "epidemic_sound",
+      "quality": "normal"
+    },
+    {
+      "key": "wet",
+      "id": "epidemic_sound:4ab5ae5e-5b60-458c-9001-cd94d9b3f5f9",
+      "provider": "epidemic_sound",
+      "quality": "normal"
+    },
+    {
+      "key": "seat",
+      "id": "epidemic_sound:0ca154bd-4044-42fb-b82b-fad60574f325",
+      "provider": "epidemic_sound",
+      "quality": "normal"
+    },
+    {
+      "key": "street",
+      "id": "epidemic_sound:2f875ae8-9257-435d-bd82-4da8ee4ae03f",
+      "provider": "epidemic_sound",
+      "quality": "normal"
+    }
+  ],
+  "final": "outputs/ANGLE_MORT_EP02_P02_S04_V61_SOUND_REVIEW.mp4",
+  "finalMediaId": "8bd2a3a9-36fe-4364-84e6-8baacfc89ca6",
+  "postProductionCreditsBalance": 848.69,
+  "spentCredits": 28.75
+}
