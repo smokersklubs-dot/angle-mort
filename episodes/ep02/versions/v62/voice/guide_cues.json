@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Ji",
+    "file": "L01.wav",
+    "trim_s": [
+      1.33,
+      2.25
+    ],
+    "offset_s": 0.8333333333333334,
+    "duration_s": 0.92,
+    "peak_dBFS": -3.0000002493010487,
+    "gain_dB": -2.052414385094007,
+    "text": "Moins d’une heure."
+  },
+  {
+    "name": "Marvin",
+    "file": "L02.wav",
+    "trim_s": [
+      0.32,
+      2.32
+    ],
+    "offset_s": 2.1666666666666665,
+    "duration_s": 2.0,
+    "peak_dBFS": -3.0000002493010487,
+    "gain_dB": -0.6389020231012904,
+    "text": "Et si cette file bouge pas, on fait quoi ?"
+  },
+  {
+    "name": "Ji",
+    "file": "L03.wav",
+    "trim_s": [
+      0.08,
+      2.14
+    ],
+    "offset_s": 5.833333333333333,
+    "duration_s": 2.06,
+    "peak_dBFS": -3.0000009805991428,
+    "gain_dB": -4.65323317847877,
+    "text": "On va devoir trouver un passage."
+  }
+]

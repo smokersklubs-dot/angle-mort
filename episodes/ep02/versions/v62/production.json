@@ -1,0 +1,112 @@
+{
+  "project": "ANGLE MORT",
+  "episode": "EP02",
+  "shot": "P02_S05",
+  "version": "V62",
+  "approvedCredits": 24.3,
+  "voiceProvenance": "Ji: historic scene EP01 S05 excerpt recovered from V52, no exact provider ID; Seed Audio reproduction. Marvin: original HeyGen preview reference; Seed Audio reproduction.",
+  "voices": [
+    {
+      "speaker": "Ji",
+      "id": "P02_S05_L01",
+      "model": "seed_audio",
+      "source": [
+        {
+          "role": "audio",
+          "value": "040a82c1-5270-4f82-bd0f-5142eba1ac8a"
+        }
+      ],
+      "cost": 0.5,
+      "job_id": "921adbcb-274a-4e6a-b2b0-baea0f2eac43",
+      "status": "completed"
+    },
+    {
+      "speaker": "Marvin",
+      "id": "P02_S05_L02",
+      "model": "seed_audio",
+      "source": [
+        {
+          "role": "audio",
+          "value": "1acdd359-8a99-49c0-b15b-fbd40843d9b2"
+        }
+      ],
+      "cost": 0.7,
+      "job_id": "c7269205-fb8a-49bb-9c70-45692a1ba1ef",
+      "status": "completed"
+    },
+    {
+      "speaker": "Ji",
+      "id": "P02_S05_L03",
+      "model": "seed_audio",
+      "source": [
+        {
+          "role": "audio",
+          "value": "040a82c1-5270-4f82-bd0f-5142eba1ac8a"
+        }
+      ],
+      "cost": 0.6,
+      "job_id": "978b155d-7b16-4617-8dfb-9cd6e75c3dc6",
+      "status": "completed"
+    }
+  ],
+  "video": {
+    "job_id": "b1729b5c-175c-4624-aef5-b799049a5b54",
+    "request": {
+      "model": "magi_2",
+      "duration": 9,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "generate_audio": false,
+      "enhance_prompt": false,
+      "medias": [
+        {
+          "role": "image",
+          "value": "8da37b5a-a05a-43b0-807f-db3982a40b9c"
+        },
+        {
+          "role": "audio",
+          "value": "d8f7b2d6-669d-4eba-bfd5-c498804f070a"
+        }
+      ],
+      "prompt": "ANGLE MORT EP02 P02_S05. One continuous static 50mm medium-tight cinematic shot exactly 9 seconds, 16:9. @Image 1 defines the precise driver Ji identity, glasses, clothing, steering wheel, composition and cabin. Maintain that exact short-haired face, neatly trimmed mustache and goatee, distinctive gold-hinge glasses, black jacket, dark shirt and ordinary two-tone watch, no grillz. Ji is the driver front-left, face in side three-quarter profile on the left looking forward at traffic. Both hands on steering wheel; he slightly releases shoulder tension and subtly adjusts his grip, never looks behind himself. Other three characters remain seated off camera (Carla front-right, Marvin rear-left, Dylan rear-right). Maintain subdued overcast gray cinematic lighting, gray worn utilitarian van interior and wet tropical road with a slow-moving traffic queue. Use @Audio 1 as the EXACT French dialogue performance guide without generating any additional words/audio. Ji is quiet from 0 to 0.83s, then ONLY Ji's lips articulate \"Moins d’une heure.\" approximately 0.83–1.75s; lips close naturally. Marvin speaks STRICTLY OFF CAMERA 2.17–4.17s \"Et si cette file bouge pas, on fait quoi ?\", Ji listens silently, no mouthing Marvin's words, eyes stay on road. Pause with closed mouth until 5.83s. Ji then articulates \"On va devoir trouver un passage.\" approximately 5.83–7.89s, closes lips and silently waits until 9s. Natural breathing, subtle realistic vehicle vibration, lips and jaw move naturally only when Ji speaks. Preserve identity, gloves-free hands, wheel, posture and original composition. No new clock or dashboard text, no sudden movement, no camera cut or zoom, no extra people or dialogue. No subtitles, music or additional audio."
+    },
+    "quotedCredits": 22.5,
+    "status": "completed"
+  },
+  "sfx": [
+    {
+      "key": "engine",
+      "id": "epidemic_sound:7daf8a23-33d6-49f4-9dd2-03cf622301a8",
+      "provider": "epidemic_sound",
+      "quality": "normal"
+    },
+    {
+      "key": "wet",
+      "id": "epidemic_sound:4ab5ae5e-5b60-458c-9001-cd94d9b3f5f9",
+      "provider": "epidemic_sound",
+      "quality": "normal"
+    },
+    {
+      "key": "seat",
+      "id": "epidemic_sound:0ca154bd-4044-42fb-b82b-fad60574f325",
+      "provider": "epidemic_sound",
+      "quality": "normal"
+    },
+    {
+      "key": "street",
+      "id": "epidemic_sound:2f875ae8-9257-435d-bd82-4da8ee4ae03f",
+      "provider": "epidemic_sound",
+      "quality": "normal"
+    },
+    {
+      "key": "wheel",
+      "id": "epidemic_sound:c4140a70-0dcf-4727-b49d-9b1b4a56ea7d",
+      "provider": "epidemic_sound",
+      "quality": "normal"
+    }
+  ],
+  "final": "outputs/ANGLE_MORT_EP02_P02_S05_V62_SOUND_REVIEW.mp4",
+  "finalMediaId": "b9d573d0-9af6-4017-81a7-a0e0a16437c4",
+  "postProductionCreditsBalance": 824.39,
+  "spentCredits": 24.3
+}

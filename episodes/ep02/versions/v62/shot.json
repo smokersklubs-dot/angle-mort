@@ -1,15 +1,88 @@
 {
-  "episode": "EP02", "shot": "P02_S05", "version": "V62",
-  "status": "preparation_pending_credit_approval", "durationSeconds": 9, "fps": 24, "frameCount": 216, "timelineStartFrame": 4536, "timelineEndFrameExclusive": 4752,
-  "camera":{"name":"utilitaire_J","lensMm":50,"position":[0.65,1.6,1.55],"target":[-0.48,1.38,0.65],"movement":"locked"},
-  "seatMap":{"driver":"ji","frontPassenger":"carla","rearLeft":"marvin","rearRight":"dylan"},
-  "dialogue":[
-    {"speaker":"Ji","onCamera":true,"startFrame":20,"endFrame":48,"line":"Moins d’une heure."},
-    {"speaker":"Marvin","onCamera":false,"startFrame":52,"endFrame":136,"line":"Et si cette file bouge pas, on fait quoi ?"},
-    {"speaker":"Ji","onCamera":true,"startFrame":140,"endFrame":196,"line":"On va devoir trouver un passage."}
+  "episode": "EP02",
+  "shot": "P02_S05",
+  "version": "V62",
+  "status": "sound_review_rendered",
+  "durationSeconds": 9,
+  "fps": 24,
+  "frameCount": 216,
+  "timelineStartFrame": 4536,
+  "timelineEndFrameExclusive": 4752,
+  "camera": {
+    "name": "utilitaire_J",
+    "lensMm": 50,
+    "position": [
+      0.65,
+      1.6,
+      1.55
+    ],
+    "target": [
+      -0.48,
+      1.38,
+      0.65
+    ],
+    "movement": "locked"
+  },
+  "seatMap": {
+    "driver": "ji",
+    "frontPassenger": "carla",
+    "rearLeft": "marvin",
+    "rearRight": "dylan"
+  },
+  "dialogue": [
+    {
+      "speaker": "Ji",
+      "onCamera": true,
+      "startFrame": 20,
+      "endFrame": 48,
+      "line": "Moins d’une heure."
+    },
+    {
+      "speaker": "Marvin",
+      "onCamera": false,
+      "startFrame": 52,
+      "endFrame": 136,
+      "line": "Et si cette file bouge pas, on fait quoi ?"
+    },
+    {
+      "speaker": "Ji",
+      "onCamera": true,
+      "startFrame": 140,
+      "endFrame": 196,
+      "line": "On va devoir trouver un passage."
+    }
   ],
-  "silentCharacters":["Carla","Dylan"],
-  "soundEffects":["continuous engine","wet tyres / crawling traffic","muffled street ambience","subtle steering and clothing movement"],
-  "voice_provenance":{"Ji":{"source":"episodes/ep01/versions/v52/qa_sources/ji_source_audio.wav","sourceGitBlob":"3577e79930b9185dff56053d90a452a8039b2ded","trimSeconds":[1.65,5.0],"originalProviderIdVerified":false},"Marvin":{"source":"historical HeyGen preview reference imported for V60","mediaId":"1acdd359-8a99-49c0-b15b-fbd40843d9b2","originalProviderReused":false}},
-  "credits":{"video":22.50,"Ji":1.10,"Marvin":0.70,"total":24.30,"approved":false}
+  "silentCharacters": [
+    "Carla",
+    "Dylan"
+  ],
+  "soundEffects": [
+    "continuous engine",
+    "wet tyres / crawling traffic",
+    "muffled street ambience",
+    "subtle steering and clothing movement"
+  ],
+  "voice_provenance": {
+    "Ji": {
+      "source": "episodes/ep01/versions/v52/qa_sources/ji_source_audio.wav",
+      "sourceGitBlob": "3577e79930b9185dff56053d90a452a8039b2ded",
+      "trimSeconds": [
+        1.65,
+        5.0
+      ],
+      "originalProviderIdVerified": false
+    },
+    "Marvin": {
+      "source": "historical HeyGen preview reference imported for V60",
+      "mediaId": "1acdd359-8a99-49c0-b15b-fbd40843d9b2",
+      "originalProviderReused": false
+    }
+  },
+  "credits": {
+    "video": 22.5,
+    "Ji": 1.1,
+    "Marvin": 0.7,
+    "total": 24.3,
+    "approved": true
+  }
 }
