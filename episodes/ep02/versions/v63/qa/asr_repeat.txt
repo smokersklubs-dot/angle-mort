@@ -1,0 +1,7 @@
+L03_slow.wav 1  Il peut nu des panneilles je t'ai dit. Je cherche aussi moi.
+L03_slow.wav 5  Il peut nu dépanner, je t'ai dit. Je cherche aussi moi.
+L03_slow.wav 10  Il peut nu dépanner, je t'ai dit. Je cherche aussi moi.
+L03.mp3 1  Il peut nu dépanner, je t'ai dit. Je cherche aussi moi.
+L03.mp3 5  Il peut nu dépanner, je t'ai dit. Je cherche aussi moi.
+L03.mp3 10  Il peut nu dépanner, je t'ai dit. Je cherche aussi moi.
+

@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Dylan",
+    "file": "L01.mp3",
+    "trim_s": [
+      0.0,
+      2.4
+    ],
+    "offset_s": 0.6666666666666666,
+    "duration_s": 2.4,
+    "peak_dBFS": -3.0000002493010487,
+    "gain_dB": -1.7790390645247125,
+    "text": "J’ai un contact dans la zone. Il a du carburant."
+  },
+  {
+    "name": "Marvin",
+    "file": "L02.wav",
+    "trim_s": [
+      0.37,
+      1.05
+    ],
+    "offset_s": 4.708333333333333,
+    "duration_s": 0.68,
+    "peak_dBFS": -3.1301402452459524,
+    "gain_dB": 0.0,
+    "text": "T’en es sûr ?"
+  },
+  {
+    "name": "Dylan",
+    "file": "L03.mp3",
+    "trim_s": [
+      0.07,
+      2.71
+    ],
+    "offset_s": 6.041666666666667,
+    "duration_s": 2.64,
+    "peak_dBFS": -3.0000002493010487,
+    "gain_dB": -2.607326374627169,
+    "text": "Il peut nous dépanner, je te dis. Je cherche aussi, moi."
+  }
+]

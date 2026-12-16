@@ -1,0 +1,7 @@
+# Vérification V63 / P02_S06
+- Source MAGI-2 1920 × 1080, 25 i/s, 282 images, 11,28 s, sans piste audio. Export vérifié : 24 i/s, 264 images, 11,00 s, AAC stéréo 48 kHz, décodage complet réussi.
+- Contact sheet : Dylan reconnaissable, cadre fixe, tresses, tenue, véhicule et téléphone cohérents, écran non visible ; il regarde d'abord côté Marvin, puis vers l'avant. Les échantillons 4,70, 5,10, 5,50 s montrent la bouche au repos pendant Marvin. Lèvres actives dans les deux fenêtres de Dylan ; alignement phonème par phonème non certifié.
+- Répliques 1 et 2 : transcription conforme. Réplique 3 : texte soumis exact, mais ASR répété reconnaît « Il peut nu dépanner, je t'ai dit. Je cherche aussi moi. » ; diction de deux segments non confirmée. Aucune nouvelle prise payante. Identifiant historique ElevenLabs Dylan ; Marvin reproduction depuis référence historique HeyGen, non certifiée identique.
+- Prises alignées à 0,667 s, 4,708 s, 6,042 s ; silences sources raccourcis, hauteur préservée. Cinq bruitages : moteur, pneus chaussée humide, ambiance rue étouffée, siège et bruit de manipulation plastique simulant le téléphone, sans bip ni démarrage. Continuité des trois fonds à partir de la fin de V62. Mix export AAC : -19,38 LUFS et -2,06 dBTP, sans saturation.
+- Budget approuvé et consommé : 28,45 crédits (27,50 vidéo et 0,95 voix), une seule génération vidéo. Solde observé avant 816,39 et après 787,94.
+

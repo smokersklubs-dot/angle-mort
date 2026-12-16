@@ -1,0 +1,95 @@
+{
+  "duration_s": 11,
+  "sample_rate": 48000,
+  "channels": 2,
+  "metrics": {
+    "dialogue": {
+      "peak_dBFS": -2.27,
+      "rms_dBFS": -22.35
+    },
+    "bed": {
+      "peak_dBFS": -12.22,
+      "rms_dBFS": -28.45
+    },
+    "foley": {
+      "peak_dBFS": -19.88,
+      "rms_dBFS": -42.48
+    },
+    "mix": {
+      "peak_dBFS": -2.06,
+      "rms_dBFS": -21.52
+    }
+  },
+  "mix_gain_dB": 0.0,
+  "cues": [
+    {
+      "sound": "engine",
+      "time_s": 0,
+      "source_s": 44.0,
+      "body_rms_dBFS": -29.8,
+      "duration_s": 11.0,
+      "filters_Hz": [
+        45,
+        3000
+      ]
+    },
+    {
+      "sound": "wet",
+      "time_s": 0,
+      "source_s": 44.0,
+      "body_rms_dBFS": -36.0,
+      "duration_s": 11.0,
+      "filters_Hz": [
+        90,
+        4300
+      ]
+    },
+    {
+      "sound": "street",
+      "time_s": 0,
+      "source_s": 26.0,
+      "body_rms_dBFS": -38.5,
+      "duration_s": 11.0,
+      "filters_Hz": [
+        120,
+        1100
+      ]
+    },
+    {
+      "sound": "seat",
+      "time_s": 0.3,
+      "source_s": 0.45,
+      "duration_s": 0.52,
+      "actual_rms_dBFS": -36.9855150330153,
+      "actual_peak_dBFS": -21.71130947904716,
+      "pan": 0.07
+    },
+    {
+      "sound": "phone",
+      "time_s": 0.83,
+      "source_s": 0.05,
+      "duration_s": 0.68,
+      "actual_rms_dBFS": -33.40066905820421,
+      "actual_peak_dBFS": -19.88331086420559,
+      "pan": 0.08
+    },
+    {
+      "sound": "seat",
+      "time_s": 5.5,
+      "source_s": 4.0,
+      "duration_s": 0.62,
+      "actual_rms_dBFS": -36.30112526667363,
+      "actual_peak_dBFS": -21.777834749665637,
+      "pan": 0.07
+    },
+    {
+      "sound": "phone",
+      "time_s": 2.1,
+      "source_s": 2.1,
+      "duration_s": 0.55,
+      "actual_rms_dBFS": -39.49573087712857,
+      "actual_peak_dBFS": -23.58621405204092,
+      "pan": 0.1
+    }
+  ]
+}

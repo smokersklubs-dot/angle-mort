@@ -1,0 +1,124 @@
+{
+  "project": "ANGLE MORT",
+  "episode": "EP02",
+  "shot": "P02_S06",
+  "version": "V63",
+  "approvedCredits": 28.45,
+  "initialBalance": 816.39,
+  "voiceProvenance": "Dylan: preset ElevenLabs historique; Marvin: référence originale HeyGen reproduite via Seed Audio; correspondance exacte du timbre non certifiée.",
+  "voices": [
+    {
+      "speaker": "Dylan",
+      "request": {
+        "model": "text2speech_v2",
+        "variant": "elevenlabs",
+        "voice_type": "preset",
+        "voice_id": "b847bc29-f184-583a-8ad9-d1f1e16d1a60",
+        "prompt": "J’ai un contact dans la zone. Il a du carburant."
+      },
+      "cost": 0.15,
+      "job_id": "827f2ef4-afc4-464e-9b4f-b77bb3403184",
+      "status": "completed",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261216_123657_827f2ef4-afc4-464e-9b4f-b77bb3403184.mp3"
+    },
+    {
+      "speaker": "Marvin",
+      "request": {
+        "model": "seed_audio",
+        "format": "wav",
+        "sample_rate": 48000,
+        "medias": [
+          {
+            "role": "audio",
+            "value": "1acdd359-8a99-49c0-b15b-fbd40843d9b2"
+          }
+        ],
+        "prompt": "Même voix @Audio 1, en français. Dis seulement : « T’en es sûr ? »"
+      },
+      "cost": 0.5,
+      "job_id": "4b7f3dfb-bef6-42c8-87d1-835c9dc0d794",
+      "status": "completed",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261216_123656_4b7f3dfb-bef6-42c8-87d1-835c9dc0d794.wav"
+    },
+    {
+      "speaker": "Dylan",
+      "request": {
+        "model": "text2speech_v2",
+        "variant": "elevenlabs",
+        "voice_type": "preset",
+        "voice_id": "b847bc29-f184-583a-8ad9-d1f1e16d1a60",
+        "prompt": "Il peut nous dépanner, je te dis. Je cherche aussi, moi."
+      },
+      "cost": 0.3,
+      "job_id": "9dfab835-4e59-4fa6-9cfc-38ff77e59c94",
+      "status": "completed",
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261216_123656_9dfab835-4e59-4fa6-9cfc-38ff77e59c94.mp3"
+    }
+  ],
+  "video": {
+    "job_id": "315a2a56-f98f-4e1e-a970-2af35f8099c6",
+    "request": {
+      "model": "magi_2",
+      "duration": 11,
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "generate_audio": false,
+      "enhance_prompt": false,
+      "medias": [
+        {
+          "role": "image",
+          "value": "e1e6de01-dcc4-4b2e-b349-fa992249fb9d"
+        },
+        {
+          "role": "audio",
+          "value": "934e9252-dd33-440f-beb5-1e9050f6c9dc"
+        }
+      ],
+      "prompt": "ANGLE MORT EP02 P02_S06. Single continuous fixed 50mm medium-close shot exactly 11 seconds, 16:9. @Image 1 defines Dylan's exact identity, hairstyle, black tracksuit top with white piping, rear right seat behind Carla and worn grey van, rainy tropical urban road, dark smartphone. Keep same composition, skin tone, realistic braids, diamond stud and face. Dylan seated REAR RIGHT, not driving, no seat change. He gently lifts phone near his chest with screen facing him (never visible to camera), glances toward Marvin offscreen left, then toward Carla ahead. Urgency, restrained nervous determination, natural breathing and subtle gentle vehicle vibration. Use @Audio 1 as precise guide to French mouth movements, without adding words or audio. Quiet lips until 0.67 seconds, then Dylan's mouth articulates only 'J’ai un contact dans la zone. Il a du carburant.' 0.67–3.07s. He waits with mouth closed. Marvin speaks STRICTLY OFF CAMERA 4.71–5.39s 'T’en es sûr ?'; Dylan listens silently and does not mouth Marvin's words. Dylan then articulates 'Il peut nous dépanner, je te dis. Je cherche aussi, moi.' 6.04–8.68s, glances toward Carla and closes lips until 11s. Natural subtly moving jaw and lips only for Dylan's two speech windows. Same natural overcast light and rain droplets on glass, slow realistic passing traffic, no extra actors, no new jewelry, no grillz, no readable phone screen, no subtitles, no zoom, no cuts, no abrupt camera movement, no audio or music."
+    },
+    "quotedCredits": 27.5,
+    "status": "completed",
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/hf_20261216_123918_315a2a56-f98f-4e1e-a970-2af35f8099c6.mp4"
+  },
+  "sfx": [
+    {
+      "key": "engine",
+      "id": "epidemic_sound:7daf8a23-33d6-49f4-9dd2-03cf622301a8",
+      "provider": "epidemic_sound",
+      "quality": "normal"
+    },
+    {
+      "key": "wet",
+      "id": "epidemic_sound:4ab5ae5e-5b60-458c-9001-cd94d9b3f5f9",
+      "provider": "epidemic_sound",
+      "quality": "normal"
+    },
+    {
+      "key": "street",
+      "id": "epidemic_sound:2f875ae8-9257-435d-bd82-4da8ee4ae03f",
+      "provider": "epidemic_sound",
+      "quality": "normal"
+    },
+    {
+      "key": "seat",
+      "id": "epidemic_sound:0ca154bd-4044-42fb-b82b-fad60574f325",
+      "provider": "epidemic_sound",
+      "quality": "normal"
+    },
+    {
+      "key": "phone",
+      "id": "epidemic_sound:204ed971-5fcc-43e0-acd3-68c70dd78924",
+      "provider": "epidemic_sound",
+      "quality": "normal"
+    }
+  ],
+  "final": "outputs/ANGLE_MORT_EP02_P02_S06_V63_SOUND_REVIEW.mp4",
+  "finalMediaId": "506dfe09-ff42-4047-9ed3-071a1c82da32",
+  "finalMediaUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DAxx6t2fQsSeBz75UaAsxCJ6QA/506dfe09-ff42-4047-9ed3-071a1c82da32.mp4",
+  "postProductionCreditsBalance": 787.94,
+  "spentCredits": 28.45,
+  "qualityNotes": [
+    "Dylan's last line was submitted exactly as the script; repeatedly transcribed by ASR with ambiguous 'nu' and 'je t'ai dit'. Exact diction not independently certified; no rerender authorised.",
+    "Visual sampling on speaking and offscreen windows consistent; not phoneme-by-phoneme verified."
+  ]
+}
