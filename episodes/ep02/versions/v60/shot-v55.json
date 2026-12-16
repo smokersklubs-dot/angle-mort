@@ -1,0 +1,85 @@
+{
+  "id": "P02_S03",
+  "chapterId": "P02",
+  "sceneId": "P02_utilitaire",
+  "setId": "utilitaire",
+  "startFrame": 3984,
+  "endFrame": 4272,
+  "durationFrames": 288,
+  "durationSeconds": 12,
+  "actors": [
+    "ji",
+    "carla",
+    "marvin",
+    "dylan"
+  ],
+  "cameraId": "utilitaire_A",
+  "focalMm": 28,
+  "status": "editorialDraft",
+  "action": "La dernière portière se ferme. Dylan se penche pour voir entre les sièges ; Marvin reste assis. Carla désigne la fumée d’un mouvement bref du menton, Ji maintient une allure lente.",
+  "sourceActionV53": "Quatre personnages à bord. Ji conduit lentement, Carla regarde les fumées devant eux ; Marvin et Dylan restent à l’arrière.",
+  "dialogue": [
+    {
+      "id": "P02_S03_L01",
+      "speaker": "dylan",
+      "actor": "dylan",
+      "text": "Vous avez vu la fumée ? Elle est juste devant nous.",
+      "startFrame": 24,
+      "endFrame": 117,
+      "status": "editorialDraft",
+      "audioUrl": null,
+      "delivery": "onCamera",
+      "wordCount": 10
+    },
+    {
+      "id": "P02_S03_L02",
+      "speaker": "marvin",
+      "actor": "marvin",
+      "text": "On la voit, Dylan.",
+      "startFrame": 121,
+      "endFrame": 158,
+      "status": "editorialDraft",
+      "audioUrl": null,
+      "delivery": "onCamera",
+      "wordCount": 4
+    },
+    {
+      "id": "P02_S03_L03",
+      "speaker": "carla",
+      "actor": "carla",
+      "text": "Ji, doucement. On sait pas encore ce qu’il y a devant.",
+      "startFrame": 162,
+      "endFrame": 264,
+      "status": "editorialDraft",
+      "audioUrl": null,
+      "delivery": "onCamera",
+      "wordCount": 11
+    }
+  ],
+  "wordCount": 25,
+  "estimatedSpokenSeconds": 9.666666666666666,
+  "timingWordsPerSecond": 2.6,
+  "restWindows": [
+    {
+      "startFrame": 0,
+      "endFrame": 24
+    },
+    {
+      "startFrame": 117,
+      "endFrame": 121
+    },
+    {
+      "startFrame": 158,
+      "endFrame": 162
+    },
+    {
+      "startFrame": 264,
+      "endFrame": 288
+    }
+  ],
+  "timingStatus": "editorial_estimate_not_recorded_audio_or_phoneme_alignment",
+  "sourceRefs": [
+    "bible_v48:AM_V22_EP01_SHOTLIST!A15:M15"
+  ],
+  "coverageNote": "Conserver la caméra principale. Les réponses hors champ permettent l’échange sans modifier la durée. Un champ/contrechamp interne peut remplacer une portion du même plan, à durée totale constante."
+}
