@@ -1,0 +1,22 @@
+{
+  "episode": "EP02",
+  "scene": "P02_S06",
+  "version": "V63",
+  "status": "prepared_pending_credit_and_reference_transfer_approval",
+  "source": "projects/studio-v55/content/dialogues-proposition-v55.json",
+  "duration_seconds": 11,
+  "fps": 24,
+  "frame_count": 264,
+  "episode_frame_start": 4752,
+  "episode_frame_end_exclusive": 5016,
+  "camera": {"name": "utilitaire_D", "lens_mm": 50, "position": [-0.5, 1.6, 0.35], "target": [0.48, 1.38, -0.68], "locked": true},
+  "dialogues": [
+    {"speaker": "Dylan", "on_camera": true, "local_frame_start":16, "local_frame_end":109, "text":"J’ai un contact dans la zone. Il a du carburant."},
+    {"speaker": "Marvin", "on_camera": false, "local_frame_start":113, "local_frame_end":141, "text":"T’en es sûr ?"},
+    {"speaker": "Dylan", "on_camera": true, "local_frame_start":145, "local_frame_end":247, "text":"Il peut nous dépanner, je te dis. Je cherche aussi, moi."}
+  ],
+  "silent_characters": ["Carla", "Ji"],
+  "foley": ["continuous engine", "wet road tire texture", "diffuse street bed", "seat and clothing", "subtle phone handling"],
+  "references": ["DYLAN_MASTER.png", "DYLAN_UTILITAIRE_V52_720.jpg", "P02_S03_CABIN_FRAME.jpg", "refs/ANGLE_MORT_EP02_P02_S06_V63_KEYFRAME.jpg"],
+  "estimate_credits": {"video":27.5,"Dylan":0.45,"Marvin":0.5,"total":28.45}
+}
