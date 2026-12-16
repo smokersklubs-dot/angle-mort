@@ -1,0 +1,99 @@
+{
+  "version": "v58",
+  "take": "01",
+  "status": "REVIEW_PARTIAL_DYLAN_ONLY_NOT_SELECTED",
+  "base_commit": "80a261457eed6ab9d6e0630106789c79199c3e6b",
+  "shot": "P02_S02",
+  "video": {
+    "provider": "higgsfield",
+    "job_id": "a9eb3640-e446-46ab-abd3-296453ec2367",
+    "model": "magi_2",
+    "credits": 20,
+    "source": "raw/P02_S02_MAGI2_RAW_V58.mp4",
+    "source_frames": 202,
+    "source_fps": 25,
+    "source_duration": 8.08,
+    "generated_audio": false
+  },
+  "dylan": {
+    "source_master_path": "episodes/ep01/source_v47/MONTAGE/AUDIO/01_DYLAN.wav",
+    "source_master_sha256": "2e1f53961f80923b9cb8960b722d759f7f0a39dab8a632662660337cb5bfa80b",
+    "source_recording": "audio/DYLAN_ORIGINAL_S04_43p800_45p560.wav",
+    "source_range": [
+      43.8,
+      45.56
+    ],
+    "bible_reference": "episodes/ep01/bibles/ANGLE_MORT_BIBLE_COMPLETE_V48_VALIDATION.xlsx / V47_07_VOIX_MASTER!A5:H5",
+    "provider": "Higgsfield/ElevenLabs",
+    "voice_id": "b847bc29-f184-583a-8ad9-d1f1e16d1a60",
+    "voice_type": "preset",
+    "model": "text2speech_v2",
+    "variant": "elevenlabs",
+    "job_id": "c51baeaf-9966-47f0-aede-0d76ceefd801",
+    "text": "Je passe derrière ? Je suis bien, là.",
+    "original_audio": "audio/DYLAN_P02_S02_PROVIDER_ORIGINAL.mp3",
+    "duration_seconds": 2.194286,
+    "credits": 0.15,
+    "offset_samples": 32928,
+    "offset_seconds": 0.686,
+    "new_clone": false,
+    "perceptual_verification": false
+  },
+  "carla": {
+    "voice": "CARLA STUDIO — ANGLE MORT",
+    "provider": "HeyGen",
+    "voice_id": "980776d39aa34c288620ff31e298a333",
+    "text": "Oui. Laisse-moi devant, je vais lui montrer par où.",
+    "status": "quota_exhausted_402_non_retryable",
+    "audio_generated": false
+  },
+  "review": {
+    "file": "outputs/ANGLE_MORT_EP02_P02_S02_V58_REVIEW_DYLAN_ONLY.mp4",
+    "frames": 192,
+    "fps": 24,
+    "duration_seconds": 8,
+    "audio": "Dylan + ambiance; Carla missing",
+    "full_decode": true,
+    "peak_dbfs": -3.1,
+    "studio_render": false,
+    "lip_sync_certified": false
+  },
+  "cost": {
+    "credits_total": 20.15,
+    "credits_after": 909.04,
+    "additional_generation": false
+  },
+  "artistic": {
+    "selected": false,
+    "approved": false,
+    "studio_import": false,
+    "timeline_modified": false,
+    "remaining": "Marvin's rear-left access and Carla's voice; lip-sync and identity listening QA."
+  },
+  "files": [
+    {
+      "path": "raw/P02_S02_MAGI2_RAW_V58.mp4",
+      "sha256": "b5a0c6131a76782efc39d11f1c612571cbd3461d2182557de1d4779184d35f44"
+    },
+    {
+      "path": "outputs/ANGLE_MORT_EP02_P02_S02_V58_REVIEW_DYLAN_ONLY.mp4",
+      "sha256": "529ea513a707f9b3d25181bde81facb6b053f2d3af952df19eeb161e2499f2b9"
+    },
+    {
+      "path": "audio/DYLAN_ORIGINAL_S04_43p800_45p560.wav",
+      "sha256": "7cbc3ad1ed6a63dd5e7d8a005677489560205a784abcd54cbd4563c1995e9d4d"
+    },
+    {
+      "path": "audio/DYLAN_P02_S02_PROVIDER_ORIGINAL.mp3",
+      "sha256": "11541677d601f0d42de621bf069ea8c4190bf803043d6ed28a714be43d6f6cdd"
+    },
+    {
+      "path": "audio/guide_dylan_only.wav",
+      "sha256": "43b29d1e50fb4bff2e39521417b012bb444eea83695fcb996965c2e79c040f67"
+    },
+    {
+      "path": "audio/review_mix_DYLAN_ONLY.wav",
+      "sha256": "dbd84f5cfefd46a5a620fef828e2cae954ec1665c6a90787810460f16934aa75"
+    }
+  ]
+}

@@ -1,3 +1,11 @@
+# ANGLE MORT — E02 P02_S02 — V58
+
+**Mise à jour : prise cinéma 01 générée, revue partielle sonore avec Dylan disponible, non sélectionnée.** [Voir le bilan de production, la vidéo et les voix](TAKE01_REVIEW.md). La voix Carla est bloquée par le quota HeyGen ; la place arrière gauche de Marvin est à vérifier/corriger.
+
+---
+
+## Archive de la préparation avant soumission
+
 # ANGLE MORT — E02 P02_S02 — V58 préproduction
 
 **Statut : référence d'image proposée, pas une prise cinéma et pas une intégration.** La V57 S01 reste à reprendre artistiquement. Aucun remplacement sur main, dans Studio Local ou dans la timeline.
